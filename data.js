@@ -1,10 +1,13 @@
 // Données du site Kriseis. Ce fichier est le seul à mettre à jour pour faire vivre le site.
+// zones : codes pays ISO 3166 numériques (carte) ; places : lieux ponctuels.
 // rel : "off" = source officielle ; "press" = média ; "analyse" = centre de recherche ; "claim" = allégation non confirmée.
 window.KRISEIS = {
   updated: "2026-12-03",
   dossiers: [
     {
       id: "ukraine-financement",
+      zones: ["804","643"],
+      places: [{ name: "Bruxelles — Conseil européen", lat: 50.8427, lon: 4.3830 }],
       title: "Financement de l'Ukraine et avoirs russes gelés",
       status: "actif",
       since: "2025-12-12",
@@ -22,6 +25,8 @@ window.KRISEIS = {
     },
     {
       id: "elargissement",
+      zones: ["804","498","348"],
+      places: [{ name: "Luxembourg — conférences intergouvernementales", lat: 49.6116, lon: 6.1319 }],
       title: "Élargissement : Ukraine et Moldavie",
       status: "actif",
       since: "2026-06-15",
@@ -41,6 +46,8 @@ window.KRISEIS = {
     },
     {
       id: "safe",
+      zones: ["056","100","196","191","208","724","620","642"],
+      places: [{ name: "Bruxelles — Commission européenne", lat: 50.8430, lon: 4.3820 }],
       title: "Réarmement européen : l'instrument SAFE",
       status: "actif",
       since: "2025-05-29",
@@ -59,6 +66,8 @@ window.KRISEIS = {
     },
     {
       id: "sanctions",
+      zones: ["643"],
+      places: [{ name: "Bruxelles — Conseil de l'UE", lat: 50.8427, lon: 4.3830 }],
       title: "Sanctions de l'UE contre la Russie",
       status: "actif",
       since: "2026-04-23",
@@ -76,6 +85,8 @@ window.KRISEIS = {
     },
     {
       id: "energie-russe",
+      zones: ["643"],
+      places: [{ name: "Bruxelles — Commission européenne", lat: 50.8430, lon: 4.3820 }],
       title: "Sortie des énergies russes",
       status: "actif",
       since: "2025-12-02",
@@ -96,6 +107,8 @@ window.KRISEIS = {
     },
     {
       id: "dissuasion",
+      zones: ["250","276","826","752","056","528","578","246"],
+      places: [{ name: "Île Longue — base des sous-marins nucléaires", lat: 48.307, lon: -4.509 }],
       title: "Dissuasion nucléaire européenne",
       status: "actif",
       since: "2025-12-10",

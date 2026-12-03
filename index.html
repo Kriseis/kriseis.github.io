@@ -65,7 +65,18 @@
   @media (max-width:640px){.tiers{grid-template-columns:1fr}}
   footer{border-top:1px solid var(--line);padding:18px 0;font-size:13px;color:var(--muted)}
   [hidden]{display:none!important}
+  .map{height:520px;border:1px solid var(--line);border-radius:6px;background:#f4f5f2}
+  .map-small{height:260px}
+  .map.leaflet-container{font:13px var(--sans);background:#f4f5f2}
+  .map-cols{display:grid;grid-template-columns:2fr 1fr;gap:20px}
+  @media (max-width:760px){.map-cols{grid-template-columns:1fr}.map{height:380px}}
+  .legend{font-size:13px;color:var(--muted);margin-top:8px}
+  .sw{display:inline-block;width:12px;height:12px;border-radius:2px;vertical-align:-1px;margin:0 4px 0 10px}
+  .zone-list{list-style:none;padding:0;margin:0;font-size:14px}
+  .zone-list li{padding:6px 0;border-bottom:1px solid var(--line)}
+  .zone-list button{background:none;border:0;padding:0;color:var(--accent);cursor:pointer;font:inherit;text-align:left}
 </style>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 </head>
 <body>
 <header>
@@ -76,6 +87,7 @@
     </div>
     <nav aria-label="Navigation principale">
       <button data-go="dossiers">Dossiers suivis</button>
+      <button data-go="carte">Carte</button>
       <button data-go="chrono">Chronologie</button>
       <button data-go="sources">Sources</button>
       <button data-go="methode">Méthode</button>
@@ -104,6 +116,10 @@
       </div>
       <aside>
         <div class="box">
+          <h3>Zones évoquées</h3>
+          <div id="map-dossier" class="map map-small" role="img" aria-label="Carte des zones du dossier"></div>
+        </div>
+        <div class="box">
           <h3>Points à surveiller</h3>
           <ul id="d-watch"></ul>
         </div>
@@ -122,6 +138,19 @@
         </div>
       </aside>
     </div>
+  </section>
+
+  <section id="v-carte" hidden>
+    <h1>Carte</h1>
+    <p class="lead">Les pays et lieux évoqués dans les dossiers suivis. Cliquez sur un pays pour voir les dossiers qui le concernent.</p>
+    <div class="map-cols">
+      <div>
+        <div id="map-all" class="map" role="img" aria-label="Carte des zones évoquées dans les dossiers"></div>
+        <div class="legend">Dossiers concernés :<span class="sw" style="background:#c9d6e6"></span>1<span class="sw" style="background:#7f9cc0"></span>2<span class="sw" style="background:#1f3a5f"></span>3 et plus · <span class="sw" style="background:#7a2e2e;border-radius:50%"></span>lieu cité</div>
+      </div>
+      <div class="box" id="map-panel"><h3>Pays</h3><p class="meta">Cliquez sur un pays de la carte.</p></div>
+    </div>
+    <p class="meta" style="margin-top:14px">Fond de carte : Natural Earth (domaine public). Frontières représentées selon le droit international : la Crimée est rattachée à l'Ukraine.</p>
   </section>
 
   <section id="v-chrono" hidden>
@@ -171,6 +200,8 @@
   <div class="wrap">Kriseis · <a href="#" data-go="methode">Méthode</a> · <a href="#" data-go="legal">Mentions légales</a></div>
 </footer>
 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
 <script src="data.js"></script>
 <script>
 const DATA = window.KRISEIS;
@@ -201,10 +232,93 @@ $("sources-body").innerHTML = Object.entries(srcMap)
   .sort((a,b)=>REL[a[1].rel][2]-REL[b[1].rel][2] || b[1].n-a[1].n)
   .map(([s,v])=>`<tr><td>${esc(s)}</td><td><span class="rel ${REL[v.rel][1]}">${REL[v.rel][0]}</span></td><td>${v.n}</td><td>${[...v.in].map(esc).join(", ")}</td></tr>`).join("");
 
+// ---- Carte ----
+const PAYS = {"804":"Ukraine","643":"Russie","056":"Belgique","498":"Moldavie","348":"Hongrie","100":"Bulgarie","196":"Chypre","191":"Croatie","208":"Danemark","724":"Espagne","620":"Portugal","642":"Roumanie","250":"France","276":"Allemagne","826":"Royaume-Uni","752":"Suède","528":"Pays-Bas","578":"Norvège","246":"Finlande","442":"Luxembourg"};
+const zoneDossiers = {};
+DATA.dossiers.forEach(d=>(d.zones||[]).forEach(z=>(zoneDossiers[z] ||= []).push(d)));
+let WORLD = null, mapAll = null, mapDos = null, dosLayer = null;
+const EUROPE = [[34,-12],[71,45]];
+function inRing(p,r){let c=false;for(let i=0,j=r.length-1;i<r.length;j=i++){const[xi,yi]=r[i],[xj,yj]=r[j];if(((yi>p[1])!=(yj>p[1]))&&(p[0]<(xj-xi)*(p[1]-yi)/(yj-yi)+xi))c=!c;}return c;}
+function loadWorld(){
+  if (WORLD) return Promise.resolve(WORLD);
+  return fetch("https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-110m.json").then(r=>r.json()).then(t=>{
+    const fc = topojson.feature(t, t.objects.countries);
+    // Crimée rattachée à l'Ukraine (droit international) ; Chypre du Nord affichée avec Chypre.
+    const ru = fc.features.find(f=>f.id==="643"), ua = fc.features.find(f=>f.id==="804");
+    if (ru && ua && ru.geometry.type==="MultiPolygon") {
+      const i = ru.geometry.coordinates.findIndex(poly=>inRing([34.1,44.95], poly[0]));
+      if (i >= 0) {
+        const crimea = ru.geometry.coordinates.splice(i,1)[0];
+        ua.geometry = ua.geometry.type==="Polygon" ? {type:"MultiPolygon", coordinates:[ua.geometry.coordinates, crimea]} : {type:"MultiPolygon", coordinates:[...ua.geometry.coordinates, crimea]};
+      }
+    }
+    fc.features.forEach(f=>{ if (f.properties && f.properties.name==="N. Cyprus") f.id = "196"; });
+    // Polygones à cheval sur l'antiméridien (Russie, Fidji…) : longitudes négatives décalées de 360°.
+    const fixPoly = poly => poly.some(r=>r.some(p=>p[0] < -150)) && poly.some(r=>r.some(p=>p[0] > 0)) || poly.every(r=>r.every(p=>p[0] < -150)) ? poly.map(r=>r.map(p=>[p[0] < 0 ? p[0]+360 : p[0], p[1]])) : poly;
+    fc.features.forEach(f=>{
+      if (!f.geometry || !["643","242","010"].includes(f.id)) return;
+      if (f.geometry.type==="Polygon") f.geometry.coordinates = fixPoly(f.geometry.coordinates);
+      else if (f.geometry.type==="MultiPolygon") f.geometry.coordinates = f.geometry.coordinates.map(fixPoly);
+    });
+    WORLD = fc; return fc;
+  });
+}
+const fillFor = n => n>=3 ? "#1f3a5f" : n===2 ? "#7f9cc0" : n===1 ? "#c9d6e6" : "#e9ebe6";
+function baseMap(el){
+  const m = L.map(el, {zoomSnap:0.25, attributionControl:false, worldCopyJump:false, minZoom:2, maxZoom:7});
+  m.fitBounds(EUROPE);
+  return m;
+}
+function placeMarker(p){
+  return L.circleMarker([p.lat,p.lon], {radius:5, color:"#fff", weight:1.5, fillColor:"#7a2e2e", fillOpacity:1}).bindTooltip(esc(p.name));
+}
+function panelFor(id){
+  const list = zoneDossiers[id] || [];
+  $("map-panel").innerHTML = `<h3>${esc(PAYS[id] || "Pays")}</h3>` + (list.length
+    ? `<ul class="zone-list">${list.map(d=>`<li><button data-dossier="${d.id}">${esc(d.title)}</button></li>`).join("")}</ul>`
+    : `<p class="meta">Aucun dossier suivi ne concerne ce pays.</p>`);
+}
+function drawAll(){
+  loadWorld().then(fc=>{
+    if (!mapAll) {
+      mapAll = baseMap("map-all");
+      L.geoJSON(fc, {
+        style: f => ({fillColor: fillFor((zoneDossiers[f.id]||[]).length), fillOpacity:1, color:"#ffffff", weight:0.8}),
+        onEachFeature: (f, layer) => {
+          const n = (zoneDossiers[f.id]||[]).length;
+          if (n) {
+            layer.bindTooltip(`${esc(PAYS[f.id] || f.properties.name)} — ${n} dossier${n>1?"s":""}`, {sticky:true});
+            layer.on("click", ()=>panelFor(f.id));
+            layer.on("mouseover", ()=>layer.setStyle({weight:2, color:"#1b1f24"}));
+            layer.on("mouseout", ()=>layer.setStyle({weight:0.8, color:"#ffffff"}));
+          }
+        }
+      }).addTo(mapAll);
+      const seen = new Set();
+      DATA.dossiers.forEach(d=>(d.places||[]).forEach(p=>{ const k=p.lat+","+p.lon; if(!seen.has(k)){ seen.add(k); placeMarker(p).addTo(mapAll); } }));
+    }
+    setTimeout(()=>mapAll.invalidateSize(), 0);
+  }).catch(()=>{ $("map-all").innerHTML = '<p class="meta" style="padding:14px">La carte n\'a pas pu être chargée.</p>'; });
+}
+function drawDossier(d){
+  loadWorld().then(fc=>{
+    if (!mapDos) mapDos = baseMap("map-dossier");
+    if (dosLayer) mapDos.removeLayer(dosLayer);
+    const zs = new Set(d.zones||[]);
+    dosLayer = L.layerGroup([
+      L.geoJSON(fc, {style: f => ({fillColor: zs.has(f.id) ? "#1f3a5f" : "#e9ebe6", fillOpacity:1, color:"#ffffff", weight:0.6}),
+        onEachFeature: (f, layer) => { if (zs.has(f.id)) layer.bindTooltip(esc(PAYS[f.id] || f.properties.name), {sticky:true}); }}),
+      ...(d.places||[]).map(placeMarker)
+    ]).addTo(mapDos);
+    setTimeout(()=>{ mapDos.invalidateSize(); mapDos.fitBounds(EUROPE); }, 0);
+  }).catch(()=>{ $("map-dossier").innerHTML = '<p class="meta" style="padding:10px">Carte indisponible.</p>'; });
+}
+
 function show(view){
   document.querySelectorAll("main > section").forEach(s=>s.hidden = s.id !== "v-"+view);
   document.querySelectorAll("nav button").forEach(b=>b.setAttribute("aria-current", b.dataset.go===view || (view==="dossier" && b.dataset.go==="dossiers") ? "page" : "false"));
   window.scrollTo(0,0);
+  if (view==="carte" && window.L) drawAll();
 }
 function openDossier(id){
   const d = DATA.dossiers.find(x=>x.id===id); if(!d) return;
@@ -214,6 +328,7 @@ function openDossier(id){
   $("d-timeline").innerHTML = [...d.events].sort(byDate).map(e=>`<li><div class="date">${fmt(e.date)}</div><div>${esc(e.text)}</div><div class="src">${srcHtml(e)}</div></li>`).join("");
   $("d-watch").innerHTML = d.watch.length ? d.watch.map(w=>`<li>${esc(w)}</li>`).join("") : "<li>Aucun point ouvert.</li>";
   show("dossier");
+  if (window.L) drawDossier(d);
   history.replaceState(null,"","#"+id);
 }
 document.addEventListener("click", e=>{
