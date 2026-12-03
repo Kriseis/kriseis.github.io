@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Kriseis — veille européenne : suivi et prospective</title>
+<meta name="description" content="Kriseis suit dans la durée les dossiers qui engagent les Européens : historique daté, sources vérifiées, points à surveiller.">
+<style>
+  :root{
+    --ink:#1b1f24; --muted:#5b6470; --line:#e3e6ea; --bg:#fbfbfa; --card:#ffffff;
+    --accent:#1f3a5f; --ok:#2f6b3a; --warn:#8a5a00; --off:#7a2e2e;
+    --serif: Georgia, "Times New Roman", serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans)}
+  a{color:var(--accent)}
+  .banner{background:#fff4d6;color:#5a4300;font-size:13px;text-align:center;padding:6px 12px;border-bottom:1px solid #f0e0a8}
+  header{border-bottom:1px solid var(--line);background:var(--card)}
+  .wrap{max-width:980px;margin:0 auto;padding:0 20px}
+  .top{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:18px 0 10px;flex-wrap:wrap}
+  .brand{font-family:var(--serif);font-size:28px;letter-spacing:.06em;color:var(--ink);text-decoration:none}
+  .updated{font-size:13px;color:var(--muted)}
+  nav{display:flex;gap:4px;flex-wrap:wrap;padding-bottom:8px}
+  nav button{background:none;border:0;border-bottom:2px solid transparent;padding:8px 10px;font:14px var(--sans);color:var(--muted);cursor:pointer}
+  nav button[aria-current="page"]{color:var(--ink);border-bottom-color:var(--accent)}
+  main{padding:28px 0 48px}
+  h1,h2,h3{font-family:var(--serif);font-weight:normal;line-height:1.25}
+  h1{font-size:26px;margin:0 0 6px}
+  h2{font-size:20px;margin:32px 0 10px}
+  h3{font-size:17px;margin:0 0 4px}
+  .lead{color:var(--muted);margin:0 0 22px;max-width:680px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:16px 18px;cursor:pointer;text-align:left;font:inherit;color:inherit}
+  .card:hover{border-color:#c9cfd6}
+  .meta{font-size:13px;color:var(--muted)}
+  .tag{display:inline-block;font-size:12px;padding:1px 8px;border-radius:10px;border:1px solid var(--line);color:var(--muted);margin-right:4px}
+  .st-actif{color:var(--ok);border-color:#bcd7c1}
+  .st-veille{color:var(--warn);border-color:#ead6a6}
+  .change{margin-top:10px;font-size:14px;border-left:3px solid var(--accent);padding-left:10px}
+  .back{background:none;border:0;color:var(--accent);cursor:pointer;padding:0;font:14px var(--sans);margin-bottom:14px}
+  .cols{display:grid;grid-template-columns:2fr 1fr;gap:28px}
+  @media (max-width:760px){.cols{grid-template-columns:1fr}}
+  .timeline{list-style:none;margin:0;padding:0;border-left:1px solid var(--line)}
+  .timeline li{position:relative;padding:0 0 18px 18px}
+  .timeline li::before{content:"";position:absolute;left:-5px;top:8px;width:9px;height:9px;border-radius:50%;background:var(--card);border:2px solid var(--accent)}
+  .timeline .date{font-size:13px;color:var(--muted)}
+  .src{font-size:13px;color:var(--muted)}
+  .rel{font-size:12px;padding:0 6px;border-radius:3px;margin-left:4px;white-space:nowrap}
+  .r-off{background:#e7efe9;color:var(--ok)}
+  .r-press{background:#eef1f6;color:var(--accent)}
+  .r-analyse{background:#f1eef6;color:#4b3a6b}
+  .r-claim{background:#f7ece9;color:var(--off)}
+  .box{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 16px;margin-bottom:14px}
+  .box h3{font-size:15px;font-family:var(--sans);font-weight:600;margin-bottom:8px}
+  .box ul{margin:0;padding-left:18px;font-size:14px}
+  .box p{margin:0;font-size:14px}
+  table{width:100%;border-collapse:collapse;font-size:14px;background:var(--card)}
+  th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-weight:600;color:var(--muted);font-size:13px}
+  .prose{max-width:680px}
+  .prose p{margin:0 0 14px}
+  .tiers{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:760px}
+  @media (max-width:640px){.tiers{grid-template-columns:1fr}}
+  footer{border-top:1px solid var(--line);padding:18px 0;font-size:13px;color:var(--muted)}
+  [hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div class="banner">Version de travail — non publiée.</div>
+<header>
+  <div class="wrap">
+    <div class="top">
+      <a class="brand" href="#" data-go="dossiers">KRISEIS</a>
+      <span class="updated" id="updated"></span>
+    </div>
+    <nav aria-label="Navigation principale">
+      <button data-go="dossiers">Dossiers suivis</button>
+      <button data-go="chrono">Chronologie</button>
+      <button data-go="sources">Sources</button>
+      <button data-go="methode">Méthode</button>
+      <button data-go="acces">Accès</button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="v-dossiers">
+    <h1>Dossiers suivis</h1>
+    <p class="lead">Les dossiers qui engagent les Européens, suivis dans la durée : ce qui a changé, l'historique daté, les points à surveiller, et la source de chaque fait.</p>
+    <div class="grid" id="dossier-list"></div>
+  </section>
+
+  <section id="v-dossier" hidden>
+    <button class="back" data-go="dossiers">← Tous les dossiers</button>
+    <h1 id="d-title"></h1>
+    <p class="meta" id="d-meta"></p>
+    <div class="cols">
+      <div>
+        <h2>Ce qui a changé</h2>
+        <p id="d-change"></p>
+        <h2>Historique</h2>
+        <ol class="timeline" id="d-timeline"></ol>
+      </div>
+      <aside>
+        <div class="box">
+          <h3>Points à surveiller</h3>
+          <ul id="d-watch"></ul>
+        </div>
+        <div class="box">
+          <h3>Prospective</h3>
+          <p>Scénarios chiffrés, indicateurs et bilan des prévisions passées : envoyés par e-mail aux abonnés. <a href="#" data-go="acces">En savoir plus</a></p>
+        </div>
+        <div class="box">
+          <h3>Repères de fiabilité</h3>
+          <ul>
+            <li><span class="rel r-off">Officiel</span> texte ou déclaration d'une autorité</li>
+            <li><span class="rel r-analyse">Analyse</span> centre de recherche, cabinet</li>
+            <li><span class="rel r-press">Presse</span> média reconnu</li>
+            <li><span class="rel r-claim">Allégation</span> non confirmée</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="v-chrono" hidden>
+    <h1>Chronologie</h1>
+    <p class="lead">Toutes les entrées, tous dossiers confondus, de la plus récente à la plus ancienne.</p>
+    <table><thead><tr><th>Date</th><th>Dossier</th><th>Fait</th><th>Source</th></tr></thead><tbody id="chrono-body"></tbody></table>
+  </section>
+
+  <section id="v-sources" hidden>
+    <h1>Sources</h1>
+    <p class="lead">Les sources utilisées, par ordre de fiabilité. La source officielle est toujours privilégiée ; une allégation reste signalée comme telle.</p>
+    <table><thead><tr><th>Source</th><th>Type</th><th>Entrées</th><th>Utilisée dans</th></tr></thead><tbody id="sources-body"></tbody></table>
+  </section>
+
+  <section id="v-methode" hidden>
+    <h1>Méthode</h1>
+    <div class="prose">
+      <p><strong>Des dossiers suivis dans la durée.</strong> Kriseis ne commente pas l'actualité au fil de l'eau : il suit des dossiers précis qui engagent les Européens, et en garde la mémoire. Chaque dossier indique ce qui a changé, son historique daté et les échéances à venir.</p>
+      <p><strong>La source d'abord.</strong> Chaque fait est rattaché à une source consultable. Les textes et déclarations des institutions sont privilégiés ; la presse et les centres de recherche complètent. Chaque source porte un repère de fiabilité : officiel, analyse, presse ou allégation.</p>
+      <p><strong>Des faits, pas d'opinion.</strong> Les entrées décrivent ce qui a été dit, décidé ou fait, à une date donnée. L'analyse et la prospective sont réservées à l'e-mail des abonnés, clairement séparées des faits.</p>
+      <p><strong>Les erreurs sont corrigées et signalées.</strong> Toute correction apparaît dans l'historique du dossier concerné.</p>
+    </div>
+  </section>
+
+  <section id="v-acces" hidden>
+    <h1>Accès</h1>
+    <p class="lead">Le site est en accès libre. La prospective est réservée aux abonnés et envoyée par e-mail.</p>
+    <div class="tiers">
+      <div class="box"><h3>Site — gratuit</h3><ul><li>Dossiers suivis et ce qui a changé</li><li>Historique daté de chaque dossier</li><li>Points à surveiller</li><li>Sources de chaque fait</li></ul></div>
+      <div class="box"><h3>E-mail — abonnés</h3><ul><li>Scénarios chiffrés pour chaque dossier</li><li>Indicateurs à surveiller</li><li>Bilan des prévisions passées</li><li>Échéances des semaines à venir</li></ul><p style="margin-top:10px" class="meta">Lancement à venir.</p></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">Kriseis · <a href="#" data-go="methode">Méthode</a> · Mentions légales [à rédiger]</div>
+</footer>
+
+<script src="data.js"></script>
+<script>
+const DATA = window.KRISEIS;
+const REL = {off:["Officiel","r-off",0], analyse:["Analyse","r-analyse",1], press:["Presse","r-press",2], claim:["Allégation","r-claim",3]};
+const STATUS = {actif:["Suivi actif","st-actif"], veille:["En veille","st-veille"], clos:["Clos",""]};
+const fmt = d => new Date(d+"T12:00:00").toLocaleDateString("fr-FR",{day:"numeric",month:"long",year:"numeric"}).replace(/^1 /,"1er ");
+const esc = s => String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const $ = id => document.getElementById(id);
+const srcHtml = e => `<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.src)}</a> <span class="rel ${REL[e.rel][1]}">${REL[e.rel][0]}</span>`;
+const byDate = (a,b) => b.date.localeCompare(a.date);
+
+$("updated").textContent = "Mis à jour le " + fmt(DATA.updated);
+
+$("dossier-list").innerHTML = DATA.dossiers.map(d=>`
+  <button class="card" data-dossier="${d.id}">
+    <h3>${esc(d.title)}</h3>
+    <div class="meta"><span class="tag ${STATUS[d.status][1]}">${STATUS[d.status][0]}</span>
+    ${d.events.length} entrées · mis à jour le ${fmt(d.updated)}</div>
+    <div class="change">${esc(d.change)}</div>
+  </button>`).join("");
+
+const all = DATA.dossiers.flatMap(d=>d.events.map(e=>({...e, dossier:d.title}))).sort(byDate);
+$("chrono-body").innerHTML = all.map(e=>`<tr><td style="white-space:nowrap">${fmt(e.date)}</td><td>${esc(e.dossier)}</td><td>${esc(e.text)}</td><td>${srcHtml(e)}</td></tr>`).join("");
+
+const srcMap = {};
+all.forEach(e=>{ const s = (srcMap[e.src] ||= {rel:e.rel, n:0, in:new Set()}); s.n++; s.in.add(e.dossier); });
+$("sources-body").innerHTML = Object.entries(srcMap)
+  .sort((a,b)=>REL[a[1].rel][2]-REL[b[1].rel][2] || b[1].n-a[1].n)
+  .map(([s,v])=>`<tr><td>${esc(s)}</td><td><span class="rel ${REL[v.rel][1]}">${REL[v.rel][0]}</span></td><td>${v.n}</td><td>${[...v.in].map(esc).join(", ")}</td></tr>`).join("");
+
+function show(view){
+  document.querySelectorAll("main > section").forEach(s=>s.hidden = s.id !== "v-"+view);
+  document.querySelectorAll("nav button").forEach(b=>b.setAttribute("aria-current", b.dataset.go===view || (view==="dossier" && b.dataset.go==="dossiers") ? "page" : "false"));
+  window.scrollTo(0,0);
+}
+function openDossier(id){
+  const d = DATA.dossiers.find(x=>x.id===id); if(!d) return;
+  $("d-title").textContent = d.title;
+  $("d-meta").innerHTML = `<span class="tag ${STATUS[d.status][1]}">${STATUS[d.status][0]}</span> suivi depuis le ${fmt(d.since)} · mis à jour le ${fmt(d.updated)}`;
+  $("d-change").textContent = d.change;
+  $("d-timeline").innerHTML = [...d.events].sort(byDate).map(e=>`<li><div class="date">${fmt(e.date)}</div><div>${esc(e.text)}</div><div class="src">${srcHtml(e)}</div></li>`).join("");
+  $("d-watch").innerHTML = d.watch.length ? d.watch.map(w=>`<li>${esc(w)}</li>`).join("") : "<li>Aucun point ouvert.</li>";
+  show("dossier");
+  history.replaceState(null,"","#"+id);
+}
+document.addEventListener("click", e=>{
+  const g = e.target.closest("[data-go]"); if(g){ e.preventDefault(); show(g.dataset.go); history.replaceState(null,"","#"); return; }
+  const c = e.target.closest("[data-dossier]"); if(c){ openDossier(c.dataset.dossier); }
+});
+const h = location.hash.slice(1);
+if (h && DATA.dossiers.some(d=>d.id===h)) openDossier(h); else show("dossiers");
+</script>
+</body>
+</html>
