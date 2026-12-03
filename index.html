@@ -65,11 +65,17 @@
   @media (max-width:640px){.tiers{grid-template-columns:1fr}}
   footer{border-top:1px solid var(--line);padding:18px 0;font-size:13px;color:var(--muted)}
   [hidden]{display:none!important}
-  .map{height:520px;border:1px solid var(--line);border-radius:6px;background:#f4f5f2}
+  .map{height:560px;border:1px solid var(--line);border-radius:6px;background:#f4f5f2}
   .map-small{height:260px}
   .map.leaflet-container{font:13px var(--sans);background:#f4f5f2}
-  .map-cols{display:grid;grid-template-columns:2fr 1fr;gap:20px}
-  @media (max-width:760px){.map-cols{grid-template-columns:1fr}.map{height:380px}}
+  .home{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:22px;align-items:start}
+  .home-map{position:sticky;top:12px}
+  .home-list .card{display:block;width:100%;margin-bottom:12px}
+  .card.dim{opacity:.35}
+  .leaflet-interactive:focus{outline:none}
+  .filter{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:8px 12px;margin-bottom:12px;font-size:14px}
+  .filter button{background:none;border:0;color:var(--accent);cursor:pointer;font:inherit;padding:0}
+  @media (max-width:860px){.home{grid-template-columns:1fr}.home-map{position:static}.map{height:360px}}
   .legend{font-size:13px;color:var(--muted);margin-top:8px}
   .sw{display:inline-block;width:12px;height:12px;border-radius:2px;vertical-align:-1px;margin:0 4px 0 10px}
   .zone-list{list-style:none;padding:0;margin:0;font-size:14px}
@@ -87,7 +93,6 @@
     </div>
     <nav aria-label="Navigation principale">
       <button data-go="dossiers">Dossiers suivis</button>
-      <button data-go="carte">Carte</button>
       <button data-go="chrono">Chronologie</button>
       <button data-go="sources">Sources</button>
       <button data-go="methode">Méthode</button>
@@ -100,7 +105,17 @@
   <section id="v-dossiers">
     <h1>Dossiers suivis</h1>
     <p class="lead">Les dossiers qui engagent les Européens, suivis dans la durée : ce qui a changé, l'historique daté, les points à surveiller, et la source de chaque fait.</p>
-    <div class="grid" id="dossier-list"></div>
+    <div class="home">
+      <div class="home-map">
+        <div id="map-all" class="map" role="img" aria-label="Carte des pays et lieux évoqués dans les dossiers"></div>
+        <div class="legend">Dossiers concernés :<span class="sw" style="background:#c9d6e6"></span>1<span class="sw" style="background:#7f9cc0"></span>2<span class="sw" style="background:#1f3a5f"></span>3 et plus · <span class="sw" style="background:#7a2e2e;border-radius:50%"></span>lieu cité</div>
+        <p class="meta" style="margin:6px 0 0">Cliquez sur un pays pour filtrer les dossiers. Fond : Natural Earth (domaine public) ; frontières selon le droit international, Crimée rattachée à l'Ukraine.</p>
+      </div>
+      <div class="home-list">
+        <div class="filter" id="filter" hidden></div>
+        <div id="dossier-list"></div>
+      </div>
+    </div>
   </section>
 
   <section id="v-dossier" hidden>
@@ -138,19 +153,6 @@
         </div>
       </aside>
     </div>
-  </section>
-
-  <section id="v-carte" hidden>
-    <h1>Carte</h1>
-    <p class="lead">Les pays et lieux évoqués dans les dossiers suivis. Cliquez sur un pays pour voir les dossiers qui le concernent.</p>
-    <div class="map-cols">
-      <div>
-        <div id="map-all" class="map" role="img" aria-label="Carte des zones évoquées dans les dossiers"></div>
-        <div class="legend">Dossiers concernés :<span class="sw" style="background:#c9d6e6"></span>1<span class="sw" style="background:#7f9cc0"></span>2<span class="sw" style="background:#1f3a5f"></span>3 et plus · <span class="sw" style="background:#7a2e2e;border-radius:50%"></span>lieu cité</div>
-      </div>
-      <div class="box" id="map-panel"><h3>Pays</h3><p class="meta">Cliquez sur un pays de la carte.</p></div>
-    </div>
-    <p class="meta" style="margin-top:14px">Fond de carte : Natural Earth (domaine public). Frontières représentées selon le droit international : la Crimée est rattachée à l'Ukraine.</p>
   </section>
 
   <section id="v-chrono" hidden>
@@ -216,7 +218,7 @@ const byDate = (a,b) => b.date.localeCompare(a.date);
 $("updated").textContent = "Mis à jour le " + fmt(DATA.updated);
 
 $("dossier-list").innerHTML = DATA.dossiers.map(d=>`
-  <button class="card" data-dossier="${d.id}">
+  <button class="card" data-dossier="${d.id}" data-zones="${(d.zones||[]).join(" ")}">
     <h3>${esc(d.title)}</h3>
     <div class="meta"><span class="tag ${STATUS[d.status][1]}">${STATUS[d.status][0]}</span>
     ${d.events.length} entrées · mis à jour le ${fmt(d.updated)}</div>
@@ -272,25 +274,46 @@ function baseMap(el){
 function placeMarker(p){
   return L.circleMarker([p.lat,p.lon], {radius:5, color:"#fff", weight:1.5, fillColor:"#7a2e2e", fillOpacity:1}).bindTooltip(esc(p.name));
 }
-function panelFor(id){
-  const list = zoneDossiers[id] || [];
-  $("map-panel").innerHTML = `<h3>${esc(PAYS[id] || "Pays")}</h3>` + (list.length
-    ? `<ul class="zone-list">${list.map(d=>`<li><button data-dossier="${d.id}">${esc(d.title)}</button></li>`).join("")}</ul>`
-    : `<p class="meta">Aucun dossier suivi ne concerne ce pays.</p>`);
+let countryLayer = null, activeCountry = null;
+function setFilter(id){
+  activeCountry = id;
+  const f = $("filter");
+  document.querySelectorAll("#dossier-list .card").forEach(c=>{
+    const on = !id || c.dataset.zones.split(" ").includes(id);
+    c.hidden = !on;
+  });
+  if (id) {
+    const n = (zoneDossiers[id]||[]).length;
+    f.innerHTML = `<span><strong>${esc(PAYS[id]||"Pays")}</strong> · ${n} dossier${n>1?"s":""}</span><button data-clear>Tous les dossiers</button>`;
+    f.hidden = false;
+  } else { f.hidden = true; }
+  if (countryLayer) countryLayer.setStyle(styleAll);
+}
+function styleAll(f){
+  const n = (zoneDossiers[f.id]||[]).length;
+  const sel = activeCountry && f.id===activeCountry;
+  return {fillColor: fillFor(n), fillOpacity:1, color: sel ? "#1b1f24" : "#ffffff", weight: sel ? 2.2 : 0.8};
+}
+function highlightZones(zones){
+  if (!countryLayer) return;
+  const zs = new Set(zones||[]);
+  countryLayer.eachLayer(l=>{
+    const id = l.feature.id;
+    if (!zones) l.setStyle(styleAll(l.feature));
+    else l.setStyle({fillColor: zs.has(id) ? "#1f3a5f" : "#e9ebe6", color:"#ffffff", weight:0.8});
+  });
 }
 function drawAll(){
   loadWorld().then(fc=>{
     if (!mapAll) {
       mapAll = baseMap("map-all");
-      L.geoJSON(fc, {
-        style: f => ({fillColor: fillFor((zoneDossiers[f.id]||[]).length), fillOpacity:1, color:"#ffffff", weight:0.8}),
+      countryLayer = L.geoJSON(fc, {
+        style: styleAll,
         onEachFeature: (f, layer) => {
           const n = (zoneDossiers[f.id]||[]).length;
           if (n) {
             layer.bindTooltip(`${esc(PAYS[f.id] || f.properties.name)} — ${n} dossier${n>1?"s":""}`, {sticky:true});
-            layer.on("click", ()=>panelFor(f.id));
-            layer.on("mouseover", ()=>layer.setStyle({weight:2, color:"#1b1f24"}));
-            layer.on("mouseout", ()=>layer.setStyle({weight:0.8, color:"#ffffff"}));
+            layer.on("click", ()=>setFilter(activeCountry===f.id ? null : f.id));
           }
         }
       }).addTo(mapAll);
@@ -318,7 +341,7 @@ function show(view){
   document.querySelectorAll("main > section").forEach(s=>s.hidden = s.id !== "v-"+view);
   document.querySelectorAll("nav button").forEach(b=>b.setAttribute("aria-current", b.dataset.go===view || (view==="dossier" && b.dataset.go==="dossiers") ? "page" : "false"));
   window.scrollTo(0,0);
-  if (view==="carte" && window.L) drawAll();
+  if (view==="dossiers" && window.L) drawAll();
 }
 function openDossier(id){
   const d = DATA.dossiers.find(x=>x.id===id); if(!d) return;
@@ -331,7 +354,16 @@ function openDossier(id){
   if (window.L) drawDossier(d);
   history.replaceState(null,"","#"+id);
 }
+document.addEventListener("mouseover", e=>{
+  const c = e.target.closest("#dossier-list .card");
+  if (c && !activeCountry) highlightZones(c.dataset.zones.split(" ").filter(Boolean));
+});
+document.addEventListener("mouseout", e=>{
+  const c = e.target.closest("#dossier-list .card");
+  if (c && !activeCountry && !(e.relatedTarget && c.contains(e.relatedTarget))) highlightZones(null);
+});
 document.addEventListener("click", e=>{
+  if (e.target.closest("[data-clear]")) { setFilter(null); return; }
   const g = e.target.closest("[data-go]"); if(g){ e.preventDefault(); show(g.dataset.go); history.replaceState(null,"","#"); return; }
   const c = e.target.closest("[data-dossier]"); if(c){ openDossier(c.dataset.dossier); }
 });
