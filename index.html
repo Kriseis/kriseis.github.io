@@ -6,21 +6,21 @@
 <meta name="robots" content="noindex">
 <title>Kriseis — veille européenne : suivi et prospective</title>
 <meta name="description" content="Kriseis suit dans la durée les dossiers qui engagent les Européens : historique daté, sources vérifiées, points à surveiller.">
-<meta name="theme-color" content="#05090d">
+<meta name="theme-color" content="#0a1a2e">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/share-tech-mono@5.3.0/400.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/roboto-condensed@5.0.14/400.css">
 <style>
   :root{
-    --bg:#05090d; --panel:rgba(7,17,26,.9); --ink:#d7e6ee; --muted:#7f97a6; --cyan:#3fd0e6; --cyan-d:rgba(63,208,230,.3);
-    --land:#0b141a; --eu:#122630; --green:#3ee08f; --red:#ff4b3e; --blue:#4d8dff; --ochre:#ffb627;
+    --bg:#0a1a2e; --panel:rgba(14,34,58,.92); --ink:#d7e6ee; --muted:#7f97a6; --cyan:#3fd0e6; --cyan-d:rgba(63,208,230,.3);
+    --land:#132b47; --eu:#1a3756; --green:#3ee08f; --red:#ff4b3e; --blue:#4d8dff; --ochre:#ffb627;
     --mono:"Share Tech Mono",ui-monospace,monospace; --sans:"Roboto Condensed","Arial Narrow",Arial,sans-serif;
   }
   *{box-sizing:border-box}
   html{background:var(--bg)}
-  body{margin:0;background:radial-gradient(ellipse at 50% 0%,#0b1822 0%,var(--bg) 60%) fixed;color:#dfeaf0;font:17px/1.6 var(--sans);min-height:100vh}
+  body{margin:0;background:radial-gradient(ellipse at 50% 0%,#12294a 0%,var(--bg) 60%) fixed;color:#dfeaf0;font:17px/1.6 var(--sans);min-height:100vh}
   a{color:var(--cyan)}
   .wrap{max-width:1120px;margin:0 auto;padding:0 18px}
-  header{border-bottom:1px solid var(--cyan-d);background:rgba(3,7,10,.6)}
+  header{border-bottom:1px solid var(--cyan-d);background:rgba(6,16,30,.6)}
   .top{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:16px 0 8px;flex-wrap:wrap}
   .brand{font-family:var(--mono);font-size:26px;letter-spacing:.22em;color:var(--cyan);text-decoration:none}
   .brand span{color:var(--muted);font-size:13px;letter-spacing:.14em;margin-left:10px}
@@ -88,19 +88,19 @@
   #map .phead{font:12px var(--mono);fill:var(--cyan);letter-spacing:.1em}
   #map .hint{font:10.5px var(--mono);fill:var(--ochre);letter-spacing:.06em}
   .mcards .box{cursor:pointer}
-  figure.mapfig{margin:0;border:1px solid var(--cyan-d);background:#03070a;position:relative;box-shadow:0 0 30px rgba(63,208,230,.06) inset}
+  figure.mapfig{margin:0;border:1px solid var(--cyan-d);background:#0b1d33;position:relative;box-shadow:0 0 30px rgba(63,208,230,.06) inset}
   figure.mapfig::after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(255,255,255,.022) 0 1px,transparent 1px 3px)}
   #map{display:block;width:100%;height:auto}
   #map .country{stroke:rgba(63,208,230,.38);stroke-width:.5;transition:fill .4s}
   #map .grat{fill:none;stroke:rgba(63,208,230,.07);stroke-width:.6}
-  #map .label{font:10.5px var(--mono);letter-spacing:.12em;text-transform:uppercase;fill:#e9f6fb;pointer-events:none;paint-order:stroke;stroke:rgba(3,7,10,.85);stroke-width:3px}
+  #map .label{font:10.5px var(--mono);letter-spacing:.12em;text-transform:uppercase;fill:#e9f6fb;pointer-events:none;paint-order:stroke;stroke:rgba(8,22,40,.9);stroke-width:3px}
   #map .callout rect.cbox{fill:var(--panel);stroke:var(--cyan-d);stroke-width:1}
   #map .corner{stroke:var(--cyan);stroke-width:2;fill:none}
   #map .t{font:13px var(--mono);text-transform:uppercase;letter-spacing:.12em;fill:var(--cyan)}
   #map .b{font:11.5px var(--mono);fill:#cfe0e8}
   #map .d{font:11.5px var(--mono);fill:var(--ochre);letter-spacing:.06em}
   #map .leader{stroke:var(--cyan);stroke-width:1.4;fill:none;filter:url(#glow)}
-  #map .badge circle{fill:#03070a;stroke:var(--cyan);stroke-width:2} #map .badge text{fill:var(--cyan);font:19px var(--mono);text-anchor:middle}
+  #map .badge circle{fill:#0b1d33;stroke:var(--cyan);stroke-width:2} #map .badge text{fill:var(--cyan);font:19px var(--mono);text-anchor:middle}
   #map .legend text{font:11.5px var(--mono);fill:var(--ink)} #map .legend .h{text-transform:uppercase;font-size:12px;letter-spacing:.12em;fill:var(--cyan)}
   #map .credit{font:10.5px var(--mono);fill:var(--muted);text-transform:uppercase;letter-spacing:.1em}
   #map .hud{font:10.5px var(--mono);fill:rgba(63,208,230,.7);letter-spacing:.12em}
@@ -230,8 +230,8 @@
   <div class="wrap">KRISEIS · <a href="#" data-go="methode">Méthode</a> · <a href="#" data-go="legal">Mentions légales</a></div>
 </footer>
 
-<script src="data.js?v=20261204b"></script>
-<script src="carte-fond.js?v=20261204b"></script>
+<script src="data.js?v=20261204c"></script>
+<script src="carte-fond.js?v=20261204c"></script>
 <script>
 const DATA = window.KRISEIS;
 const REL = {off:["Officiel","r-off",0], analyse:["Analyse","r-analyse",1], press:["Presse","r-press",2], claim:["Allégation","r-claim",3]};
@@ -298,14 +298,14 @@ function buildBase(){
   const defs = el("defs",{},svgEl);
   ["ff4b3e","3ee08f"].forEach(c=>{
     const p = el("pattern",{id:"h-"+c,patternUnits:"userSpaceOnUse",width:6,height:6},defs);
-    el("rect",{width:6,height:6,fill:"#0b141a"},p);
+    el("rect",{width:6,height:6,fill:"#132b47"},p);
     el("line",{x1:1.5,y1:0,x2:1.5,y2:6,stroke:"#"+c,"stroke-width":1.3,"stroke-opacity":.55},p);
   });
   const f = el("filter",{id:"glow",x:"-50%",y:"-50%",width:"200%",height:"200%"},defs);
   el("feGaussianBlur",{stdDeviation:2.2,result:"b"},f);
   const m = el("feMerge",{},f); el("feMergeNode",{in:"b"},m); el("feMergeNode",{in:"SourceGraphic"},m);
   const g = el("linearGradient",{id:"sea",x1:0,y1:0,x2:0,y2:1},defs);
-  el("stop",{offset:0,"stop-color":"#03070a"},g); el("stop",{offset:1,"stop-color":"#061017"},g);
+  el("stop",{offset:0,"stop-color":"#06122a"},g); el("stop",{offset:1,"stop-color":"#081a33"},g);
   el("rect",{width:W,height:H,fill:"url(#sea)"},svgEl);
   el("path",{class:"grat",d:FOND.grat},svgEl);
   G.land = el("g",{},svgEl);
@@ -398,7 +398,7 @@ function renderMap(){
     box.innerHTML=`<h3>Légende</h3>`+m.legend.map(([k,t])=>{
       const st=STYLES[k]; let css="background:var(--eu);border:1px solid rgba(63,208,230,.6)";
       if(st&&st.type==="fill") css=`background:${st.color};border:1px solid ${st.color.replace(/[\d.]+\)$/,"1)")}`;
-      if(st&&st.type==="hatch") css=`background:repeating-linear-gradient(90deg,${st.color} 0 2px,#0b141a 2px 6px)`;
+      if(st&&st.type==="hatch") css=`background:repeating-linear-gradient(90deg,${st.color} 0 2px,#132b47 2px 6px)`;
       if(st&&st.type==="outline") css=`border:3px solid ${st.color}`;
       return `<p>${k==="star"?'<span style="color:var(--red);font-size:16px">⊕</span>':`<span style="display:inline-block;width:20px;height:13px;vertical-align:-1px;${css}"></span>`} ${esc(t)}</p>`;}).join("");
     cards.prepend(box);
@@ -406,12 +406,12 @@ function renderMap(){
   }
   // Légende du dossier (bas droite)
   const lx=W-352, ly=H-36-m.legend.length*22-14;
-  el("rect",{x:lx-8,y:ly-26,width:344,height:m.legend.length*22+34,fill:"rgba(7,17,26,.9)",stroke:"rgba(63,208,230,.35)"},G.legend);
+  el("rect",{x:lx-8,y:ly-26,width:344,height:m.legend.length*22+34,fill:"rgba(14,34,58,.92)",stroke:"rgba(63,208,230,.35)"},G.legend);
   el("text",{class:"h",x:lx,y:ly-8},G.legend,"LÉGENDE");
   m.legend.forEach(([k,t],i)=>{ swatch(G.legend,k,lx,ly+i*22); el("text",{x:lx+32,y:ly+i*22+11},G.legend,t); });
   // Cadre « Dossiers » cliquable (bas gauche)
   const px=20, py=H-20-MD.length*21-30;
-  el("rect",{class:"pbox",x:px-8,y:py-24,width:330,height:MD.length*21+34,fill:"rgba(7,17,26,.92)",stroke:"rgba(63,208,230,.35)"},G.panel);
+  el("rect",{class:"pbox",x:px-8,y:py-24,width:330,height:MD.length*21+34,fill:"rgba(14,34,58,.94)",stroke:"rgba(63,208,230,.35)"},G.panel);
   el("text",{class:"phead",x:px,y:py-6},G.panel,"DOSSIERS // CLIQUER POUR AFFICHER");
   MD.forEach((dd,i)=>{
     const g = el("g",{class:"click",tabindex:0,role:"button","aria-pressed":String(i===cur)},G.panel);
