@@ -17,7 +17,7 @@
   }
   *{box-sizing:border-box}
   html{background:var(--bg)}
-  body{margin:0;background:radial-gradient(ellipse at 50% 0%,#0b1822 0%,var(--bg) 60%) fixed;color:var(--ink);font:16px/1.55 var(--sans);min-height:100vh}
+  body{margin:0;background:radial-gradient(ellipse at 50% 0%,#0b1822 0%,var(--bg) 60%) fixed;color:#dfeaf0;font:17px/1.6 var(--sans);min-height:100vh}
   a{color:var(--cyan)}
   .wrap{max-width:1120px;margin:0 auto;padding:0 18px}
   header{border-bottom:1px solid var(--cyan-d);background:rgba(3,7,10,.6)}
@@ -30,20 +30,20 @@
   nav button:hover{color:var(--ink)}
   nav button[aria-current="page"]{color:var(--cyan);border-bottom-color:var(--cyan)}
   main{padding:24px 0 48px}
-  h1,h2,h3{font-family:var(--mono);font-weight:400;letter-spacing:.1em;text-transform:uppercase;line-height:1.25}
+  h1,h2,h3{font-family:var(--mono);font-weight:400;letter-spacing:.05em;text-transform:uppercase;line-height:1.25}
   h1{font-size:22px;margin:0 0 6px;color:#fff}
   h2{font-size:15px;margin:30px 0 10px;color:var(--cyan)}
   h3{font-size:14px;margin:0 0 6px;color:var(--cyan)}
-  .lead{color:var(--muted);margin:0 0 18px;max-width:720px}
-  .meta{font-size:13px;color:var(--muted)}
+  .lead{color:#a9bcc7;margin:0 0 18px;max-width:720px}
+  .meta{font-size:14px;color:#93a9b6}
   .tag{display:inline-block;font:11px var(--mono);letter-spacing:.08em;text-transform:uppercase;padding:1px 7px;border:1px solid var(--cyan-d);color:var(--muted);margin-right:4px}
   .st-actif{color:var(--green);border-color:rgba(62,224,143,.4)}
   .st-veille{color:var(--ochre);border-color:rgba(255,182,39,.4)}
   .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
   .card{display:block;width:100%;background:var(--panel);border:1px solid var(--cyan-d);padding:14px 16px;cursor:pointer;text-align:left;font:inherit;color:inherit;position:relative}
   .card:hover{border-color:var(--cyan)}
-  .card h3{color:#fff}
-  .change{margin-top:10px;font-size:14px;border-left:2px solid var(--cyan);padding-left:10px}
+  .card h3{color:#fff;font:600 18px/1.3 var(--sans);text-transform:none;letter-spacing:0}
+  .change{margin-top:10px;font-size:15.5px;color:#dfeaf0;border-left:2px solid var(--cyan);padding-left:10px}
   .back{background:none;border:0;color:var(--cyan);cursor:pointer;padding:0;font:13px var(--mono);letter-spacing:.08em;text-transform:uppercase;margin-bottom:14px}
   .cols{display:grid;grid-template-columns:2fr 1fr;gap:28px}
   @media (max-width:760px){.cols{grid-template-columns:1fr}}
@@ -67,7 +67,9 @@
   td:first-child{font-family:var(--mono);color:var(--ochre);font-size:13px}
   .prose{max-width:720px}
   .prose p{margin:0 0 14px}
-  .prose strong{color:#fff;font-weight:400;font-family:var(--mono);letter-spacing:.04em}
+  .prose strong{color:#fff;font-weight:600}
+  #d-title{font:600 26px/1.25 var(--sans);text-transform:none;letter-spacing:0}
+  .box ul,.box p{font-size:15px}
   .tiers{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:760px}
   @media (max-width:640px){.tiers{grid-template-columns:1fr}}
   footer{border-top:1px solid var(--cyan-d);padding:18px 0;font:12px var(--mono);letter-spacing:.06em;color:var(--muted)}
@@ -76,14 +78,16 @@
 
   /* ---- Carte ---- */
   .mtabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
-  .mtabs button{font:12.5px var(--mono);letter-spacing:.07em;text-transform:uppercase;border:1px solid var(--cyan-d);background:rgba(63,208,230,.04);color:var(--ink);padding:6px 10px;cursor:pointer}
-  .mtabs button:hover{border-color:var(--cyan)}
+  .mtabs button{font:12.5px var(--mono);letter-spacing:.05em;text-transform:uppercase;border:1px solid var(--cyan-d);background:rgba(63,208,230,.04);color:var(--ink);padding:6px 10px;cursor:pointer}
   .mtabs button[aria-pressed="true"]{background:var(--cyan);color:#021014;border-color:var(--cyan)}
-  .mtime{display:flex;align-items:center;gap:10px;margin:4px 0 10px;flex-wrap:wrap}
-  .mtime button{font:inherit;border:1px solid var(--cyan);background:transparent;color:var(--cyan);width:34px;height:30px;cursor:pointer}
-  .mtime input{flex:1;min-width:160px;accent-color:var(--cyan)}
-  .mtime .mdate{font:17px var(--mono);min-width:120px;color:var(--ochre);letter-spacing:.08em}
-  .mtime .open{background:none;border:1px solid var(--cyan-d);color:var(--cyan);font:12px var(--mono);letter-spacing:.06em;text-transform:uppercase;width:auto;height:30px;padding:0 10px}
+  @media (min-width:700px){.mtabs{display:none}}
+  #map .click{cursor:pointer}
+  #map .click:hover rect.cbox{stroke:var(--cyan)}
+  #map .pitem{font:12px var(--mono);fill:var(--ink);letter-spacing:.03em}
+  #map .pitem.on{fill:var(--cyan)}
+  #map .phead{font:12px var(--mono);fill:var(--cyan);letter-spacing:.1em}
+  #map .hint{font:10.5px var(--mono);fill:var(--ochre);letter-spacing:.06em}
+  .mcards .box{cursor:pointer}
   figure.mapfig{margin:0;border:1px solid var(--cyan-d);background:#03070a;position:relative;box-shadow:0 0 30px rgba(63,208,230,.06) inset}
   figure.mapfig::after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(255,255,255,.022) 0 1px,transparent 1px 3px)}
   #map{display:block;width:100%;height:auto}
@@ -131,14 +135,8 @@
 <main class="wrap">
   <section id="v-dossiers">
     <h1>Situation Europe</h1>
-    <p class="lead">Les dossiers qui engagent les Européens, suivis dans la durée. Choisissez un dossier, puis faites défiler le temps : la carte suit les faits datés et sourcés.</p>
+    <p class="lead">Les dossiers qui engagent les Européens, suivis dans la durée. Sur la carte, choisissez un dossier dans le cadre « Dossiers », puis cliquez sur un encadré pour lire ses développements.</p>
     <nav class="mtabs" id="mtabs" aria-label="Dossiers sur la carte"></nav>
-    <div class="mtime">
-      <button id="mplay" aria-label="Lecture">▶</button>
-      <input type="range" id="mslider" min="0" max="0" value="0" aria-label="Date">
-      <span class="mdate" id="mdate"></span>
-      <button class="open" id="mopen">Ouvrir le dossier →</button>
-    </div>
     <figure class="mapfig"><svg id="map" viewBox="0 0 1000 780" role="img" aria-label="Carte thématique des dossiers européens"></svg></figure>
     <div class="mcards" id="mcards"></div>
     <p class="mnote">Fond Natural Earth (domaine public). Frontières selon le droit international : Crimée rattachée à l'Ukraine.</p>
@@ -161,7 +159,7 @@
       <aside>
         <div class="box">
           <h3>Sur la carte</h3>
-          <p style="margin-bottom:10px">Pays concernés, repères et encadrés datés, avec le curseur du temps.</p>
+          <p style="margin-bottom:10px">Pays concernés, repères et encadrés datés.</p>
           <button class="link" id="d-map">Voir sur la carte →</button>
         </div>
         <div class="box">
@@ -213,7 +211,7 @@
       <p><strong>Éditeur.</strong> Ce site est édité à titre non professionnel par une personne physique qui a choisi de conserver l'anonymat, conformément à l'article 1-1, II, de la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l'économie numérique. Ses éléments d'identification ont été communiqués à l'hébergeur.</p>
       <p><strong>Hébergeur.</strong> GitHub, Inc. (service GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
       <p><strong>Contact et droit de réponse.</strong> <a href="mailto:contact@kriseis.eu">contact@kriseis.eu</a>. Conformément à la loi, une demande de droit de réponse peut aussi être adressée à l'hébergeur, qui la transmet à l'éditeur.</p>
-      <p><strong>Données personnelles.</strong> Le site ne dépose aucun cookie et ne collecte aucune donnée personnelle. L'hébergeur peut enregistrer des données techniques de connexion ; voir la <a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">déclaration de confidentialité de GitHub</a>. Les polices et bibliothèques de la carte sont chargées depuis le réseau jsDelivr.</p>
+      <p><strong>Données personnelles.</strong> Le site ne dépose aucun cookie et ne collecte aucune donnée personnelle. L'hébergeur peut enregistrer des données techniques de connexion ; voir la <a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">déclaration de confidentialité de GitHub</a>. Les polices de caractères sont chargées depuis le réseau jsDelivr.</p>
       <p><strong>Contenus.</strong> Les textes du site sont rédigés par Kriseis. Chaque fait renvoie à sa source ; les documents cités restent la propriété de leurs auteurs.</p>
     </div>
   </section>
@@ -222,7 +220,7 @@
     <h1>Accès</h1>
     <p class="lead">Le site est en accès libre. La prospective est réservée aux abonnés et envoyée par e-mail.</p>
     <div class="tiers">
-      <div class="box"><h3>Site — gratuit</h3><ul><li>Dossiers suivis et ce qui a changé</li><li>Carte dynamique des dossiers</li><li>Historique daté de chaque dossier</li><li>Points à surveiller</li><li>Sources de chaque fait</li></ul></div>
+      <div class="box"><h3>Site — gratuit</h3><ul><li>Dossiers suivis et ce qui a changé</li><li>Carte des dossiers</li><li>Historique daté de chaque dossier</li><li>Points à surveiller</li><li>Sources de chaque fait</li></ul></div>
       <div class="box"><h3>E-mail — abonnés</h3><ul><li>Scénarios chiffrés pour chaque dossier</li><li>Indicateurs à surveiller</li><li>Bilan des prévisions passées</li><li>Échéances des semaines à venir</li></ul><p style="margin-top:10px" class="meta">Lancement à venir.</p></div>
     </div>
   </section>
@@ -232,9 +230,8 @@
   <div class="wrap">KRISEIS · <a href="#" data-go="methode">Méthode</a> · <a href="#" data-go="legal">Mentions légales</a></div>
 </footer>
 
-<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
-<script src="data.js"></script>
+<script src="data.js?v=20261204b"></script>
+<script src="carte-fond.js?v=20261204b"></script>
 <script>
 const DATA = window.KRISEIS;
 const REL = {off:["Officiel","r-off",0], analyse:["Analyse","r-analyse",1], press:["Presse","r-press",2], claim:["Allégation","r-claim",3]};
@@ -265,7 +262,7 @@ $("sources-body").innerHTML = Object.entries(srcMap)
   .sort((a,b)=>REL[a[1].rel][2]-REL[b[1].rel][2] || b[1].n-a[1].n)
   .map(([s,v])=>`<tr><td>${esc(s)}</td><td><span class="rel ${REL[v.rel][1]}">${REL[v.rel][0]}</span></td><td>${v.n}</td><td>${[...v.in].map(esc).join(", ")}</td></tr>`).join("");
 
-// ================= Carte thématique =================
+// ================= Carte thématique (statique, sans bibliothèque) =================
 const UE = ["040","056","100","191","196","203","208","233","246","250","276","300","348","372","380","428","440","442","470","528","616","620","642","703","705","724","752"];
 const NOMS = {"804":"Ukraine","643":"Russie","498":"Moldavie","348":"Hongrie","056":"Belgique","100":"Bulgarie","196":"Chypre","191":"Croatie","208":"Danemark","724":"Espagne","620":"Portugal","642":"Roumanie","250":"France","276":"Allemagne","826":"Royaume-Uni","752":"Suède","528":"Pays-Bas","578":"Norvège","246":"Finlande","616":"Pologne","380":"Italie","442":"Luxembourg"};
 const STYLES = {
@@ -279,66 +276,50 @@ const STYLES = {
   outlineOchre:{type:"outline", color:"#ffb627"},
   outlineRed:{type:"outline", color:"#ff4b3e"}
 };
+const FOND = window.KRISEIS_FOND;
 const MD = DATA.dossiers.filter(d=>d.map);
-const svg = d3.select("#map"), W = 1000, H = 780;
-let geo, path, proj, cur = 0, dates = [], idx = 0, timer = null;
+const NS = "http://www.w3.org/2000/svg", W = 1000, H = 780;
+const svgEl = $("map");
+let cur = 0, G = {};
 const isNarrow = () => document.querySelector("figure.mapfig").clientWidth < 700;
-
-const defs = svg.append("defs");
-function hatch(id,color){
-  const p = defs.append("pattern").attr("id",id).attr("patternUnits","userSpaceOnUse").attr("width",6).attr("height",6);
-  p.append("rect").attr("width",6).attr("height",6).attr("fill","#0b141a");
-  p.append("line").attr("x1",1.5).attr("y1",0).attr("x2",1.5).attr("y2",6).attr("stroke",color).attr("stroke-width",1.3).attr("stroke-opacity",.55);
+function el(tag, attrs, parent, text){
+  const e = document.createElementNS(NS, tag);
+  for (const k in (attrs||{})) e.setAttribute(k, attrs[k]);
+  if (text != null) e.textContent = text;
+  if (parent) parent.appendChild(e);
+  return e;
 }
-hatch("h-ff4b3e","#ff4b3e"); hatch("h-3ee08f","#3ee08f");
-const gl = defs.append("filter").attr("id","glow").attr("x","-50%").attr("y","-50%").attr("width","200%").attr("height","200%");
-gl.append("feGaussianBlur").attr("stdDeviation",2.2).attr("result","b");
-const fm = gl.append("feMerge"); fm.append("feMergeNode").attr("in","b"); fm.append("feMergeNode").attr("in","SourceGraphic");
-const sea = defs.append("linearGradient").attr("id","sea").attr("x1",0).attr("y1",0).attr("x2",0).attr("y2",1);
-sea.append("stop").attr("offset",0).attr("stop-color","#03070a"); sea.append("stop").attr("offset",1).attr("stop-color","#061017");
-svg.append("rect").attr("width",W).attr("height",H).attr("fill","url(#sea)");
-const gGrat = svg.append("g"), gLand = svg.append("g"), gOutline = svg.append("g"), gLabels = svg.append("g"), gStars = svg.append("g"), gCall = svg.append("g"), gLegend = svg.append("g").attr("class","legend");
-
-function largestCentroid(f){
-  if (f.geometry.type!=="MultiPolygon") return path.centroid(f);
-  let best=null, a=-1;
-  f.geometry.coordinates.forEach(c=>{const g={type:"Polygon",coordinates:c}; const ar=path.area(g); if(ar>a){a=ar;best=g;}});
-  return path.centroid(best);
+function project(ll){
+  const P = FOND.proj, t = y=>Math.tan((Math.PI/2+y)/2);
+  const l = (ll[0]+P.rot)*Math.PI/180, p = ll[1]*Math.PI/180, r = P.f/Math.pow(t(p),P.n);
+  return [P.tx + P.k*r*Math.sin(l*P.n), P.ty - P.k*(P.f - r*Math.cos(l*P.n))];
 }
-function loadMap(){
-  return fetch("https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-50m.json").then(r=>r.json()).then(t=>{
-    const fc = topojson.feature(t, t.objects.countries);
-    const ru = fc.features.find(f=>f.id==="643"), ua = fc.features.find(f=>f.id==="804");
-    // Crimée rattachée à l'Ukraine (droit international).
-    const i = ru.geometry.coordinates.findIndex(p=>{const c=d3.geoCentroid({type:"Polygon",coordinates:p});return c[0]>32&&c[0]<37&&c[1]>44&&c[1]<46.3;});
-    if (i>=0){ const cr = ru.geometry.coordinates.splice(i,1)[0];
-      ua.geometry = ua.geometry.type==="Polygon" ? {type:"MultiPolygon",coordinates:[ua.geometry.coordinates,cr]} : {type:"MultiPolygon",coordinates:[...ua.geometry.coordinates,cr]}; }
-    fc.features.forEach(f=>{ if (f.properties.name==="N. Cyprus") f.id="196"; });
-    // Russie à cheval sur l'antiméridien : longitudes négatives (hors carte) ramenées à 180°.
-    ru.geometry.coordinates = ru.geometry.coordinates.map(poly=>poly.map(ring=>ring.map(pt=>pt[0]<0?[180,pt[1]]:pt)));
-    geo = fc;
-    proj = d3.geoConicConformal().parallels([40,62]).rotate([-10,0]).center([0,54]);
-    proj.fitExtent([[0,0],[W,H]], {type:"MultiPoint",coordinates:[[-22,36],[44,36],[-22,70.5],[44,70.5]]});
-    path = d3.geoPath(proj);
-    gGrat.append("path").attr("class","grat").attr("d",path(d3.geoGraticule().step([5,5])()));
-    gLand.selectAll("path").data(fc.features).join("path").attr("class","country").attr("d",path);
-    const hud = svg.append("g").attr("pointer-events","none");
-    [[8,8,1,1],[W-8,8,-1,1],[8,H-8,1,-1],[W-8,H-8,-1,-1]].forEach(([x,y,sx,sy])=>hud.append("path").attr("d",`M${x},${y+sy*26}V${y}H${x+sx*26}`).attr("stroke","#3fd0e6").attr("stroke-width",2).attr("fill","none"));
-    hud.append("text").attr("class","hud").attr("x",44).attr("y",22).text("THÉÂTRE : EUROPE // SOURCES OUVERTES");
+function buildBase(){
+  const defs = el("defs",{},svgEl);
+  ["ff4b3e","3ee08f"].forEach(c=>{
+    const p = el("pattern",{id:"h-"+c,patternUnits:"userSpaceOnUse",width:6,height:6},defs);
+    el("rect",{width:6,height:6,fill:"#0b141a"},p);
+    el("line",{x1:1.5,y1:0,x2:1.5,y2:6,stroke:"#"+c,"stroke-width":1.3,"stroke-opacity":.55},p);
   });
+  const f = el("filter",{id:"glow",x:"-50%",y:"-50%",width:"200%",height:"200%"},defs);
+  el("feGaussianBlur",{stdDeviation:2.2,result:"b"},f);
+  const m = el("feMerge",{},f); el("feMergeNode",{in:"b"},m); el("feMergeNode",{in:"SourceGraphic"},m);
+  const g = el("linearGradient",{id:"sea",x1:0,y1:0,x2:0,y2:1},defs);
+  el("stop",{offset:0,"stop-color":"#03070a"},g); el("stop",{offset:1,"stop-color":"#061017"},g);
+  el("rect",{width:W,height:H,fill:"url(#sea)"},svgEl);
+  el("path",{class:"grat",d:FOND.grat},svgEl);
+  G.land = el("g",{},svgEl);
+  G.countries = {};
+  for (const id in FOND.paths) G.countries[id] = el("path",{class:"country",d:FOND.paths[id]},G.land);
+  ["outline","labels","stars","call","panel","legend"].forEach(k=>G[k]=el("g",k==="legend"?{class:"legend"}:{},svgEl));
+  const hud = el("g",{"pointer-events":"none"},svgEl);
+  [[8,8,1,1],[W-8,8,-1,1],[8,H-8,1,-1],[W-8,H-8,-1,-1]].forEach(([x,y,sx,sy])=>el("path",{d:`M${x},${y+sy*26}V${y}H${x+sx*26}`,stroke:"#3fd0e6","stroke-width":2,fill:"none"},hud));
+  el("text",{class:"hud",x:44,y:22},hud,"THÉÂTRE : EUROPE // SOURCES OUVERTES");
+  el("text",{class:"credit",x:W-12,y:H-12,"text-anchor":"end"},svgEl,`KRISEIS // FAITS SOURCÉS AU ${fmtS(DATA.updated)} // FOND NATURAL EARTH`);
 }
-function stateAt(m, code, date){
-  const s = (m.statuses[code]||[]).filter(x=>x.from<=date);
+function stateOf(m, code){
+  const s = (m.statuses[code]||[]).filter(x=>x.from<=DATA.updated);
   return s.length ? s[s.length-1].s : null;
-}
-function legendSwatch(g, kind, x, y){
-  if (kind==="eu") g.append("rect").attr("x",x).attr("y",y).attr("width",22).attr("height",14).attr("fill","var(--eu)").attr("stroke","rgba(63,208,230,.6)");
-  else if (kind==="star"){ const s=g.append("g").attr("transform",`translate(${x+11},${y+7})`); s.append("circle").attr("r",5.5).attr("fill","none").attr("stroke","#ff4b3e").attr("stroke-width",1.4); s.append("circle").attr("r",1.8).attr("fill","#ff4b3e"); s.append("path").attr("d","M-10,0H-7M7,0H10M0,-10V-7M0,7V10").attr("stroke","#ff4b3e"); }
-  else { const st=STYLES[kind];
-    if (st.type==="fill") g.append("rect").attr("x",x).attr("y",y).attr("width",22).attr("height",14).attr("fill",st.color).attr("stroke",st.color.replace(/[\d.]+\)$/,"1)"));
-    if (st.type==="hatch") g.append("rect").attr("x",x).attr("y",y).attr("width",22).attr("height",14).attr("fill",`url(#h-${st.color.slice(1)})`).attr("stroke",st.color);
-    if (st.type==="outline") g.append("rect").attr("x",x+1.5).attr("y",y+1.5).attr("width",19).attr("height",11).attr("fill","var(--land)").attr("stroke",st.color).attr("stroke-width",2.4);
-  }
 }
 function wrap(text, max){
   text=text.replace(/« /g,"« ").replace(/ »/g," »").replace(/ :/g," :").replace(/ ;/g," ;");
@@ -346,106 +327,115 @@ function wrap(text, max){
   words.forEach(w=>{ if((l+" "+w).trim().length>max){ lines.push(l.trim()); l=w; } else l+=" "+w; });
   if (l.trim()) lines.push(l.trim()); return lines;
 }
+function swatch(g, kind, x, y){
+  if (kind==="eu") return el("rect",{x,y,width:22,height:14,fill:"var(--eu)",stroke:"rgba(63,208,230,.6)"},g);
+  if (kind==="star"){ const s=el("g",{transform:`translate(${x+11},${y+7})`},g); el("circle",{r:5.5,fill:"none",stroke:"#ff4b3e","stroke-width":1.4},s); el("circle",{r:1.8,fill:"#ff4b3e"},s); el("path",{d:"M-10,0H-7M7,0H10M0,-10V-7M0,7V10",stroke:"#ff4b3e"},s); return; }
+  const st=STYLES[kind]; if(!st) return;
+  if (st.type==="fill") el("rect",{x,y,width:22,height:14,fill:st.color,stroke:st.color.replace(/[\d.]+\)$/,"1)")},g);
+  if (st.type==="hatch") el("rect",{x,y,width:22,height:14,fill:`url(#h-${st.color.slice(1)})`,stroke:st.color},g);
+  if (st.type==="outline") el("rect",{x:x+1.5,y:y+1.5,width:19,height:11,fill:"var(--land)",stroke:st.color,"stroke-width":2.4},g);
+}
+function clear(g){ while(g.firstChild) g.removeChild(g.firstChild); }
 function renderMap(){
-  if (!geo) return;
-  const d = MD[cur], m = d.map, date = dates[idx];
-  $("mdate").textContent = fmtS(date);
-  gLand.selectAll("path").each(function(f){
-    const s = stateAt(m, f.id, date), st = s && STYLES[s];
-    let fill = UE.includes(f.id) ? "var(--eu)" : "var(--land)";
+  if (!FOND || !MD.length || !G.land) return;
+  const d = MD[cur], m = d.map, narrow = isNarrow();
+  for (const id in G.countries){
+    const s = stateOf(m,id), st = s && STYLES[s];
+    let fill = UE.includes(id) ? "var(--eu)" : "var(--land)";
     if (st && st.type==="fill") fill = st.color;
     if (st && st.type==="hatch") fill = `url(#h-${st.color.slice(1)})`;
-    d3.select(this).attr("fill", fill);
+    G.countries[id].setAttribute("fill", fill);
+  }
+  ["outline","labels","stars","call","panel","legend"].forEach(k=>clear(G[k]));
+  for (const id in G.countries){
+    const s = stateOf(m,id);
+    if (s && STYLES[s] && STYLES[s].type==="outline") el("path",{d:FOND.paths[id],fill:"none",stroke:STYLES[s].color,"stroke-width":2.2,"stroke-linejoin":"round",filter:"url(#glow)"},G.outline);
+    if (s && NOMS[id] && FOND.labels[id]) el("text",{class:"label",x:FOND.labels[id][0],y:FOND.labels[id][1],"text-anchor":"middle"},G.labels,NOMS[id]);
+  }
+  (m.stars||[]).filter(s=>s.from<=DATA.updated).forEach(s=>{
+    const [x,y] = project(s.ll), g = el("g",{transform:`translate(${x},${y})`},G.stars);
+    el("circle",{class:"pulse",r:9,fill:"none",stroke:"#ff4b3e","stroke-width":1.5},g);
+    el("circle",{r:6,fill:"none",stroke:"#ff4b3e","stroke-width":1.4,filter:"url(#glow)"},g);
+    el("circle",{r:2,fill:"#ff4b3e"},g);
+    el("path",{d:"M-11,0H-7M7,0H11M0,-11V-7M0,7V11",stroke:"#ff4b3e","stroke-width":1.2},g);
+    el("title",{},g,s.name);
   });
-  const outl = geo.features.filter(f=>{const s=stateAt(m,f.id,date);return s&&STYLES[s].type==="outline";});
-  gOutline.selectAll("path").data(outl, f=>f.id+stateAt(m,f.id,date)).join(
-    e=>e.append("path").attr("d",path).attr("fill","none").attr("filter","url(#glow)").attr("stroke-width",2.2).attr("stroke-linejoin","round").attr("stroke",f=>STYLES[stateAt(m,f.id,date)].color).attr("opacity",0).call(s=>s.transition().duration(400).attr("opacity",1)),
-    u=>u, x=>x.remove());
-  const lab = geo.features.filter(f=>NOMS[f.id] && stateAt(m,f.id,date));
-  gLabels.selectAll("text").data(lab, f=>f.id).join("text").attr("class","label").attr("text-anchor","middle")
-    .attr("x",f=>largestCentroid(f)[0]).attr("y",f=>largestCentroid(f)[1]).text(f=>NOMS[f.id]);
-  const st = (m.stars||[]).filter(s=>s.from<=date);
-  gStars.selectAll("g.mk").data(st, s=>s.name).join(e=>{
-    const g=e.append("g").attr("class","mk");
-    g.append("circle").attr("class","pulse").attr("r",9).attr("fill","none").attr("stroke","#ff4b3e").attr("stroke-width",1.5);
-    g.append("circle").attr("r",6).attr("fill","none").attr("stroke","#ff4b3e").attr("stroke-width",1.4).attr("filter","url(#glow)");
-    g.append("circle").attr("r",2).attr("fill","#ff4b3e");
-    g.append("path").attr("d","M-11,0H-7M7,0H11M0,-11V-7M0,7V11").attr("stroke","#ff4b3e").attr("stroke-width",1.2);
-    g.append("title").text(s=>s.name);
-    return g;}).attr("transform",s=>`translate(${proj(s.ll)})`);
-  gCall.selectAll("*").remove();
-  const cards = $("mcards"); cards.innerHTML="";
-  const narrow = isNarrow();
+  const cards = $("mcards"); cards.innerHTML = "";
   m.callouts.forEach((c,k)=>{
-    const items = c.items.filter(it=>it.from<=date); if(!items.length) return;
-    const a = proj(c.anchor);
+    const items = c.items.filter(it=>it.from<=DATA.updated); if(!items.length) return;
+    const a = project(c.anchor);
     if (narrow){
-      const b = gCall.append("g").attr("class","badge").attr("transform",`translate(${a[0]},${a[1]})`);
-      b.append("circle").attr("r",17); b.append("text").attr("y",6).text(k+1);
-      const el=document.createElement("div"); el.className="box";
-      el.innerHTML=`<h3><span class="n">${k+1}</span>${esc(c.title)}</h3>`+items.map(it=>`<p><b>${esc(it.d)}</b> — ${esc(it.t)}</p>`).join("");
-      cards.appendChild(el); return;
+      const b = el("g",{class:"badge",transform:`translate(${a[0]},${a[1]})`},G.call);
+      el("circle",{r:17},b); el("text",{y:6},b,String(k+1));
+      const box=document.createElement("div"); box.className="box"; box.dataset.dossier=d.id;
+      box.innerHTML=`<h3><span class="n">${k+1}</span>${esc(c.title)}</h3>`+items.map(it=>`<p><b>${esc(it.d)}</b> — ${esc(it.t)}</p>`).join("")+`<p class="meta">Développements →</p>`;
+      cards.appendChild(box); return;
     }
     const [bx,by,bw] = c.box, max = Math.floor((bw-18)/6.5);
-    const g = gCall.append("g").attr("class","callout");
-    let y = 22; const tx = g.append("g");
-    tx.append("text").attr("class","t").attr("x",bx+bw/2).attr("y",by+y).attr("text-anchor","middle").text(c.title); y += 18;
+    const g = el("g",{class:"callout click",tabindex:0,role:"link","aria-label":`${c.title} : voir les développements`},G.call);
+    g.addEventListener("click",()=>openDossier(d.id));
+    g.addEventListener("keydown",e=>{ if(e.key==="Enter") openDossier(d.id); });
+    const lead = el("polyline",{class:"leader"},g), rect = el("rect",{class:"cbox"},g);
+    let y = 22;
+    el("text",{class:"t",x:bx+bw/2,y:by+y,"text-anchor":"middle"},g,c.title); y += 18;
     items.forEach(it=>{
-      tx.append("text").attr("class","d").attr("x",bx+bw/2).attr("y",by+y).attr("text-anchor","middle").text(it.d); y+=15;
-      wrap(it.t,max).forEach(l=>{ tx.append("text").attr("class","b").attr("x",bx+bw/2).attr("y",by+y).attr("text-anchor","middle").text(l); y+=14; });
+      el("text",{class:"d",x:bx+bw/2,y:by+y,"text-anchor":"middle"},g,it.d); y+=15;
+      wrap(it.t,max).forEach(l=>{ el("text",{class:"b",x:bx+bw/2,y:by+y,"text-anchor":"middle"},g,l); y+=14; });
       y+=4;
     });
-    const bh = y+2;
+    el("text",{class:"hint",x:bx+bw-10,y:by+y+6,"text-anchor":"end"},g,"DÉVELOPPEMENTS →"); y+=12;
+    const bh = y+4;
+    rect.setAttribute("x",bx); rect.setAttribute("y",by); rect.setAttribute("width",bw); rect.setAttribute("height",bh);
     const cx = Math.max(bx, Math.min(a[0], bx+bw)), cy = Math.max(by, Math.min(a[1], by+bh));
     const ex = cx + (a[0]>cx?18:a[0]<cx?-18:0);
-    g.insert("polyline",":first-child").attr("class","leader").attr("points",`${cx},${cy} ${ex},${cy} ${a[0]},${a[1]}`);
-    g.insert("rect","g").attr("class","cbox").attr("x",bx).attr("y",by).attr("width",bw).attr("height",bh);
+    lead.setAttribute("points",`${cx},${cy} ${ex},${cy} ${a[0]},${a[1]}`);
     const k2=10;
-    g.append("path").attr("class","corner").attr("d",`M${bx},${by+k2}V${by}H${bx+k2} M${bx+bw-k2},${by}H${bx+bw}V${by+k2} M${bx},${by+bh-k2}V${by+bh}H${bx+k2} M${bx+bw-k2},${by+bh}H${bx+bw}V${by+bh-k2}`);
-    g.append("circle").attr("cx",a[0]).attr("cy",a[1]).attr("r",3).attr("fill","var(--cyan)").attr("filter","url(#glow)");
+    el("path",{class:"corner",d:`M${bx},${by+k2}V${by}H${bx+k2} M${bx+bw-k2},${by}H${bx+bw}V${by+k2} M${bx},${by+bh-k2}V${by+bh}H${bx+k2} M${bx+bw-k2},${by+bh}H${bx+bw}V${by+bh-k2}`},g);
+    el("circle",{cx:a[0],cy:a[1],r:3,fill:"var(--cyan)",filter:"url(#glow)"},g);
   });
-  gLegend.selectAll("*").remove();
   if (narrow){
-    const el=document.createElement("div"); el.className="box";
-    el.innerHTML=`<h3>Légende</h3>`+m.legend.map(([k,t])=>{
+    const box=document.createElement("div"); box.className="box"; box.style.cursor="default";
+    box.innerHTML=`<h3>Légende</h3>`+m.legend.map(([k,t])=>{
       const st=STYLES[k]; let css="background:var(--eu);border:1px solid rgba(63,208,230,.6)";
       if(st&&st.type==="fill") css=`background:${st.color};border:1px solid ${st.color.replace(/[\d.]+\)$/,"1)")}`;
       if(st&&st.type==="hatch") css=`background:repeating-linear-gradient(90deg,${st.color} 0 2px,#0b141a 2px 6px)`;
       if(st&&st.type==="outline") css=`border:3px solid ${st.color}`;
       return `<p>${k==="star"?'<span style="color:var(--red);font-size:16px">⊕</span>':`<span style="display:inline-block;width:20px;height:13px;vertical-align:-1px;${css}"></span>`} ${esc(t)}</p>`;}).join("");
-    cards.prepend(el);
-  } else {
-    const lx=W-352, ly=H-36-m.legend.length*22-14;
-    gLegend.append("rect").attr("x",lx-8).attr("y",ly-26).attr("width",344).attr("height",m.legend.length*22+34).attr("fill","rgba(7,17,26,.9)").attr("stroke","rgba(63,208,230,.35)");
-    gLegend.append("text").attr("class","h").attr("x",lx).attr("y",ly-8).text(d.title.length>40?d.title.slice(0,40)+"…":d.title);
-    m.legend.forEach(([k,t],i)=>{ legendSwatch(gLegend,k,lx,ly+i*22); gLegend.append("text").attr("x",lx+32).attr("y",ly+i*22+11).text(t); });
+    cards.prepend(box);
+    return;
   }
-  svg.selectAll(".credit").remove();
-  svg.append("text").attr("class","credit").attr("x",W-12).attr("y",H-12).attr("text-anchor","end").text(`KRISEIS // FAITS SOURCÉS AU ${fmtS(DATA.updated)} // FOND NATURAL EARTH`);
+  // Légende du dossier (bas droite)
+  const lx=W-352, ly=H-36-m.legend.length*22-14;
+  el("rect",{x:lx-8,y:ly-26,width:344,height:m.legend.length*22+34,fill:"rgba(7,17,26,.9)",stroke:"rgba(63,208,230,.35)"},G.legend);
+  el("text",{class:"h",x:lx,y:ly-8},G.legend,"LÉGENDE");
+  m.legend.forEach(([k,t],i)=>{ swatch(G.legend,k,lx,ly+i*22); el("text",{x:lx+32,y:ly+i*22+11},G.legend,t); });
+  // Cadre « Dossiers » cliquable (bas gauche)
+  const px=20, py=H-20-MD.length*21-30;
+  el("rect",{class:"pbox",x:px-8,y:py-24,width:330,height:MD.length*21+34,fill:"rgba(7,17,26,.92)",stroke:"rgba(63,208,230,.35)"},G.panel);
+  el("text",{class:"phead",x:px,y:py-6},G.panel,"DOSSIERS // CLIQUER POUR AFFICHER");
+  MD.forEach((dd,i)=>{
+    const g = el("g",{class:"click",tabindex:0,role:"button","aria-pressed":String(i===cur)},G.panel);
+    el("rect",{x:px-6,y:py+i*21+2,width:326,height:20,fill:i===cur?"rgba(63,208,230,.14)":"transparent"},g);
+    const t = dd.title.length>40 ? dd.title.slice(0,39)+"…" : dd.title;
+    el("text",{class:"pitem"+(i===cur?" on":""),x:px,y:py+i*21+16},g,(i===cur?"▶ ":"· ")+t);
+    g.addEventListener("click",()=>selectMap(i));
+    g.addEventListener("keydown",e=>{ if(e.key==="Enter") selectMap(i); });
+  });
 }
 function selectMap(i){
-  cur=i; stopMap();
-  const d=MD[i], m=d.map, s=new Set([m.start, DATA.updated]);
-  d.events.forEach(e=>s.add(e.date));
-  m.callouts.forEach(c=>c.items.forEach(it=>{ if(it.from<=DATA.updated) s.add(it.from); }));
-  Object.values(m.statuses).forEach(l=>l.forEach(x=>s.add(x.from)));
-  dates=[...s].filter(x=>x>=m.start && x<=DATA.updated).sort();
-  const sl=$("mslider"); sl.max=dates.length-1; idx=dates.length-1; sl.value=idx;
+  cur = i;
   document.querySelectorAll("#mtabs button").forEach((b,k)=>b.setAttribute("aria-pressed",k===i));
   renderMap();
 }
-function stopMap(){ if(timer){clearInterval(timer);timer=null;} $("mplay").textContent="▶"; }
-$("mslider").addEventListener("input",e=>{stopMap(); idx=+e.target.value; renderMap();});
-$("mplay").addEventListener("click",()=>{
-  if(timer){stopMap();return;}
-  if(idx>=dates.length-1) idx=0;
-  $("mplay").textContent="❚❚"; renderMap();
-  timer=setInterval(()=>{ if(idx>=dates.length-1){stopMap();return;} idx++; $("mslider").value=idx; renderMap(); },1400);
-});
-$("mopen").addEventListener("click",()=>openDossier(MD[cur].id));
-MD.forEach((d,i)=>{const b=document.createElement("button");b.textContent=d.title;b.onclick=()=>selectMap(i);$("mtabs").appendChild(b);});
+try {
+  if (!FOND) throw new Error("fond absent");
+  buildBase();
+  MD.forEach((d,i)=>{const b=document.createElement("button");b.textContent=d.title;b.onclick=()=>selectMap(i);$("mtabs").appendChild(b);});
+  selectMap(0);
+} catch(err) {
+  $("mcards").innerHTML='<div class="box"><p>La carte n\'a pas pu être chargée.</p></div>';
+}
 let rz; window.addEventListener("resize",()=>{ clearTimeout(rz); rz=setTimeout(renderMap,150); });
-const mapReady = loadMap().then(()=>selectMap(0)).catch(()=>{ $("mcards").innerHTML='<div class="box"><p>La carte n\'a pas pu être chargée.</p></div>'; });
 
 // ================= Navigation =================
 let currentDossier = null;
@@ -453,7 +443,7 @@ function show(view){
   document.querySelectorAll("main > section").forEach(s=>s.hidden = s.id !== "v-"+view);
   document.querySelectorAll("header nav button").forEach(b=>b.setAttribute("aria-current", b.dataset.go===view || (view==="dossier" && b.dataset.go==="dossiers") ? "page" : "false"));
   window.scrollTo(0,0);
-  if (view==="dossiers") renderMap(); else stopMap();
+  if (view==="dossiers") renderMap();
 }
 function openDossier(id){
   const d = DATA.dossiers.find(x=>x.id===id); if(!d) return;
@@ -470,7 +460,7 @@ function openDossier(id){
 $("d-map").addEventListener("click",()=>{
   const i = MD.findIndex(d=>d.id===currentDossier);
   show("dossiers"); history.replaceState(null,"","#");
-  mapReady.then(()=>{ if(i>=0) selectMap(i); document.querySelector("#mtabs").scrollIntoView({behavior:"smooth"}); });
+  if(i>=0) selectMap(i); document.querySelector("figure.mapfig").scrollIntoView({behavior:"smooth"});
 });
 document.addEventListener("click", e=>{
   const g = e.target.closest("[data-go]"); if(g){ e.preventDefault(); show(g.dataset.go); history.replaceState(null,"","#"); return; }

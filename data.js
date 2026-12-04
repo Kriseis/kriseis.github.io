@@ -200,7 +200,7 @@ window.KRISEIS = {
             ],
             "box": [
               790,
-              250,
+              228,
               200
             ],
             "title": "Ukraine et Moldavie",
@@ -223,9 +223,9 @@ window.KRISEIS = {
               47.2
             ],
             "box": [
-              110,
-              600,
-              240
+              15,
+              330,
+              220
             ],
             "title": "Hongrie",
             "items": [
@@ -744,7 +744,7 @@ window.KRISEIS = {
             ],
             "box": [
               15,
-              470,
+              445,
               210
             ],
             "title": "France",
