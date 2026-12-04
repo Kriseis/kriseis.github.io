@@ -1,11 +1,116 @@
 // Données du site Kriseis. Ce fichier est le seul à mettre à jour pour faire vivre le site.
 // zones : codes pays ISO 3166 numériques (carte) ; places : lieux ponctuels.
+// map : réglages de la carte thématique (légende, statuts datés des pays, repères, encadrés datés). Styles : fillGreen, fillRed, fillBlue, fillOchre, hatchRed, hatchGreen, outlineGreen, outlineOchre, outlineRed ; légende "eu" et "star" en plus.
 // rel : "off" = source officielle ; "press" = média ; "analyse" = centre de recherche ; "claim" = allégation non confirmée.
 window.KRISEIS = {
   updated: "2026-12-03",
   dossiers: [
     {
       id: "ukraine-financement",
+      map: {
+        "start": "2025-12-01",
+        "legend": [
+          [
+            "fillGreen",
+            "Bénéficiaire du prêt de l'UE"
+          ],
+          [
+            "hatchRed",
+            "Avoirs de la Banque centrale gelés"
+          ],
+          [
+            "eu",
+            "Union européenne (prêt sur emprunt commun)"
+          ],
+          [
+            "star",
+            "Décision du Conseil européen"
+          ]
+        ],
+        "statuses": {
+          "643": [
+            {
+              "from": "2025-12-12",
+              "s": "hatchRed"
+            }
+          ],
+          "804": [
+            {
+              "from": "2025-12-19",
+              "s": "fillGreen"
+            }
+          ]
+        },
+        "stars": [
+          {
+            "name": "Bruxelles",
+            "ll": [
+              4.383,
+              50.843
+            ],
+            "from": "2025-12-19"
+          }
+        ],
+        "callouts": [
+          {
+            "anchor": [
+              31,
+              49.2
+            ],
+            "box": [
+              790,
+              250,
+              200
+            ],
+            "title": "Ukraine",
+            "items": [
+              {
+                "from": "2025-12-19",
+                "d": "19/12/2025",
+                "t": "Prêt de l'UE de 90 Md€ pour 2026-2027, financé par un emprunt européen."
+              }
+            ]
+          },
+          {
+            "anchor": [
+              38,
+              56
+            ],
+            "box": [
+              790,
+              40,
+              200
+            ],
+            "title": "Russie",
+            "items": [
+              {
+                "from": "2025-12-12",
+                "d": "12/12/2025",
+                "t": "Avoirs de la Banque centrale gelés jusqu'à la fin de la guerre et au versement de réparations."
+              }
+            ]
+          },
+          {
+            "anchor": [
+              4.383,
+              50.843
+            ],
+            "box": [
+              15,
+              300,
+              210
+            ],
+            "title": "Bruxelles",
+            "items": [
+              {
+                "from": "2025-12-19",
+                "d": "19/12/2025",
+                "t": "Prêt de réparations fondé sur les avoirs russes non retenu ; la Commission poursuit le travail."
+              }
+            ]
+          }
+        ]
+      },
       zones: ["804","643"],
       places: [{ name: "Bruxelles — Conseil européen", lat: 50.8427, lon: 4.3830 }],
       title: "Financement de l'Ukraine et avoirs russes gelés",
@@ -25,6 +130,124 @@ window.KRISEIS = {
     },
     {
       id: "elargissement",
+      map: {
+        "start": "2026-06-01",
+        "legend": [
+          [
+            "hatchGreen",
+            "Candidats : Ukraine, Moldavie"
+          ],
+          [
+            "outlineOchre",
+            "Hongrie : veto levé"
+          ],
+          [
+            "outlineRed",
+            "Hongrie : blocage"
+          ],
+          [
+            "eu",
+            "Union européenne"
+          ],
+          [
+            "star",
+            "Conférences intergouvernementales"
+          ]
+        ],
+        "statuses": {
+          "348": [
+            {
+              "from": "2026-06-15",
+              "s": "outlineOchre"
+            },
+            {
+              "from": "2026-09-08",
+              "s": "outlineRed"
+            },
+            {
+              "from": "2026-10-14",
+              "s": "outlineOchre"
+            }
+          ],
+          "498": [
+            {
+              "from": "2026-06-01",
+              "s": "hatchGreen"
+            }
+          ],
+          "804": [
+            {
+              "from": "2026-06-01",
+              "s": "hatchGreen"
+            }
+          ]
+        },
+        "stars": [
+          {
+            "name": "Luxembourg",
+            "ll": [
+              6.13,
+              49.61
+            ],
+            "from": "2026-10-14"
+          }
+        ],
+        "callouts": [
+          {
+            "anchor": [
+              31,
+              49.2
+            ],
+            "box": [
+              790,
+              250,
+              200
+            ],
+            "title": "Ukraine et Moldavie",
+            "items": [
+              {
+                "from": "2026-06-15",
+                "d": "15/06/2026",
+                "t": "Ouverture du premier cluster (« fondamentaux »)."
+              },
+              {
+                "from": "2026-07-10",
+                "d": "10/07/2026",
+                "t": "Ouverture du cluster 6, à l'unanimité."
+              }
+            ]
+          },
+          {
+            "anchor": [
+              19.3,
+              47.2
+            ],
+            "box": [
+              110,
+              600,
+              240
+            ],
+            "title": "Hongrie",
+            "items": [
+              {
+                "from": "2026-06-15",
+                "d": "15/06/2026",
+                "t": "Levée d'un veto de près de deux ans."
+              },
+              {
+                "from": "2026-09-08",
+                "d": "08/09/2026",
+                "t": "Bloque à nouveau les clusters 2 et 3 pour l'Ukraine."
+              },
+              {
+                "from": "2026-10-14",
+                "d": "14/10/2026",
+                "t": "Lève son veto : feu vert des 27 à Luxembourg."
+              }
+            ]
+          }
+        ]
+      },
       zones: ["804","498","348"],
       places: [{ name: "Luxembourg — conférences intergouvernementales", lat: 49.6116, lon: 6.1319 }],
       title: "Élargissement : Ukraine et Moldavie",
@@ -46,6 +269,133 @@ window.KRISEIS = {
     },
     {
       id: "safe",
+      map: {
+        "start": "2025-05-01",
+        "legend": [
+          [
+            "fillGreen",
+            "Plan national approuvé le 15/01/2026 (1re vague)"
+          ],
+          [
+            "eu",
+            "Union européenne"
+          ],
+          [
+            "star",
+            "Commission européenne"
+          ]
+        ],
+        "statuses": {
+          "100": [
+            {
+              "from": "2026-01-15",
+              "s": "fillGreen"
+            }
+          ],
+          "191": [
+            {
+              "from": "2026-01-15",
+              "s": "fillGreen"
+            }
+          ],
+          "196": [
+            {
+              "from": "2026-01-15",
+              "s": "fillGreen"
+            }
+          ],
+          "208": [
+            {
+              "from": "2026-01-15",
+              "s": "fillGreen"
+            }
+          ],
+          "620": [
+            {
+              "from": "2026-01-15",
+              "s": "fillGreen"
+            }
+          ],
+          "642": [
+            {
+              "from": "2026-01-15",
+              "s": "fillGreen"
+            }
+          ],
+          "724": [
+            {
+              "from": "2026-01-15",
+              "s": "fillGreen"
+            }
+          ],
+          "056": [
+            {
+              "from": "2026-01-15",
+              "s": "fillGreen"
+            }
+          ]
+        },
+        "stars": [
+          {
+            "name": "Bruxelles",
+            "ll": [
+              4.383,
+              50.843
+            ],
+            "from": "2025-05-29"
+          }
+        ],
+        "callouts": [
+          {
+            "anchor": [
+              4.383,
+              50.843
+            ],
+            "box": [
+              15,
+              150,
+              210
+            ],
+            "title": "Instrument SAFE",
+            "items": [
+              {
+                "from": "2025-05-29",
+                "d": "29/05/2025",
+                "t": "Entrée en vigueur : jusqu'à 150 Md€ de prêts pour des achats de défense en commun."
+              },
+              {
+                "from": "2025-11-30",
+                "d": "30/11/2025",
+                "t": "19 États membres ont déposé un plan national."
+              },
+              {
+                "from": "2026-02-17",
+                "d": "17/02/2026",
+                "t": "16 plans sur 19 approuvés par les ministres."
+              }
+            ]
+          },
+          {
+            "anchor": [
+              25,
+              45.9
+            ],
+            "box": [
+              790,
+              400,
+              200
+            ],
+            "title": "Première vague",
+            "items": [
+              {
+                "from": "2026-01-15",
+                "d": "15/01/2026",
+                "t": "La Commission approuve 8 plans : Belgique, Bulgarie, Chypre, Croatie, Danemark, Espagne, Portugal, Roumanie."
+              }
+            ]
+          }
+        ]
+      },
       zones: ["056","100","196","191","208","724","620","642"],
       places: [{ name: "Bruxelles — Commission européenne", lat: 50.8430, lon: 4.3820 }],
       title: "Réarmement européen : l'instrument SAFE",
@@ -66,6 +416,91 @@ window.KRISEIS = {
     },
     {
       id: "sanctions",
+      map: {
+        "start": "2026-04-01",
+        "legend": [
+          [
+            "fillRed",
+            "Pays visé par les sanctions de l'UE"
+          ],
+          [
+            "eu",
+            "Union européenne"
+          ],
+          [
+            "star",
+            "Conseil de l'UE"
+          ]
+        ],
+        "statuses": {
+          "643": [
+            {
+              "from": "2026-04-01",
+              "s": "fillRed"
+            }
+          ]
+        },
+        "stars": [
+          {
+            "name": "Bruxelles",
+            "ll": [
+              4.383,
+              50.843
+            ],
+            "from": "2026-04-23"
+          }
+        ],
+        "callouts": [
+          {
+            "anchor": [
+              38,
+              56
+            ],
+            "box": [
+              790,
+              40,
+              200
+            ],
+            "title": "Paquets de sanctions",
+            "items": [
+              {
+                "from": "2026-04-23",
+                "d": "23/04/2026",
+                "t": "20e paquet : revenus énergétiques, finance et cryptomonnaies, commerce, contournement."
+              },
+              {
+                "from": "2026-06-15",
+                "d": "15/06/2026",
+                "t": "« Mini-paquet » : sanctions désormais adoptées en continu."
+              },
+              {
+                "from": "2026-07-23",
+                "d": "23/07/2026",
+                "t": "21e paquet, le plus important en nombre d'inscriptions depuis quatre ans."
+              }
+            ]
+          },
+          {
+            "anchor": [
+              4.383,
+              50.843
+            ],
+            "box": [
+              15,
+              300,
+              210
+            ],
+            "title": "Échéance",
+            "items": [
+              {
+                "from": "2026-04-01",
+                "d": "01/01/2027",
+                "t": "L'interdiction de services aux méthaniers s'étend aux navires de pays tiers."
+              }
+            ]
+          }
+        ]
+      },
       zones: ["643"],
       places: [{ name: "Bruxelles — Conseil de l'UE", lat: 50.8427, lon: 4.3830 }],
       title: "Sanctions de l'UE contre la Russie",
@@ -85,6 +520,120 @@ window.KRISEIS = {
     },
     {
       id: "energie-russe",
+      map: {
+        "start": "2025-11-15",
+        "legend": [
+          [
+            "fillRed",
+            "Fournisseur visé par les interdictions"
+          ],
+          [
+            "eu",
+            "Union européenne"
+          ],
+          [
+            "star",
+            "Commission européenne"
+          ]
+        ],
+        "statuses": {
+          "643": [
+            {
+              "from": "2025-12-02",
+              "s": "fillRed"
+            }
+          ]
+        },
+        "stars": [
+          {
+            "name": "Bruxelles",
+            "ll": [
+              4.383,
+              50.843
+            ],
+            "from": "2025-12-02"
+          }
+        ],
+        "callouts": [
+          {
+            "anchor": [
+              4.383,
+              50.843
+            ],
+            "box": [
+              15,
+              120,
+              210
+            ],
+            "title": "Le règlement",
+            "items": [
+              {
+                "from": "2025-12-02",
+                "d": "02/12/2025",
+                "t": "Accord politique Parlement-Conseil sur la sortie du gaz russe."
+              },
+              {
+                "from": "2026-01-26",
+                "d": "26/01/2026",
+                "t": "Adoption formelle par les États membres."
+              },
+              {
+                "from": "2026-02-02",
+                "d": "02/02/2026",
+                "t": "Règlement (UE) 2026/261 publié au Journal officiel."
+              }
+            ]
+          },
+          {
+            "anchor": [
+              38,
+              56
+            ],
+            "box": [
+              790,
+              40,
+              200
+            ],
+            "title": "Déjà interdit",
+            "items": [
+              {
+                "from": "2026-04-25",
+                "d": "25/04/2026",
+                "t": "GNL russe sous contrats à court terme."
+              },
+              {
+                "from": "2026-06-17",
+                "d": "17/06/2026",
+                "t": "Gaz russe par gazoduc sous contrats à court terme."
+              }
+            ]
+          },
+          {
+            "anchor": [
+              30,
+              52
+            ],
+            "box": [
+              790,
+              260,
+              200
+            ],
+            "title": "Échéances 2027",
+            "items": [
+              {
+                "from": "2025-12-02",
+                "d": "01/01/2027",
+                "t": "GNL russe sous contrat à long terme."
+              },
+              {
+                "from": "2025-12-02",
+                "d": "30/09/2027",
+                "t": "Gaz russe par gazoduc sous contrat à long terme."
+              }
+            ]
+          }
+        ]
+      },
       zones: ["643"],
       places: [{ name: "Bruxelles — Commission européenne", lat: 50.8430, lon: 4.3820 }],
       title: "Sortie des énergies russes",
@@ -107,6 +656,171 @@ window.KRISEIS = {
     },
     {
       id: "dissuasion",
+      map: {
+        "start": "2025-12-01",
+        "legend": [
+          [
+            "fillBlue",
+            "France, puissance nucléaire"
+          ],
+          [
+            "outlineGreen",
+            "Groupe de pilotage nucléaire avec la France"
+          ],
+          [
+            "fillOchre",
+            "A rejoint la « dissuasion avancée »"
+          ],
+          [
+            "star",
+            "Île Longue, base des sous-marins nucléaires"
+          ]
+        ],
+        "statuses": {
+          "246": [
+            {
+              "from": "2026-09-14",
+              "s": "fillOchre"
+            }
+          ],
+          "250": [
+            {
+              "from": "2025-12-01",
+              "s": "fillBlue"
+            }
+          ],
+          "276": [
+            {
+              "from": "2026-03-02",
+              "s": "outlineGreen"
+            }
+          ],
+          "528": [
+            {
+              "from": "2026-10-14",
+              "s": "outlineGreen"
+            }
+          ],
+          "578": [
+            {
+              "from": "2026-05-27",
+              "s": "fillOchre"
+            }
+          ],
+          "752": [
+            {
+              "from": "2026-04-23",
+              "s": "outlineGreen"
+            }
+          ],
+          "826": [
+            {
+              "from": "2025-12-10",
+              "s": "outlineGreen"
+            }
+          ],
+          "056": [
+            {
+              "from": "2026-10-01",
+              "s": "outlineGreen"
+            }
+          ]
+        },
+        "stars": [
+          {
+            "name": "Île Longue",
+            "ll": [
+              -4.509,
+              48.307
+            ],
+            "from": "2026-03-02"
+          }
+        ],
+        "callouts": [
+          {
+            "anchor": [
+              -4.509,
+              48.307
+            ],
+            "box": [
+              15,
+              470,
+              210
+            ],
+            "title": "France",
+            "items": [
+              {
+                "from": "2026-03-02",
+                "d": "02/03/2026",
+                "t": "Discours de l'Île Longue : la « dissuasion avancée » à dimension européenne."
+              }
+            ]
+          },
+          {
+            "anchor": [
+              17,
+              63
+            ],
+            "box": [
+              790,
+              40,
+              200
+            ],
+            "title": "Dissuasion avancée",
+            "items": [
+              {
+                "from": "2026-05-27",
+                "d": "27/05/2026",
+                "t": "La Norvège la rejoint."
+              },
+              {
+                "from": "2026-09-14",
+                "d": "14/09/2026",
+                "t": "La Finlande la rejoint."
+              }
+            ]
+          },
+          {
+            "anchor": [
+              2.35,
+              48.86
+            ],
+            "box": [
+              15,
+              90,
+              210
+            ],
+            "title": "Groupes de pilotage",
+            "items": [
+              {
+                "from": "2025-12-10",
+                "d": "10/12/2025",
+                "t": "Royaume-Uni"
+              },
+              {
+                "from": "2026-03-02",
+                "d": "02/03/2026",
+                "t": "Allemagne (déclaration conjointe)"
+              },
+              {
+                "from": "2026-04-23",
+                "d": "23/04/2026",
+                "t": "Suède"
+              },
+              {
+                "from": "2026-10-01",
+                "d": "01/10/2026",
+                "t": "Belgique"
+              },
+              {
+                "from": "2026-10-14",
+                "d": "14/10/2026",
+                "t": "Pays-Bas"
+              }
+            ]
+          }
+        ]
+      },
       zones: ["250","276","826","752","056","528","578","246"],
       places: [{ name: "Île Longue — base des sous-marins nucléaires", lat: 48.307, lon: -4.509 }],
       title: "Dissuasion nucléaire européenne",
