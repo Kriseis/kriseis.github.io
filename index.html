@@ -115,70 +115,81 @@
   .mcards p{margin:3px 0;font-size:14px}
   .mcards b{color:var(--ochre);font-weight:400;font-family:var(--mono)}
   .mnote{font-size:12px;color:var(--muted);margin:8px 0 0}
+  .topright{display:flex;align-items:baseline;gap:14px}
+  .lang{background:none;border:1px solid var(--cyan-d);color:var(--cyan);font:12px var(--mono);letter-spacing:.1em;padding:3px 9px;cursor:pointer}
+  .lang:hover{border-color:var(--cyan)}
+  html:lang(fr) [data-lang="en"], html:lang(en) [data-lang="fr"]{display:none!important}
 </style>
 </head>
 <body>
 <header>
   <div class="wrap">
     <div class="top">
-      <a class="brand" href="#" data-go="dossiers">KRISEIS<span>// veille européenne</span></a>
-      <span class="updated" id="updated"></span>
+      <a class="brand" href="#" data-go="dossiers">KRISEIS<span data-i18n="tagline">// veille européenne</span></a>
+      <span class="topright"><span class="updated" id="updated"></span><button class="lang" id="lang" aria-label="Switch to English">EN</button></span>
     </div>
-    <nav aria-label="Navigation principale">
-      <button data-go="dossiers">Dossiers suivis</button>
-      <button data-go="chrono">Chronologie</button>
-      <button data-go="sources">Sources</button>
-      <button data-go="methode">Méthode</button>
-      <button data-go="acces">Accès</button>
+    <nav aria-label="Navigation">
+      <button data-go="dossiers" data-i18n="nav_dossiers">Dossiers suivis</button>
+      <button data-go="chrono" data-i18n="nav_chrono">Chronologie</button>
+      <button data-go="sources" data-i18n="nav_sources">Sources</button>
+      <button data-go="methode" data-i18n="nav_methode">Méthode</button>
+      <button data-go="acces" data-i18n="nav_acces">Accès</button>
     </nav>
   </div>
 </header>
 
 <main class="wrap">
   <section id="v-dossiers">
-    <h1>Situation Europe</h1>
-    <p class="lead">Les dossiers qui engagent les Européens, suivis dans la durée. Sur la carte, choisissez un dossier dans le cadre « Dossiers », puis cliquez sur un encadré pour lire ses développements.</p>
-    <nav class="mtabs" id="mtabs" aria-label="Dossiers sur la carte"></nav>
-    <figure class="mapfig"><svg id="map" viewBox="0 0 1000 780" role="img" aria-label="Carte thématique des dossiers européens"></svg></figure>
+    <h1 data-i18n="h_situation">Situation Europe</h1>
+    <p class="lead" data-i18n="lead_home">Les dossiers qui engagent les Européens, suivis dans la durée. Sur la carte, choisissez un dossier dans le cadre « Dossiers », puis cliquez sur un encadré pour lire ses développements.</p>
+    <nav class="mtabs" id="mtabs" aria-label="Dossiers"></nav>
+    <figure class="mapfig"><svg id="map" viewBox="0 0 1000 780" role="img" aria-label="Carte"></svg></figure>
     <div class="mcards" id="mcards"></div>
-    <p class="mnote">Fond Natural Earth (domaine public). Frontières selon le droit international : Crimée rattachée à l'Ukraine.</p>
+    <p class="mnote" data-i18n="mnote">Fond Natural Earth (domaine public). Frontières selon le droit international : Crimée rattachée à l'Ukraine.</p>
 
-    <h2>Dossiers suivis</h2>
+    <h2 data-i18n="h_dossiers">Dossiers suivis</h2>
     <div class="grid" id="dossier-list"></div>
   </section>
 
   <section id="v-dossier" hidden>
-    <button class="back" data-go="dossiers">← Tous les dossiers</button>
+    <button class="back" data-go="dossiers" data-i18n="back">← Tous les dossiers</button>
     <h1 id="d-title"></h1>
     <p class="meta" id="d-meta"></p>
     <div class="cols">
       <div>
-        <h2>Ce qui a changé</h2>
+        <h2 data-i18n="h_change">Ce qui a changé</h2>
         <p id="d-change"></p>
-        <h2>Historique</h2>
+        <h2 data-i18n="h_history">Historique</h2>
         <ol class="timeline" id="d-timeline"></ol>
       </div>
       <aside>
         <div class="box">
-          <h3>Sur la carte</h3>
-          <p style="margin-bottom:10px">Pays concernés, repères et encadrés datés.</p>
-          <button class="link" id="d-map">Voir sur la carte →</button>
+          <h3 data-i18n="h_onmap">Sur la carte</h3>
+          <p style="margin-bottom:10px" data-i18n="onmap_p">Pays concernés, repères et encadrés datés.</p>
+          <button class="link" id="d-map" data-i18n="onmap_btn">Voir sur la carte →</button>
         </div>
         <div class="box">
-          <h3>Points à surveiller</h3>
+          <h3 data-i18n="h_watch">Points à surveiller</h3>
           <ul id="d-watch"></ul>
         </div>
         <div class="box">
-          <h3>Prospective</h3>
-          <p>Scénarios chiffrés, indicateurs et bilan des prévisions passées : envoyés par e-mail aux abonnés. <a href="#" data-go="acces">En savoir plus</a></p>
+          <h3 data-i18n="h_prosp">Prospective</h3>
+          <p data-lang="fr">Scénarios chiffrés, indicateurs et bilan des prévisions passées : envoyés par e-mail aux abonnés. <a href="#" data-go="acces">En savoir plus</a></p>
+          <p data-lang="en">Quantified scenarios, indicators and a review of past forecasts: sent by email to subscribers. <a href="#" data-go="acces">Learn more</a></p>
         </div>
         <div class="box">
-          <h3>Repères de fiabilité</h3>
-          <ul>
+          <h3 data-i18n="h_rel">Repères de fiabilité</h3>
+          <ul data-lang="fr">
             <li><span class="rel r-off">Officiel</span> texte ou déclaration d'une autorité</li>
             <li><span class="rel r-analyse">Analyse</span> centre de recherche, cabinet</li>
             <li><span class="rel r-press">Presse</span> média reconnu</li>
             <li><span class="rel r-claim">Allégation</span> non confirmée</li>
+          </ul>
+          <ul data-lang="en">
+            <li><span class="rel r-off">Official</span> text or statement by an authority</li>
+            <li><span class="rel r-analyse">Analysis</span> think tank, consultancy</li>
+            <li><span class="rel r-press">Press</span> established media outlet</li>
+            <li><span class="rel r-claim">Claim</span> unconfirmed</li>
           </ul>
         </div>
       </aside>
@@ -186,87 +197,151 @@
   </section>
 
   <section id="v-chrono" hidden>
-    <h1>Chronologie</h1>
-    <p class="lead">Toutes les entrées, tous dossiers confondus, de la plus récente à la plus ancienne.</p>
-    <div class="scroll"><table><thead><tr><th>Date</th><th>Dossier</th><th>Fait</th><th>Source</th></tr></thead><tbody id="chrono-body"></tbody></table></div>
+    <h1 data-i18n="nav_chrono">Chronologie</h1>
+    <p class="lead" data-i18n="lead_chrono">Toutes les entrées, tous dossiers confondus, de la plus récente à la plus ancienne.</p>
+    <div class="scroll"><table><thead><tr><th data-i18n="th_date">Date</th><th data-i18n="th_dossier">Dossier</th><th data-i18n="th_fait">Fait</th><th data-i18n="th_source">Source</th></tr></thead><tbody id="chrono-body"></tbody></table></div>
   </section>
 
   <section id="v-sources" hidden>
-    <h1>Sources</h1>
-    <p class="lead">Les sources utilisées, par ordre de fiabilité. La source officielle est toujours privilégiée ; une allégation reste signalée comme telle.</p>
-    <div class="scroll"><table><thead><tr><th>Source</th><th>Type</th><th>Entrées</th><th>Utilisée dans</th></tr></thead><tbody id="sources-body"></tbody></table></div>
+    <h1 data-i18n="nav_sources">Sources</h1>
+    <p class="lead" data-i18n="lead_sources">Les sources utilisées, par ordre de fiabilité. La source officielle est toujours privilégiée ; une allégation reste signalée comme telle.</p>
+    <div class="scroll"><table><thead><tr><th data-i18n="th_source">Source</th><th data-i18n="th_type">Type</th><th data-i18n="th_entrees">Entrées</th><th data-i18n="th_dans">Utilisée dans</th></tr></thead><tbody id="sources-body"></tbody></table></div>
   </section>
 
   <section id="v-methode" hidden>
-    <h1>Méthode</h1>
-    <div class="prose">
+    <h1 data-i18n="nav_methode">Méthode</h1>
+    <div class="prose" data-lang="fr">
       <p><strong>Des dossiers suivis dans la durée.</strong> Kriseis ne commente pas l'actualité au fil de l'eau : il suit des dossiers précis qui engagent les Européens, et en garde la mémoire. Chaque dossier indique ce qui a changé, son historique daté et les échéances à venir.</p>
       <p><strong>La source d'abord.</strong> Chaque fait est rattaché à une source consultable. Les textes et déclarations des institutions sont privilégiés ; la presse et les centres de recherche complètent. Chaque source porte un repère de fiabilité : officiel, analyse, presse ou allégation.</p>
       <p><strong>Des faits, pas d'opinion.</strong> Les entrées décrivent ce qui a été dit, décidé ou fait, à une date donnée. L'analyse et la prospective sont réservées à l'e-mail des abonnés, clairement séparées des faits.</p>
       <p><strong>Les erreurs sont corrigées et signalées.</strong> Toute correction apparaît dans l'historique du dossier concerné.</p>
     </div>
+    <div class="prose" data-lang="en">
+      <p><strong>Files tracked over time.</strong> Kriseis does not comment on the news as it happens: it follows specific files that matter to Europeans and keeps their memory. Each file shows what has changed, its dated history and upcoming deadlines.</p>
+      <p><strong>Sources first.</strong> Every fact is linked to a source you can consult. Texts and statements from institutions come first; the press and think tanks complete them. Each source carries a reliability label: official, analysis, press or claim.</p>
+      <p><strong>Facts, not opinions.</strong> Entries describe what was said, decided or done on a given date. Analysis and foresight are reserved for the subscriber email, clearly separated from the facts.</p>
+      <p><strong>Errors are corrected and flagged.</strong> Any correction appears in the history of the file concerned.</p>
+    </div>
   </section>
 
   <section id="v-legal" hidden>
-    <h1>Mentions légales</h1>
-    <div class="prose">
+    <h1 data-i18n="legal">Mentions légales</h1>
+    <div class="prose" data-lang="fr">
       <p><strong>Éditeur.</strong> Ce site est édité à titre non professionnel par une personne physique qui a choisi de conserver l'anonymat, conformément à l'article 1-1, II, de la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l'économie numérique. Ses éléments d'identification ont été communiqués à l'hébergeur.</p>
       <p><strong>Hébergeur.</strong> GitHub, Inc. (service GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
       <p><strong>Contact et droit de réponse.</strong> <a href="mailto:contact@kriseis.eu">contact@kriseis.eu</a>. Conformément à la loi, une demande de droit de réponse peut aussi être adressée à l'hébergeur, qui la transmet à l'éditeur.</p>
-      <p><strong>Données personnelles.</strong> Le site ne dépose aucun cookie et ne collecte aucune donnée personnelle. L'hébergeur peut enregistrer des données techniques de connexion ; voir la <a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">déclaration de confidentialité de GitHub</a>.</p>
+      <p><strong>Données personnelles.</strong> Le site ne dépose aucun cookie et ne collecte aucune donnée personnelle. Seul le choix de langue est mémorisé dans votre navigateur, sans être transmis. L'hébergeur peut enregistrer des données techniques de connexion ; voir la <a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">déclaration de confidentialité de GitHub</a>.</p>
       <p><strong>Contenus.</strong> Les textes du site sont rédigés par Kriseis. Chaque fait renvoie à sa source ; les documents cités restent la propriété de leurs auteurs.</p>
+    </div>
+    <div class="prose" data-lang="en">
+      <p class="meta">English translation for information only; the French version prevails.</p>
+      <p><strong>Publisher.</strong> This site is published on a non-professional basis by a natural person who has chosen to remain anonymous, in accordance with Article 1-1, II, of French Law No. 2004-575 of 21 June 2004 on confidence in the digital economy. Their identification details have been provided to the host.</p>
+      <p><strong>Host.</strong> GitHub, Inc. (GitHub Pages service), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, United States.</p>
+      <p><strong>Contact and right of reply.</strong> <a href="mailto:contact@kriseis.eu">contact@kriseis.eu</a>. As provided by law, a right-of-reply request may also be sent to the host, which forwards it to the publisher.</p>
+      <p><strong>Personal data.</strong> The site sets no cookies and collects no personal data. Only your language choice is stored in your browser, and it is never transmitted. The host may record technical connection data; see <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub's privacy statement</a>.</p>
+      <p><strong>Content.</strong> The texts on this site are written by Kriseis. Each fact links to its source; the documents cited remain the property of their authors.</p>
     </div>
   </section>
 
   <section id="v-acces" hidden>
-    <h1>Accès</h1>
-    <p class="lead">Le site est en accès libre. La prospective est réservée aux abonnés et envoyée par e-mail.</p>
-    <div class="tiers">
+    <h1 data-i18n="nav_acces">Accès</h1>
+    <p class="lead" data-i18n="lead_acces">Le site est en accès libre. La prospective est réservée aux abonnés et envoyée par e-mail.</p>
+    <div class="tiers" data-lang="fr">
       <div class="box"><h3>Site — gratuit</h3><ul><li>Dossiers suivis et ce qui a changé</li><li>Carte des dossiers</li><li>Historique daté de chaque dossier</li><li>Points à surveiller</li><li>Sources de chaque fait</li></ul></div>
       <div class="box"><h3>E-mail — abonnés</h3><ul><li>Scénarios chiffrés pour chaque dossier</li><li>Indicateurs à surveiller</li><li>Bilan des prévisions passées</li><li>Échéances des semaines à venir</li></ul><p style="margin-top:10px" class="meta">Lancement à venir.</p></div>
+    </div>
+    <div class="tiers" data-lang="en">
+      <div class="box"><h3>Website — free</h3><ul><li>Tracked files and what has changed</li><li>Map of the files</li><li>Dated history of each file</li><li>Points to watch</li><li>Source for every fact</li></ul></div>
+      <div class="box"><h3>Email — subscribers</h3><ul><li>Quantified scenarios for each file</li><li>Indicators to watch</li><li>Review of past forecasts</li><li>Deadlines for the coming weeks</li></ul><p style="margin-top:10px" class="meta">Launching soon.</p></div>
     </div>
   </section>
 </main>
 
 <footer>
-  <div class="wrap">KRISEIS · <a href="#" data-go="methode">Méthode</a> · <a href="#" data-go="legal">Mentions légales</a></div>
+  <div class="wrap">KRISEIS · <a href="#" data-go="methode" data-i18n="nav_methode">Méthode</a> · <a href="#" data-go="legal" data-i18n="legal">Mentions légales</a></div>
 </footer>
 
-<script src="data.js?v=20261204c"></script>
-<script src="carte-fond.js?v=20261204c"></script>
+
+<script src="data.js?v=20261204d"></script>
+<script src="carte-fond.js?v=20261204d"></script>
 <script>
 const DATA = window.KRISEIS;
-const REL = {off:["Officiel","r-off",0], analyse:["Analyse","r-analyse",1], press:["Presse","r-press",2], claim:["Allégation","r-claim",3]};
-const STATUS = {actif:["Suivi actif","st-actif"], veille:["En veille","st-veille"], clos:["Clos",""]};
-const fmt = d => new Date(d+"T12:00:00").toLocaleDateString("fr-FR",{day:"numeric",month:"long",year:"numeric"}).replace(/^1 /,"1er ");
-const fmtS = d => d.split("-").reverse().join("/");
-const esc = s => String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const $ = id => document.getElementById(id);
-const srcHtml = e => `<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.src)}</a> <span class="rel ${REL[e.rel][1]}">${REL[e.rel][0]}</span>`;
+const esc = s => String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const fmtS = d => d.split("-").reverse().join("/");
 const byDate = (a,b) => b.date.localeCompare(a.date);
 
-$("updated").textContent = "Mis à jour le " + fmt(DATA.updated);
+// ================= Langue =================
+const I18N = {
+  fr:{tagline:"// veille européenne", nav_dossiers:"Dossiers suivis", nav_chrono:"Chronologie", nav_sources:"Sources", nav_methode:"Méthode", nav_acces:"Accès",
+      h_situation:"Situation Europe", lead_home:"Les dossiers qui engagent les Européens, suivis dans la durée. Sur la carte, choisissez un dossier dans le cadre « Dossiers », puis cliquez sur un encadré pour lire ses développements.",
+      mnote:"Fond Natural Earth (domaine public). Frontières selon le droit international : Crimée rattachée à l'Ukraine.", h_dossiers:"Dossiers suivis",
+      back:"← Tous les dossiers", h_change:"Ce qui a changé", h_history:"Historique", h_onmap:"Sur la carte", onmap_p:"Pays concernés, repères et encadrés datés.", onmap_btn:"Voir sur la carte →",
+      h_watch:"Points à surveiller", h_prosp:"Prospective", h_rel:"Repères de fiabilité",
+      lead_chrono:"Toutes les entrées, tous dossiers confondus, de la plus récente à la plus ancienne.", th_date:"Date", th_dossier:"Dossier", th_fait:"Fait", th_source:"Source",
+      lead_sources:"Les sources utilisées, par ordre de fiabilité. La source officielle est toujours privilégiée ; une allégation reste signalée comme telle.", th_type:"Type", th_entrees:"Entrées", th_dans:"Utilisée dans",
+      legal:"Mentions légales", lead_acces:"Le site est en accès libre. La prospective est réservée aux abonnés et envoyée par e-mail.",
+      updated:"Mis à jour le ", entries:"entrées", upd:"mis à jour le", since:"suivi depuis le", none:"Aucun point ouvert.", nofacts:"",
+      st_actif:"Suivi actif", st_veille:"En veille", st_clos:"Clos", r_off:"Officiel", r_analyse:"Analyse", r_press:"Presse", r_claim:"Allégation",
+      m_legend:"LÉGENDE", m_panel:"DOSSIERS // CLIQUER POUR AFFICHER", m_dev:"DÉVELOPPEMENTS →", m_dev_card:"Développements →", m_hud:"THÉÂTRE : EUROPE // SOURCES OUVERTES",
+      m_credit:"KRISEIS // FAITS SOURCÉS AU {d} // FOND NATURAL EARTH", m_err:"La carte n'a pas pu être chargée.", m_aria:"Carte thématique des dossiers européens", m_leg_card:"Légende",
+      lang_btn:"EN", lang_aria:"Switch to English", title:"Kriseis — veille européenne : suivi et prospective"},
+  en:{tagline:"// European watch", nav_dossiers:"Tracked files", nav_chrono:"Timeline", nav_sources:"Sources", nav_methode:"Method", nav_acces:"Access",
+      h_situation:"Europe situation", lead_home:"The files that matter to Europeans, tracked over time. On the map, choose a file in the “Files” panel, then click a box to read its developments.",
+      mnote:"Natural Earth base map (public domain). Borders according to international law: Crimea shown as part of Ukraine.", h_dossiers:"Tracked files",
+      back:"← All files", h_change:"What has changed", h_history:"History", h_onmap:"On the map", onmap_p:"Countries concerned, markers and dated boxes.", onmap_btn:"View on the map →",
+      h_watch:"Points to watch", h_prosp:"Foresight", h_rel:"Reliability labels",
+      lead_chrono:"All entries, across all files, from most recent to oldest.", th_date:"Date", th_dossier:"File", th_fait:"Fact", th_source:"Source",
+      lead_sources:"The sources used, by order of reliability. Official sources always come first; a claim is always flagged as such.", th_type:"Type", th_entrees:"Entries", th_dans:"Used in",
+      legal:"Legal notice", lead_acces:"The website is free to access. Foresight is reserved for subscribers and sent by email.",
+      updated:"Updated ", entries:"entries", upd:"updated", since:"tracked since", none:"No open points.", nofacts:"",
+      st_actif:"Active", st_veille:"Monitoring", st_clos:"Closed", r_off:"Official", r_analyse:"Analysis", r_press:"Press", r_claim:"Claim",
+      m_legend:"LEGEND", m_panel:"FILES // CLICK TO DISPLAY", m_dev:"DEVELOPMENTS →", m_dev_card:"Developments →", m_hud:"THEATRE: EUROPE // OPEN SOURCES",
+      m_credit:"KRISEIS // FACTS SOURCED AS OF {d} // NATURAL EARTH BASE MAP", m_err:"The map could not be loaded.", m_aria:"Thematic map of European files", m_leg_card:"Legend",
+      lang_btn:"FR", lang_aria:"Passer en français", title:"Kriseis — European watch: tracking and foresight"}
+};
+let LANG = "fr";
+try { const s = localStorage.getItem("kriseis-lang"); LANG = s || (/^fr\b/i.test(navigator.language||"fr") ? "fr" : "en"); } catch(e) {}
+const q = new URLSearchParams(location.search).get("lang"); if (q==="fr"||q==="en") LANG = q;
+const t = k => (I18N[LANG][k] ?? I18N.fr[k] ?? k);
+const L = (o, f) => (LANG==="en" && o[f+"_en"] != null) ? o[f+"_en"] : o[f];
+const fmt = d => {
+  const s = new Date(d+"T12:00:00").toLocaleDateString(LANG==="en"?"en-GB":"fr-FR",{day:"numeric",month:"long",year:"numeric"});
+  return LANG==="fr" ? s.replace(/^1 /,"1er ") : s;
+};
+const REL = {off:["r_off","r-off",0], analyse:["r_analyse","r-analyse",1], press:["r_press","r-press",2], claim:["r_claim","r-claim",3]};
+const STATUS = {actif:["st_actif","st-actif"], veille:["st_veille","st-veille"], clos:["st_clos",""]};
+const srcHtml = e => `<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.src)}</a> <span class="rel ${REL[e.rel][1]}">${t(REL[e.rel][0])}</span>`;
 
-$("dossier-list").innerHTML = DATA.dossiers.map(d=>`
-  <button class="card" data-dossier="${d.id}">
-    <h3>${esc(d.title)}</h3>
-    <div class="meta"><span class="tag ${STATUS[d.status][1]}">${STATUS[d.status][0]}</span>
-    ${d.events.length} entrées · mis à jour le ${fmt(d.updated)}</div>
-    <div class="change">${esc(d.change)}</div>
-  </button>`).join("");
-
-const all = DATA.dossiers.flatMap(d=>d.events.map(e=>({...e, dossier:d.title}))).sort(byDate);
-$("chrono-body").innerHTML = all.map(e=>`<tr><td style="white-space:nowrap">${fmt(e.date)}</td><td>${esc(e.dossier)}</td><td>${esc(e.text)}</td><td>${srcHtml(e)}</td></tr>`).join("");
-
-const srcMap = {};
-all.forEach(e=>{ const s = (srcMap[e.src] ||= {rel:e.rel, n:0, in:new Set()}); s.n++; s.in.add(e.dossier); });
-$("sources-body").innerHTML = Object.entries(srcMap)
-  .sort((a,b)=>REL[a[1].rel][2]-REL[b[1].rel][2] || b[1].n-a[1].n)
-  .map(([s,v])=>`<tr><td>${esc(s)}</td><td><span class="rel ${REL[v.rel][1]}">${REL[v.rel][0]}</span></td><td>${v.n}</td><td>${[...v.in].map(esc).join(", ")}</td></tr>`).join("");
+function renderTexts(){
+  document.documentElement.lang = LANG;
+  document.title = t("title");
+  document.querySelectorAll("[data-i18n]").forEach(el=>{ el.textContent = t(el.dataset.i18n); });
+  $("lang").textContent = t("lang_btn"); $("lang").setAttribute("aria-label", t("lang_aria"));
+  $("map").setAttribute("aria-label", t("m_aria"));
+  $("updated").textContent = t("updated") + fmt(DATA.updated);
+  $("dossier-list").innerHTML = DATA.dossiers.map(d=>`
+    <button class="card" data-dossier="${d.id}">
+      <h3>${esc(L(d,"title"))}</h3>
+      <div class="meta"><span class="tag ${STATUS[d.status][1]}">${t(STATUS[d.status][0])}</span>
+      ${d.events.length} ${t("entries")} · ${t("upd")} ${fmt(d.updated)}</div>
+      <div class="change">${esc(L(d,"change"))}</div>
+    </button>`).join("");
+  const all = DATA.dossiers.flatMap(d=>d.events.map(e=>({...e, dossier:L(d,"title")}))).sort(byDate);
+  $("chrono-body").innerHTML = all.map(e=>`<tr><td style="white-space:nowrap">${fmt(e.date)}</td><td>${esc(e.dossier)}</td><td>${esc(L(e,"text"))}</td><td>${srcHtml(e)}</td></tr>`).join("");
+  const srcMap = {};
+  all.forEach(e=>{ const s = (srcMap[e.src] ||= {rel:e.rel, n:0, in:new Set()}); s.n++; s.in.add(e.dossier); });
+  $("sources-body").innerHTML = Object.entries(srcMap)
+    .sort((a,b)=>REL[a[1].rel][2]-REL[b[1].rel][2] || b[1].n-a[1].n)
+    .map(([s,v])=>`<tr><td>${esc(s)}</td><td><span class="rel ${REL[v.rel][1]}">${t(REL[v.rel][0])}</span></td><td>${v.n}</td><td>${[...v.in].map(esc).join(", ")}</td></tr>`).join("");
+}
 
 // ================= Carte thématique (statique, sans bibliothèque) =================
 const UE = ["040","056","100","191","196","203","208","233","246","250","276","300","348","372","380","428","440","442","470","528","616","620","642","703","705","724","752"];
 const NOMS = {"804":"Ukraine","643":"Russie","498":"Moldavie","348":"Hongrie","056":"Belgique","100":"Bulgarie","196":"Chypre","191":"Croatie","208":"Danemark","724":"Espagne","620":"Portugal","642":"Roumanie","250":"France","276":"Allemagne","826":"Royaume-Uni","752":"Suède","528":"Pays-Bas","578":"Norvège","246":"Finlande","616":"Pologne","380":"Italie","442":"Luxembourg"};
+const NOMS_EN = {"804":"Ukraine","643":"Russia","498":"Moldova","348":"Hungary","056":"Belgium","100":"Bulgaria","196":"Cyprus","191":"Croatia","208":"Denmark","724":"Spain","620":"Portugal","642":"Romania","250":"France","276":"Germany","826":"United Kingdom","752":"Sweden","528":"Netherlands","578":"Norway","246":"Finland","616":"Poland","380":"Italy","442":"Luxembourg"};
+const nom = id => (LANG==="en" ? NOMS_EN : NOMS)[id];
+const legTxt = l => (LANG==="en" && l[2]) ? l[2] : l[1];
 const STYLES = {
   fillGreen:{type:"fill", color:"rgba(62,224,143,.22)"},
   fillRed:{type:"fill", color:"rgba(255,75,62,.28)"},
@@ -316,8 +391,8 @@ function buildBase(){
   ["outline","labels","stars","call","panel","legend"].forEach(k=>G[k]=el("g",k==="legend"?{class:"legend"}:{},svgEl));
   const hud = el("g",{"pointer-events":"none"},svgEl);
   [[8,8,1,1],[W-8,8,-1,1],[8,H-8,1,-1],[W-8,H-8,-1,-1]].forEach(([x,y,sx,sy])=>el("path",{d:`M${x},${y+sy*26}V${y}H${x+sx*26}`,stroke:"#3fd0e6","stroke-width":2,fill:"none"},hud));
-  el("text",{class:"hud",x:44,y:22},hud,"THÉÂTRE : EUROPE // SOURCES OUVERTES");
-  el("text",{class:"credit",x:W-12,y:H-12,"text-anchor":"end"},svgEl,`KRISEIS // FAITS SOURCÉS AU ${fmtS(DATA.updated)} // FOND NATURAL EARTH`);
+  G.hud = el("text",{class:"hud",x:44,y:22},hud);
+  G.credit = el("text",{class:"credit",x:W-12,y:H-12,"text-anchor":"end"},svgEl);
 }
 function stateOf(m, code){
   const s = (m.statuses[code]||[]).filter(x=>x.from<=DATA.updated);
@@ -341,6 +416,8 @@ function clear(g){ while(g.firstChild) g.removeChild(g.firstChild); }
 function renderMap(){
   if (!FOND || !MD.length || !G.land) return;
   const d = MD[cur], m = d.map, narrow = isNarrow();
+  G.hud.textContent = t("m_hud");
+  G.credit.textContent = t("m_credit").replace("{d}", fmtS(DATA.updated));
   for (const id in G.countries){
     const s = stateOf(m,id), st = s && STYLES[s];
     let fill = UE.includes(id) ? "var(--eu)" : "var(--land)";
@@ -352,7 +429,7 @@ function renderMap(){
   for (const id in G.countries){
     const s = stateOf(m,id);
     if (s && STYLES[s] && STYLES[s].type==="outline") el("path",{d:FOND.paths[id],fill:"none",stroke:STYLES[s].color,"stroke-width":2.2,"stroke-linejoin":"round",filter:"url(#glow)"},G.outline);
-    if (s && NOMS[id] && FOND.labels[id]) el("text",{class:"label",x:FOND.labels[id][0],y:FOND.labels[id][1],"text-anchor":"middle"},G.labels,NOMS[id]);
+    if (s && NOMS[id] && FOND.labels[id]) el("text",{class:"label",x:FOND.labels[id][0],y:FOND.labels[id][1],"text-anchor":"middle"},G.labels,nom(id));
   }
   (m.stars||[]).filter(s=>s.from<=DATA.updated).forEach(s=>{
     const [x,y] = project(s.ll), g = el("g",{transform:`translate(${x},${y})`},G.stars);
@@ -360,7 +437,7 @@ function renderMap(){
     el("circle",{r:6,fill:"none",stroke:"#ff4b3e","stroke-width":1.4,filter:"url(#glow)"},g);
     el("circle",{r:2,fill:"#ff4b3e"},g);
     el("path",{d:"M-11,0H-7M7,0H11M0,-11V-7M0,7V11",stroke:"#ff4b3e","stroke-width":1.2},g);
-    el("title",{},g,s.name);
+    el("title",{},g,L(s,"name"));
   });
   const cards = $("mcards"); cards.innerHTML = "";
   m.callouts.forEach((c,k)=>{
@@ -370,22 +447,22 @@ function renderMap(){
       const b = el("g",{class:"badge",transform:`translate(${a[0]},${a[1]})`},G.call);
       el("circle",{r:17},b); el("text",{y:6},b,String(k+1));
       const box=document.createElement("div"); box.className="box"; box.dataset.dossier=d.id;
-      box.innerHTML=`<h3><span class="n">${k+1}</span>${esc(c.title)}</h3>`+items.map(it=>`<p><b>${esc(it.d)}</b> — ${esc(it.t)}</p>`).join("")+`<p class="meta">Développements →</p>`;
+      box.innerHTML=`<h3><span class="n">${k+1}</span>${esc(L(c,"title"))}</h3>`+items.map(it=>`<p><b>${esc(it.d)}</b> — ${esc(L(it,"t"))}</p>`).join("")+`<p class="meta">${t("m_dev_card")}</p>`;
       cards.appendChild(box); return;
     }
     const [bx,by,bw] = c.box, max = Math.floor((bw-18)/6.5);
-    const g = el("g",{class:"callout click",tabindex:0,role:"link","aria-label":`${c.title} : voir les développements`},G.call);
+    const g = el("g",{class:"callout click",tabindex:0,role:"link","aria-label":LANG==="en"?`${L(c,"title")}: view developments`:`${c.title} : voir les développements`},G.call);
     g.addEventListener("click",()=>openDossier(d.id));
     g.addEventListener("keydown",e=>{ if(e.key==="Enter") openDossier(d.id); });
     const lead = el("polyline",{class:"leader"},g), rect = el("rect",{class:"cbox"},g);
     let y = 22;
-    el("text",{class:"t",x:bx+bw/2,y:by+y,"text-anchor":"middle"},g,c.title); y += 18;
+    el("text",{class:"t",x:bx+bw/2,y:by+y,"text-anchor":"middle"},g,L(c,"title")); y += 18;
     items.forEach(it=>{
       el("text",{class:"d",x:bx+bw/2,y:by+y,"text-anchor":"middle"},g,it.d); y+=15;
-      wrap(it.t,max).forEach(l=>{ el("text",{class:"b",x:bx+bw/2,y:by+y,"text-anchor":"middle"},g,l); y+=14; });
+      wrap(L(it,"t"),max).forEach(l=>{ el("text",{class:"b",x:bx+bw/2,y:by+y,"text-anchor":"middle"},g,l); y+=14; });
       y+=4;
     });
-    el("text",{class:"hint",x:bx+bw-10,y:by+y+6,"text-anchor":"end"},g,"DÉVELOPPEMENTS →"); y+=12;
+    el("text",{class:"hint",x:bx+bw-10,y:by+y+6,"text-anchor":"end"},g,t("m_dev")); y+=12;
     const bh = y+4;
     rect.setAttribute("x",bx); rect.setAttribute("y",by); rect.setAttribute("width",bw); rect.setAttribute("height",bh);
     const cx = Math.max(bx, Math.min(a[0], bx+bw)), cy = Math.max(by, Math.min(a[1], by+bh));
@@ -397,29 +474,29 @@ function renderMap(){
   });
   if (narrow){
     const box=document.createElement("div"); box.className="box"; box.style.cursor="default";
-    box.innerHTML=`<h3>Légende</h3>`+m.legend.map(([k,t])=>{
+    box.innerHTML=`<h3>${t("m_leg_card")}</h3>`+m.legend.map(l=>{ const k=l[0];
       const st=STYLES[k]; let css="background:var(--eu);border:1px solid rgba(63,208,230,.6)";
       if(st&&st.type==="fill") css=`background:${st.color};border:1px solid ${st.color.replace(/[\d.]+\)$/,"1)")}`;
       if(st&&st.type==="hatch") css=`background:repeating-linear-gradient(90deg,${st.color} 0 2px,#132b47 2px 6px)`;
       if(st&&st.type==="outline") css=`border:3px solid ${st.color}`;
-      return `<p>${k==="star"?'<span style="color:var(--red);font-size:16px">⊕</span>':`<span style="display:inline-block;width:20px;height:13px;vertical-align:-1px;${css}"></span>`} ${esc(t)}</p>`;}).join("");
+      return `<p>${k==="star"?'<span style="color:var(--red);font-size:16px">⊕</span>':`<span style="display:inline-block;width:20px;height:13px;vertical-align:-1px;${css}"></span>`} ${esc(legTxt(l))}</p>`;}).join("");
     cards.prepend(box);
     return;
   }
   // Légende du dossier (bas droite)
   const lx=W-352, ly=H-36-m.legend.length*22-14;
   el("rect",{x:lx-8,y:ly-26,width:344,height:m.legend.length*22+34,fill:"rgba(14,34,58,.92)",stroke:"rgba(63,208,230,.35)"},G.legend);
-  el("text",{class:"h",x:lx,y:ly-8},G.legend,"LÉGENDE");
-  m.legend.forEach(([k,t],i)=>{ swatch(G.legend,k,lx,ly+i*22); el("text",{x:lx+32,y:ly+i*22+11},G.legend,t); });
+  el("text",{class:"h",x:lx,y:ly-8},G.legend,t("m_legend"));
+  m.legend.forEach((l,i)=>{ swatch(G.legend,l[0],lx,ly+i*22); el("text",{x:lx+32,y:ly+i*22+11},G.legend,legTxt(l)); });
   // Cadre « Dossiers » cliquable (bas gauche)
   const px=20, py=H-20-MD.length*21-30;
   el("rect",{class:"pbox",x:px-8,y:py-24,width:330,height:MD.length*21+34,fill:"rgba(14,34,58,.94)",stroke:"rgba(63,208,230,.35)"},G.panel);
-  el("text",{class:"phead",x:px,y:py-6},G.panel,"DOSSIERS // CLIQUER POUR AFFICHER");
+  el("text",{class:"phead",x:px,y:py-6},G.panel,t("m_panel"));
   MD.forEach((dd,i)=>{
     const g = el("g",{class:"click",tabindex:0,role:"button","aria-pressed":String(i===cur)},G.panel);
     el("rect",{x:px-6,y:py+i*21+2,width:326,height:20,fill:i===cur?"rgba(63,208,230,.14)":"transparent"},g);
-    const t = dd.title.length>40 ? dd.title.slice(0,39)+"…" : dd.title;
-    el("text",{class:"pitem"+(i===cur?" on":""),x:px,y:py+i*21+16},g,(i===cur?"▶ ":"· ")+t);
+    const ti = L(dd,"title"), tt = ti.length>40 ? ti.slice(0,39)+"…" : ti;
+    el("text",{class:"pitem"+(i===cur?" on":""),x:px,y:py+i*21+16},g,(i===cur?"▶ ":"· ")+tt);
     g.addEventListener("click",()=>selectMap(i));
     g.addEventListener("keydown",e=>{ if(e.key==="Enter") selectMap(i); });
   });
@@ -429,33 +506,44 @@ function selectMap(i){
   document.querySelectorAll("#mtabs button").forEach((b,k)=>b.setAttribute("aria-pressed",k===i));
   renderMap();
 }
+function renderTabs(){
+  const tabs = $("mtabs"); tabs.innerHTML = "";
+  MD.forEach((d,i)=>{const b=document.createElement("button");b.textContent=L(d,"title");b.setAttribute("aria-pressed",String(i===cur));b.onclick=()=>selectMap(i);tabs.appendChild(b);});
+}
+renderTexts();
 try {
   if (!FOND) throw new Error("fond absent");
   buildBase();
-  MD.forEach((d,i)=>{const b=document.createElement("button");b.textContent=d.title;b.onclick=()=>selectMap(i);$("mtabs").appendChild(b);});
+  renderTabs();
   selectMap(0);
 } catch(err) {
-  $("mcards").innerHTML='<div class="box"><p>La carte n\'a pas pu être chargée.</p></div>';
+  $("mcards").innerHTML=`<div class="box"><p>${esc(t("m_err"))}</p></div>`;
 }
 let rz; window.addEventListener("resize",()=>{ clearTimeout(rz); rz=setTimeout(renderMap,150); });
 
+
 // ================= Navigation =================
-let currentDossier = null;
+let currentDossier = null, currentView = "dossiers";
 function show(view){
+  currentView = view;
   document.querySelectorAll("main > section").forEach(s=>s.hidden = s.id !== "v-"+view);
   document.querySelectorAll("header nav button").forEach(b=>b.setAttribute("aria-current", b.dataset.go===view || (view==="dossier" && b.dataset.go==="dossiers") ? "page" : "false"));
   window.scrollTo(0,0);
   if (view==="dossiers") renderMap();
 }
+function fillDossier(d){
+  $("d-title").textContent = L(d,"title");
+  $("d-meta").innerHTML = `<span class="tag ${STATUS[d.status][1]}">${t(STATUS[d.status][0])}</span> ${t("since")} ${fmt(d.since)} · ${t("upd")} ${fmt(d.updated)}`;
+  $("d-change").textContent = L(d,"change");
+  $("d-timeline").innerHTML = [...d.events].sort(byDate).map(e=>`<li><div class="date">${fmt(e.date)}</div><div>${esc(L(e,"text"))}</div><div class="src">${srcHtml(e)}</div></li>`).join("");
+  const w = L(d,"watch");
+  $("d-watch").innerHTML = w.length ? w.map(x=>`<li>${esc(x)}</li>`).join("") : `<li>${t("none")}</li>`;
+  $("d-map").hidden = !d.map;
+}
 function openDossier(id){
   const d = DATA.dossiers.find(x=>x.id===id); if(!d) return;
   currentDossier = id;
-  $("d-title").textContent = d.title;
-  $("d-meta").innerHTML = `<span class="tag ${STATUS[d.status][1]}">${STATUS[d.status][0]}</span> suivi depuis le ${fmt(d.since)} · mis à jour le ${fmt(d.updated)}`;
-  $("d-change").textContent = d.change;
-  $("d-timeline").innerHTML = [...d.events].sort(byDate).map(e=>`<li><div class="date">${fmt(e.date)}</div><div>${esc(e.text)}</div><div class="src">${srcHtml(e)}</div></li>`).join("");
-  $("d-watch").innerHTML = d.watch.length ? d.watch.map(w=>`<li>${esc(w)}</li>`).join("") : "<li>Aucun point ouvert.</li>";
-  $("d-map").hidden = !d.map;
+  fillDossier(d);
   show("dossier");
   history.replaceState(null,"","#"+id);
 }
@@ -463,6 +551,12 @@ $("d-map").addEventListener("click",()=>{
   const i = MD.findIndex(d=>d.id===currentDossier);
   show("dossiers"); history.replaceState(null,"","#");
   if(i>=0) selectMap(i); document.querySelector("figure.mapfig").scrollIntoView({behavior:"smooth"});
+});
+$("lang").addEventListener("click",()=>{
+  LANG = LANG==="fr" ? "en" : "fr";
+  try { localStorage.setItem("kriseis-lang", LANG); } catch(e) {}
+  renderTexts(); renderTabs(); renderMap();
+  if (currentView==="dossier" && currentDossier) fillDossier(DATA.dossiers.find(x=>x.id===currentDossier));
 });
 document.addEventListener("click", e=>{
   const g = e.target.closest("[data-go]"); if(g){ e.preventDefault(); show(g.dataset.go); history.replaceState(null,"","#"); return; }
