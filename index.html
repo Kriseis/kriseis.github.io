@@ -7,6 +7,9 @@
 <title>Kriseis — veille européenne : suivi et prospective</title>
 <meta name="description" content="Kriseis suit dans la durée les dossiers qui engagent les Européens : historique daté, sources vérifiées, points à surveiller.">
 <meta name="theme-color" content="#0a1a2e">
+<meta name="color-scheme" content="dark">
+<!-- Site déjà sombre : demande aux modes nuit des navigateurs (Dark Reader, Brave) de ne pas recolorer la page -->
+<meta name="darkreader-lock">
 <style>
   /* Polices hébergées sur le site (SIL Open Font License, voir dossier polices/) */
   @font-face{font-family:"Share Tech Mono";font-style:normal;font-weight:400;font-display:swap;src:url(polices/share-tech-mono-latin-400-normal.woff2) format("woff2")}
@@ -84,7 +87,7 @@
   .mtabs button[aria-pressed="true"]{background:var(--cyan);color:#021014;border-color:var(--cyan)}
   @media (min-width:700px){.mtabs{display:none}}
   #map .click{cursor:pointer}
-  #map .click:hover rect.cbox{stroke:var(--cyan)}
+  #map .click:hover rect.cbox,#map .click:focus rect.cbox{stroke:var(--cyan);stroke-opacity:1}
   #map .pitem{font:12px var(--mono);fill:var(--ink);letter-spacing:.03em}
   #map .pitem.on{fill:var(--cyan)}
   #map .phead{font:12px var(--mono);fill:var(--cyan);letter-spacing:.1em}
@@ -95,13 +98,11 @@
   #map{display:block;width:100%;height:auto}
   #map .country{stroke:rgba(63,208,230,.38);stroke-width:.5;transition:fill .4s}
   #map .grat{fill:none;stroke:rgba(63,208,230,.07);stroke-width:.6}
-  #map .label{font:10.5px var(--mono);letter-spacing:.12em;text-transform:uppercase;fill:#e9f6fb;pointer-events:none;paint-order:stroke;stroke:rgba(8,22,40,.9);stroke-width:3px}
-  #map .callout rect.cbox{fill:var(--panel);stroke:var(--cyan-d);stroke-width:1}
-  #map .corner{stroke:var(--cyan);stroke-width:2;fill:none}
-  #map .t{font:13px var(--mono);text-transform:uppercase;letter-spacing:.12em;fill:var(--cyan)}
-  #map .b{font:11.5px var(--mono);fill:#cfe0e8}
-  #map .d{font:11.5px var(--mono);fill:var(--ochre);letter-spacing:.06em}
-  #map .leader{stroke:var(--cyan);stroke-width:1.4;fill:none;filter:url(#glow)}
+  #map .label{font:11px var(--mono);letter-spacing:.16em;text-transform:uppercase;fill:#e9f6fb;pointer-events:none;paint-order:stroke;stroke-width:3.5px;stroke-linejoin:round}
+  #map .t{font:13px var(--mono);text-transform:uppercase;letter-spacing:.14em;fill:var(--cyan)}
+  #map .b{font:12px var(--sans);fill:#dbe8ef}
+  #map .d{font:11px var(--mono);fill:var(--ochre);letter-spacing:.06em}
+  #map .leader{stroke:var(--cyan);stroke-width:1.2;stroke-opacity:.85;fill:none}
   #map .badge circle{fill:#0b1d33;stroke:var(--cyan);stroke-width:2} #map .badge text{fill:var(--cyan);font:19px var(--mono);text-anchor:middle}
   #map .legend text{font:11.5px var(--mono);fill:var(--ink)} #map .legend .h{text-transform:uppercase;font-size:12px;letter-spacing:.12em;fill:var(--cyan)}
   #map .credit{font:10.5px var(--mono);fill:var(--muted);text-transform:uppercase;letter-spacing:.1em}
@@ -354,6 +355,8 @@ const STYLES = {
   outlineRed:{type:"outline", color:"#ff4b3e"}
 };
 const FOND = window.KRISEIS_FOND;
+// Positions de libellés corrigées : le centre géométrique de la Russie tombe sous les encadrés de droite
+const LABEL_POS = {"643":[735,322]};
 const MD = DATA.dossiers.filter(d=>d.map);
 const NS = "http://www.w3.org/2000/svg", W = 1000, H = 780;
 const svgEl = $("map");
@@ -374,9 +377,8 @@ function project(ll){
 function buildBase(){
   const defs = el("defs",{},svgEl);
   ["ff4b3e","3ee08f"].forEach(c=>{
-    const p = el("pattern",{id:"h-"+c,patternUnits:"userSpaceOnUse",width:6,height:6},defs);
-    el("rect",{width:6,height:6,fill:"#132b47"},p);
-    el("line",{x1:1.5,y1:0,x2:1.5,y2:6,stroke:"#"+c,"stroke-width":1.3,"stroke-opacity":.55},p);
+    const p = el("pattern",{id:"h-"+c,patternUnits:"userSpaceOnUse",width:7,height:7,patternTransform:"rotate(45)"},defs);
+    el("line",{x1:1,y1:0,x2:1,y2:7,stroke:"#"+c,"stroke-width":1.1,"stroke-opacity":.42},p);
   });
   const f = el("filter",{id:"glow",x:"-50%",y:"-50%",width:"200%",height:"200%"},defs);
   el("feGaussianBlur",{stdDeviation:2.2,result:"b"},f);
@@ -388,7 +390,7 @@ function buildBase(){
   G.land = el("g",{},svgEl);
   G.countries = {};
   for (const id in FOND.paths) G.countries[id] = el("path",{class:"country",d:FOND.paths[id]},G.land);
-  ["outline","labels","stars","call","panel","legend"].forEach(k=>G[k]=el("g",k==="legend"?{class:"legend"}:{},svgEl));
+  ["hatch","outline","labels","stars","call","panel","legend"].forEach(k=>G[k]=el("g",k==="legend"?{class:"legend"}:{},svgEl));
   const hud = el("g",{"pointer-events":"none"},svgEl);
   [[8,8,1,1],[W-8,8,-1,1],[8,H-8,1,-1],[W-8,H-8,-1,-1]].forEach(([x,y,sx,sy])=>el("path",{d:`M${x},${y+sy*26}V${y}H${x+sx*26}`,stroke:"#3fd0e6","stroke-width":2,fill:"none"},hud));
   G.hud = el("text",{class:"hud",x:44,y:22},hud);
@@ -409,7 +411,7 @@ function swatch(g, kind, x, y){
   if (kind==="star"){ const s=el("g",{transform:`translate(${x+11},${y+7})`},g); el("circle",{r:5.5,fill:"none",stroke:"#ff4b3e","stroke-width":1.4},s); el("circle",{r:1.8,fill:"#ff4b3e"},s); el("path",{d:"M-10,0H-7M7,0H10M0,-10V-7M0,7V10",stroke:"#ff4b3e"},s); return; }
   const st=STYLES[kind]; if(!st) return;
   if (st.type==="fill") el("rect",{x,y,width:22,height:14,fill:st.color,stroke:st.color.replace(/[\d.]+\)$/,"1)")},g);
-  if (st.type==="hatch") el("rect",{x,y,width:22,height:14,fill:`url(#h-${st.color.slice(1)})`,stroke:st.color},g);
+  if (st.type==="hatch"){ el("rect",{x,y,width:22,height:14,fill:"#132b47"},g); el("rect",{x,y,width:22,height:14,fill:`url(#h-${st.color.slice(1)})`,stroke:st.color,"stroke-opacity":.8},g); }
   if (st.type==="outline") el("rect",{x:x+1.5,y:y+1.5,width:19,height:11,fill:"var(--land)",stroke:st.color,"stroke-width":2.4},g);
 }
 function clear(g){ while(g.firstChild) g.removeChild(g.firstChild); }
@@ -422,14 +424,15 @@ function renderMap(){
     const s = stateOf(m,id), st = s && STYLES[s];
     let fill = UE.includes(id) ? "var(--eu)" : "var(--land)";
     if (st && st.type==="fill") fill = st.color;
-    if (st && st.type==="hatch") fill = `url(#h-${st.color.slice(1)})`;
     G.countries[id].setAttribute("fill", fill);
   }
-  ["outline","labels","stars","call","panel","legend"].forEach(k=>clear(G[k]));
+  ["hatch","outline","labels","stars","call","panel","legend"].forEach(k=>clear(G[k]));
   for (const id in G.countries){
     const s = stateOf(m,id);
     if (s && STYLES[s] && STYLES[s].type==="outline") el("path",{d:FOND.paths[id],fill:"none",stroke:STYLES[s].color,"stroke-width":2.2,"stroke-linejoin":"round",filter:"url(#glow)"},G.outline);
-    if (s && NOMS[id] && FOND.labels[id]) el("text",{class:"label",x:FOND.labels[id][0],y:FOND.labels[id][1],"text-anchor":"middle"},G.labels,nom(id));
+    if (s && STYLES[s] && STYLES[s].type==="hatch") el("path",{d:FOND.paths[id],fill:`url(#h-${STYLES[s].color.slice(1)})`,stroke:STYLES[s].color,"stroke-opacity":.45,"stroke-width":.8},G.hatch);
+    const lp = LABEL_POS[id] || FOND.labels[id];
+    if (s && NOMS[id] && lp && !narrow) el("text",{class:"label",x:lp[0],y:lp[1],"text-anchor":"middle",stroke:"#081628"},G.labels,nom(id));
   }
   (m.stars||[]).filter(s=>s.from<=DATA.updated).forEach(s=>{
     const [x,y] = project(s.ll), g = el("g",{transform:`translate(${x},${y})`},G.stars);
@@ -450,34 +453,36 @@ function renderMap(){
       box.innerHTML=`<h3><span class="n">${k+1}</span>${esc(L(c,"title"))}</h3>`+items.map(it=>`<p><b>${esc(it.d)}</b> — ${esc(L(it,"t"))}</p>`).join("")+`<p class="meta">${t("m_dev_card")}</p>`;
       cards.appendChild(box); return;
     }
-    const [bx,by,bw] = c.box, max = Math.floor((bw-18)/6.5);
+    const [bx,by,bw] = c.box, max = Math.floor((bw-26)/5.6), tx = bx+14;
     const g = el("g",{class:"callout click",tabindex:0,role:"link","aria-label":LANG==="en"?`${L(c,"title")}: view developments`:`${c.title} : voir les développements`},G.call);
     g.addEventListener("click",()=>openDossier(d.id));
     g.addEventListener("keydown",e=>{ if(e.key==="Enter") openDossier(d.id); });
-    const lead = el("polyline",{class:"leader"},g), rect = el("rect",{class:"cbox"},g);
+    const lead = el("polyline",{class:"leader"},g);
+    const rect = el("rect",{class:"cbox",fill:"#0c1f35","fill-opacity":.97,stroke:"#3fd0e6","stroke-opacity":.4,"stroke-width":1},g);
+    const bar = el("rect",{fill:"#3fd0e6",width:3},g);
     let y = 22;
-    el("text",{class:"t",x:bx+bw/2,y:by+y,"text-anchor":"middle"},g,L(c,"title")); y += 18;
+    el("text",{class:"t",x:tx,y:by+y},g,L(c,"title")); y += 8;
     items.forEach(it=>{
-      el("text",{class:"d",x:bx+bw/2,y:by+y,"text-anchor":"middle"},g,it.d); y+=15;
-      wrap(L(it,"t"),max).forEach(l=>{ el("text",{class:"b",x:bx+bw/2,y:by+y,"text-anchor":"middle"},g,l); y+=14; });
-      y+=4;
+      y += 12; el("text",{class:"d",x:tx,y:by+y},g,it.d); y += 15;
+      wrap(L(it,"t"),max).forEach(l=>{ el("text",{class:"b",x:tx,y:by+y},g,l); y+=14; });
+      y -= 3;
     });
-    el("text",{class:"hint",x:bx+bw-10,y:by+y+6,"text-anchor":"end"},g,t("m_dev")); y+=12;
-    const bh = y+4;
+    y += 17; el("text",{class:"hint",x:bx+bw-12,y:by+y,"text-anchor":"end"},g,t("m_dev"));
+    const bh = y+10;
     rect.setAttribute("x",bx); rect.setAttribute("y",by); rect.setAttribute("width",bw); rect.setAttribute("height",bh);
+    bar.setAttribute("x",bx); bar.setAttribute("y",by); bar.setAttribute("height",bh);
     const cx = Math.max(bx, Math.min(a[0], bx+bw)), cy = Math.max(by, Math.min(a[1], by+bh));
     const ex = cx + (a[0]>cx?18:a[0]<cx?-18:0);
     lead.setAttribute("points",`${cx},${cy} ${ex},${cy} ${a[0]},${a[1]}`);
-    const k2=10;
-    el("path",{class:"corner",d:`M${bx},${by+k2}V${by}H${bx+k2} M${bx+bw-k2},${by}H${bx+bw}V${by+k2} M${bx},${by+bh-k2}V${by+bh}H${bx+k2} M${bx+bw-k2},${by+bh}H${bx+bw}V${by+bh-k2}`},g);
-    el("circle",{cx:a[0],cy:a[1],r:3,fill:"var(--cyan)",filter:"url(#glow)"},g);
+    el("circle",{cx:a[0],cy:a[1],r:6,fill:"none",stroke:"#3fd0e6","stroke-opacity":.6},g);
+    el("circle",{cx:a[0],cy:a[1],r:2.6,fill:"#3fd0e6"},g);
   });
   if (narrow){
     const box=document.createElement("div"); box.className="box"; box.style.cursor="default";
     box.innerHTML=`<h3>${t("m_leg_card")}</h3>`+m.legend.map(l=>{ const k=l[0];
       const st=STYLES[k]; let css="background:var(--eu);border:1px solid rgba(63,208,230,.6)";
       if(st&&st.type==="fill") css=`background:${st.color};border:1px solid ${st.color.replace(/[\d.]+\)$/,"1)")}`;
-      if(st&&st.type==="hatch") css=`background:repeating-linear-gradient(90deg,${st.color} 0 2px,#132b47 2px 6px)`;
+      if(st&&st.type==="hatch") css=`background:repeating-linear-gradient(45deg,${st.color}99 0 1.5px,#132b47 1.5px 6px);border:1px solid ${st.color}`;
       if(st&&st.type==="outline") css=`border:3px solid ${st.color}`;
       return `<p>${k==="star"?'<span style="color:var(--red);font-size:16px">⊕</span>':`<span style="display:inline-block;width:20px;height:13px;vertical-align:-1px;${css}"></span>`} ${esc(legTxt(l))}</p>`;}).join("");
     cards.prepend(box);
