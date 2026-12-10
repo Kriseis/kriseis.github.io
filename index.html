@@ -118,6 +118,16 @@
     table.stack td:nth-child(2){font-size:13px;color:var(--muted)}
   }
   footer{font-size:13px}
+  /* Petits libellés en casse normale (décision du 10/12/2026) : logo, dates et titres gardent le style terminal */
+  nav button,.back,.box button.link,.mtabs button,th{font-family:var(--sans);text-transform:none;letter-spacing:.02em}
+  nav button{font-size:15px}
+  .back,.box button.link{font-size:15px}
+  .mtabs button{font-size:14px}
+  th{font-size:14px;font-weight:700}
+  .tag,.rel{font-family:var(--sans);text-transform:none;letter-spacing:.02em;font-size:13px}
+  footer{font-family:var(--sans);letter-spacing:.02em;font-size:14px}
+  footer .quote cite{font:13px var(--sans);text-transform:none;letter-spacing:.02em}
+  @media (max-width:640px){nav button{font-size:14px;letter-spacing:0;padding:8px 6px}}
   [hidden]{display:none!important}
   .scroll{overflow-x:auto}
   /* ---- Prospective ---- */
