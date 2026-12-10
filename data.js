@@ -14,7 +14,9 @@ window.KRISEIS = {
       "dossier": "sanctions",
       "src": "Euronews",
       "url": "https://www.euronews.com/2026/12/10/bulgaria-and-denmark-hold-up-new-eu-sanctions-package-against-russia",
-      "rel": "press"
+      "rel": "press",
+      "s": "Sanctions : ambassadeurs",
+      "s_en": "EU envoys: sanctions"
     },
     {
       "d": "2026-12-14",
@@ -24,7 +26,9 @@ window.KRISEIS = {
       "dossier": "sanctions",
       "src": "Conseil de l'UE",
       "url": "https://www.consilium.europa.eu/en/meetings/fac/2026/12/14/",
-      "rel": "off"
+      "rel": "off",
+      "s": "Conseil Affaires étrangères",
+      "s_en": "Foreign Affairs Council"
     },
     {
       "d": "2026-12-15",
@@ -34,7 +38,9 @@ window.KRISEIS = {
       "dossier": "elargissement",
       "src": "European Western Balkans",
       "url": "https://europeanwesternbalkans.com/2026/12/10/eu-enlargement-faces-a-crucial-year-end-test/",
-      "rel": "press"
+      "rel": "press",
+      "s": "Adhésion Ukraine-Moldavie",
+      "s_en": "Ukraine-Moldova accession"
     },
     {
       "d": "2026-12-16",
@@ -45,7 +51,9 @@ window.KRISEIS = {
       "dossier": "safe",
       "src": "Commission européenne, DG DEFIS",
       "url": "https://defence-industry-space.ec.europa.eu/commission-receives-expressions-interest-9-member-states-allocate-remaining-safe-loans-2026-12-02_en",
-      "rel": "off"
+      "rel": "off",
+      "s": "Allocations SAFE",
+      "s_en": "SAFE allocations"
     },
     {
       "d": "2026-12-17",
@@ -56,7 +64,9 @@ window.KRISEIS = {
       "dossier": "ukraine-financement",
       "src": "Conseil européen",
       "url": "https://www.consilium.europa.eu/en/meetings/european-council/2026/12/17-18/",
-      "rel": "off"
+      "rel": "off",
+      "s": "Conseil européen",
+      "s_en": "European Council"
     },
     {
       "d": "2027-01-01",
@@ -65,7 +75,9 @@ window.KRISEIS = {
       "t_en": "Lithuania takes over the EU Council presidency",
       "src": "Conseil de l'UE (programme du trio)",
       "url": "https://irish-presidency.consilium.europa.eu/en/programme/trio-programme-1-july-2026-31-december-2027/",
-      "rel": "off"
+      "rel": "off",
+      "s": "Présidence lituanienne",
+      "s_en": "Lithuanian presidency"
     },
     {
       "d": "2027-01-01",
@@ -75,7 +87,9 @@ window.KRISEIS = {
       "dossier": "energie-russe",
       "src": "Parlement européen, OEIL",
       "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-document-summary/pdf?id=1885505",
-      "rel": "off"
+      "rel": "off",
+      "s": "GNL russe",
+      "s_en": "Russian LNG"
     },
     {
       "d": "2027-04-18",
@@ -85,7 +99,9 @@ window.KRISEIS = {
       "dossier": "dissuasion",
       "src": "info.gouv.fr",
       "url": "https://www.info.gouv.fr/actualite/presidentielle-2027-date-a-retenir-et-informations-cles",
-      "rel": "off"
+      "rel": "off",
+      "s": "Présidentielle, 1er tour",
+      "s_en": "French election, 1st round"
     },
     {
       "d": "2027-05-02",
@@ -95,7 +111,9 @@ window.KRISEIS = {
       "dossier": "dissuasion",
       "src": "info.gouv.fr",
       "url": "https://www.info.gouv.fr/actualite/presidentielle-2027-date-a-retenir-et-informations-cles",
-      "rel": "off"
+      "rel": "off",
+      "s": "Présidentielle, 2nd tour",
+      "s_en": "French election, 2nd round"
     },
     {
       "d": "2027-07-01",
@@ -105,7 +123,9 @@ window.KRISEIS = {
       "dossier": "energie-russe",
       "src": "ACER",
       "url": "https://www.acer.europa.eu/news/acer-tracks-remaining-russian-gas-contracts-eu-during-phase-out-russian-gas-imports",
-      "rel": "off"
+      "rel": "off",
+      "s": "Rapport ACER gaz russe",
+      "s_en": "ACER Russian gas report"
     },
     {
       "d": "2027-07-31",
@@ -115,7 +135,9 @@ window.KRISEIS = {
       "dossier": "sanctions",
       "src": "SEAE",
       "url": "https://eeas.europa.eu/delegations/ukraine/russia%E2%80%99s-war-aggression-against-ukraine-council-extends-economic-sanctions-another-year_en",
-      "rel": "off"
+      "rel": "off",
+      "s": "Échéance des sanctions éco.",
+      "s_en": "Economic sanctions expiry"
     },
     {
       "d": "2027-09-30",
@@ -125,7 +147,9 @@ window.KRISEIS = {
       "dossier": "energie-russe",
       "src": "Parlement européen, OEIL",
       "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-document-summary/pdf?id=1885505",
-      "rel": "off"
+      "rel": "off",
+      "s": "Fin du gaz russe par gazoduc",
+      "s_en": "End of Russian pipeline gas"
     }
   ],
   "dossiers": [
