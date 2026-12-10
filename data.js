@@ -344,11 +344,11 @@ window.KRISEIS = {
         },
         {
           "date": "2026-09-08",
-          "text": "La Hongrie bloque à nouveau l'approbation des résultats d'examen des clusters 2 et 3 pour l'Ukraine.",
+          "text": "La Hongrie bloque à nouveau l'ouverture des clusters 2 et 3 des négociations d'adhésion de l'Ukraine.",
           "src": "Ukrainska Pravda",
           "url": "https://www.pravda.com.ua/eng/news/2026/09/08/8052477/",
           "rel": "press",
-          "text_en": "Hungary again blocks approval of the screening results for clusters 2 and 3 for Ukraine."
+          "text_en": "Hungary again blocks the opening of accession negotiation clusters 2 and 3 for Ukraine."
         },
         {
           "date": "2026-07-10",

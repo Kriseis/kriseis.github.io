@@ -7,6 +7,24 @@
 <title>Kriseis — veille européenne : suivi et prospective</title>
 <meta name="description" content="Kriseis suit dans la durée les dossiers qui engagent les Européens : historique daté, sources vérifiées, points à surveiller.">
 <meta name="theme-color" content="#0a1a2e">
+<link rel="canonical" href="https://kriseis.eu/">
+<!-- Aperçus de partage (X, Bluesky, messageries) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kriseis">
+<meta property="og:url" content="https://kriseis.eu/">
+<meta property="og:title" content="Kriseis — veille européenne : suivi et prospective">
+<meta property="og:description" content="Les dossiers qui engagent les Européens, suivis dans la durée : historique daté, sources vérifiées, points à surveiller.">
+<meta property="og:image" content="https://kriseis.eu/partage.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo Kriseis sur une carte de l'Europe">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@KRISEISEU">
+<meta name="twitter:title" content="Kriseis — veille européenne : suivi et prospective">
+<meta name="twitter:description" content="Les dossiers qui engagent les Européens, suivis dans la durée : historique daté, sources vérifiées, points à surveiller.">
+<meta name="twitter:image" content="https://kriseis.eu/partage.jpg">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon.ico" sizes="32x32">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -83,6 +101,9 @@
   .tiers{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:760px}
   @media (max-width:640px){.tiers{grid-template-columns:1fr}}
   footer{border-top:1px solid var(--cyan-d);padding:18px 0;font:12px var(--mono);letter-spacing:.06em;color:var(--muted)}
+  footer .quote{margin:0 0 14px;max-width:720px;font:italic 15px/1.5 var(--sans);letter-spacing:0;color:#a9bcc7}
+  footer .quote p{margin:0 0 4px}
+  footer .quote cite{font:11px var(--mono);font-style:normal;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
   [hidden]{display:none!important}
   .scroll{overflow-x:auto}
 
@@ -131,7 +152,7 @@
 <header>
   <div class="wrap">
     <div class="top">
-      <a class="brand" href="#" data-go="dossiers"><svg viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="#3fd0e6" stroke-linecap="square"><circle cx="32" cy="32" r="21" stroke-width="3"/><path d="M32 5v8M32 51v8M5 32h8M51 32h8" stroke-width="3"/><path d="M25 21v22M26.5 32L38 21M26.5 32L38 43" stroke-width="3.6"/></g><circle cx="27.5" cy="32" r="3.2" fill="#ff4b3e"/></svg>KRISEIS<span data-i18n="tagline">// veille européenne</span></a>
+      <a class="brand" href="/" data-go="dossiers"><svg viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="#3fd0e6" stroke-linecap="square"><circle cx="32" cy="32" r="21" stroke-width="3"/><path d="M32 5v8M32 51v8M5 32h8M51 32h8" stroke-width="3"/><path d="M25 21v22M26.5 32L38 21M26.5 32L38 43" stroke-width="3.6"/></g><circle cx="27.5" cy="32" r="3.2" fill="#ff4b3e"/></svg>KRISEIS<span data-i18n="tagline">// veille européenne</span></a>
       <span class="topright"><span class="updated" id="updated"></span><button class="lang" id="lang" aria-label="Switch to English">EN</button></span>
     </div>
     <nav aria-label="Navigation">
@@ -180,8 +201,8 @@
         </div>
         <div class="box">
           <h3 data-i18n="h_prosp">Prospective</h3>
-          <p data-lang="fr">Scénarios chiffrés, indicateurs et bilan des prévisions passées : envoyés par e-mail aux abonnés. <a href="#" data-go="acces">En savoir plus</a></p>
-          <p data-lang="en">Quantified scenarios, indicators and a review of past forecasts: sent by email to subscribers. <a href="#" data-go="acces">Learn more</a></p>
+          <p data-lang="fr">Scénarios chiffrés, indicateurs et bilan des prévisions passées : envoyés par e-mail aux abonnés. <a href="#acces" data-go="acces">En savoir plus</a></p>
+          <p data-lang="en">Quantified scenarios, indicators and a review of past forecasts: sent by email to subscribers. <a href="#acces" data-go="acces">Learn more</a></p>
         </div>
         <div class="box">
           <h3 data-i18n="h_rel">Repères de fiabilité</h3>
@@ -264,16 +285,23 @@
 </main>
 
 <footer>
-  <div class="wrap">KRISEIS · <a href="#" data-go="methode" data-i18n="nav_methode">Méthode</a> · <a href="#" data-go="legal" data-i18n="legal">Mentions légales</a></div>
+  <div class="wrap">
+    <blockquote class="quote" data-lang="fr"><p>«&nbsp;J'ai toujours pensé que l'Europe se ferait dans les crises, et qu'elle serait la somme des solutions qu'on apporterait à ces crises.&nbsp;»</p><cite>Jean Monnet, <i>Mémoires</i>, Fayard, 1976</cite></blockquote>
+    <blockquote class="quote" data-lang="en"><p>“I have always believed that Europe would be built through crises, and that it would be the sum of the solutions found for those crises.”</p><cite>Jean Monnet, <i>Mémoires</i>, Fayard, 1976 (translated by Kriseis)</cite></blockquote>
+    <div>KRISEIS · <a href="#methode" data-go="methode" data-i18n="nav_methode">Méthode</a> · <a href="#legal" data-go="legal" data-i18n="legal">Mentions légales</a> · <a href="mailto:contact@kriseis.eu">Contact</a> · <a href="https://x.com/KRISEISEU" rel="me noopener" target="_blank">X</a> · <a href="https://bsky.app/profile/kriseis.bsky.social" rel="me noopener" target="_blank">Bluesky</a></div>
+  </div>
 </footer>
+<noscript><p class="wrap" style="color:#ffb627">Ce site a besoin de JavaScript pour afficher les dossiers. / This site needs JavaScript to display the files.</p></noscript>
 
 
-<script src="data.js?v=20261204d"></script>
-<script src="carte-fond.js?v=20261204d"></script>
+<script src="data.js?v=20261210a"></script>
+<script src="carte-fond.js?v=20261210a"></script>
 <script>
 const DATA = window.KRISEIS;
 const $ = id => document.getElementById(id);
-const esc = s => String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+// Typographie française : espace insécable autour de « » et avant : ; ! ? (évite un « » » seul en début de ligne)
+const typo = s => String(s).replace(/« /g,"«\u00a0").replace(/ ([»:;!?])/g,"\u00a0$1");
+const esc = s => typo(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const fmtS = d => d.split("-").reverse().join("/");
 const byDate = (a,b) => b.date.localeCompare(a.date);
 
@@ -326,7 +354,8 @@ function renderTexts(){
   $("lang").textContent = t("lang_btn"); $("lang").setAttribute("aria-label", t("lang_aria"));
   $("map").setAttribute("aria-label", t("m_aria"));
   $("updated").textContent = t("updated") + fmt(DATA.updated);
-  $("dossier-list").innerHTML = DATA.dossiers.map(d=>`
+  const lastFact = d => d.events.reduce((m,e)=>e.date>m?e.date:m,"");
+  $("dossier-list").innerHTML = [...DATA.dossiers].sort((a,b)=>lastFact(b).localeCompare(lastFact(a))).map(d=>`
     <button class="card" data-dossier="${d.id}">
       <h3>${esc(L(d,"title"))}</h3>
       <div class="meta"><span class="tag ${STATUS[d.status][1]}">${t(STATUS[d.status][0])}</span>
@@ -542,9 +571,9 @@ function show(view){
   if (view==="dossiers") renderMap();
 }
 function fillDossier(d){
-  $("d-title").textContent = L(d,"title");
+  $("d-title").textContent = typo(L(d,"title"));
   $("d-meta").innerHTML = `<span class="tag ${STATUS[d.status][1]}">${t(STATUS[d.status][0])}</span> ${t("since")} ${fmt(d.since)} · ${t("upd")} ${fmt(d.updated)}`;
-  $("d-change").textContent = L(d,"change");
+  $("d-change").textContent = typo(L(d,"change"));
   $("d-timeline").innerHTML = [...d.events].sort(byDate).map(e=>`<li><div class="date">${fmt(e.date)}</div><div>${esc(L(e,"text"))}</div><div class="src">${srcHtml(e)}</div></li>`).join("");
   const w = L(d,"watch");
   $("d-watch").innerHTML = w.length ? w.map(x=>`<li>${esc(x)}</li>`).join("") : `<li>${t("none")}</li>`;
@@ -559,7 +588,7 @@ function openDossier(id){
 }
 $("d-map").addEventListener("click",()=>{
   const i = MD.findIndex(d=>d.id===currentDossier);
-  show("dossiers"); history.replaceState(null,"","#");
+  show("dossiers"); history.replaceState(null,"",location.pathname+location.search);
   if(i>=0) selectMap(i); document.querySelector("figure.mapfig").scrollIntoView({behavior:"smooth"});
 });
 $("lang").addEventListener("click",()=>{
@@ -569,11 +598,16 @@ $("lang").addEventListener("click",()=>{
   if (currentView==="dossier" && currentDossier) fillDossier(DATA.dossiers.find(x=>x.id===currentDossier));
 });
 document.addEventListener("click", e=>{
-  const g = e.target.closest("[data-go]"); if(g){ e.preventDefault(); show(g.dataset.go); history.replaceState(null,"","#"); return; }
+  const g = e.target.closest("[data-go]"); if(g){ e.preventDefault(); show(g.dataset.go); history.replaceState(null,"",g.dataset.go==="dossiers"?location.pathname+location.search:"#"+g.dataset.go); return; }
   const c = e.target.closest("[data-dossier]"); if(c){ openDossier(c.dataset.dossier); }
 });
-const h = location.hash.slice(1);
-if (h && DATA.dossiers.some(d=>d.id===h)) openDossier(h); else show("dossiers");
+const VIEWS = ["chrono","sources","methode","acces","legal"];
+function route(){
+  const h = location.hash.slice(1);
+  if (h && DATA.dossiers.some(d=>d.id===h)) openDossier(h); else if (VIEWS.includes(h)) show(h); else show("dossiers");
+}
+window.addEventListener("hashchange", route);
+route();
 </script>
 </body>
 </html>
