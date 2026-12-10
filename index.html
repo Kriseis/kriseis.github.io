@@ -7,6 +7,9 @@
 <title>Kriseis — veille européenne : suivi et prospective</title>
 <meta name="description" content="Kriseis suit dans la durée les dossiers qui engagent les Européens : historique daté, sources vérifiées, points à surveiller.">
 <meta name="theme-color" content="#0a1a2e">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="color-scheme" content="dark">
 <!-- Site déjà sombre : demande aux modes nuit des navigateurs (Dark Reader, Brave) de ne pas recolorer la page -->
 <meta name="darkreader-lock">
@@ -28,7 +31,9 @@
   header{border-bottom:1px solid var(--cyan-d);background:rgba(6,16,30,.6)}
   .top{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:16px 0 8px;flex-wrap:wrap}
   .brand{font-family:var(--mono);font-size:26px;letter-spacing:.22em;color:var(--cyan);text-decoration:none}
-  .brand span{color:var(--muted);font-size:13px;letter-spacing:.14em;margin-left:10px}
+  .brand svg{width:1.15em;height:1.15em;vertical-align:-.22em;margin-right:.35em}
+  .brand span{color:var(--muted);font-size:13px;letter-spacing:.14em;margin-left:10px;white-space:nowrap}
+  @media (max-width:480px){.brand{font-size:22px}}
   .updated{font-family:var(--mono);font-size:12px;color:var(--ochre);letter-spacing:.08em;text-transform:uppercase}
   nav{display:flex;gap:4px;flex-wrap:wrap;padding-bottom:8px}
   nav button{background:none;border:0;border-bottom:2px solid transparent;padding:8px 10px;font:13px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);cursor:pointer}
@@ -126,7 +131,7 @@
 <header>
   <div class="wrap">
     <div class="top">
-      <a class="brand" href="#" data-go="dossiers">KRISEIS<span data-i18n="tagline">// veille européenne</span></a>
+      <a class="brand" href="#" data-go="dossiers"><svg viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="#3fd0e6" stroke-linecap="square"><circle cx="32" cy="32" r="21" stroke-width="3"/><path d="M32 5v8M32 51v8M5 32h8M51 32h8" stroke-width="3"/><path d="M25 21v22M26.5 32L38 21M26.5 32L38 43" stroke-width="3.6"/></g><circle cx="27.5" cy="32" r="3.2" fill="#ff4b3e"/></svg>KRISEIS<span data-i18n="tagline">// veille européenne</span></a>
       <span class="topright"><span class="updated" id="updated"></span><button class="lang" id="lang" aria-label="Switch to English">EN</button></span>
     </div>
     <nav aria-label="Navigation">
