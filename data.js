@@ -4,7 +4,7 @@
 // rel : "off" = source officielle ; "press" = média ; "analyse" = centre de recherche ; "claim" = allégation non confirmée.
 // Bilingue : chaque texte français a son équivalent anglais dans un champ suffixé _en (title_en, change_en, watch_en, text_en, name_en, t_en) ; dans la légende : [style, "texte FR", "texte EN"]. Toute nouvelle entrée doit fournir les deux langues ; à défaut, le site affiche le français.
 window.KRISEIS = {
-  "updated": "2026-12-03",
+  "updated": "2026-12-10",
   "dossiers": [
     {
       "id": "ukraine-financement",
@@ -1214,6 +1214,65 @@ window.KRISEIS = {
       "watch_en": [
         "New members and new bilateral steering groups",
         "Joint exercises with French strategic forces"
+      ]
+    },
+    {
+      "id": "resilience",
+      "zones": [
+        "250",
+        "528"
+      ],
+      "places": [],
+      "title": "Résilience des nations face à un conflit majeur",
+      "status": "actif",
+      "since": "2025-11-17",
+      "updated": "2026-12-10",
+      "change": "Un rapport du Sénat juge le dispositif français de résilience trop secret et trop centralisé, et formule 46 recommandations, dont la publication de la Stratégie nationale de résilience.",
+      "watch": [
+        "Réponse du Gouvernement aux 46 recommandations du Sénat",
+        "Publication éventuelle de la Stratégie nationale de résilience, aujourd'hui classifiée",
+        "Futur Plan de défense et de sécurité nationale (PDSN)"
+      ],
+      "events": [
+        {
+          "date": "2026-12-02",
+          "text": "Sénat : rapport d'information n° 218 sur la résilience et la défense opérationnelle du territoire (rapporteurs Hugues Saury et Marie-Arlette Carlotti), adopté à l'unanimité par la commission des affaires étrangères et de la défense. Il formule 46 recommandations, dont la publication de la Stratégie nationale de résilience, la diffusion massive du guide « Tous responsables » et la publication annuelle des dépenses engagées au titre du « 1,5 % OTAN ».",
+          "src": "Sénat",
+          "url": "https://www.senat.fr/notice-rapport/2026/r26-218-notice.html",
+          "rel": "off",
+          "text_en": "French Senate: information report No. 218 on resilience and operational territorial defence (rapporteurs Hugues Saury and Marie-Arlette Carlotti), adopted unanimously by the Foreign Affairs and Defence Committee. It makes 46 recommendations, including publishing the National Resilience Strategy, distributing the \"Tous responsables\" guide on a large scale and publishing each year the spending counted towards the \"NATO 1.5%\"."
+        },
+        {
+          "date": "2026-08-16",
+          "text": "France : promulgation de la loi actualisant la programmation militaire 2024-2030. Elle crée l'état d'alerte de sécurité nationale, un régime d'exception activable par décret en cas de menace grave et actuelle.",
+          "src": "Vie publique",
+          "url": "https://www.vie-publique.fr/loi/302742-actualisation-lpm-2024-2030-etat-dalerte-de-securite-nationale",
+          "rel": "off",
+          "text_en": "France: the law updating the 2024-2030 military programming is enacted. It creates the national security alert state, an emergency regime that can be activated by decree in the event of a serious and current threat."
+        },
+        {
+          "date": "2025-11-20",
+          "text": "France : le SGDSN publie le guide « Tous responsables » pour préparer les citoyens aux crises majeures.",
+          "src": "info.gouv.fr",
+          "url": "https://www.info.gouv.fr/actualite/tous-responsables-un-guide-pour-mieux-faire-face-aux-risques",
+          "rel": "off",
+          "text_en": "France: the SGDSN publishes the \"Tous responsables\" guide to prepare citizens for major crises."
+        },
+        {
+          "date": "2025-11-17",
+          "text": "Pays-Bas : le gouvernement présente le livret « Bereid je voor op een noodsituatie » (campagne Denk vooruit), distribué dans plus de 8,5 millions de foyers entre le 25 novembre 2025 et le 10 janvier 2026.",
+          "src": "Rijksoverheid",
+          "url": "https://www.rijksoverheid.nl/actueel/nieuws/2025/11/17/minister-van-oosten-presenteert-informatieboekje-bereid-je-voor-op-een-noodsituatie",
+          "rel": "off",
+          "text_en": "Netherlands: the government presents the booklet \"Bereid je voor op een noodsituatie\" (Denk vooruit campaign), delivered to more than 8.5 million households between 25 November 2025 and 10 January 2026."
+        }
+      ],
+      "title_en": "Nations' resilience in the face of a major conflict",
+      "change_en": "A French Senate report finds France's resilience system too secretive and too centralised, and makes 46 recommendations, including publishing the National Resilience Strategy.",
+      "watch_en": [
+        "Government response to the Senate's 46 recommendations",
+        "Possible publication of the National Resilience Strategy, currently classified",
+        "Future National Defence and Security Plan (PDSN)"
       ]
     }
   ]

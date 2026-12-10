@@ -164,7 +164,7 @@
         <ol class="timeline" id="d-timeline"></ol>
       </div>
       <aside>
-        <div class="box">
+        <div class="box" id="d-mapbox">
           <h3 data-i18n="h_onmap">Sur la carte</h3>
           <p style="margin-bottom:10px" data-i18n="onmap_p">Pays concernés, repères et encadrés datés.</p>
           <button class="link" id="d-map" data-i18n="onmap_btn">Voir sur la carte →</button>
@@ -543,7 +543,7 @@ function fillDossier(d){
   $("d-timeline").innerHTML = [...d.events].sort(byDate).map(e=>`<li><div class="date">${fmt(e.date)}</div><div>${esc(L(e,"text"))}</div><div class="src">${srcHtml(e)}</div></li>`).join("");
   const w = L(d,"watch");
   $("d-watch").innerHTML = w.length ? w.map(x=>`<li>${esc(x)}</li>`).join("") : `<li>${t("none")}</li>`;
-  $("d-map").hidden = !d.map;
+  $("d-map").hidden = !d.map; $("d-mapbox").hidden = !d.map;
 }
 function openDossier(id){
   const d = DATA.dossiers.find(x=>x.id===id); if(!d) return;
