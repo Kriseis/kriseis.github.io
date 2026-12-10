@@ -103,6 +103,21 @@
   footer .quote{margin:0 0 14px;max-width:720px;font:italic 15px/1.5 var(--sans);letter-spacing:0;color:#a9bcc7}
   footer .quote p{margin:0 0 4px}
   footer .quote cite{font:11px var(--mono);font-style:normal;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+  /* Lisibilité mobile : en-tête compact, navigation sur une ligne, tableaux empilés */
+  @media (max-width:640px){
+    .brand span{display:none}
+    .top{padding:12px 0 4px;align-items:center}
+    .updated{font-size:11px}
+    nav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}
+    nav button{white-space:nowrap;padding:8px 5px;font-size:12px;letter-spacing:.03em}
+    main{padding-top:16px}
+    table.stack thead{display:none}
+    table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+    table.stack tr{padding:10px 12px;border-bottom:1px solid var(--cyan-d)}
+    table.stack td{border:0;padding:2px 0}
+    table.stack td:nth-child(2){font-size:13px;color:var(--muted)}
+  }
+  footer{font-size:13px}
   [hidden]{display:none!important}
   .scroll{overflow-x:auto}
 
@@ -110,7 +125,7 @@
   .mtabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
   .mtabs button{font:12.5px var(--mono);letter-spacing:.05em;text-transform:uppercase;border:1px solid var(--cyan-d);background:rgba(63,208,230,.04);color:var(--ink);padding:6px 10px;cursor:pointer}
   .mtabs button[aria-pressed="true"]{background:var(--cyan);color:#021014;border-color:var(--cyan)}
-  @media (min-width:700px){.mtabs{display:none}}
+  @media (min-width:936px){.mtabs{display:none}}
   #map .click{cursor:pointer}
   #map .click:hover rect.cbox,#map .click:focus rect.cbox{stroke:var(--cyan);stroke-opacity:1}
   #map .pitem{font:12px var(--mono);fill:var(--ink);letter-spacing:.03em}
@@ -227,14 +242,14 @@
 
   <section id="v-chrono" hidden>
     <h1 data-i18n="nav_chrono">Chronologie</h1>
-    <p class="lead" data-i18n="lead_chrono">Toutes les entrées, tous dossiers confondus, de la plus récente à la plus ancienne.</p>
-    <div class="scroll"><table><thead><tr><th data-i18n="th_date">Date</th><th data-i18n="th_dossier">Dossier</th><th data-i18n="th_fait">Fait</th><th data-i18n="th_source">Source</th></tr></thead><tbody id="chrono-body"></tbody></table></div>
+    <p class="lead" data-i18n="lead_chrono">Tous les faits, tous dossiers confondus, du plus récent au plus ancien.</p>
+    <div class="scroll"><table class="stack"><thead><tr><th data-i18n="th_date">Date</th><th data-i18n="th_dossier">Dossier</th><th data-i18n="th_fait">Fait</th><th data-i18n="th_source">Source</th></tr></thead><tbody id="chrono-body"></tbody></table></div>
   </section>
 
   <section id="v-sources" hidden>
     <h1 data-i18n="nav_sources">Sources</h1>
     <p class="lead" data-i18n="lead_sources">Les sources utilisées, par ordre de fiabilité. La source officielle est toujours privilégiée ; une allégation reste signalée comme telle.</p>
-    <div class="scroll"><table><thead><tr><th data-i18n="th_source">Source</th><th data-i18n="th_type">Type</th><th data-i18n="th_entrees">Entrées</th><th data-i18n="th_dans">Utilisée dans</th></tr></thead><tbody id="sources-body"></tbody></table></div>
+    <div class="scroll"><table class="stack"><thead><tr><th data-i18n="th_source">Source</th><th data-i18n="th_type">Type</th><th data-i18n="th_entrees">Faits</th><th data-i18n="th_dans">Utilisée dans</th></tr></thead><tbody id="sources-body"></tbody></table></div>
   </section>
 
   <section id="v-methode" hidden>
@@ -242,13 +257,13 @@
     <div class="prose" data-lang="fr">
       <p><strong>Des dossiers suivis dans la durée.</strong> Kriseis ne commente pas l'actualité au fil de l'eau : il suit des dossiers précis qui engagent les Européens, et en garde la mémoire. Chaque dossier indique ce qui a changé, son historique daté et les échéances à venir.</p>
       <p><strong>La source d'abord.</strong> Chaque fait est rattaché à une source consultable. Les textes et déclarations des institutions sont privilégiés ; la presse et les centres de recherche complètent. Chaque source porte un repère de fiabilité : officiel, analyse, presse ou allégation.</p>
-      <p><strong>Des faits, pas d'opinion.</strong> Les entrées décrivent ce qui a été dit, décidé ou fait, à une date donnée. Toute analyse est clairement séparée des faits.</p>
+      <p><strong>Des faits, pas d'opinion.</strong> Les faits rapportés décrivent ce qui a été dit, décidé ou fait, à une date donnée. Toute analyse est clairement séparée des faits.</p>
       <p><strong>Les erreurs sont corrigées et signalées.</strong> Toute correction apparaît dans l'historique du dossier concerné.</p>
     </div>
     <div class="prose" data-lang="en">
       <p><strong>Files tracked over time.</strong> Kriseis does not comment on the news as it happens: it follows specific files that matter to Europeans and keeps their memory. Each file shows what has changed, its dated history and upcoming deadlines.</p>
       <p><strong>Sources first.</strong> Every fact is linked to a source you can consult. Texts and statements from institutions come first; the press and think tanks complete them. Each source carries a reliability label: official, analysis, press or claim.</p>
-      <p><strong>Facts, not opinions.</strong> Entries describe what was said, decided or done on a given date. Any analysis is clearly separated from the facts.</p>
+      <p><strong>Facts, not opinions.</strong> The facts reported describe what was said, decided or done on a given date. Any analysis is clearly separated from the facts.</p>
       <p><strong>Errors are corrected and flagged.</strong> Any correction appears in the history of the file concerned.</p>
     </div>
   </section>
@@ -316,10 +331,10 @@ const I18N = {
       mnote:"Fond Natural Earth (domaine public). Frontières selon le droit international : Crimée rattachée à l'Ukraine.", h_dossiers:"Dossiers suivis",
       back:"← Tous les dossiers", h_change:"Ce qui a changé", h_history:"Historique", h_onmap:"Sur la carte", onmap_p:"Pays concernés, repères et encadrés datés.", onmap_btn:"Voir sur la carte →",
       h_watch:"Points à surveiller", h_prosp:"Prospective", h_rel:"Repères de fiabilité",
-      lead_chrono:"Toutes les entrées, tous dossiers confondus, de la plus récente à la plus ancienne.", th_date:"Date", th_dossier:"Dossier", th_fait:"Fait", th_source:"Source",
-      lead_sources:"Les sources utilisées, par ordre de fiabilité. La source officielle est toujours privilégiée ; une allégation reste signalée comme telle.", th_type:"Type", th_entrees:"Entrées", th_dans:"Utilisée dans",
+      lead_chrono:"Tous les faits, tous dossiers confondus, du plus récent au plus ancien.", th_date:"Date", th_dossier:"Dossier", th_fait:"Fait", th_source:"Source",
+      lead_sources:"Les sources utilisées, par ordre de fiabilité. La source officielle est toujours privilégiée ; une allégation reste signalée comme telle.", th_type:"Type", th_entrees:"Faits", th_dans:"Utilisée dans",
       legal:"Mentions légales", lead_acces:"Le site est en accès libre. La prospective est réservée aux abonnés et envoyée par e-mail.",
-      updated:"Mis à jour le ", entries:"entrées", upd:"mis à jour le", since:"suivi depuis le", none:"Aucun point ouvert.", nofacts:"",
+      updated:"Mis à jour le ", entries:"faits", upd:"mis à jour le", since:"suivi depuis le", none:"Aucun point ouvert.", nofacts:"",
       st_actif:"Suivi actif", st_veille:"En veille", st_clos:"Clos", r_off:"Officiel", r_analyse:"Analyse", r_press:"Presse", r_claim:"Allégation",
       m_legend:"LÉGENDE", m_panel:"DOSSIERS // CLIQUER POUR AFFICHER", m_dev:"DÉVELOPPEMENTS →", m_dev_card:"Développements →", m_hud:"THÉÂTRE : EUROPE // SOURCES OUVERTES",
       m_credit:"KRISEIS // FAITS SOURCÉS AU {d} // FOND NATURAL EARTH", m_err:"La carte n'a pas pu être chargée.", m_aria:"Carte thématique des dossiers européens", m_leg_card:"Légende",
@@ -330,10 +345,10 @@ const I18N = {
       mnote:"Natural Earth base map (public domain). Borders according to international law: Crimea shown as part of Ukraine.", h_dossiers:"Tracked files",
       back:"← All files", h_change:"What has changed", h_history:"History", h_onmap:"On the map", onmap_p:"Countries concerned, markers and dated boxes.", onmap_btn:"View on the map →",
       h_watch:"Points to watch", h_prosp:"Foresight", h_rel:"Reliability labels",
-      lead_chrono:"All entries, across all files, from most recent to oldest.", th_date:"Date", th_dossier:"File", th_fait:"Fact", th_source:"Source",
-      lead_sources:"The sources used, by order of reliability. Official sources always come first; a claim is always flagged as such.", th_type:"Type", th_entrees:"Entries", th_dans:"Used in",
+      lead_chrono:"All facts, across all files, from most recent to oldest.", th_date:"Date", th_dossier:"File", th_fait:"Fact", th_source:"Source",
+      lead_sources:"The sources used, by order of reliability. Official sources always come first; a claim is always flagged as such.", th_type:"Type", th_entrees:"Facts", th_dans:"Used in",
       legal:"Legal notice", lead_acces:"The website is free to access. Foresight is reserved for subscribers and sent by email.",
-      updated:"Updated ", entries:"entries", upd:"updated", since:"tracked since", none:"No open points.", nofacts:"",
+      updated:"Updated ", entries:"facts", upd:"updated", since:"tracked since", none:"No open points.", nofacts:"",
       st_actif:"Active", st_veille:"Monitoring", st_clos:"Closed", r_off:"Official", r_analyse:"Analysis", r_press:"Press", r_claim:"Claim",
       m_legend:"LEGEND", m_panel:"FILES // CLICK TO DISPLAY", m_dev:"DEVELOPMENTS →", m_dev_card:"Developments →", m_hud:"THEATRE: EUROPE // OPEN SOURCES",
       m_credit:"KRISEIS // FACTS SOURCED AS OF {d} // NATURAL EARTH BASE MAP", m_err:"The map could not be loaded.", m_aria:"Thematic map of European files", m_leg_card:"Legend",
@@ -364,7 +379,7 @@ function renderTexts(){
     <button class="card" data-dossier="${d.id}">
       <h3>${esc(L(d,"title"))}</h3>
       <div class="meta"><span class="tag ${STATUS[d.status][1]}">${t(STATUS[d.status][0])}</span>
-      ${d.events.length} ${t("entries")} · ${t("upd")} ${fmt(d.updated)}</div>
+      ${d.events.length} ${t("entries")} · <span style="white-space:nowrap">${t("upd")} ${fmt(d.updated)}</span></div>
       <div class="change">${esc(L(d,"change"))}</div>
     </button>`).join("");
   const all = DATA.dossiers.flatMap(d=>d.events.map(e=>({...e, dossier:L(d,"title")}))).sort(byDate);
@@ -400,7 +415,7 @@ const MD = DATA.dossiers.filter(d=>d.map);
 const NS = "http://www.w3.org/2000/svg", W = 1000, H = 780;
 const svgEl = $("map");
 let cur = 0, G = {};
-const isNarrow = () => document.querySelector("figure.mapfig").clientWidth < 700;
+const isNarrow = () => document.querySelector("figure.mapfig").clientWidth < 900;
 function el(tag, attrs, parent, text){
   const e = document.createElementNS(NS, tag);
   for (const k in (attrs||{})) e.setAttribute(k, attrs[k]);
