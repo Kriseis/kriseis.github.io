@@ -151,10 +151,16 @@
   .k-ann{color:var(--cyan);border-color:var(--cyan-d)}
   .k-ind{color:var(--ochre);border-color:rgba(255,182,39,.4)}
   .k-tbd{color:var(--muted);border-color:rgba(127,151,166,.5)}
-  .scen{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin-bottom:14px}
+  .scen{display:grid;grid-template-columns:1fr;gap:8px;margin-bottom:14px}
+  aside .prosp h2{margin-top:0}
+  aside .prosp .q{font-size:16.5px}
+  .prosp table,.prosp tr,.prosp td{display:block}
+  .prosp tr{padding:8px 0;border-bottom:1px solid var(--cyan-d)}
+  .prosp tr:last-child{border-bottom:0}
+  .prosp td{padding:0;border:0}
+  .prosp td.k{text-align:left;margin-top:3px}
   .scen .box{margin:0;font-size:15px}
   .scen b{font-family:var(--mono);color:var(--ochre);font-weight:400;margin-right:6px}
-  @media (max-width:560px){.prosp td.k{display:none}}
 
   /* ---- Carte ---- */
   .mtabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
@@ -239,7 +245,6 @@
       <div>
         <h2 data-i18n="h_change">Ce qui a changé</h2>
         <p id="d-change"></p>
-        <div class="prosp" id="d-prosp"></div>
         <h2 data-i18n="h_history">Historique</h2>
         <ol class="timeline" id="d-timeline"></ol>
       </div>
@@ -249,6 +254,8 @@
           <p style="margin-bottom:10px" data-i18n="onmap_p">Pays concernés, repères et encadrés datés.</p>
           <button class="link" id="d-map" data-i18n="onmap_btn">Voir sur la carte →</button>
         </div>
+        <!-- Prospective à droite de l'historique, sous « Sur la carte » (décision du 10/12/2026) -->
+        <div class="prosp" id="d-prosp"></div>
         <div class="box">
           <h3 data-i18n="h_watch">Points à surveiller</h3>
           <ul id="d-watch"></ul>
@@ -671,7 +678,7 @@ function fillProsp(p){
   const res = p.result ? `<p><strong>${t(p.result.answer==="oui"?"p_yes":"p_no")}</strong> (${fmt(p.result.date)}). ${esc(L(p.result,"note"))}</p>` : `<p>${t("p_open").replace("{d}", fmt(p.deadline))}</p>`;
   box.innerHTML = `<h2>${t("h_prosp")}</h2>
     <div class="box"><h3>${t("p_q")}</h3><p class="q">${esc(L(p,"q"))}</p></div>
-    <div class="box"><h3>${t("p_dates")}</h3><div class="scroll"><table>${dates.map(x=>`<tr><td>${pDate(x)}</td><td>${esc(L(x,"t"))}${x.url?`<div class="src">${srcHtml(x)}</div>`:""}</td><td class="k"><span class="rel k-${x.k}">${t("k_"+x.k)}</span></td></tr>`).join("")}</table></div></div>
+    <div class="box"><h3>${t("p_dates")}</h3><div class="scroll"><table>${dates.map(x=>`<tr><td>${pDate(x)} <span class="rel k-${x.k}">${t("k_"+x.k)}</span></td><td>${esc(L(x,"t"))}${x.url?`<div class="src">${srcHtml(x)}</div>`:""}</td></tr>`).join("")}</table></div></div>
     <h3>${t("p_scen")}</h3>
     <div class="scen">${p.scen.map((s,i)=>`<div class="box"><b>${"ABC"[i]}</b>${esc(L(s,"t"))}</div>`).join("")}</div>
     <div class="box"><h3>${t("p_bilan")}</h3>${res}</div>`;
