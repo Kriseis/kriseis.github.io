@@ -75,6 +75,18 @@ window.KRISEIS = {
                 "d": "19/12/2025",
                 "t": "Prêt de l'UE de 90 Md€ pour 2026-2027, financé par un emprunt européen.",
                 "t_en": "EU loan of €90bn for 2026-2027, funded by European borrowing."
+              },
+              {
+                "from": "2026-06-25",
+                "d": "25/06/2026",
+                "t": "Premiers versements : 3,2 Md€ d'aide budgétaire, puis 3,9 Md€ pour des drones.",
+                "t_en": "First payments: €3.2bn in budget support, then €3.9bn for drones."
+              },
+              {
+                "from": "2026-12-04",
+                "d": "04/12/2026",
+                "t": "19,9 Md€ versés au titre de la défense.",
+                "t_en": "€19.9bn paid for defence."
               }
             ],
             "title_en": "Ukraine"
@@ -117,6 +129,12 @@ window.KRISEIS = {
                 "d": "19/12/2025",
                 "t": "Prêt de réparations fondé sur les avoirs russes non retenu ; la Commission poursuit le travail.",
                 "t_en": "Reparations loan based on Russian assets not adopted; the Commission continues the work."
+              },
+              {
+                "from": "2026-11-18",
+                "d": "18/11/2026",
+                "t": "Proposition d'un prêt de 45 Md€ pour 2027, remboursable après réparations russes.",
+                "t_en": "Proposed €45bn loan for 2027, repayable after Russian reparations."
               }
             ],
             "title_en": "Brussels"
@@ -138,13 +156,54 @@ window.KRISEIS = {
       "title": "Financement de l'Ukraine et avoirs russes gelés",
       "status": "actif",
       "since": "2025-12-12",
-      "updated": "2026-12-03",
-      "change": "Le prêt européen de 90 milliards d'euros couvre 2026 et 2027. Le projet de « prêt de réparations » adossé aux avoirs russes immobilisés reste à l'étude.",
+      "updated": "2026-12-04",
+      "change": "Les versements du prêt de 90 milliards d'euros ont commencé en juin 2026 ; 19,9 milliards ont déjà été versés pour la défense. Pour 2027, la Commission propose un nouveau prêt de 45 milliards, remboursable seulement si la Russie verse des réparations.",
       "watch": [
-        "Suite donnée au mandat de travail sur un prêt de réparations",
-        "Prochain Conseil européen (date à confirmer)"
+        "Examen par le Conseil et le Parlement de la proposition de 45 Md€ pour 2027",
+        "Conseil européen des 17 et 18 décembre 2026 (calendrier indicatif)",
+        "Versement du solde 2026 du prêt, soumis à conditions"
       ],
       "events": [
+        {
+          "date": "2026-12-04",
+          "text": "Neuvième versement du volet défense du prêt de soutien : 1,79 milliard d'euros (drones, munitions, défense aérienne). Le total versé au titre de la défense atteint 19,9 milliards d'euros ; environ 12,2 milliards restent disponibles sur l'enveloppe 2026 du prêt.",
+          "src": "Commission européenne, DG DEFIS",
+          "url": "https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur18-billion-ukraine-drones-ammunition-and-air-and-anti-missile-defence-2026-12-04_en",
+          "rel": "off",
+          "text_en": "Ninth payment under the defence strand of the support loan: €1.79 billion (drones, ammunition, air defence). Total defence disbursements reach €19.9 billion; about €12.2 billion remains available in the loan's 2026 envelope."
+        },
+        {
+          "date": "2026-11-18",
+          "text": "La Commission propose jusqu'à 45 milliards d'euros de soutien supplémentaire pour 2027 (25 Md€ militaires, 20 Md€ d'aide budgétaire), financés par emprunt. L'Ukraine ne rembourserait le principal qu'après avoir reçu des réparations de la Russie ; l'UE se réserve le droit d'utiliser les avoirs russes immobilisés pour rembourser ces prêts.",
+          "src": "Commission européenne",
+          "url": "https://enlargement.ec.europa.eu/news/commission-proposes-eur45-billion-additional-financial-support-ukraine-2027-2026-11-18_en",
+          "rel": "off",
+          "text_en": "The Commission proposes up to €45 billion in additional support for 2027 (€25bn military, €20bn budget support), funded by borrowing. Ukraine would repay the principal only after receiving reparations from Russia; the EU reserves the right to use immobilised Russian assets to repay these loans."
+        },
+        {
+          "date": "2026-06-30",
+          "text": "Versement de 3,9 milliards d'euros pour l'achat de drones, premier paiement du volet défense.",
+          "src": "Commission européenne, DG DEFIS",
+          "url": "https://defence-industry-space.ec.europa.eu/eu-defence-industry/ukraine-support-loan_en",
+          "rel": "off",
+          "text_en": "Payment of €3.9 billion for drone procurement, the first payment under the defence strand."
+        },
+        {
+          "date": "2026-06-25",
+          "text": "Premier versement au titre du prêt de 90 milliards d'euros : 3,2 milliards d'euros d'aide budgétaire, annoncés par la présidente de la Commission à Gdańsk.",
+          "src": "Euronews",
+          "url": "https://www.euronews.com/my-europe/2026/06/25/von-der-leyen-announces-first-payment-to-ukraine-under-90-billion-loan",
+          "rel": "press",
+          "text_en": "First payment under the €90 billion loan: €3.2 billion in budget support, announced by the Commission President in Gdańsk."
+        },
+        {
+          "date": "2026-04-23",
+          "text": "Le Conseil adopte le dernier texte législatif du prêt, conclu en coopération renforcée entre 24 États membres ; 45 milliards d'euros deviennent accessibles pour 2026 (indicativement 60 Md€ pour la défense et 30 Md€ d'aide budgétaire sur 2026-2027).",
+          "src": "SEAE",
+          "url": "https://www.eeas.europa.eu/delegations/ukraine/council-finalises-%E2%82%AC90-billion-support-loan-ukraine_en",
+          "rel": "off",
+          "text_en": "The Council adopts the final legislative act for the loan, agreed through enhanced cooperation among 24 Member States; €45 billion becomes available for 2026 (indicatively €60bn for defence and €30bn in budget support over 2026-2027)."
+        },
         {
           "date": "2025-12-19",
           "text": "Le Conseil européen décide d'un prêt de 90 milliards d'euros à l'Ukraine pour 2026-2027, financé par un emprunt de l'UE ; le texte est soutenu par 25 chefs d'État ou de gouvernement.",
@@ -171,10 +230,11 @@ window.KRISEIS = {
         }
       ],
       "title_en": "Ukraine funding and frozen Russian assets",
-      "change_en": "The €90 billion EU loan covers 2026 and 2027. The planned \"reparations loan\" backed by immobilised Russian assets is still under study.",
+      "change_en": "Disbursements of the €90 billion loan began in June 2026; €19.9 billion has already been paid for defence. For 2027, the Commission proposes a new €45 billion loan, repayable only if Russia pays reparations.",
       "watch_en": [
-        "Follow-up to the working mandate on a reparations loan",
-        "Next European Council (date to be confirmed)"
+        "Council and Parliament review of the €45bn proposal for 2027",
+        "European Council of 17-18 December 2026 (indicative calendar)",
+        "Payment of the loan's remaining 2026 funds, subject to conditions"
       ]
     },
     {
@@ -220,6 +280,14 @@ window.KRISEIS = {
             },
             {
               "from": "2026-10-14",
+              "s": "outlineOchre"
+            },
+            {
+              "from": "2026-10-20",
+              "s": "outlineRed"
+            },
+            {
+              "from": "2026-11-18",
               "s": "outlineOchre"
             }
           ],
@@ -271,6 +339,12 @@ window.KRISEIS = {
                 "d": "10/07/2026",
                 "t": "Ouverture du cluster 6, à l'unanimité.",
                 "t_en": "Opening of cluster 6, unanimously."
+              },
+              {
+                "from": "2026-11-04",
+                "d": "04/11/2026",
+                "t": "Commission : conditions remplies pour ouvrir tous les clusters restants.",
+                "t_en": "Commission: conditions met to open all remaining clusters."
               }
             ],
             "title_en": "Ukraine and Moldova"
@@ -282,7 +356,7 @@ window.KRISEIS = {
             ],
             "box": [
               15,
-              330,
+              150,
               220
             ],
             "title": "Hongrie",
@@ -304,6 +378,18 @@ window.KRISEIS = {
                 "d": "14/10/2026",
                 "t": "Lève son veto : feu vert des 27 à Luxembourg.",
                 "t_en": "Lifts its veto: green light from the 27 in Luxembourg."
+              },
+              {
+                "from": "2026-10-20",
+                "d": "20/10/2026",
+                "t": "Bloque les deux derniers clusters (20/10, puis 10/11).",
+                "t_en": "Blocks the last two clusters (20/10, then 10/11)."
+              },
+              {
+                "from": "2026-11-18",
+                "d": "18/11/2026",
+                "t": "Lève ce blocage, selon des diplomates.",
+                "t_en": "Lifts this block, according to diplomats."
               }
             ],
             "title_en": "Hungary"
@@ -326,14 +412,31 @@ window.KRISEIS = {
       "title": "Élargissement : Ukraine et Moldavie",
       "status": "actif",
       "since": "2026-06-15",
-      "updated": "2026-12-03",
-      "change": "La Hongrie a levé en octobre son veto sur la progression des négociations. L'UE évoque une conclusion possible des négociations avec la Moldavie dès 2028.",
+      "updated": "2026-11-18",
+      "change": "La Commission juge que l'Ukraine et la Moldavie peuvent ouvrir tous les clusters restants. La Hongrie a levé en novembre son dernier blocage ; l'ouverture des deux derniers clusters est attendue en décembre, à confirmer.",
       "watch": [
-        "Ouverture et clôture des clusters de négociation",
+        "Ouverture des clusters agriculture et transition verte (date à déterminer)",
+        "Critères intermédiaires sur l'État de droit, prochaine étape après l'ouverture des six clusters",
         "Découplage éventuel des candidatures moldave et ukrainienne",
         "Référendum hongrois promis sur l'adhésion de l'Ukraine en fin de négociation"
       ],
       "events": [
+        {
+          "date": "2026-11-18",
+          "text": "Selon des diplomates, la Hongrie lève son objection à l'ouverture des deux derniers clusters (agriculture, transition verte), qu'elle avait bloqués les 20 octobre et 10 novembre. Les ambassadeurs puis les ministres doivent encore adopter une position commune ; l'ouverture est attendue en décembre.",
+          "src": "Kyiv Independent",
+          "url": "https://kyivindependent.com/hungary-lifts-block-on-further-progress-for-ukraine-moldova-eu-membership-bids/",
+          "rel": "press",
+          "text_en": "According to diplomats, Hungary drops its objection to opening the last two clusters (agriculture, green agenda), which it had blocked on 20 October and 10 November. Ambassadors and then ministers must still adopt a common position; opening is expected in December."
+        },
+        {
+          "date": "2026-11-04",
+          "text": "Paquet élargissement de la Commission : l'Ukraine et la Moldavie remplissent les conditions pour ouvrir tous les clusters restants. Objectifs de clôture des négociations : début 2028 pour la Moldavie, fin 2028 pour l'Ukraine.",
+          "src": "Commission européenne",
+          "url": "https://enlargement.ec.europa.eu/news/2026-enlargement-package-shows-reform-commitment-delivers-progress-towards-eu-membership-2026-11-04_en",
+          "rel": "off",
+          "text_en": "Commission enlargement package: Ukraine and Moldova meet the conditions to open all remaining clusters. Targets for closing negotiations: early 2028 for Moldova, end of 2028 for Ukraine."
+        },
         {
           "date": "2026-10-14",
           "text": "Lors de deux conférences intergouvernementales à Luxembourg, les 27 donnent leur feu vert à la poursuite des négociations ; la Hongrie lève son veto.",
@@ -368,10 +471,11 @@ window.KRISEIS = {
         }
       ],
       "title_en": "Enlargement: Ukraine and Moldova",
-      "change_en": "In October, Hungary lifted its veto on progress in the negotiations. The EU mentions a possible conclusion of negotiations with Moldova as early as 2028.",
+      "change_en": "The Commission considers that Ukraine and Moldova can open all remaining clusters. Hungary lifted its last block in November; the opening of the final two clusters is expected in December, to be confirmed.",
       "watch_en": [
-        "Opening and closing of negotiating clusters",
-        "Possible decoupling of the Moldovan and Ukrainian applications",
+        "Opening of the agriculture and green agenda clusters (date to be determined)",
+        "Rule of law interim benchmarks, the next step once all six clusters are open",
+        "Possible decoupling of the Moldovan and Ukrainian bids",
         "Hungarian referendum promised on Ukraine's accession at the end of negotiations"
       ]
     },
@@ -487,6 +591,18 @@ window.KRISEIS = {
                 "d": "17/02/2026",
                 "t": "16 plans sur 19 approuvés par les ministres.",
                 "t_en": "16 of 19 plans approved by ministers."
+              },
+              {
+                "from": "2026-05-29",
+                "d": "29/05/2026",
+                "t": "Premier versement : 6,6 Md€ pour la Pologne.",
+                "t_en": "First payment: €6.6bn to Poland."
+              },
+              {
+                "from": "2026-10-29",
+                "d": "29/10/2026",
+                "t": "13,5 Md€ versés à 11 États ; second appel pour 21,3 Md€.",
+                "t_en": "€13.5bn paid to 11 states; second call for €21.3bn."
               }
             ],
             "title_en": "SAFE instrument"
@@ -535,13 +651,38 @@ window.KRISEIS = {
       "title": "Réarmement européen : l'instrument SAFE",
       "status": "actif",
       "since": "2025-05-29",
-      "updated": "2026-12-03",
-      "change": "La quasi-totalité des plans nationaux a été validée début 2026 ; les premiers versements étaient annoncés pour le printemps 2026.",
+      "updated": "2026-12-02",
+      "change": "Les versements ont commencé le 29 mai 2026 avec la Pologne. Fin octobre, près de 13,5 milliards d'euros avaient été versés à 11 États ; un second appel porte sur les 21,3 milliards non alloués.",
       "watch": [
-        "Validation des plans nationaux restants",
+        "Allocations provisoires du second appel, annoncées pour la mi-décembre 2026",
+        "Signature des 3 accords de prêt restants (date à déterminer)",
         "Fin des versements prévue au 31 décembre 2030"
       ],
       "events": [
+        {
+          "date": "2026-12-02",
+          "text": "Neuf États membres (Chypre, Tchéquie, Danemark, Grèce, Hongrie, Lituanie, Roumanie, Slovaquie, Slovénie) demandent plus de 12,1 milliards d'euros sur l'enveloppe restante, dont près de 3,2 milliards pour la coopération avec l'Ukraine. La Commission annonce les allocations sous deux semaines.",
+          "src": "Commission européenne, DG DEFIS",
+          "url": "https://defence-industry-space.ec.europa.eu/commission-receives-expressions-interest-9-member-states-allocate-remaining-safe-loans-2026-12-02_en",
+          "rel": "off",
+          "text_en": "Nine Member States (Cyprus, Czechia, Denmark, Greece, Hungary, Lithuania, Romania, Slovakia, Slovenia) request more than €12.1 billion from the remaining envelope, including close to €3.2 billion for cooperation with Ukraine. The Commission will announce allocations within two weeks."
+        },
+        {
+          "date": "2026-10-29",
+          "text": "Les accords de prêt des 19 États participants sont approuvés et 16 sont signés ; près de 13,5 milliards d'euros ont été versés à 11 États. La Commission ouvre un second appel pour les 21,3 milliards d'euros non alloués.",
+          "src": "Commission européenne, DG DEFIS",
+          "url": "https://defence-industry-space.ec.europa.eu/commission-invites-member-states-use-eur213-billion-under-safe-boost-defence-readiness-and-support-2026-10-29_en",
+          "rel": "off",
+          "text_en": "Loan agreements for all 19 participating states are approved and 16 are signed; almost €13.5 billion has been paid to 11 states. The Commission opens a second call for the €21.3 billion not yet allocated."
+        },
+        {
+          "date": "2026-05-29",
+          "text": "La Pologne est le premier État à recevoir un versement : 6,6 milliards d'euros de préfinancement, sur une allocation totale de 43,7 milliards.",
+          "src": "Commission européenne, DG DEFIS",
+          "url": "https://defence-industry-space.ec.europa.eu/poland-receives-first-eu66-billion-payment-under-safe-2026-05-29_en",
+          "rel": "off",
+          "text_en": "Poland is the first state to receive a payment: €6.6 billion in pre-financing, out of a total allocation of €43.7 billion."
+        },
         {
           "date": "2026-02-17",
           "text": "Les ministres approuvent 16 des 19 plans nationaux, ouvrant la voie aux premiers préfinancements.",
@@ -576,10 +717,11 @@ window.KRISEIS = {
         }
       ],
       "title_en": "European rearmament: the SAFE instrument",
-      "change_en": "Almost all national plans were approved in early 2026; the first disbursements were announced for spring 2026.",
+      "change_en": "Disbursements began on 29 May 2026 with Poland. By end of October, almost €13.5 billion had been paid to 11 states; a second call covers the €21.3 billion not yet allocated.",
       "watch_en": [
-        "Approval of the remaining national plans",
-        "Disbursements scheduled to end on 31 December 2030"
+        "Provisional allocations under the second call, announced for mid-December 2026",
+        "Signature of the 3 remaining loan agreements (date to be determined)",
+        "End of disbursements scheduled for 31 December 2030"
       ]
     },
     {
@@ -652,6 +794,18 @@ window.KRISEIS = {
                 "d": "23/07/2026",
                 "t": "21e paquet, le plus important en nombre d'inscriptions depuis quatre ans.",
                 "t_en": "21st package, the largest in number of listings in four years."
+              },
+              {
+                "from": "2026-10-12",
+                "d": "12/10/2026",
+                "t": "Record : 1 569 inscriptions (complexe militaro-industriel).",
+                "t_en": "Record: 1,569 listings (military-industrial complex)."
+              },
+              {
+                "from": "2026-11-23",
+                "d": "23/11/2026",
+                "t": "22e paquet proposé ; bloqué au 9/12 (Bulgarie, Danemark).",
+                "t_en": "22nd package proposed; blocked as of 9/12 (Bulgaria, Denmark)."
               }
             ],
             "title_en": "Sanctions packages"
@@ -693,13 +847,46 @@ window.KRISEIS = {
       "title": "Sanctions de l'UE contre la Russie",
       "status": "actif",
       "since": "2026-04-23",
-      "updated": "2026-12-03",
-      "change": "L'UE alterne désormais grands paquets de sanctions et désignations adoptées « en continu ».",
+      "updated": "2026-12-09",
+      "change": "Après une série record de près de 1 600 inscriptions en octobre, la Commission a proposé le 22e paquet le 23 novembre. Son adoption, qui exige l'unanimité, reste bloquée par la Bulgarie et le Danemark au 9 décembre.",
       "watch": [
-        "Prochain paquet de sanctions (22e)",
+        "Adoption du 22e paquet (Conseil Affaires étrangères du 14 décembre)",
+        "Prolongation des sanctions économiques pour trois ans au lieu de six mois, prévue par le projet",
         "1er janvier 2027 : l'interdiction de services aux méthaniers s'étend aux navires de pays tiers"
       ],
       "events": [
+        {
+          "date": "2026-12-09",
+          "text": "Les ambassadeurs des 27 ne parviennent pas à l'unanimité sur le 22e paquet : la Bulgarie et le Danemark le bloquent encore. Nouvelle tentative annoncée avant la réunion des ministres des Affaires étrangères du lundi 14 décembre.",
+          "src": "Euronews",
+          "url": "https://www.euronews.com/2026/12/10/bulgaria-and-denmark-hold-up-new-eu-sanctions-package-against-russia",
+          "rel": "press",
+          "text_en": "EU ambassadors fail to reach unanimity on the 22nd package: Bulgaria and Denmark are still holding it up. A new attempt is planned before the foreign ministers' meeting on Monday 14 December."
+        },
+        {
+          "date": "2026-11-23",
+          "text": "La Commission présente le 22e paquet : interdiction de transactions étendue à une soixantaine de banques russes et exclusion de SWIFT, cryptoactifs, interdiction des équipes et athlètes sous drapeau russe, interdiction de visa pour les anciens combattants russes, services énergétiques (y compris l'électricité), plus de 70 navires de la flotte fantôme.",
+          "src": "SEAE",
+          "url": "https://www.eeas.europa.eu/delegations/ukraine/statement-president-von-der-leyen-22nd-package-sanctions-against-russia_en",
+          "rel": "off",
+          "text_en": "The Commission presents the 22nd package: transaction ban extended to some 60 Russian banks and removal from SWIFT, crypto-assets, ban on teams and athletes under the Russian flag, visa ban for Russian ex-combatants, energy services (including electricity), over 70 shadow fleet vessels."
+        },
+        {
+          "date": "2026-11-16",
+          "text": "Le Conseil inscrit 12 personnes et 101 entités : près de 50 banques russes, gestionnaires de raffineries et du terminal pétrolier de Saint-Pétersbourg, propriétaires de navires de la flotte fantôme et acheteurs de pétrole russe aux Émirats, en Chine, aux Seychelles et à Oman.",
+          "src": "EU Neighbours East",
+          "url": "https://euneighbourseast.eu/news/latest-news/eu-lists-113-individuals-and-entities-to-further-restrict-russias-ability-to-finance-war/",
+          "rel": "off",
+          "text_en": "The Council lists 12 individuals and 101 entities: nearly 50 Russian banks, operators of refineries and the St Petersburg oil terminal, owners of shadow fleet vessels and buyers of Russian oil in the UAE, China, the Seychelles and Oman."
+        },
+        {
+          "date": "2026-10-12",
+          "text": "Plus grande série d'inscriptions jamais adoptée : 1 569 cibles (826 entreprises du complexe militaro-industriel russe et 743 dirigeants). Près de 4 600 inscriptions au total sous ce régime.",
+          "src": "SEAE",
+          "url": "https://www.eeas.europa.eu/delegations/ukraine/russias-war-aggression-against-ukraine-eu-agrees-largest-ever-package-listings-targeting-almost-1600_en",
+          "rel": "off",
+          "text_en": "Largest set of listings ever adopted: 1,569 targets (826 companies in Russia's military-industrial complex and 743 executives). Close to 4,600 listings in total under this regime."
+        },
         {
           "date": "2026-07-23",
           "text": "Adoption du 21e paquet de sanctions, présenté comme le plus important en nombre d'inscriptions depuis quatre ans.",
@@ -726,9 +913,10 @@ window.KRISEIS = {
         }
       ],
       "title_en": "EU sanctions against Russia",
-      "change_en": "The EU now alternates between large sanctions packages and listings adopted \"on a rolling basis\".",
+      "change_en": "After a record set of nearly 1,600 listings in October, the Commission proposed the 22nd package on 23 November. Its adoption, which requires unanimity, was still held up by Bulgaria and Denmark as of 9 December.",
       "watch_en": [
-        "Next sanctions package (22nd)",
+        "Adoption of the 22nd package (Foreign Affairs Council of 14 December)",
+        "Extension of economic sanctions for three years instead of six months, as provided in the draft",
         "1 January 2027: the ban on services to LNG carriers extends to third-country vessels"
       ]
     },
@@ -802,6 +990,12 @@ window.KRISEIS = {
                 "d": "02/02/2026",
                 "t": "Règlement (UE) 2026/261 publié au Journal officiel.",
                 "t_en": "Regulation (EU) 2026/261 published in the Official Journal."
+              },
+              {
+                "from": "2026-07-01",
+                "d": "01/07/2026",
+                "t": "ACER : le gaz russe pèse encore environ 12 % de la demande.",
+                "t_en": "ACER: Russian gas still about 12% of demand."
               }
             ],
             "title_en": "The regulation"
@@ -876,14 +1070,24 @@ window.KRISEIS = {
       "title": "Sortie des énergies russes",
       "status": "actif",
       "since": "2025-12-02",
-      "updated": "2026-12-03",
-      "change": "Les interdictions sur les contrats à court terme s'appliquent depuis 2026. Les contrats à long terme suivent en 2027.",
+      "updated": "2026-07-01",
+      "change": "Les interdictions sur les contrats à court terme s'appliquent depuis 2026, mais les importations de gaz russe ont augmenté au premier semestre (environ 12 % de la demande, selon l'ACER). Les contrats à long terme suivent en 2027.",
       "watch": [
         "1er janvier 2027 : interdiction du GNL russe sous contrat à long terme",
         "30 septembre 2027 : interdiction du gaz russe par gazoduc sous contrat à long terme",
-        "Proposition législative sur le pétrole russe (calendrier à vérifier)"
+        "Proposition législative sur le pétrole russe, reportée (date à déterminer)",
+        "Recours de la Hongrie et de la Slovaquie devant la Cour de justice",
+        "Second rapport de l'ACER, attendu le 1er juillet 2027"
       ],
       "events": [
+        {
+          "date": "2026-07-01",
+          "text": "Premier rapport de suivi de l'ACER : le gaz russe représente encore environ 12 % de la demande de l'UE. Depuis le 18 mars 2026, les importations de GNL russe ont augmenté de 17 % et celles par gazoduc de 5 % sur un an ; l'agence juge trop tôt pour conclure.",
+          "src": "ACER",
+          "url": "https://www.acer.europa.eu/news/acer-tracks-remaining-russian-gas-contracts-eu-during-phase-out-russian-gas-imports",
+          "rel": "off",
+          "text_en": "First ACER monitoring report: Russian gas still accounts for about 12% of EU demand. Since 18 March 2026, Russian LNG imports rose 17% and pipeline imports 5% year on year; the agency says it is too early to draw conclusions."
+        },
         {
           "date": "2026-06-17",
           "text": "Interdiction du gaz russe par gazoduc sous contrats à court terme conclus avant le 17 juin 2025.",
@@ -899,6 +1103,22 @@ window.KRISEIS = {
           "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-document-summary/pdf?id=1885505",
           "rel": "off",
           "text_en": "Ban on Russian LNG under short-term contracts concluded before 17 June 2025."
+        },
+        {
+          "date": "2026-04-24",
+          "text": "La Slovaquie saisit la Cour de justice de l'UE contre le règlement (affaire C-398/26), après la Hongrie en février : elle estime qu'il s'agit d'une sanction qui aurait exigé l'unanimité.",
+          "src": "Kyiv Independent",
+          "url": "https://kyivindependent.com/slovakia-takes-eu-to-court-over-russia-energy-phase-out/",
+          "rel": "press",
+          "text_en": "Slovakia brings an action against the regulation before the EU Court of Justice (case C-398/26), after Hungary in February: it argues it is a sanction that would have required unanimity."
+        },
+        {
+          "date": "2026-03-24",
+          "text": "La proposition législative visant à inscrire dans la loi la sortie du pétrole russe d'ici fin 2027, attendue mi-avril, est reportée sans nouvelle date en raison du contexte géopolitique.",
+          "src": "Global News (Reuters)",
+          "url": "https://globalnews.ca/news/11743503/eu-will-delay-proposal-to-permanently-ban-russian-oil-imports/",
+          "rel": "press",
+          "text_en": "The legislative proposal to enshrine the phase-out of Russian oil by end-2027 in law, expected in mid-April, is postponed with no new date due to the geopolitical context."
         },
         {
           "date": "2026-02-02",
@@ -926,11 +1146,13 @@ window.KRISEIS = {
         }
       ],
       "title_en": "Phasing out Russian energy",
-      "change_en": "Bans on short-term contracts have applied since 2026. Long-term contracts follow in 2027.",
+      "change_en": "Bans on short-term contracts have applied since 2026, yet Russian gas imports rose in the first half of the year (about 12% of demand, according to ACER). Long-term contracts follow in 2027.",
       "watch_en": [
         "1 January 2027: ban on Russian LNG under long-term contracts",
         "30 September 2027: ban on Russian pipeline gas under long-term contracts",
-        "Legislative proposal on Russian oil (timetable to be checked)"
+        "Legislative proposal on Russian oil, postponed (date to be determined)",
+        "Hungary's and Slovakia's actions before the Court of Justice",
+        "Second ACER report, due 1 July 2027"
       ]
     },
     {
@@ -960,6 +1182,12 @@ window.KRISEIS = {
           ]
         ],
         "statuses": {
+          "208": [
+            {
+              "from": "2026-12-03",
+              "s": "outlineGreen"
+            }
+          ],
           "246": [
             {
               "from": "2026-09-14",
@@ -988,6 +1216,12 @@ window.KRISEIS = {
             {
               "from": "2026-05-27",
               "s": "fillOchre"
+            }
+          ],
+          "616": [
+            {
+              "from": "2026-07-10",
+              "s": "outlineGreen"
             }
           ],
           "752": [
@@ -1027,9 +1261,9 @@ window.KRISEIS = {
               48.307
             ],
             "box": [
-              15,
-              445,
-              210
+              355,
+              630,
+              260
             ],
             "title": "France",
             "items": [
@@ -1065,6 +1299,12 @@ window.KRISEIS = {
                 "d": "14/09/2026",
                 "t": "La Finlande la rejoint.",
                 "t_en": "Finland joins."
+              },
+              {
+                "from": "2026-12-02",
+                "d": "02/12/2026",
+                "t": "Cadres de coopération : Pays-Bas (02/12), Danemark (03/12).",
+                "t_en": "Cooperation frameworks: Netherlands (02/12), Denmark (03/12)."
               }
             ],
             "title_en": "Forward deterrence"
@@ -1076,7 +1316,7 @@ window.KRISEIS = {
             ],
             "box": [
               15,
-              90,
+              40,
               210
             ],
             "title": "Groupes de pilotage",
@@ -1100,6 +1340,12 @@ window.KRISEIS = {
                 "t_en": "Sweden"
               },
               {
+                "from": "2026-07-10",
+                "d": "10/07/2026",
+                "t": "Pologne",
+                "t_en": "Poland"
+              },
+              {
                 "from": "2026-10-01",
                 "d": "01/10/2026",
                 "t": "Belgique",
@@ -1110,6 +1356,18 @@ window.KRISEIS = {
                 "d": "14/10/2026",
                 "t": "Pays-Bas",
                 "t_en": "Netherlands"
+              },
+              {
+                "from": "2026-10-27",
+                "d": "27/10/2026",
+                "t": "Finlande",
+                "t_en": "Finland"
+              },
+              {
+                "from": "2026-12-03",
+                "d": "03/12/2026",
+                "t": "Danemark",
+                "t_en": "Denmark"
               }
             ],
             "title_en": "Steering groups"
@@ -1124,7 +1382,9 @@ window.KRISEIS = {
         "056",
         "528",
         "578",
-        "246"
+        "246",
+        "616",
+        "208"
       ],
       "places": [
         {
@@ -1138,12 +1398,44 @@ window.KRISEIS = {
       "status": "actif",
       "since": "2025-12-10",
       "updated": "2026-12-03",
-      "change": "La « dissuasion avancée » s'étend : groupes de pilotage bilatéraux avec plusieurs partenaires, adhésions de la Norvège et de la Finlande.",
+      "change": "La « dissuasion avancée » se structure : cadres de coopération signés avec les Pays-Bas et le Danemark début décembre, nouveaux groupes de pilotage avec la Pologne et la Finlande, et utilisation croisée d'installations d'essais avec le Royaume-Uni.",
       "watch": [
         "Nouvelles adhésions et nouveaux groupes de pilotage bilatéraux",
         "Exercices conjoints avec les forces stratégiques françaises"
       ],
       "events": [
+        {
+          "date": "2026-12-03",
+          "text": "Déclaration conjointe franco-danoise : un cadre de coopération en matière de dissuasion nucléaire, complémentaire de la mission nucléaire de l'OTAN. Un groupe de pilotage nucléaire franco-danois a tenu sa première réunion à Paris.",
+          "src": "Élysée",
+          "url": "https://www.elysee.fr/emmanuel-macron/2026/12/03/declaration-conjointe-sur-le-renforcement-de-la-cooperation-franco-danoise-en-matiere-de-dissuasion-avancee",
+          "rel": "off",
+          "text_en": "Franco-Danish joint statement: a framework for cooperation on nuclear deterrence, complementary to NATO's nuclear mission. A Franco-Danish nuclear steering group has held its first meeting in Paris."
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Déclaration conjointe franco-néerlandaise, en marge du séminaire intergouvernemental : un cadre de coopération bilatérale sur la dissuasion avancée (dialogue structuré, options de coopération concrète entre les forces armées).",
+          "src": "Élysée",
+          "url": "https://www.elysee.fr/en/emmanuel-macron/2026/12/02/joint-statement-on-strengthening-franco-dutch-cooperation-on-forward-deterrence",
+          "rel": "off",
+          "text_en": "Franco-Dutch joint statement, on the margins of the intergovernmental seminar: a framework for bilateral cooperation on forward deterrence (structured dialogue, options for concrete cooperation between the armed forces)."
+        },
+        {
+          "date": "2026-11-10",
+          "text": "Le groupe de pilotage nucléaire franco-britannique, réuni à Londres, décide d'engager l'utilisation croisée d'installations d'essais souveraines. Le Royaume-Uni a participé à l'exercice nucléaire aéroporté français Rummy.",
+          "src": "Élysée",
+          "url": "https://www.elysee.fr/emmanuel-macron/2026/11/10/le-groupe-de-pilotage-franco-britannique-sur-le-nucleaire-fait-avancer-les-travaux-dans-le-cadre-de-la-declaration-de-northwood",
+          "rel": "off",
+          "text_en": "The Franco-British nuclear steering group, meeting in London, decides to begin reciprocal use of sovereign trials facilities. The UK took part in the French airborne nuclear exercise Rummy."
+        },
+        {
+          "date": "2026-10-27",
+          "text": "Première réunion du groupe de pilotage nucléaire franco-finlandais à Paris.",
+          "src": "Élysée",
+          "url": "https://www.elysee.fr/emmanuel-macron/2026/10/29/la-france-et-la-finlande-ont-tenu-leur-premiere-reunion-du-groupe-de-pilotage-nucleaire-a-paris-le-mardi-27-octobre",
+          "rel": "off",
+          "text_en": "First meeting of the Franco-Finnish nuclear steering group in Paris."
+        },
         {
           "date": "2026-10-14",
           "text": "Première réunion du groupe de pilotage nucléaire franco-néerlandais à Paris.",
@@ -1175,6 +1467,14 @@ window.KRISEIS = {
           "url": "https://www.elysee.fr/emmanuel-macron/2026/07/17/conclusions-du-conseil-franco-allemand-de-defense-et-de-securite-du-17-juillet-2026",
           "rel": "off",
           "text_en": "Franco-German Defence and Security Council: consultations on how conventional capabilities and nuclear deterrence fit together."
+        },
+        {
+          "date": "2026-07-10",
+          "text": "Première réunion du groupe de pilotage nucléaire franco-polonais à Paris ; adoption d'une feuille de route commune.",
+          "src": "Élysée",
+          "url": "https://www.elysee.fr/en/emmanuel-macron/2026/07/10/france-and-poland-held-their-first-nuclear-steering-group-meeting-in-paris",
+          "rel": "off",
+          "text_en": "First meeting of the Franco-Polish nuclear steering group in Paris; adoption of a joint roadmap."
         },
         {
           "date": "2026-05-27",
@@ -1210,7 +1510,7 @@ window.KRISEIS = {
         }
       ],
       "title_en": "European nuclear deterrence",
-      "change_en": "\"Forward deterrence\" is expanding: bilateral steering groups with several partners, and Norway and Finland joining.",
+      "change_en": "\"Forward deterrence\" is taking shape: cooperation frameworks signed with the Netherlands and Denmark in early December, new steering groups with Poland and Finland, and reciprocal use of trials facilities with the United Kingdom.",
       "watch_en": [
         "New members and new bilateral steering groups",
         "Joint exercises with French strategic forces"
