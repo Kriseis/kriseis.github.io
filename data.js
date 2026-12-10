@@ -160,7 +160,7 @@ window.KRISEIS = {
       "change": "Les versements du prêt de 90 milliards d'euros ont commencé en juin 2026 ; 19,9 milliards ont déjà été versés pour la défense. Pour 2027, la Commission propose un nouveau prêt de 45 milliards, remboursable seulement si la Russie verse des réparations.",
       "watch": [
         "Examen par le Conseil et le Parlement de la proposition de 45 Md€ pour 2027",
-        "Conseil européen des 17 et 18 décembre 2026 (calendrier indicatif)",
+        "Conseil européen des 17 et 18 décembre 2026",
         "Versement du solde 2026 du prêt, soumis à conditions"
       ],
       "events": [
@@ -233,9 +233,56 @@ window.KRISEIS = {
       "change_en": "Disbursements of the €90 billion loan began in June 2026; €19.9 billion has already been paid for defence. For 2027, the Commission proposes a new €45 billion loan, repayable only if Russia pays reparations.",
       "watch_en": [
         "Council and Parliament review of the €45bn proposal for 2027",
-        "European Council of 17-18 December 2026 (indicative calendar)",
+        "European Council of 17-18 December 2026",
         "Payment of the loan's remaining 2026 funds, subject to conditions"
-      ]
+      ],
+      "prospective": {
+        "q": "Les États membres s'accorderont-ils sur le soutien de 45 Md€ à l'Ukraine pour 2027 d'ici au 31 décembre 2026 ?",
+        "q_en": "Will member states agree on the €45bn support to Ukraine for 2027 by 31 December 2026?",
+        "deadline": "2026-12-31",
+        "result": null,
+        "dates": [
+          {
+            "d": "2026-12-17",
+            "d2": "2026-12-18",
+            "k": "off",
+            "t": "Conseil européen. Après le sommet du 27 novembre, son président a annoncé un retour sur le dossier « en décembre ».",
+            "t_en": "European Council. After the 27 November summit, its President said leaders would return to the issue \"in December\".",
+            "src": "Conseil européen",
+            "url": "https://www.consilium.europa.eu/en/meetings/european-council/2026/12/17-18/",
+            "rel": "off"
+          },
+          {
+            "d": "2026-12-31",
+            "k": "ann",
+            "t": "Date limite pour conclure, selon une source européenne citée par la presse.",
+            "t_en": "Deadline to conclude, according to an EU source quoted in the press.",
+            "src": "Euromaidan Press",
+            "url": "https://euromaidanpress.com/2026/11/27/eu-leaders-push-ukraines-e45-billion-loan-to-december-as-three-of-27-states-hold-out-germanys-merz-ties-the-blocs-budget-to-it/",
+            "rel": "press"
+          },
+          {
+            "d": null,
+            "k": "tbd",
+            "t": "Adoption des textes juridiques par le Conseil.",
+            "t_en": "Adoption of the legal texts by the Council."
+          }
+        ],
+        "scen": [
+          {
+            "t": "Accord à 27 au Conseil européen des 17 et 18 décembre",
+            "t_en": "Agreement among all 27 at the 17-18 December European Council"
+          },
+          {
+            "t": "Accord sans la participation de certains États, comme pour le prêt de 2026",
+            "t_en": "Agreement without some member states taking part, as for the 2026 loan"
+          },
+          {
+            "t": "Pas d'accord en 2026 : décision reportée",
+            "t_en": "No agreement in 2026: decision postponed"
+          }
+        ]
+      }
     },
     {
       "id": "elargissement",
@@ -477,7 +524,57 @@ window.KRISEIS = {
         "Rule of law interim benchmarks, the next step once all six clusters are open",
         "Possible decoupling of the Moldovan and Ukrainian bids",
         "Hungarian referendum promised on Ukraine's accession at the end of negotiations"
-      ]
+      ],
+      "prospective": {
+        "q": "Les deux derniers clusters (agriculture, transition verte) seront-ils ouverts avec l'Ukraine et la Moldavie d'ici au 31 décembre 2026 ?",
+        "q_en": "Will the last two clusters (agriculture, green transition) be opened with Ukraine and Moldova by 31 December 2026?",
+        "deadline": "2026-12-31",
+        "result": null,
+        "dates": [
+          {
+            "d": "2026-12-15",
+            "k": "ann",
+            "t": "Série de conférences intergouvernementales attendue, notamment avec l'Ukraine et la Moldavie.",
+            "t_en": "Series of intergovernmental conferences expected, including with Ukraine and Moldova.",
+            "src": "European Western Balkans",
+            "url": "https://europeanwesternbalkans.com/2026/12/10/eu-enlargement-faces-a-crucial-year-end-test/",
+            "rel": "press"
+          },
+          {
+            "d": "2026-12-17",
+            "d2": "2026-12-18",
+            "k": "off",
+            "t": "Conseil européen, Bruxelles.",
+            "t_en": "European Council, Brussels.",
+            "src": "Conseil européen",
+            "url": "https://www.consilium.europa.eu/en/meetings/european-council/2026/12/17-18/",
+            "rel": "off"
+          },
+          {
+            "d": "2026-12-31",
+            "k": "off",
+            "t": "Fin de la présidence irlandaise du Conseil, qui vise l'ouverture des derniers clusters avant de passer la main à la Lituanie.",
+            "t_en": "End of the Irish Council presidency, which aims to open the last clusters before handing over to Lithuania.",
+            "src": "European Western Balkans",
+            "url": "https://europeanwesternbalkans.com/2026/12/10/eu-enlargement-faces-a-crucial-year-end-test/",
+            "rel": "press"
+          }
+        ],
+        "scen": [
+          {
+            "t": "Ouverture pour les deux pays à la mi-décembre",
+            "t_en": "Opening for both countries in mid-December"
+          },
+          {
+            "t": "Ouverture pour la Moldavie seule (découplage des candidatures)",
+            "t_en": "Opening for Moldova only (decoupling of the bids)"
+          },
+          {
+            "t": "Report en 2027",
+            "t_en": "Postponed to 2027"
+          }
+        ]
+      }
     },
     {
       "id": "safe",
@@ -722,7 +819,57 @@ window.KRISEIS = {
         "Provisional allocations under the second call, announced for mid-December 2026",
         "Signature of the 3 remaining loan agreements (date to be determined)",
         "End of disbursements scheduled for 31 December 2030"
-      ]
+      ],
+      "prospective": {
+        "q": "La Commission annoncera-t-elle les allocations provisoires du second appel SAFE d'ici au 31 décembre 2026 ?",
+        "q_en": "Will the Commission announce the provisional allocations of the second SAFE call by 31 December 2026?",
+        "deadline": "2026-12-31",
+        "result": null,
+        "dates": [
+          {
+            "d": "2026-12-16",
+            "approx": true,
+            "k": "ann",
+            "t": "Annonce des allocations provisoires, promise « dans les deux semaines » le 2 décembre.",
+            "t_en": "Announcement of provisional allocations, promised \"within two weeks\" on 2 December.",
+            "src": "Commission européenne, DG DEFIS",
+            "url": "https://defence-industry-space.ec.europa.eu/commission-receives-expressions-interest-9-member-states-allocate-remaining-safe-loans-2026-12-02_en",
+            "rel": "off"
+          },
+          {
+            "d": null,
+            "k": "tbd",
+            "t": "Plans d'investissement des neuf États demandeurs, puis préfinancement de 15 %.",
+            "t_en": "Investment plans of the nine requesting states, then 15% pre-financing.",
+            "src": "EU Perspectives",
+            "url": "https://euperspectives.eu/2026/12/safe-defence-loans-nine-countries-e9bn-unclaimed-funds/",
+            "rel": "press"
+          },
+          {
+            "d": "2030-12-31",
+            "k": "off",
+            "t": "Fin prévue des versements.",
+            "t_en": "Scheduled end of disbursements.",
+            "src": "Parlement européen, Legislative Train",
+            "url": "https://www.europarl.europa.eu/legislative-train/theme-a-new-era-for-european-defence-and-security/file-security-action-for-europe-(safe)",
+            "rel": "off"
+          }
+        ],
+        "scen": [
+          {
+            "t": "Annonce dans le délai promis (vers le 16 décembre)",
+            "t_en": "Announcement within the promised timeframe (around 16 December)"
+          },
+          {
+            "t": "Annonce plus tardive, avant le 31 décembre",
+            "t_en": "Later announcement, before 31 December"
+          },
+          {
+            "t": "Report en 2027",
+            "t_en": "Postponed to 2027"
+          }
+        ]
+      }
     },
     {
       "id": "sanctions",
@@ -851,7 +998,7 @@ window.KRISEIS = {
       "change": "Après une série record de près de 1 600 inscriptions en octobre, la Commission a proposé le 22e paquet le 23 novembre. Son adoption, qui exige l'unanimité, reste bloquée par la Bulgarie et le Danemark au 9 décembre.",
       "watch": [
         "Adoption du 22e paquet (Conseil Affaires étrangères du 14 décembre)",
-        "Prolongation des sanctions économiques pour trois ans au lieu de six mois, prévue par le projet",
+        "Prolongation des sanctions économiques pour trois ans, prévue par le projet (elles courent aujourd'hui jusqu'au 31 juillet 2027)",
         "1er janvier 2027 : l'interdiction de services aux méthaniers s'étend aux navires de pays tiers"
       ],
       "events": [
@@ -916,9 +1063,77 @@ window.KRISEIS = {
       "change_en": "After a record set of nearly 1,600 listings in October, the Commission proposed the 22nd package on 23 November. Its adoption, which requires unanimity, was still held up by Bulgaria and Denmark as of 9 December.",
       "watch_en": [
         "Adoption of the 22nd package (Foreign Affairs Council of 14 December)",
-        "Extension of economic sanctions for three years instead of six months, as provided in the draft",
+        "Extension of economic sanctions for three years, as provided in the draft (they currently run until 31 July 2027)",
         "1 January 2027: the ban on services to LNG carriers extends to third-country vessels"
-      ]
+      ],
+      "prospective": {
+        "q": "Le Conseil adoptera-t-il le 22e paquet de sanctions d'ici au 31 décembre 2026 ?",
+        "q_en": "Will the Council adopt the 22nd sanctions package by 31 December 2026?",
+        "deadline": "2026-12-31",
+        "result": null,
+        "dates": [
+          {
+            "d": "2026-12-11",
+            "k": "ann",
+            "t": "Nouvelle réunion des ambassadeurs des 27 sur le paquet.",
+            "t_en": "New meeting of the 27 ambassadors on the package.",
+            "src": "Euronews",
+            "url": "https://www.euronews.com/2026/12/10/bulgaria-and-denmark-hold-up-new-eu-sanctions-package-against-russia",
+            "rel": "press"
+          },
+          {
+            "d": "2026-12-14",
+            "k": "off",
+            "t": "Conseil Affaires étrangères, Bruxelles.",
+            "t_en": "Foreign Affairs Council, Brussels.",
+            "src": "Conseil de l'UE",
+            "url": "https://www.consilium.europa.eu/en/meetings/fac/2026/12/14/",
+            "rel": "off"
+          },
+          {
+            "d": "2026-12-17",
+            "d2": "2026-12-18",
+            "k": "off",
+            "t": "Conseil européen, Bruxelles.",
+            "t_en": "European Council, Brussels.",
+            "src": "Conseil européen",
+            "url": "https://www.consilium.europa.eu/en/meetings/european-council/2026/12/17-18/",
+            "rel": "off"
+          },
+          {
+            "d": "2027-01-01",
+            "k": "off",
+            "t": "Interdiction des services aux méthaniers et brise-glaces de propriété étrangère opérant en Russie (20e paquet).",
+            "t_en": "Ban on services to foreign-owned LNG carriers and icebreakers operating in Russia (20th package).",
+            "src": "Baird Maritime",
+            "url": "https://www.bairdmaritime.com/security/incidents/piracy/factbox-the-eus-20th-package-of-russia-sanctions-in-detail",
+            "rel": "press"
+          },
+          {
+            "d": "2027-07-31",
+            "k": "off",
+            "t": "Fin de la prolongation actuelle des sanctions économiques (12 mois, décidée en juin 2026). Le projet de 22e paquet prévoit trois ans.",
+            "t_en": "End of the current extension of economic sanctions (12 months, decided in June 2026). The draft 22nd package provides for three years.",
+            "src": "SEAE",
+            "url": "https://eeas.europa.eu/delegations/ukraine/russia%E2%80%99s-war-aggression-against-ukraine-council-extends-economic-sanctions-another-year_en",
+            "rel": "off"
+          }
+        ],
+        "scen": [
+          {
+            "t": "Adoption au plus tard au Conseil du 14 décembre",
+            "t_en": "Adoption by the 14 December Council at the latest"
+          },
+          {
+            "t": "Adoption plus tardive, avant le 31 décembre",
+            "t_en": "Later adoption, before 31 December"
+          },
+          {
+            "t": "Report en 2027 ou paquet amputé de ses volets bloquants",
+            "t_en": "Postponed to 2027, or package stripped of the blocked measures"
+          }
+        ]
+      }
     },
     {
       "id": "energie-russe",
@@ -1153,7 +1368,71 @@ window.KRISEIS = {
         "Legislative proposal on Russian oil, postponed (date to be determined)",
         "Hungary's and Slovakia's actions before the Court of Justice",
         "Second ACER report, due 1 July 2027"
-      ]
+      ],
+      "prospective": {
+        "q": "La Commission présentera-t-elle sa proposition législative de sortie du pétrole russe d'ici au 30 juin 2027 ?",
+        "q_en": "Will the Commission present its legislative proposal to phase out Russian oil by 30 June 2027?",
+        "deadline": "2027-06-30",
+        "result": null,
+        "dates": [
+          {
+            "d": "2027-01-01",
+            "k": "off",
+            "t": "Interdiction du GNL russe sous contrat à long terme.",
+            "t_en": "Ban on Russian LNG under long-term contracts.",
+            "src": "Parlement européen, OEIL",
+            "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-document-summary/pdf?id=1885505",
+            "rel": "off"
+          },
+          {
+            "d": "2027-07-01",
+            "k": "ann",
+            "t": "Second rapport de suivi de l'ACER.",
+            "t_en": "Second ACER monitoring report.",
+            "src": "ACER",
+            "url": "https://www.acer.europa.eu/news/acer-tracks-remaining-russian-gas-contracts-eu-during-phase-out-russian-gas-imports",
+            "rel": "off"
+          },
+          {
+            "d": "2027-09-30",
+            "k": "off",
+            "t": "Interdiction du gaz russe par gazoduc sous contrat à long terme.",
+            "t_en": "Ban on Russian pipeline gas under long-term contracts.",
+            "src": "Parlement européen, OEIL",
+            "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-document-summary/pdf?id=1885505",
+            "rel": "off"
+          },
+          {
+            "d": null,
+            "k": "tbd",
+            "t": "Proposition législative sur le pétrole russe, reportée en mars 2026 sans nouvelle date.",
+            "t_en": "Legislative proposal on Russian oil, postponed in March 2026 with no new date.",
+            "src": "Global News (Reuters)",
+            "url": "https://globalnews.ca/news/11743503/eu-will-delay-proposal-to-permanently-ban-russian-oil-imports/",
+            "rel": "press"
+          },
+          {
+            "d": null,
+            "k": "tbd",
+            "t": "Décisions de la Cour de justice sur les recours de la Hongrie et de la Slovaquie.",
+            "t_en": "Court of Justice rulings on the actions brought by Hungary and Slovakia."
+          }
+        ],
+        "scen": [
+          {
+            "t": "Proposition présentée d'ici au 30 juin 2027",
+            "t_en": "Proposal presented by 30 June 2027"
+          },
+          {
+            "t": "Proposition encore reportée au-delà",
+            "t_en": "Proposal postponed again beyond that date"
+          },
+          {
+            "t": "Sortie du pétrole traitée par les seules sanctions, sans texte dédié",
+            "t_en": "Oil phase-out handled through sanctions only, with no dedicated law"
+          }
+        ]
+      }
     },
     {
       "id": "dissuasion",
@@ -1514,7 +1793,44 @@ window.KRISEIS = {
       "watch_en": [
         "New members and new bilateral steering groups",
         "Joint exercises with French strategic forces"
-      ]
+      ],
+      "prospective": {
+        "q": "La France conclura-t-elle d'ici au 31 mars 2027 un nouveau cadre bilatéral de « dissuasion avancée » avec un État européen, après les Pays-Bas et le Danemark ?",
+        "q_en": "Will France conclude a new bilateral \"forward deterrence\" framework with a European state by 31 March 2027, after the Netherlands and Denmark?",
+        "deadline": "2027-03-31",
+        "result": null,
+        "dates": [
+          {
+            "d": null,
+            "k": "tbd",
+            "t": "Prochaines réunions des groupes de pilotage nucléaire bilatéraux (pas de calendrier public).",
+            "t_en": "Next meetings of the bilateral nuclear steering groups (no public schedule)."
+          },
+          {
+            "d": "2027-04-18",
+            "k": "off",
+            "t": "Élection présidentielle française, premier tour (second tour le 2 mai 2027).",
+            "t_en": "French presidential election, first round (second round on 2 May 2027).",
+            "src": "info.gouv.fr",
+            "url": "https://www.info.gouv.fr/actualite/presidentielle-2027-date-a-retenir-et-informations-cles",
+            "rel": "off"
+          }
+        ],
+        "scen": [
+          {
+            "t": "Au moins un nouveau cadre signé d'ici au 31 mars 2027",
+            "t_en": "At least one new framework signed by 31 March 2027"
+          },
+          {
+            "t": "Coopération poursuivie (réunions, exercices) sans nouveau cadre",
+            "t_en": "Cooperation continues (meetings, exercises) without a new framework"
+          },
+          {
+            "t": "Pause dans l'attente de l'élection présidentielle",
+            "t_en": "Pause pending the presidential election"
+          }
+        ]
+      }
     },
     {
       "id": "resilience",
@@ -1573,7 +1889,56 @@ window.KRISEIS = {
         "Government response to the Senate's 46 recommendations",
         "Possible publication of the National Resilience Strategy, currently classified",
         "Future National Defence and Security Plan (PDSN)"
-      ]
+      ],
+      "prospective": {
+        "q": "Le Gouvernement rendra-t-il publique une version de la Stratégie nationale de résilience d'ici au 30 juin 2027 ?",
+        "q_en": "Will the Government publish a version of the National Resilience Strategy by 30 June 2027?",
+        "deadline": "2027-06-30",
+        "result": null,
+        "dates": [
+          {
+            "d": null,
+            "k": "tbd",
+            "t": "Réponse du Gouvernement aux 46 recommandations du Sénat (aucune échéance fixée).",
+            "t_en": "Government response to the Senate's 46 recommendations (no deadline set).",
+            "src": "Sénat",
+            "url": "https://www.senat.fr/notice-rapport/2026/r26-218-notice.html",
+            "rel": "off"
+          },
+          {
+            "d": null,
+            "k": "tbd",
+            "t": "Deuxième lecture au Sénat du projet de loi sur la résilience des infrastructures critiques et la cybersécurité, transmis le 24 novembre 2026.",
+            "t_en": "Senate second reading of the bill on critical infrastructure resilience and cybersecurity, sent on 24 November 2026.",
+            "src": "Sénat",
+            "url": "https://www.senat.fr/leg/pjl26-189.html",
+            "rel": "off"
+          },
+          {
+            "d": "2027-04-18",
+            "k": "off",
+            "t": "Élection présidentielle française, premier tour (second tour le 2 mai 2027).",
+            "t_en": "French presidential election, first round (second round on 2 May 2027).",
+            "src": "info.gouv.fr",
+            "url": "https://www.info.gouv.fr/actualite/presidentielle-2027-date-a-retenir-et-informations-cles",
+            "rel": "off"
+          }
+        ],
+        "scen": [
+          {
+            "t": "Publication d'une version publique de la stratégie",
+            "t_en": "A public version of the strategy is published"
+          },
+          {
+            "t": "Réponse du Gouvernement sans publication de la stratégie",
+            "t_en": "Government responds without publishing the strategy"
+          },
+          {
+            "t": "Aucune suite avant l'élection présidentielle",
+            "t_en": "No follow-up before the presidential election"
+          }
+        ]
+      }
     },
     {
       "id": "groenland",
@@ -1651,7 +2016,44 @@ window.KRISEIS = {
         "US details on the Narsarsuaq and Mestersvig bases",
         "Entry into force (Denmark's diplomatic notification to the United States)",
         "Follow-up to the trilateral implementation meetings"
-      ]
+      ],
+      "prospective": {
+        "q": "L'accord de défense entrera-t-il en vigueur d'ici au 31 mars 2027 ?",
+        "q_en": "Will the defence agreement enter into force by 31 March 2027?",
+        "deadline": "2027-03-31",
+        "result": null,
+        "dates": [
+          {
+            "d": null,
+            "k": "tbd",
+            "t": "Note diplomatique du Danemark aux États-Unis : l'accord entre en vigueur à sa date (article XII). Aucune source publique ne la signale au 10 décembre 2026.",
+            "t_en": "Diplomatic note from Denmark to the United States: the agreement enters into force on its date (Article XII). No public source reports it as of 10 December 2026.",
+            "src": "Maison-Blanche (texte de l'accord)",
+            "url": "https://www.whitehouse.gov/briefings-statements/2026/09/agreement-between-the-government-of-the-united-states-of-america-and-the-government-of-the-kingdom-of-denmark-together-with-the-government-of-greenland-to-amend-and-supplement-the-agreement-of-27-apri/",
+            "rel": "off"
+          },
+          {
+            "d": null,
+            "k": "tbd",
+            "t": "Prochaine réunion trilatérale de mise en œuvre.",
+            "t_en": "Next trilateral implementation meeting."
+          }
+        ],
+        "scen": [
+          {
+            "t": "Entrée en vigueur, avec des précisions américaines sur les deux bases",
+            "t_en": "Entry into force, with US details on the two bases"
+          },
+          {
+            "t": "Entrée en vigueur sans précisions publiques sur les bases",
+            "t_en": "Entry into force without public details on the bases"
+          },
+          {
+            "t": "Notification retardée au-delà du 31 mars 2027",
+            "t_en": "Notification delayed beyond 31 March 2027"
+          }
+        ]
+      }
     }
   ]
 };

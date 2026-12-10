@@ -120,6 +120,19 @@
   footer{font-size:13px}
   [hidden]{display:none!important}
   .scroll{overflow-x:auto}
+  /* ---- Prospective ---- */
+  .prosp .q{border-left:3px solid var(--ochre);padding-left:12px;font-size:18px;color:#fff;margin:4px 0 6px}
+  .prosp table{background:none;font-size:15px}
+  .prosp td:first-child{white-space:nowrap}
+  .prosp td.k{text-align:right;white-space:nowrap}
+  .k-off{color:var(--green);border-color:rgba(62,224,143,.4)}
+  .k-ann{color:var(--cyan);border-color:var(--cyan-d)}
+  .k-ind{color:var(--ochre);border-color:rgba(255,182,39,.4)}
+  .k-tbd{color:var(--muted);border-color:rgba(127,151,166,.5)}
+  .scen{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin-bottom:14px}
+  .scen .box{margin:0;font-size:15px}
+  .scen b{font-family:var(--mono);color:var(--ochre);font-weight:400;margin-right:6px}
+  @media (max-width:560px){.prosp td.k{display:none}}
 
   /* ---- Carte ---- */
   .mtabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
@@ -202,6 +215,7 @@
       <div>
         <h2 data-i18n="h_change">Ce qui a changé</h2>
         <p id="d-change"></p>
+        <div class="prosp" id="d-prosp"></div>
         <h2 data-i18n="h_history">Historique</h2>
         <ol class="timeline" id="d-timeline"></ol>
       </div>
@@ -259,12 +273,14 @@
       <p><strong>La source d'abord.</strong> Chaque fait est rattaché à une source consultable. Les textes et déclarations des institutions sont privilégiés ; la presse et les centres de recherche complètent. Chaque source porte un repère de fiabilité : officiel, analyse, presse ou allégation.</p>
       <p><strong>Des faits, pas d'opinion.</strong> Les faits rapportés décrivent ce qui a été dit, décidé ou fait, à une date donnée. Toute analyse est clairement séparée des faits.</p>
       <p><strong>Les erreurs sont corrigées et signalées.</strong> Toute correction apparaît dans l'historique du dossier concerné.</p>
+      <p><strong>La prospective.</strong> Chaque dossier pose une question fermée, assortie d'une date limite. Les échéances portent une étiquette : <em>officielle</em> (date fixée par une institution), <em>annoncée</em> (date rapportée par une source, non fixée officiellement), <em>indicative</em> ou <em>à déterminer</em>. Les scénarios décrivent les issues possibles, sans les pondérer : une probabilité n'est donnée que si une méthode explicite et publiée la justifie. À la date limite, l'issue est vérifiée et publiée dans le dossier, avec sa source.</p>
     </div>
     <div class="prose" data-lang="en">
       <p><strong>Files tracked over time.</strong> Kriseis does not comment on the news as it happens: it follows specific files that matter to Europeans and keeps their memory. Each file shows what has changed, its dated history and upcoming deadlines.</p>
       <p><strong>Sources first.</strong> Every fact is linked to a source you can consult. Texts and statements from institutions come first; the press and think tanks complete them. Each source carries a reliability label: official, analysis, press or claim.</p>
       <p><strong>Facts, not opinions.</strong> The facts reported describe what was said, decided or done on a given date. Any analysis is clearly separated from the facts.</p>
       <p><strong>Errors are corrected and flagged.</strong> Any correction appears in the history of the file concerned.</p>
+      <p><strong>Foresight.</strong> Each file asks a closed question with a deadline. Upcoming dates carry a label: <em>official</em> (set by an institution), <em>announced</em> (reported by a source, not officially set), <em>indicative</em> or <em>to be determined</em>. Scenarios describe possible outcomes without weighting them: a probability is only given when an explicit, published method supports it. At the deadline, the outcome is checked and published in the file, with its source.</p>
     </div>
   </section>
 
@@ -312,7 +328,7 @@
 <noscript><p class="wrap" style="color:#ffb627">Ce site a besoin de JavaScript pour afficher les dossiers. / This site needs JavaScript to display the files.</p></noscript>
 
 
-<script src="data.js?v=20261210b"></script>
+<script src="data.js?v=20261210c"></script>
 <script src="carte-fond.js?v=20261210a"></script>
 <script>
 const DATA = window.KRISEIS;
@@ -330,7 +346,9 @@ const I18N = {
       h_map:"Carte des dossiers", lead_map:"Choisissez un dossier, puis cliquez sur un encadré pour lire ses développements.",
       mnote:"Fond Natural Earth (domaine public). Frontières selon le droit international : Crimée rattachée à l'Ukraine.", h_dossiers:"Dossiers suivis",
       back:"← Tous les dossiers", h_change:"Ce qui a changé", h_history:"Historique", h_onmap:"Sur la carte", onmap_p:"Pays concernés, repères et encadrés datés.", onmap_btn:"Voir sur la carte →",
-      h_watch:"Points à surveiller", h_prosp:"Prospective", h_rel:"Repères de fiabilité",
+      h_watch:"Points à surveiller", h_prosp:"Prospective", p_q:"Question suivie", p_dates:"Échéances", p_scen:"Scénarios", p_bilan:"Résultat",
+      p_open:"Issue vérifiée et publiée ici après le {d}.", p_yes:"Oui", p_no:"Non", p_tbd:"à déterminer", p_about:"vers le ",
+      k_off:"officielle", k_ann:"annoncée", k_ind:"indicative", k_tbd:"à déterminer", h_rel:"Repères de fiabilité",
       lead_chrono:"Tous les faits, tous dossiers confondus, du plus récent au plus ancien.", th_date:"Date", th_dossier:"Dossier", th_fait:"Fait", th_source:"Source",
       lead_sources:"Les sources utilisées, par ordre de fiabilité. La source officielle est toujours privilégiée ; une allégation reste signalée comme telle.", th_type:"Type", th_entrees:"Faits", th_dans:"Utilisée dans",
       legal:"Mentions légales", lead_acces:"Le site est en accès libre. La prospective est réservée aux abonnés et envoyée par e-mail.",
@@ -344,7 +362,9 @@ const I18N = {
       h_map:"Map of the files", lead_map:"Choose a file, then click a box to read its developments.",
       mnote:"Natural Earth base map (public domain). Borders according to international law: Crimea shown as part of Ukraine.", h_dossiers:"Tracked files",
       back:"← All files", h_change:"What has changed", h_history:"History", h_onmap:"On the map", onmap_p:"Countries concerned, markers and dated boxes.", onmap_btn:"View on the map →",
-      h_watch:"Points to watch", h_prosp:"Foresight", h_rel:"Reliability labels",
+      h_watch:"Points to watch", h_prosp:"Foresight", p_q:"Tracked question", p_dates:"Upcoming dates", p_scen:"Scenarios", p_bilan:"Outcome",
+      p_open:"Outcome checked and published here after {d}.", p_yes:"Yes", p_no:"No", p_tbd:"to be determined", p_about:"around ",
+      k_off:"official", k_ann:"announced", k_ind:"indicative", k_tbd:"to be determined", h_rel:"Reliability labels",
       lead_chrono:"All facts, across all files, from most recent to oldest.", th_date:"Date", th_dossier:"File", th_fait:"Fact", th_source:"Source",
       lead_sources:"The sources used, by order of reliability. Official sources always come first; a claim is always flagged as such.", th_type:"Type", th_entrees:"Facts", th_dans:"Used in",
       legal:"Legal notice", lead_acces:"The website is free to access. Foresight is reserved for subscribers and sent by email.",
@@ -598,6 +618,26 @@ function fillDossier(d){
   const w = L(d,"watch");
   $("d-watch").innerHTML = w.length ? w.map(x=>`<li>${esc(x)}</li>`).join("") : `<li>${t("none")}</li>`;
   $("d-map").hidden = !d.map; $("d-mapbox").hidden = !d.map;
+  fillProsp(d.prospective);
+}
+// Prospective : question datée, échéances étiquetées, scénarios, bilan (gratuit sur le site)
+const dmy = s => s.split("-").reverse().join("/");
+function pDate(x){
+  if (!x.d) return t("p_tbd");
+  if (x.d2){ const a=x.d.split("-"), b=x.d2.split("-"); return a[1]===b[1] ? `${a[2]}-${b[2]}/${a[1]}/${a[0]}` : `${dmy(x.d)}-${dmy(x.d2)}`; }
+  return (x.approx ? t("p_about") : "") + dmy(x.d);
+}
+function fillProsp(p){
+  const box = $("d-prosp");
+  if (!p){ box.innerHTML = ""; return; }
+  const dates = [...p.dates].sort((a,b)=>(a.d||"9999").localeCompare(b.d||"9999"));
+  const res = p.result ? `<p><strong>${t(p.result.answer==="oui"?"p_yes":"p_no")}</strong> (${fmt(p.result.date)}). ${esc(L(p.result,"note"))}</p>` : `<p>${t("p_open").replace("{d}", fmt(p.deadline))}</p>`;
+  box.innerHTML = `<h2>${t("h_prosp")}</h2>
+    <div class="box"><h3>${t("p_q")}</h3><p class="q">${esc(L(p,"q"))}</p></div>
+    <div class="box"><h3>${t("p_dates")}</h3><div class="scroll"><table>${dates.map(x=>`<tr><td>${pDate(x)}</td><td>${esc(L(x,"t"))}${x.url?`<div class="src">${srcHtml(x)}</div>`:""}</td><td class="k"><span class="rel k-${x.k}">${t("k_"+x.k)}</span></td></tr>`).join("")}</table></div></div>
+    <h3>${t("p_scen")}</h3>
+    <div class="scen">${p.scen.map((s,i)=>`<div class="box"><b>${"ABC"[i]}</b>${esc(L(s,"t"))}</div>`).join("")}</div>
+    <div class="box"><h3>${t("p_bilan")}</h3>${res}</div>`;
 }
 function openDossier(id){
   const d = DATA.dossiers.find(x=>x.id===id); if(!d) return;
