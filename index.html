@@ -130,18 +130,29 @@
   @media (max-width:640px){nav button{font-size:14px;letter-spacing:0;padding:8px 6px}}
   [hidden]{display:none!important}
   .scroll{overflow-x:auto}
-  /* ---- Frise des prochaines échéances ---- */
-  .frise{display:flex;gap:10px;overflow-x:auto;padding:2px 0 10px;margin:0 0 22px;scroll-snap-type:x proximity}
-  .frise .ev{flex:0 0 210px;scroll-snap-align:start;background:var(--panel);border:1px solid var(--cyan-d);border-top:3px solid var(--cyan);padding:10px 12px;text-align:left;font:inherit;color:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start}
-  .frise .ev.k-ann{border-top-color:var(--ochre)}
-  .frise .ev:hover{border-color:var(--cyan)}
-  .frise .ev time{display:block;font:13px var(--mono);color:var(--ochre);margin-bottom:4px}
-  .frise .ev span.l{display:block;font-size:15px;line-height:1.35;color:#fff}
-  .frise .ev .rel{margin:6px 0 0;display:inline-block}
-  .frise-h{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+  /* ---- Frise : règle des 30 prochains jours (choix du 10/12/2026) ---- */
+  .frise{background:var(--panel);border:1px solid var(--cyan-d);padding:12px 18px 14px;margin:0 0 24px}
+  .frise .bar{position:relative;height:84px;margin:6px 4px 26px;border-bottom:1px solid var(--cyan-d)}
+  .frise .tick{position:absolute;bottom:-20px;font:11px var(--mono);color:var(--muted);transform:translateX(-50%);white-space:nowrap}
+  .frise .tick::before{content:"";position:absolute;left:50%;top:-6px;height:5px;border-left:1px solid var(--cyan-d)}
+  .frise .dot{position:absolute;bottom:-6px;width:11px;height:11px;border-radius:50%;background:var(--cyan);transform:translateX(-50%)}
+  .frise .dot.k-ann{background:var(--ochre)}
+  .frise .today{position:absolute;bottom:0;height:84px;border-left:2px solid var(--red)}
+  .frise .today span{position:absolute;top:-2px;left:5px;font:11px var(--mono);color:var(--red);white-space:nowrap}
+  .frise .num{position:absolute;font:12px var(--mono);transform:translateX(-50%);color:var(--ink)}
+  .frise ol{margin:0;padding:0;list-style:none;columns:2;column-gap:28px;font-size:15px}
+  .frise li{break-inside:avoid;margin-bottom:7px;line-height:1.4}
+  .frise li button{background:none;border:0;padding:0;font:inherit;color:inherit;text-align:left;cursor:pointer}
+  .frise li button:hover .l{color:var(--cyan)}
+  .frise li b{font:12px var(--mono);color:#021014;background:var(--cyan);border-radius:50%;display:inline-block;width:19px;height:19px;text-align:center;line-height:19px;margin-right:6px}
+  .frise li b.k-ann{background:var(--ochre)}
+  .frise li time{font:13px var(--mono);color:var(--ochre);margin-right:6px}
+  .frise .leg{margin:8px 0 0;font-size:13px;color:var(--muted)}
+  .frise .leg i{display:inline-block;width:9px;height:9px;border-radius:50%;margin:0 4px 0 10px;background:var(--cyan)}
+  .frise .leg i.a{background:var(--ochre)}
+  .frise-h{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-top:6px}
   .frise-h p{margin:0;font-size:13px;color:var(--muted)}
-  .frise-h{margin-top:6px}
-  @media (max-width:560px){.frise-h p{display:none}.frise .ev{flex-basis:190px}}
+  @media (max-width:640px){.frise ol{columns:1}.frise-h p{display:none}.frise{padding:10px 12px}}
   /* ---- Prospective ---- */
   .prosp .q{border-left:3px solid var(--ochre);padding-left:12px;font-size:18px;color:#fff;margin:4px 0 6px}
   .prosp table{background:none;font-size:15px}
@@ -222,8 +233,8 @@
 
 <main class="wrap">
   <section id="v-dossiers">
-    <div class="frise-h"><h2 style="margin-top:0" data-i18n="h_frise">Prochaines échéances</h2><p data-i18n="frise_p">Officielles ou annoncées, avec leur source</p></div>
-    <div class="frise" id="frise" role="list"></div>
+    <div class="frise-h"><h2 style="margin-top:0" data-i18n="h_frise">Prochaines échéances</h2><p id="frise-p">Les 30 prochains jours</p></div>
+    <div class="frise" id="frise"></div>
     <h1 data-i18n="h_situation">Situation Europe</h1>
     <p class="lead" data-i18n="lead_home">Les dossiers qui engagent les Européens, suivis dans la durée : ce qui a changé, l'historique daté et les sources. Les plus récents d'abord.</p>
     <div class="grid" id="dossier-list"></div>
@@ -359,7 +370,7 @@
 <noscript><p class="wrap" style="color:#ffb627">Ce site a besoin de JavaScript pour afficher les dossiers. / This site needs JavaScript to display the files.</p></noscript>
 
 
-<script src="data.js?v=20261210d"></script>
+<script src="data.js?v=20261210e"></script>
 <script src="carte-fond.js?v=20261210a"></script>
 <script>
 const DATA = window.KRISEIS;
@@ -377,7 +388,7 @@ const I18N = {
       h_map:"Carte des dossiers", lead_map:"Choisissez un dossier, puis cliquez sur un encadré pour lire ses développements.",
       mnote:"Fond Natural Earth (domaine public). Frontières selon le droit international : Crimée rattachée à l'Ukraine.", h_dossiers:"Dossiers suivis",
       back:"← Tous les dossiers", h_change:"Ce qui a changé", h_history:"Historique", h_onmap:"Sur la carte", onmap_p:"Pays concernés, repères et encadrés datés.", onmap_btn:"Voir sur la carte →",
-      h_frise:"Prochaines échéances", frise_p:"Officielles ou annoncées, avec leur source", h_watch:"Points à surveiller", h_prosp:"Prospective", p_q:"Question suivie", p_dates:"Échéances", p_scen:"Scénarios", p_bilan:"Résultat",
+      h_frise:"Prochaines échéances", frise_p:"Les 30 prochains jours", today:"aujourd'hui", h_watch:"Points à surveiller", h_prosp:"Prospective", p_q:"Question suivie", p_dates:"Échéances", p_scen:"Scénarios", p_bilan:"Résultat",
       p_open:"Issue vérifiée et publiée ici après le {d}.", p_yes:"Oui", p_no:"Non", p_tbd:"à déterminer", p_about:"vers le ",
       k_off:"officielle", k_ann:"annoncée", k_ind:"indicative", k_tbd:"à déterminer", h_rel:"Repères de fiabilité",
       lead_chrono:"Tous les faits, tous dossiers confondus, du plus récent au plus ancien.", th_date:"Date", th_dossier:"Dossier", th_fait:"Fait", th_source:"Source",
@@ -393,7 +404,7 @@ const I18N = {
       h_map:"Map of the files", lead_map:"Choose a file, then click a box to read its developments.",
       mnote:"Natural Earth base map (public domain). Borders according to international law: Crimea shown as part of Ukraine.", h_dossiers:"Tracked files",
       back:"← All files", h_change:"What has changed", h_history:"History", h_onmap:"On the map", onmap_p:"Countries concerned, markers and dated boxes.", onmap_btn:"View on the map →",
-      h_frise:"Coming up", frise_p:"Official or announced, with their source", h_watch:"Points to watch", h_prosp:"Foresight", p_q:"Tracked question", p_dates:"Upcoming dates", p_scen:"Scenarios", p_bilan:"Outcome",
+      h_frise:"Coming up", frise_p:"The next 30 days", today:"today", h_watch:"Points to watch", h_prosp:"Foresight", p_q:"Tracked question", p_dates:"Upcoming dates", p_scen:"Scenarios", p_bilan:"Outcome",
       p_open:"Outcome checked and published here after {d}.", p_yes:"Yes", p_no:"No", p_tbd:"to be determined", p_about:"around ",
       k_off:"official", k_ann:"announced", k_ind:"indicative", k_tbd:"to be determined", h_rel:"Reliability labels",
       lead_chrono:"All facts, across all files, from most recent to oldest.", th_date:"Date", th_dossier:"File", th_fait:"Fact", th_source:"Source",
@@ -640,7 +651,7 @@ function show(view){
   document.querySelectorAll("main > section").forEach(s=>s.hidden = s.id !== "v-"+view);
   document.querySelectorAll("header nav button").forEach(b=>b.setAttribute("aria-current", b.dataset.go===view || (view==="dossier" && b.dataset.go==="dossiers") ? "page" : "false"));
   window.scrollTo(0,0);
-  if (view==="dossiers") renderMap();
+  if (view==="dossiers") { renderMap(); renderFrise(); }
 }
 function fillDossier(d){
   $("d-title").textContent = typo(L(d,"title"));
@@ -652,17 +663,31 @@ function fillDossier(d){
   $("d-map").hidden = !d.map; $("d-mapbox").hidden = !d.map;
   fillProsp(d.prospective);
 }
-// Frise : prochaines échéances internationales (les dates passées disparaissent d'elles-mêmes)
+// Frise : règle des 30 prochains jours. Fenêtre élargie (120 jours au plus) s'il y a moins de 3 échéances ; les dates passées disparaissent d'elles-mêmes.
 function renderFrise(){
-  const today = new Date().toISOString().slice(0,10);
-  const ev = (DATA.agenda||[]).filter(x=>(x.d2||x.d)>=today).sort((a,b)=>a.d.localeCompare(b.d)).slice(0,10);
-  $("frise").innerHTML = ev.map(x=>{
-    const tag = `<span class="rel k-${x.k}">${t("k_"+x.k)}</span>`;
-    const inner = `<time datetime="${x.d}">${pDate(x)}</time><span class="l">${esc(L(x,"t"))}</span>${tag}`;
-    return x.dossier ? `<button class="ev k-${x.k}" role="listitem" data-dossier="${x.dossier}" title="${esc(x.src)}">${inner}</button>`
-                     : `<a class="ev k-${x.k}" role="listitem" href="${esc(x.url)}" target="_blank" rel="noopener" title="${esc(x.src)}" style="text-decoration:none">${inner}</a>`;
-  }).join("");
-  $("frise").previousElementSibling.hidden = $("frise").hidden = !ev.length;
+  const now = new Date(); now.setHours(0,0,0,0);
+  const iso = d => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+  const today = iso(now), day = s => Math.round((new Date(s+"T00:00:00") - now)/864e5);
+  const up = (DATA.agenda||[]).filter(x=>(x.d2||x.d)>=today).sort((a,b)=>a.d.localeCompare(b.d));
+  let N = 30;
+  if (up.filter(x=>day(x.d)<=N).length < 3 && up.length) N = Math.min(120, Math.max(30, day(up[Math.min(2,up.length-1)].d)+3));
+  const ev = up.filter(x=>day(x.d)<=N);
+  const box = $("frise"); box.previousElementSibling.hidden = box.hidden = !ev.length;
+  if (!ev.length) return;
+  const pos = x => Math.max(0, day(x.d))/N*100;
+  const step = N<=35 ? 5 : N<=70 ? 10 : 20;
+  let ticks = "";
+  for (let i=step;i<N;i+=step){ const d = new Date(+now + i*864e5); ticks += `<span class="tick" style="left:${i/N*100}%">${String(d.getDate()).padStart(2,"0")}/${String(d.getMonth()+1).padStart(2,"0")}</span>`; }
+  // Numéros empilés quand deux dates sont proches
+  const thr = Math.max(4.5, 24/((box.clientWidth||900)-40)*100); const lv = []; let marks = "";
+  ev.forEach((x,i)=>{ const p = pos(x); let l = 0; while (lv[l] != null && p - lv[l] < thr) l++; lv[l] = p;
+    marks += `<span class="dot k-${x.k}" style="left:${p}%"></span><span class="num" style="left:${p}%;bottom:${10+l*16}px">${i+1}</span>`; });
+
+  box.innerHTML = `<div class="bar"><div class="today" style="left:0"><span>${t("today")}</span></div>${ticks}${marks}</div>
+    <ol>${ev.map((x,i)=>{ const inner = `<b class="k-${x.k}">${i+1}</b><time datetime="${x.d}">${pDate(x)}</time><span class="l">${esc(L(x,"t"))}</span>`;
+      return `<li>${x.dossier ? `<button data-dossier="${x.dossier}" title="${esc(x.src)}">${inner}</button>` : `<a href="${esc(x.url)}" target="_blank" rel="noopener" title="${esc(x.src)}" style="color:inherit;text-decoration:none">${inner}</a>`}</li>`; }).join("")}</ol>
+    <p class="leg"><i></i>${t("k_off")}<i class="a"></i>${t("k_ann")}</p>`;
+  $("frise-p").textContent = N===30 ? t("frise_p") : (LANG==="en" ? `The next ${N} days` : `Les ${N} prochains jours`);
 }
 // Prospective : question datée, échéances étiquetées, scénarios, bilan (gratuit sur le site)
 function dmy(s){ return s.split("-").reverse().join("/"); }
