@@ -130,6 +130,18 @@
   @media (max-width:640px){nav button{font-size:14px;letter-spacing:0;padding:8px 6px}}
   [hidden]{display:none!important}
   .scroll{overflow-x:auto}
+  /* ---- Frise des prochaines échéances ---- */
+  .frise{display:flex;gap:10px;overflow-x:auto;padding:2px 0 10px;margin:0 0 22px;scroll-snap-type:x proximity}
+  .frise .ev{flex:0 0 210px;scroll-snap-align:start;background:var(--panel);border:1px solid var(--cyan-d);border-top:3px solid var(--cyan);padding:10px 12px;text-align:left;font:inherit;color:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start}
+  .frise .ev.k-ann{border-top-color:var(--ochre)}
+  .frise .ev:hover{border-color:var(--cyan)}
+  .frise .ev time{display:block;font:13px var(--mono);color:var(--ochre);margin-bottom:4px}
+  .frise .ev span.l{display:block;font-size:15px;line-height:1.35;color:#fff}
+  .frise .ev .rel{margin:6px 0 0;display:inline-block}
+  .frise-h{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+  .frise-h p{margin:0;font-size:13px;color:var(--muted)}
+  .frise-h{margin-top:6px}
+  @media (max-width:560px){.frise-h p{display:none}.frise .ev{flex-basis:190px}}
   /* ---- Prospective ---- */
   .prosp .q{border-left:3px solid var(--ochre);padding-left:12px;font-size:18px;color:#fff;margin:4px 0 6px}
   .prosp table{background:none;font-size:15px}
@@ -204,6 +216,8 @@
 
 <main class="wrap">
   <section id="v-dossiers">
+    <div class="frise-h"><h2 style="margin-top:0" data-i18n="h_frise">Prochaines échéances</h2><p data-i18n="frise_p">Officielles ou annoncées, avec leur source</p></div>
+    <div class="frise" id="frise" role="list"></div>
     <h1 data-i18n="h_situation">Situation Europe</h1>
     <p class="lead" data-i18n="lead_home">Les dossiers qui engagent les Européens, suivis dans la durée : ce qui a changé, l'historique daté et les sources. Les plus récents d'abord.</p>
     <div class="grid" id="dossier-list"></div>
@@ -338,7 +352,7 @@
 <noscript><p class="wrap" style="color:#ffb627">Ce site a besoin de JavaScript pour afficher les dossiers. / This site needs JavaScript to display the files.</p></noscript>
 
 
-<script src="data.js?v=20261210c"></script>
+<script src="data.js?v=20261210d"></script>
 <script src="carte-fond.js?v=20261210a"></script>
 <script>
 const DATA = window.KRISEIS;
@@ -356,7 +370,7 @@ const I18N = {
       h_map:"Carte des dossiers", lead_map:"Choisissez un dossier, puis cliquez sur un encadré pour lire ses développements.",
       mnote:"Fond Natural Earth (domaine public). Frontières selon le droit international : Crimée rattachée à l'Ukraine.", h_dossiers:"Dossiers suivis",
       back:"← Tous les dossiers", h_change:"Ce qui a changé", h_history:"Historique", h_onmap:"Sur la carte", onmap_p:"Pays concernés, repères et encadrés datés.", onmap_btn:"Voir sur la carte →",
-      h_watch:"Points à surveiller", h_prosp:"Prospective", p_q:"Question suivie", p_dates:"Échéances", p_scen:"Scénarios", p_bilan:"Résultat",
+      h_frise:"Prochaines échéances", frise_p:"Officielles ou annoncées, avec leur source", h_watch:"Points à surveiller", h_prosp:"Prospective", p_q:"Question suivie", p_dates:"Échéances", p_scen:"Scénarios", p_bilan:"Résultat",
       p_open:"Issue vérifiée et publiée ici après le {d}.", p_yes:"Oui", p_no:"Non", p_tbd:"à déterminer", p_about:"vers le ",
       k_off:"officielle", k_ann:"annoncée", k_ind:"indicative", k_tbd:"à déterminer", h_rel:"Repères de fiabilité",
       lead_chrono:"Tous les faits, tous dossiers confondus, du plus récent au plus ancien.", th_date:"Date", th_dossier:"Dossier", th_fait:"Fait", th_source:"Source",
@@ -372,7 +386,7 @@ const I18N = {
       h_map:"Map of the files", lead_map:"Choose a file, then click a box to read its developments.",
       mnote:"Natural Earth base map (public domain). Borders according to international law: Crimea shown as part of Ukraine.", h_dossiers:"Tracked files",
       back:"← All files", h_change:"What has changed", h_history:"History", h_onmap:"On the map", onmap_p:"Countries concerned, markers and dated boxes.", onmap_btn:"View on the map →",
-      h_watch:"Points to watch", h_prosp:"Foresight", p_q:"Tracked question", p_dates:"Upcoming dates", p_scen:"Scenarios", p_bilan:"Outcome",
+      h_frise:"Coming up", frise_p:"Official or announced, with their source", h_watch:"Points to watch", h_prosp:"Foresight", p_q:"Tracked question", p_dates:"Upcoming dates", p_scen:"Scenarios", p_bilan:"Outcome",
       p_open:"Outcome checked and published here after {d}.", p_yes:"Yes", p_no:"No", p_tbd:"to be determined", p_about:"around ",
       k_off:"official", k_ann:"announced", k_ind:"indicative", k_tbd:"to be determined", h_rel:"Reliability labels",
       lead_chrono:"All facts, across all files, from most recent to oldest.", th_date:"Date", th_dossier:"File", th_fait:"Fact", th_source:"Source",
@@ -412,6 +426,7 @@ function renderTexts(){
       ${d.events.length} ${t("entries")} · <span style="white-space:nowrap">${t("upd")} ${fmt(d.updated)}</span></div>
       <div class="change">${esc(L(d,"change"))}</div>
     </button>`).join("");
+  renderFrise();
   const all = DATA.dossiers.flatMap(d=>d.events.map(e=>({...e, dossier:L(d,"title")}))).sort(byDate);
   $("chrono-body").innerHTML = all.map(e=>`<tr><td style="white-space:nowrap">${fmt(e.date)}</td><td>${esc(e.dossier)}</td><td>${esc(L(e,"text"))}</td><td>${srcHtml(e)}</td></tr>`).join("");
   const srcMap = {};
@@ -630,8 +645,20 @@ function fillDossier(d){
   $("d-map").hidden = !d.map; $("d-mapbox").hidden = !d.map;
   fillProsp(d.prospective);
 }
+// Frise : prochaines échéances internationales (les dates passées disparaissent d'elles-mêmes)
+function renderFrise(){
+  const today = new Date().toISOString().slice(0,10);
+  const ev = (DATA.agenda||[]).filter(x=>(x.d2||x.d)>=today).sort((a,b)=>a.d.localeCompare(b.d)).slice(0,10);
+  $("frise").innerHTML = ev.map(x=>{
+    const tag = `<span class="rel k-${x.k}">${t("k_"+x.k)}</span>`;
+    const inner = `<time datetime="${x.d}">${pDate(x)}</time><span class="l">${esc(L(x,"t"))}</span>${tag}`;
+    return x.dossier ? `<button class="ev k-${x.k}" role="listitem" data-dossier="${x.dossier}" title="${esc(x.src)}">${inner}</button>`
+                     : `<a class="ev k-${x.k}" role="listitem" href="${esc(x.url)}" target="_blank" rel="noopener" title="${esc(x.src)}" style="text-decoration:none">${inner}</a>`;
+  }).join("");
+  $("frise").previousElementSibling.hidden = $("frise").hidden = !ev.length;
+}
 // Prospective : question datée, échéances étiquetées, scénarios, bilan (gratuit sur le site)
-const dmy = s => s.split("-").reverse().join("/");
+function dmy(s){ return s.split("-").reverse().join("/"); }
 function pDate(x){
   if (!x.d) return t("p_tbd");
   if (x.d2){ const a=x.d.split("-"), b=x.d2.split("-"); return a[1]===b[1] ? `${a[2]}-${b[2]}/${a[1]}/${a[0]}` : `${dmy(x.d)}-${dmy(x.d2)}`; }

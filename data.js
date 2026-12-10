@@ -5,6 +5,129 @@
 // Bilingue : chaque texte français a son équivalent anglais dans un champ suffixé _en (title_en, change_en, watch_en, text_en, name_en, t_en) ; dans la légende : [style, "texte FR", "texte EN"]. Toute nouvelle entrée doit fournir les deux langues ; à défaut, le site affiche le français.
 window.KRISEIS = {
   "updated": "2026-12-10",
+  "agenda": [
+    {
+      "d": "2026-12-11",
+      "k": "ann",
+      "t": "Ambassadeurs des 27 : nouvel essai sur le 22e paquet de sanctions",
+      "t_en": "EU ambassadors: new attempt on the 22nd sanctions package",
+      "dossier": "sanctions",
+      "src": "Euronews",
+      "url": "https://www.euronews.com/2026/12/10/bulgaria-and-denmark-hold-up-new-eu-sanctions-package-against-russia",
+      "rel": "press"
+    },
+    {
+      "d": "2026-12-14",
+      "k": "off",
+      "t": "Conseil Affaires étrangères de l'UE",
+      "t_en": "EU Foreign Affairs Council",
+      "dossier": "sanctions",
+      "src": "Conseil de l'UE",
+      "url": "https://www.consilium.europa.eu/en/meetings/fac/2026/12/14/",
+      "rel": "off"
+    },
+    {
+      "d": "2026-12-15",
+      "k": "ann",
+      "t": "Conférences d'adhésion attendues avec l'Ukraine et la Moldavie",
+      "t_en": "Accession conferences expected with Ukraine and Moldova",
+      "dossier": "elargissement",
+      "src": "European Western Balkans",
+      "url": "https://europeanwesternbalkans.com/2026/12/10/eu-enlargement-faces-a-crucial-year-end-test/",
+      "rel": "press"
+    },
+    {
+      "d": "2026-12-16",
+      "approx": true,
+      "k": "ann",
+      "t": "Allocations du second appel SAFE",
+      "t_en": "Second SAFE call allocations",
+      "dossier": "safe",
+      "src": "Commission européenne, DG DEFIS",
+      "url": "https://defence-industry-space.ec.europa.eu/commission-receives-expressions-interest-9-member-states-allocate-remaining-safe-loans-2026-12-02_en",
+      "rel": "off"
+    },
+    {
+      "d": "2026-12-17",
+      "d2": "2026-12-18",
+      "k": "off",
+      "t": "Conseil européen, Bruxelles",
+      "t_en": "European Council, Brussels",
+      "dossier": "ukraine-financement",
+      "src": "Conseil européen",
+      "url": "https://www.consilium.europa.eu/en/meetings/european-council/2026/12/17-18/",
+      "rel": "off"
+    },
+    {
+      "d": "2027-01-01",
+      "k": "off",
+      "t": "La Lituanie prend la présidence du Conseil de l'UE",
+      "t_en": "Lithuania takes over the EU Council presidency",
+      "src": "Conseil de l'UE (programme du trio)",
+      "url": "https://irish-presidency.consilium.europa.eu/en/programme/trio-programme-1-july-2026-31-december-2027/",
+      "rel": "off"
+    },
+    {
+      "d": "2027-01-01",
+      "k": "off",
+      "t": "Interdiction du GNL russe sous contrat à long terme",
+      "t_en": "Ban on Russian LNG under long-term contracts",
+      "dossier": "energie-russe",
+      "src": "Parlement européen, OEIL",
+      "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-document-summary/pdf?id=1885505",
+      "rel": "off"
+    },
+    {
+      "d": "2027-04-18",
+      "k": "off",
+      "t": "Présidentielle française, premier tour",
+      "t_en": "French presidential election, first round",
+      "dossier": "dissuasion",
+      "src": "info.gouv.fr",
+      "url": "https://www.info.gouv.fr/actualite/presidentielle-2027-date-a-retenir-et-informations-cles",
+      "rel": "off"
+    },
+    {
+      "d": "2027-05-02",
+      "k": "off",
+      "t": "Présidentielle française, second tour",
+      "t_en": "French presidential election, second round",
+      "dossier": "dissuasion",
+      "src": "info.gouv.fr",
+      "url": "https://www.info.gouv.fr/actualite/presidentielle-2027-date-a-retenir-et-informations-cles",
+      "rel": "off"
+    },
+    {
+      "d": "2027-07-01",
+      "k": "ann",
+      "t": "Second rapport de l'ACER sur le gaz russe",
+      "t_en": "Second ACER report on Russian gas",
+      "dossier": "energie-russe",
+      "src": "ACER",
+      "url": "https://www.acer.europa.eu/news/acer-tracks-remaining-russian-gas-contracts-eu-during-phase-out-russian-gas-imports",
+      "rel": "off"
+    },
+    {
+      "d": "2027-07-31",
+      "k": "off",
+      "t": "Échéance actuelle des sanctions économiques de l'UE contre la Russie",
+      "t_en": "Current expiry of EU economic sanctions on Russia",
+      "dossier": "sanctions",
+      "src": "SEAE",
+      "url": "https://eeas.europa.eu/delegations/ukraine/russia%E2%80%99s-war-aggression-against-ukraine-council-extends-economic-sanctions-another-year_en",
+      "rel": "off"
+    },
+    {
+      "d": "2027-09-30",
+      "k": "off",
+      "t": "Interdiction du gaz russe par gazoduc sous contrat à long terme",
+      "t_en": "Ban on Russian pipeline gas under long-term contracts",
+      "dossier": "energie-russe",
+      "src": "Parlement européen, OEIL",
+      "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-document-summary/pdf?id=1885505",
+      "rel": "off"
+    }
+  ],
   "dossiers": [
     {
       "id": "ukraine-financement",
