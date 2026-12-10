@@ -160,7 +160,7 @@
       <button data-go="chrono" data-i18n="nav_chrono">Chronologie</button>
       <button data-go="sources" data-i18n="nav_sources">Sources</button>
       <button data-go="methode" data-i18n="nav_methode">Méthode</button>
-      <button data-go="acces" data-i18n="nav_acces">Accès</button>
+      <!-- Onglet Accès masqué jusqu'au lancement de l'offre e-mail (décision du 10/12/2026) -->
     </nav>
   </div>
 </header>
@@ -199,7 +199,8 @@
           <h3 data-i18n="h_watch">Points à surveiller</h3>
           <ul id="d-watch"></ul>
         </div>
-        <div class="box">
+        <!-- Encadré Prospective masqué jusqu'au lancement de l'offre e-mail -->
+        <div class="box" hidden>
           <h3 data-i18n="h_prosp">Prospective</h3>
           <p data-lang="fr">Scénarios chiffrés, indicateurs et bilan des prévisions passées : envoyés par e-mail aux abonnés. <a href="#acces" data-go="acces">En savoir plus</a></p>
           <p data-lang="en">Quantified scenarios, indicators and a review of past forecasts: sent by email to subscribers. <a href="#acces" data-go="acces">Learn more</a></p>
@@ -240,13 +241,13 @@
     <div class="prose" data-lang="fr">
       <p><strong>Des dossiers suivis dans la durée.</strong> Kriseis ne commente pas l'actualité au fil de l'eau : il suit des dossiers précis qui engagent les Européens, et en garde la mémoire. Chaque dossier indique ce qui a changé, son historique daté et les échéances à venir.</p>
       <p><strong>La source d'abord.</strong> Chaque fait est rattaché à une source consultable. Les textes et déclarations des institutions sont privilégiés ; la presse et les centres de recherche complètent. Chaque source porte un repère de fiabilité : officiel, analyse, presse ou allégation.</p>
-      <p><strong>Des faits, pas d'opinion.</strong> Les entrées décrivent ce qui a été dit, décidé ou fait, à une date donnée. L'analyse et la prospective sont réservées à l'e-mail des abonnés, clairement séparées des faits.</p>
+      <p><strong>Des faits, pas d'opinion.</strong> Les entrées décrivent ce qui a été dit, décidé ou fait, à une date donnée. Toute analyse est clairement séparée des faits.</p>
       <p><strong>Les erreurs sont corrigées et signalées.</strong> Toute correction apparaît dans l'historique du dossier concerné.</p>
     </div>
     <div class="prose" data-lang="en">
       <p><strong>Files tracked over time.</strong> Kriseis does not comment on the news as it happens: it follows specific files that matter to Europeans and keeps their memory. Each file shows what has changed, its dated history and upcoming deadlines.</p>
       <p><strong>Sources first.</strong> Every fact is linked to a source you can consult. Texts and statements from institutions come first; the press and think tanks complete them. Each source carries a reliability label: official, analysis, press or claim.</p>
-      <p><strong>Facts, not opinions.</strong> Entries describe what was said, decided or done on a given date. Analysis and foresight are reserved for the subscriber email, clearly separated from the facts.</p>
+      <p><strong>Facts, not opinions.</strong> Entries describe what was said, decided or done on a given date. Any analysis is clearly separated from the facts.</p>
       <p><strong>Errors are corrected and flagged.</strong> Any correction appears in the history of the file concerned.</p>
     </div>
   </section>
@@ -270,6 +271,7 @@
     </div>
   </section>
 
+  <!-- Page Accès conservée mais inaccessible jusqu'au lancement de l'offre e-mail -->
   <section id="v-acces" hidden>
     <h1 data-i18n="nav_acces">Accès</h1>
     <p class="lead" data-i18n="lead_acces">Le site est en accès libre. La prospective est réservée aux abonnés et envoyée par e-mail.</p>
@@ -601,7 +603,7 @@ document.addEventListener("click", e=>{
   const g = e.target.closest("[data-go]"); if(g){ e.preventDefault(); show(g.dataset.go); history.replaceState(null,"",g.dataset.go==="dossiers"?location.pathname+location.search:"#"+g.dataset.go); return; }
   const c = e.target.closest("[data-dossier]"); if(c){ openDossier(c.dataset.dossier); }
 });
-const VIEWS = ["chrono","sources","methode","acces","legal"];
+const VIEWS = ["chrono","sources","methode","legal"]; // "acces" à rajouter au lancement de l'offre e-mail
 function route(){
   const h = location.hash.slice(1);
   if (h && DATA.dossiers.some(d=>d.id===h)) openDossier(h); else if (VIEWS.includes(h)) show(h); else show("dossiers");
