@@ -1274,6 +1274,84 @@ window.KRISEIS = {
         "Possible publication of the National Resilience Strategy, currently classified",
         "Future National Defence and Security Plan (PDSN)"
       ]
+    },
+    {
+      "id": "groenland",
+      "zones": [
+        "304",
+        "208"
+      ],
+      "places": [
+        {
+          "name": "Narsarsuaq — future base américaine",
+          "lat": 61.16,
+          "lon": -45.43,
+          "name_en": "Narsarsuaq — planned US base"
+        },
+        {
+          "name": "Mestersvig — future base américaine",
+          "lat": 72.24,
+          "lon": -23.93,
+          "name_en": "Mestersvig — planned US base"
+        },
+        {
+          "name": "Pituffik — base spatiale américaine",
+          "lat": 76.53,
+          "lon": -68.7,
+          "name_en": "Pituffik — US Space Base"
+        }
+      ],
+      "title": "Groenland : accord de défense avec les États-Unis",
+      "status": "actif",
+      "since": "2026-09-22",
+      "updated": "2026-12-10",
+      "change": "L'accord est en phase de mise en œuvre. Le Premier ministre groenlandais dit ignorer l'ampleur et les intentions américaines pour les deux nouvelles bases prévues, à Narsarsuaq et Mestersvig.",
+      "watch": [
+        "Précisions américaines sur les bases de Narsarsuaq et Mestersvig",
+        "Entrée en vigueur de l'accord (notification diplomatique du Danemark aux États-Unis)",
+        "Suites des réunions trilatérales de mise en œuvre"
+      ],
+      "events": [
+        {
+          "date": "2026-12-08",
+          "text": "Première réunion de mise en œuvre entre diplomates groenlandais, danois et américains. Le lendemain, à Copenhague, le Premier ministre Jens-Frederik Nielsen déclare ne pas connaître « l'ampleur ni les intentions » des États-Unis pour les deux nouvelles bases.",
+          "src": "The Local (AFP)",
+          "url": "https://www.thelocal.dk/20261210/greenland-pm-needs-to-know-american-intentions-for-new-military-bases",
+          "rel": "press",
+          "text_en": "First implementation meeting between Greenlandic, Danish and US diplomats. The next day in Copenhagen, Prime Minister Jens-Frederik Nielsen says he does not know \"the scale or intentions\" of the US for the two new bases."
+        },
+        {
+          "date": "2026-11-19",
+          "text": "Le Parlement danois ratifie l'accord à l'unanimité (109 voix pour, aucune contre). L'accord entre en vigueur après notification diplomatique du Danemark aux États-Unis.",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/19/denmark-parliament-approves-security-deal-with-greenland-and-us",
+          "rel": "press",
+          "text_en": "The Danish Parliament ratifies the agreement unanimously (109 votes in favour, none against). It enters into force once Denmark notifies the United States through a diplomatic note."
+        },
+        {
+          "date": "2026-11-03",
+          "text": "Le Parlement du Groenland approuve l'accord (16 voix pour, 7 abstentions).",
+          "src": "Belfer Center",
+          "url": "https://www.belfercenter.org/2026-us-greenland-defense-agreement-explained",
+          "rel": "analyse",
+          "text_en": "Greenland's Parliament approves the agreement (16 votes in favour, 7 abstentions)."
+        },
+        {
+          "date": "2026-09-22",
+          "text": "À New York, les États-Unis, le Danemark et le Groenland signent un accord qui complète celui de 1951. Il autorise deux nouvelles bases américaines, à Narsarsuaq (sud) et Mestersvig (est), en plus de Pituffik, et réaffirme la souveraineté danoise.",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/9/22/us-signs-tremendous-arctic-security-deal-with-denmark-greenland",
+          "rel": "press",
+          "text_en": "In New York, the United States, Denmark and Greenland sign an agreement supplementing the 1951 accord. It allows two new US bases, at Narsarsuaq (south) and Mestersvig (east), in addition to Pituffik, and reaffirms Danish sovereignty."
+        }
+      ],
+      "title_en": "Greenland: defence agreement with the United States",
+      "change_en": "The agreement is being implemented. Greenland's Prime Minister says he does not know the scale or US intentions for the two planned new bases, at Narsarsuaq and Mestersvig.",
+      "watch_en": [
+        "US details on the Narsarsuaq and Mestersvig bases",
+        "Entry into force (Denmark's diplomatic notification to the United States)",
+        "Follow-up to the trilateral implementation meetings"
+      ]
     }
   ]
 };
