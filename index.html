@@ -168,14 +168,16 @@
 <main class="wrap">
   <section id="v-dossiers">
     <h1 data-i18n="h_situation">Situation Europe</h1>
-    <p class="lead" data-i18n="lead_home">Les dossiers qui engagent les Européens, suivis dans la durée. Sur la carte, choisissez un dossier dans le cadre « Dossiers », puis cliquez sur un encadré pour lire ses développements.</p>
+    <p class="lead" data-i18n="lead_home">Les dossiers qui engagent les Européens, suivis dans la durée : ce qui a changé, l'historique daté et les sources. Les plus récents d'abord.</p>
+    <div class="grid" id="dossier-list"></div>
+
+    <!-- Carte sous les dossiers (décision du 10/12/2026) -->
+    <h2 data-i18n="h_map">Carte des dossiers</h2>
+    <p class="lead" data-i18n="lead_map">Choisissez un dossier, puis cliquez sur un encadré pour lire ses développements.</p>
     <nav class="mtabs" id="mtabs" aria-label="Dossiers"></nav>
     <figure class="mapfig"><svg id="map" viewBox="0 0 1000 780" role="img" aria-label="Carte"></svg></figure>
     <div class="mcards" id="mcards"></div>
     <p class="mnote" data-i18n="mnote">Fond Natural Earth (domaine public). Frontières selon le droit international : Crimée rattachée à l'Ukraine.</p>
-
-    <h2 data-i18n="h_dossiers">Dossiers suivis</h2>
-    <div class="grid" id="dossier-list"></div>
   </section>
 
   <section id="v-dossier" hidden>
@@ -310,7 +312,8 @@ const byDate = (a,b) => b.date.localeCompare(a.date);
 // ================= Langue =================
 const I18N = {
   fr:{tagline:"// veille européenne", nav_dossiers:"Dossiers suivis", nav_chrono:"Chronologie", nav_sources:"Sources", nav_methode:"Méthode", nav_acces:"Accès",
-      h_situation:"Situation Europe", lead_home:"Les dossiers qui engagent les Européens, suivis dans la durée. Sur la carte, choisissez un dossier dans le cadre « Dossiers », puis cliquez sur un encadré pour lire ses développements.",
+      h_situation:"Situation Europe", lead_home:"Les dossiers qui engagent les Européens, suivis dans la durée : ce qui a changé, l'historique daté et les sources. Les plus récents d'abord.",
+      h_map:"Carte des dossiers", lead_map:"Choisissez un dossier, puis cliquez sur un encadré pour lire ses développements.",
       mnote:"Fond Natural Earth (domaine public). Frontières selon le droit international : Crimée rattachée à l'Ukraine.", h_dossiers:"Dossiers suivis",
       back:"← Tous les dossiers", h_change:"Ce qui a changé", h_history:"Historique", h_onmap:"Sur la carte", onmap_p:"Pays concernés, repères et encadrés datés.", onmap_btn:"Voir sur la carte →",
       h_watch:"Points à surveiller", h_prosp:"Prospective", h_rel:"Repères de fiabilité",
@@ -323,7 +326,8 @@ const I18N = {
       m_credit:"KRISEIS // FAITS SOURCÉS AU {d} // FOND NATURAL EARTH", m_err:"La carte n'a pas pu être chargée.", m_aria:"Carte thématique des dossiers européens", m_leg_card:"Légende",
       lang_btn:"EN", lang_aria:"Switch to English", title:"Kriseis — veille européenne : suivi et prospective"},
   en:{tagline:"// European watch", nav_dossiers:"Tracked files", nav_chrono:"Timeline", nav_sources:"Sources", nav_methode:"Method", nav_acces:"Access",
-      h_situation:"Europe situation", lead_home:"The files that matter to Europeans, tracked over time. On the map, choose a file in the “Files” panel, then click a box to read its developments.",
+      h_situation:"Europe situation", lead_home:"The files that matter to Europeans, tracked over time: what has changed, dated history and sources. Most recent first.",
+      h_map:"Map of the files", lead_map:"Choose a file, then click a box to read its developments.",
       mnote:"Natural Earth base map (public domain). Borders according to international law: Crimea shown as part of Ukraine.", h_dossiers:"Tracked files",
       back:"← All files", h_change:"What has changed", h_history:"History", h_onmap:"On the map", onmap_p:"Countries concerned, markers and dated boxes.", onmap_btn:"View on the map →",
       h_watch:"Points to watch", h_prosp:"Foresight", h_rel:"Reliability labels",
