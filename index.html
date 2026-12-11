@@ -203,7 +203,7 @@
   .dfiche li{margin:3px 0}
   .dfiche .dlinks{font-size:14px;margin:0}
   .dfiche .muted{color:var(--muted)}
-  .ico{width:1.35em;height:1.35em;vertical-align:-.28em;margin-right:.45em;fill:none;stroke:var(--cyan);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+  .ico{width:1.35em;height:1.35em;vertical-align:-.28em;margin-right:.45em;fill:none;stroke:var(--cyan);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none;color:var(--cyan)}
   .mnote{font-size:12px;color:var(--muted);margin:8px 0 0}
   .topright{display:flex;align-items:baseline;gap:14px}
   .social{display:flex;gap:10px;font:12px var(--mono);letter-spacing:.06em}
@@ -448,11 +448,11 @@ function renderDoctrine(){
 // Pictogrammes des dossiers (dessins originaux au trait, 24x24)
 const ICONS = {
   "ukraine-financement":'<circle cx="12" cy="12" r="9"/><path d="M15.5 8.6a4.3 4.3 0 1 0 0 6.8M7 10.7h6.5M7 13.3h6.5"/>',
-  "elargissement":'<path d="M3 21h18M6 21V3h9v18"/><path d="M15 3l4 2v16"/><circle cx="12.5" cy="12" r=".6"/>',
+  "elargissement":'<path d="M12.00 0.50L12.65 2.21L14.47 2.30L13.05 3.44L13.53 5.20L12.00 4.20L10.47 5.20L10.95 3.44L9.53 2.30L11.35 2.21zM16.45 1.69L17.10 3.40L18.92 3.49L17.50 4.63L17.98 6.40L16.45 5.39L14.92 6.40L15.40 4.63L13.98 3.49L15.80 3.40zM19.71 4.95L20.35 6.66L22.18 6.75L20.75 7.89L21.24 9.65L19.71 8.65L18.18 9.65L18.66 7.89L17.23 6.75L19.06 6.66zM20.90 9.40L21.55 11.11L23.37 11.20L21.95 12.34L22.43 14.10L20.90 13.10L19.37 14.10L19.85 12.34L18.43 11.20L20.25 11.11zM19.71 13.85L20.35 15.56L22.18 15.65L20.75 16.79L21.24 18.55L19.71 17.55L18.18 18.55L18.66 16.79L17.23 15.65L19.06 15.56zM16.45 17.11L17.10 18.82L18.92 18.90L17.50 20.05L17.98 21.81L16.45 20.81L14.92 21.81L15.40 20.05L13.98 18.90L15.80 18.82zM12.00 18.30L12.65 20.01L14.47 20.10L13.05 21.24L13.53 23.00L12.00 22.00L10.47 23.00L10.95 21.24L9.53 20.10L11.35 20.01zM7.55 17.11L8.20 18.82L10.02 18.90L8.60 20.05L9.08 21.81L7.55 20.81L6.02 21.81L6.50 20.05L5.08 18.90L6.90 18.82zM4.29 13.85L4.94 15.56L6.77 15.65L5.34 16.79L5.82 18.55L4.29 17.55L2.76 18.55L3.25 16.79L1.82 15.65L3.65 15.56zM3.10 9.40L3.75 11.11L5.57 11.20L4.15 12.34L4.63 14.10L3.10 13.10L1.57 14.10L2.05 12.34L0.63 11.20L2.45 11.11zM4.29 4.95L4.94 6.66L6.77 6.75L5.34 7.89L5.82 9.65L4.29 8.65L2.76 9.65L3.25 7.89L1.82 6.75L3.65 6.66zM7.55 1.69L8.20 3.40L10.02 3.49L8.60 4.63L9.08 6.40L7.55 5.39L6.02 6.40L6.50 4.63L5.08 3.49L6.90 3.40z" fill="currentColor" stroke="none"/>',
   "safe":'<path d="M12 3l7 3v5.2c0 4.4-3 8-7 9.8-4-1.8-7-5.4-7-9.8V6z"/><path d="M9 12l2 2 4-4"/>',
   "sanctions":'<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3M12 15v2"/>',
   "energie-russe":'<path d="M12 3c1.5 3.5 6 6 6 11a6 6 0 0 1-12 0c0-2.6 1.4-4.6 2.8-6.4.6 1.9 1.7 3 3.2 3.4C12.4 8.3 11.9 5.6 12 3z"/>',
-  "dissuasion":'<path d="M2.5 15c0-2 3.5-3.6 9.5-3.6s9.5 1.6 9.5 3.6-3.5 3.6-9.5 3.6S2.5 17 2.5 15z"/><path d="M9.5 11.5V8h4v3.5M11.5 8V5h2"/>',
+  "dissuasion":'<path d="M13.70 9.06L16.70 3.86A9.4 9.4 0 0 0 7.30 3.86L10.30 9.06A3.4 3.4 0 0 1 13.70 9.06zM8.60 12.00L2.60 12.00A9.4 9.4 0 0 0 7.30 20.14L10.30 14.94A3.4 3.4 0 0 1 8.60 12.00zM13.70 14.94L16.70 20.14A9.4 9.4 0 0 0 21.40 12.00L15.40 12.00A3.4 3.4 0 0 1 13.70 14.94z" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.6" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="11"/>',
   "resilience":'<path d="M3 11l9-7 9 7"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5h4v5"/>',
   "groenland":'<path d="M2 14h20"/><path d="M5 14l3.5-7 3 4 2-2.5L19 14"/><path d="M7 14l2 5h6l2-5" stroke-dasharray="2 2"/>'
 };
