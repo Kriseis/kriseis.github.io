@@ -202,7 +202,7 @@
   .dfiche ul{margin:0 0 8px;padding-left:18px}
   .dfiche li{margin:3px 0}
   .dfiche .dlinks{font-size:14px;margin:0}
-  .dfiche .muted{color:var(--muted)}
+  .dfiche .muted,#d-track .muted{color:var(--muted)}
   .ico{width:1.35em;height:1.35em;vertical-align:-.28em;margin-right:.45em;fill:none;stroke:var(--cyan);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none;color:var(--cyan)}
   .mnote{font-size:12px;color:var(--muted);margin:8px 0 0}
   .topright{display:flex;align-items:baseline;gap:14px}
@@ -260,6 +260,7 @@
         <ol class="timeline" id="d-timeline"></ol>
       </div>
       <aside>
+        <div class="box" id="d-track" hidden><h3 data-i18n="h_track">Suivi en temps réel</h3><ul id="d-track-list"></ul></div>
         <div class="box" id="d-mapbox">
           <h3 data-i18n="h_onmap">Sur la carte</h3>
           <p style="margin-bottom:10px" data-i18n="onmap_p">Pays concernés, repères et encadrés datés.</p>
@@ -389,7 +390,7 @@ const byDate = (a,b) => b.date.localeCompare(a.date);
 
 // ================= Langue =================
 const I18N = {
-  fr:{tagline:"// veille européenne", nav_dossiers:"Dossiers suivis", nav_chrono:"Chronologie", nav_sources:"Sources", nav_doctrine:"Doctrine", lead_doctrine:"Les textes de référence des États, des institutions et des centres de recherche, pour travailler les sujets de fond. Une fiche par texte : ce qu'il faut retenir et le lien vers l'original.", d_read:"Lire le texte original →", d_linked:"Dossiers liés", nav_methode:"Méthode", nav_acces:"Accès",
+  fr:{tagline:"// veille européenne", nav_dossiers:"Dossiers suivis", nav_chrono:"Chronologie", nav_sources:"Sources", nav_doctrine:"Doctrine", h_track:"Suivi en temps réel", lead_doctrine:"Les textes de référence des États, des institutions et des centres de recherche, pour travailler les sujets de fond. Une fiche par texte : ce qu'il faut retenir et le lien vers l'original.", d_read:"Lire le texte original →", d_linked:"Dossiers liés", nav_methode:"Méthode", nav_acces:"Accès",
       h_situation:"Situation Europe", lead_home:"Les dossiers qui engagent les Européens, suivis dans la durée : ce qui a changé, l'historique daté et les sources. Les plus récents d'abord.",
       h_map:"Carte des dossiers", lead_map:"Points clignotants : dossiers mis à jour ces sept derniers jours. Cliquez pour ouvrir le dossier.", m_none:"Aucun dossier mis à jour ces sept derniers jours.",
       mnote:"Fond Natural Earth (domaine public). Frontières selon le droit international : Crimée rattachée à l'Ukraine.", h_dossiers:"Dossiers suivis",
@@ -405,7 +406,7 @@ const I18N = {
       m_legend:"LÉGENDE", m_panel:"DOSSIERS // CLIQUER POUR AFFICHER", m_dev:"DÉVELOPPEMENTS →", m_dev_card:"Développements →", m_hud:"THÉÂTRE : EUROPE // SOURCES OUVERTES",
       m_credit:"KRISEIS // FAITS SOURCÉS AU {d} // FOND NATURAL EARTH", m_err:"La carte n'a pas pu être chargée.", m_aria:"Carte thématique des dossiers européens", m_leg_card:"Légende",
       lang_btn:"EN", lang_aria:"Switch to English", title:"Kriseis — veille européenne : suivi et prospective"},
-  en:{tagline:"// European watch", nav_dossiers:"Tracked files", nav_chrono:"Timeline", nav_sources:"Sources", nav_doctrine:"Doctrine", lead_doctrine:"Reference texts from states, institutions and research centres, for in-depth work. One sheet per text: key points and a link to the original.", d_read:"Read the original →", d_linked:"Related files", nav_methode:"Method", nav_acces:"Access",
+  en:{tagline:"// European watch", nav_dossiers:"Tracked files", nav_chrono:"Timeline", nav_sources:"Sources", nav_doctrine:"Doctrine", h_track:"Live tracking", lead_doctrine:"Reference texts from states, institutions and research centres, for in-depth work. One sheet per text: key points and a link to the original.", d_read:"Read the original →", d_linked:"Related files", nav_methode:"Method", nav_acces:"Access",
       h_situation:"Europe situation", lead_home:"The files that matter to Europeans, tracked over time: what has changed, dated history and sources. Most recent first.",
       h_map:"Map of the files", lead_map:"Blinking points: files updated in the last seven days. Click to open the file.", m_none:"No file updated in the last seven days.",
       mnote:"Natural Earth base map (public domain). Borders according to international law: Crimea shown as part of Ukraine.", h_dossiers:"Tracked files",
@@ -454,6 +455,7 @@ const ICONS = {
   "energie-russe":'<path d="M12 3c1.5 3.5 6 6 6 11a6 6 0 0 1-12 0c0-2.6 1.4-4.6 2.8-6.4.6 1.9 1.7 3 3.2 3.4C12.4 8.3 11.9 5.6 12 3z"/>',
   "dissuasion":'<path d="M13.70 9.06L16.70 3.86A9.4 9.4 0 0 0 7.30 3.86L10.30 9.06A3.4 3.4 0 0 1 13.70 9.06zM8.60 12.00L2.60 12.00A9.4 9.4 0 0 0 7.30 20.14L10.30 14.94A3.4 3.4 0 0 1 8.60 12.00zM13.70 14.94L16.70 20.14A9.4 9.4 0 0 0 21.40 12.00L15.40 12.00A3.4 3.4 0 0 1 13.70 14.94z" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.6" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="11"/>',
   "resilience":'<path d="M3 11l9-7 9 7"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5h4v5"/>',
+  "hybride":'<path d="M2 12h6M16 12h6"/><path d="M13 5l-3.5 7h4L10 19" />',
   "groenland":'<path d="M2 14h20"/><path d="M5 14l3.5-7 3 4 2-2.5L19 14"/><path d="M7 14l2 5h6l2-5" stroke-dasharray="2 2"/>'
 };
 const icon = id => ICONS[id] ? `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true">${ICONS[id]}</svg>` : "";
@@ -562,10 +564,10 @@ function swatch(g, kind, x, y){
 }
 function clear(g){ while(g.firstChild) g.removeChild(g.firstChild); }
 // Carte sobre (décision du 11/12/2026) : un point clignotant par dossier mis à jour récemment
-const PTS={"ukraine-financement":[30.52,50.45],"elargissement":[28.86,47.01],"safe":[4.38,50.84],"sanctions":[37.62,55.75],"energie-russe":[4.38,50.84],"dissuasion":[-4.509,48.307],"resilience":[2.35,48.86],"groenland":[-45.43,61.16]};
+const PTS={"ukraine-financement":[30.52,50.45],"elargissement":[28.86,47.01],"safe":[4.38,50.84],"sanctions":[37.62,55.75],"energie-russe":[4.38,50.84],"dissuasion":[-4.509,48.307],"resilience":[2.35,48.86],"groenland":[-45.43,61.16],"hybride":[19.5,57.5]};
 const PT_LEFT={"dissuasion":1};
-const SHORT={"ukraine-financement":"Financement de l'Ukraine","elargissement":"Élargissement","safe":"Réarmement (SAFE)","sanctions":"Sanctions","energie-russe":"Énergies russes","dissuasion":"Dissuasion","resilience":"Résilience","groenland":"Groenland"};
-const SHORT_EN={"ukraine-financement":"Ukraine funding","elargissement":"Enlargement","safe":"Rearmament (SAFE)","sanctions":"Sanctions","energie-russe":"Russian energy","dissuasion":"Deterrence","resilience":"Resilience","groenland":"Greenland"};
+const SHORT={"ukraine-financement":"Financement de l'Ukraine","elargissement":"Élargissement","safe":"Réarmement (SAFE)","sanctions":"Sanctions","energie-russe":"Énergies russes","dissuasion":"Dissuasion","resilience":"Résilience","groenland":"Groenland","hybride":"Menaces hybrides"};
+const SHORT_EN={"ukraine-financement":"Ukraine funding","elargissement":"Enlargement","safe":"Rearmament (SAFE)","sanctions":"Sanctions","energie-russe":"Russian energy","dissuasion":"Deterrence","resilience":"Resilience","groenland":"Greenland","hybride":"Hybrid threats"};
 const RECENT_DAYS=7;
 const recent = d => (new Date(DATA.updated) - new Date(d.updated))/864e5 <= RECENT_DAYS;
 function renderMap(){
@@ -623,6 +625,8 @@ function fillDossier(d){
   const w = L(d,"watch");
   $("d-watch").innerHTML = w.length ? w.map(x=>`<li>${esc(x)}</li>`).join("") : `<li>${t("none")}</li>`;
   $("d-mapbox").hidden = true;
+  const tr = d.trackers||[]; $("d-track").hidden = !tr.length;
+  $("d-track-list").innerHTML = tr.map(x=>`<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a><br><span class="muted" style="font-size:13px">${esc(L(x,"t"))}</span></li>`).join("");
   fillProsp(d.prospective);
 }
 // Frise : règle des 30 prochains jours, intitulés courts en biais. Même date = un seul repère.

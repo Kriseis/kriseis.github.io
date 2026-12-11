@@ -2258,6 +2258,133 @@ window.KRISEIS = {
           }
         ]
       }
+    },
+    {
+      "id": "hybride",
+      "zones": [],
+      "places": [
+        {
+          "name": "Mer Baltique",
+          "name_en": "Baltic Sea",
+          "lat": 57.5,
+          "lon": 19.5
+        }
+      ],
+      "title": "Menaces hybrides contre l'Europe",
+      "title_en": "Hybrid threats against Europe",
+      "status": "actif",
+      "since": "2026-12-11",
+      "updated": "2026-12-11",
+      "change": "Le Danemark accuse le renseignement russe d'avoir préparé un assassinat sur son sol et expulse l'attaché de défense russe ; quatre jours plus tôt, l'UE avait sanctionné 30 personnes et 2 entités pour manipulation de l'information et cyberattaques.",
+      "change_en": "Denmark accuses Russian intelligence of preparing an assassination on its soil and expels Russia's defence attaché; four days earlier, the EU sanctioned 30 individuals and 2 entities for information manipulation and cyberattacks.",
+      "watch": [
+        "Suites judiciaires de l'affaire danoise (deux personnes inculpées de tentative de meurtre et d'aide à un service de renseignement étranger)",
+        "Nouvelles inscriptions au régime de sanctions de l'UE contre les activités hybrides russes",
+        "Attributions officielles des incidents en cours (drones, câbles sous-marins, sabotages)"
+      ],
+      "watch_en": [
+        "Judicial follow-up to the Danish case (two people charged with attempted murder and assisting a foreign intelligence service)",
+        "New listings under the EU sanctions regime against Russia's hybrid activities",
+        "Official attributions of ongoing incidents (drones, undersea cables, sabotage)"
+      ],
+      "trackers": [
+        {
+          "name": "Sub-Threshold Warfare Tracker (Sahasec)",
+          "url": "https://sahasec.org/tracker/",
+          "t": "Incidents depuis 2022, classés selon leur niveau d'attribution (attribué officiellement, correspond au schéma…).",
+          "t_en": "Incidents since 2022, classified by attribution level (officially attributed, fitting the pattern…)."
+        }
+      ],
+      "prospective": {
+        "q": "L'UE adoptera-t-elle de nouvelles sanctions au titre de son régime contre les activités hybrides russes d'ici au 31 mars 2027 ?",
+        "q_en": "Will the EU adopt new sanctions under its regime against Russia's hybrid activities by 31 March 2027?",
+        "deadline": "2027-03-31",
+        "result": null,
+        "dates": [
+          {
+            "d": null,
+            "k": "tbd",
+            "t": "Réponse européenne à l'affaire danoise : le président du Conseil européen a déclaré que ces actions « ne resteront pas sans réponse ».",
+            "t_en": "European response to the Danish case: the European Council President said these actions \"will not go unanswered\".",
+            "src": "Keystone-SDA",
+            "url": "https://www.bluewin.ch/en/news/assassination-plot-danes-expel-russian-diplomat-li.3681301",
+            "rel": "press"
+          },
+          {
+            "d": "2027-10-09",
+            "k": "off",
+            "t": "Échéance du régime de sanctions de l'UE contre les activités hybrides russes, prolongé le 8 octobre 2026.",
+            "t_en": "Expiry of the EU sanctions regime against Russia's hybrid activities, extended on 8 October 2026.",
+            "src": "Conseil de l'UE",
+            "url": "https://www.consilium.europa.eu/en/policies/sanctions-against-russia/timeline-sanctions-against-russia/",
+            "rel": "off"
+          }
+        ],
+        "scen": [
+          {
+            "t": "Nouvelles inscriptions liées à l'affaire danoise",
+            "t_en": "New listings linked to the Danish case"
+          },
+          {
+            "t": "Nouvelles inscriptions pour d'autres motifs (désinformation, cyber)",
+            "t_en": "New listings on other grounds (disinformation, cyber)"
+          },
+          {
+            "t": "Aucune nouvelle inscription d'ici au 31 mars 2027",
+            "t_en": "No new listings by 31 March 2027"
+          }
+        ]
+      },
+      "events": [
+        {
+          "date": "2026-11-26",
+          "text": "Étude de l'IISS sur la guerre non conventionnelle de la Russie contre l'Europe : la campagne hybride s'intensifie, et les sanctions diplomatiques comme les attributions publiques n'ont pas eu d'effet dissuasif.",
+          "text_en": "IISS study on Russia's unconventional war on Europe: the hybrid campaign is escalating, and diplomatic penalties and public attribution have had no deterrent effect.",
+          "src": "IISS",
+          "url": "https://www.iiss.org/globalassets/media-library---content--migration/files/research-papers/2026/11/russian-sabotage-2.0/iiss_russias-unconventional-war-on-europe-sabotage-deterrence-and-future-scenarios_26112026_.pdf",
+          "rel": "analyse"
+        },
+        {
+          "date": "2026-11-23",
+          "text": "Pologne : un drone russe pénètre brièvement l'espace aérien national près de Dorohusk, pendant des frappes sur l'ouest de l'Ukraine. Incident attribué officiellement par les autorités polonaises.",
+          "text_en": "Poland: a Russian drone briefly enters national airspace near Dorohusk during strikes on western Ukraine. Incident officially attributed by Polish authorities.",
+          "src": "Sahasec (tracker)",
+          "url": "https://sahasec.org/tracker/",
+          "rel": "analyse"
+        },
+        {
+          "date": "2026-11-20",
+          "text": "Danemark : le service de renseignement PET accuse les services russes d'avoir préparé l'assassinat d'un rappeur ukraino-américain lors d'un concert près de Copenhague en septembre. Deux Danois sont inculpés de tentative de meurtre et d'aide à un service de renseignement étranger ; ils nient. Copenhague expulse l'attaché de défense russe ; Moscou conteste toute preuve.",
+          "text_en": "Denmark: the PET intelligence service accuses Russian services of preparing the assassination of a Ukrainian-American rapper at a concert near Copenhagen in September. Two Danes are charged with attempted murder and assisting a foreign intelligence service; they deny it. Copenhagen expels Russia's defence attaché; Moscow disputes any evidence.",
+          "src": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2026/11/21/denmark-expels-russian-diplomat-over-alleged-plot-to-kill-ukrainian-rapper",
+          "rel": "press"
+        },
+        {
+          "date": "2026-11-16",
+          "text": "L'UE sanctionne 30 personnes et 2 entités pour manipulation de l'information et cyberactivités malveillantes, dont 24 personnes travaillant pour la Social Design Agency et le groupe NoName057(16), auteur d'attaques par déni de service contre des sites européens.",
+          "text_en": "The EU sanctions 30 individuals and 2 entities for information manipulation and malicious cyber activities, including 24 people working for the Social Design Agency and the NoName057(16) group, behind denial-of-service attacks on European websites.",
+          "src": "Conseil de l'UE",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/16/russia-s-fimi-and-malicious-cyber-activities-council-imposes-sanctions-on-30-individuals-and-two-entities/",
+          "rel": "off"
+        },
+        {
+          "date": "2026-10-08",
+          "text": "L'UE prolonge d'un an, jusqu'au 9 octobre 2027, son régime de sanctions contre les responsables des activités déstabilisatrices de la Russie.",
+          "text_en": "The EU extends by one year, until 9 October 2027, its sanctions regime against those responsible for Russia's destabilising activities.",
+          "src": "Conseil de l'UE",
+          "url": "https://www.consilium.europa.eu/en/policies/sanctions-against-russia/timeline-sanctions-against-russia/",
+          "rel": "off"
+        },
+        {
+          "date": "2026-09-01",
+          "text": "Le gouvernement allemand attribue publiquement à la Russie le projet de sabotage de l'aéroport de Leipzig/Halle (drone chargé d'explosif découvert en août).",
+          "text_en": "The German government publicly attributes to Russia the sabotage plot at Leipzig/Halle airport (drone carrying explosives found in August).",
+          "src": "Recorded Future",
+          "url": "https://www.recordedfuture.com/blog/russia-new-generation-warfare",
+          "rel": "analyse"
+        }
+      ]
     }
   ],
   "doctrine": [
@@ -2392,6 +2519,28 @@ window.KRISEIS = {
       "url": "https://www.nato.int/cps/en/natohq/topics_210907.htm",
       "dossiers": [
         "dissuasion"
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "rel": "analyse",
+      "author": "IISS",
+      "author_en": "IISS",
+      "title": "Russia's Unconventional War on Europe: Sabotage, Deterrence and Future Scenarios",
+      "title_en": "Russia's Unconventional War on Europe: Sabotage, Deterrence and Future Scenarios",
+      "keys": [
+        "La campagne hybride russe contre l'Europe s'intensifie : sabotages, cyberattaques, menaces informationnelles.",
+        "Les sanctions diplomatiques et les attributions publiques n'ont pas eu d'effet dissuasif sur cette « guerre par procuration ».",
+        "Selon l'analyse, cette campagne n'a pas atteint son but : réduire le soutien européen à l'Ukraine."
+      ],
+      "keys_en": [
+        "Russia's hybrid campaign against Europe is escalating: sabotage, cyberattacks, information threats.",
+        "Diplomatic penalties and public attribution have had no deterrent effect on this \"war by proxy\".",
+        "According to the analysis, the campaign has failed in its aim of reducing European support for Ukraine."
+      ],
+      "url": "https://www.iiss.org/globalassets/media-library---content--migration/files/research-papers/2026/11/russian-sabotage-2.0/iiss_russias-unconventional-war-on-europe-sabotage-deterrence-and-future-scenarios_26112026_.pdf",
+      "dossiers": [
+        "hybride"
       ]
     }
   ]
