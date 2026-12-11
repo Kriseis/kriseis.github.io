@@ -1872,6 +1872,14 @@ window.KRISEIS = {
           "rel": "claim"
         },
         {
+          "date": "2026-12-10",
+          "text": "Lors de la même conférence, Vladimir Poutine juge le potentiel nucléaire de la France « incomparable » avec celui des États-Unis et estime que seuls des « novices » peuvent envisager un parapluie nucléaire français ou britannique à la place du parapluie américain.",
+          "text_en": "At the same press conference, Vladimir Putin calls France's nuclear potential \"incomparable\" with that of the United States and says only \"novices\" can consider a French or British nuclear umbrella replacing the American one.",
+          "src": "AOL (dépêche)",
+          "url": "https://www.aol.co.uk/articles/putin-issues-chilling-ww3-nuke-094500000.html",
+          "rel": "claim"
+        },
+        {
           "date": "2026-12-03",
           "text": "Déclaration conjointe franco-danoise : un cadre de coopération en matière de dissuasion nucléaire, complémentaire de la mission nucléaire de l'OTAN. Un groupe de pilotage nucléaire franco-danois a tenu sa première réunion à Paris.",
           "src": "Élysée",
