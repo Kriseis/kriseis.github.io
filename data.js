@@ -69,17 +69,16 @@ window.KRISEIS = {
       "s_en": "SAFE allocations"
     },
     {
-      "d": "2026-12-17",
-      "d2": "2026-12-18",
+      "d": "2026-12-16",
       "k": "off",
-      "t": "Conseil européen, Bruxelles",
-      "t_en": "European Council, Brussels",
+      "t": "Dirigeants de l'UE : réunion réduite au 16 décembre (dîner avec Narendra Modi, nominations à la BCE). Budget pluriannuel et soutien 2027 à l'Ukraine reportés à la seconde moitié de janvier 2027",
+      "t_en": "EU leaders: meeting cut to 16 December (dinner with Narendra Modi, ECB appointments). Multiannual budget and 2027 Ukraine support postponed to the second half of January 2027",
       "dossier": "ukraine-financement",
       "src": "Conseil européen",
-      "url": "https://www.consilium.europa.eu/en/meetings/european-council/2026/12/17-18/",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/17-18-december-european-council-statement-by-the-spokesperson-for-the-president-of-the-european-council/",
       "rel": "off",
-      "s": "Conseil européen",
-      "s_en": "European Council"
+      "s": "Dirigeants UE (réduit)",
+      "s_en": "EU leaders (shortened)"
     },
     {
       "d": "2027-01-01",
@@ -316,14 +315,22 @@ window.KRISEIS = {
       "title": "Financement de l'Ukraine et avoirs russes gelés",
       "status": "actif",
       "since": "2025-12-12",
-      "updated": "2026-12-04",
-      "change": "Les versements du prêt de 90 milliards d'euros ont commencé en juin 2026 ; 19,9 milliards ont déjà été versés pour la défense. Pour 2027, la Commission propose un nouveau prêt de 45 milliards, remboursable seulement si la Russie verse des réparations.",
+      "updated": "2026-12-10",
+      "change": "Le soutien de 45 milliards d'euros proposé pour 2027 attendra : le Conseil européen a reporté à la seconde moitié de janvier 2027 la discussion sur le budget pluriannuel, auquel certains États lient ce financement. Les versements du prêt de 90 milliards se poursuivent (19,9 milliards versés pour la défense).",
       "watch": [
         "Examen par le Conseil et le Parlement de la proposition de 45 Md€ pour 2027",
-        "Conseil européen des 17 et 18 décembre 2026",
+        "Réunion des dirigeants de la seconde moitié de janvier 2027 (date à communiquer)",
         "Versement du solde 2026 du prêt, soumis à conditions"
       ],
       "events": [
+        {
+          "date": "2026-12-10",
+          "text": "Le président du Conseil européen, António Costa, reporte la discussion sur le budget pluriannuel 2028-2034 à une réunion des dirigeants dans la seconde moitié de janvier 2027, l'Espagne, dont le gouvernement est démissionnaire, ne pouvant s'engager. Selon des sources européennes, la décision sur le soutien de 45 milliards d'euros à l'Ukraine pour 2027, liée politiquement au budget par certains États, est reportée d'autant. Le sommet des 17 et 18 décembre est réduit à la seule journée du 16.",
+          "text_en": "European Council President António Costa postpones the discussion on the 2028-2034 multiannual budget to a leaders' meeting in the second half of January 2027, as Spain's caretaker government cannot commit. According to EU sources, the decision on the €45 billion support for Ukraine in 2027, politically linked to the budget by some member states, is postponed accordingly. The 17-18 December summit is cut to 16 December alone.",
+          "src": "Conseil européen ; Eunews",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/17-18-december-european-council-statement-by-the-spokesperson-for-the-president-of-the-european-council/",
+          "rel": "off"
+        },
         {
           "date": "2026-12-04",
           "text": "Neuvième versement du volet défense du prêt de soutien : 1,79 milliard d'euros (drones, munitions, défense aérienne). Le total versé au titre de la défense atteint 19,9 milliards d'euros ; environ 12,2 milliards restent disponibles sur l'enveloppe 2026 du prêt.",
@@ -390,10 +397,10 @@ window.KRISEIS = {
         }
       ],
       "title_en": "Ukraine funding and frozen Russian assets",
-      "change_en": "Disbursements of the €90 billion loan began in June 2026; €19.9 billion has already been paid for defence. For 2027, the Commission proposes a new €45 billion loan, repayable only if Russia pays reparations.",
+      "change_en": "The €45 billion support proposed for 2027 will have to wait: the European Council has postponed to the second half of January 2027 the discussion on the multiannual budget, to which some member states link this funding. Disbursements under the €90 billion loan continue (€19.9 billion paid out for defence).",
       "watch_en": [
         "Council and Parliament review of the €45bn proposal for 2027",
-        "European Council of 17-18 December 2026",
+        "Leaders' meeting in the second half of January 2027 (date to be announced)",
         "Payment of the loan's remaining 2026 funds, subject to conditions"
       ],
       "prospective": {
@@ -403,13 +410,12 @@ window.KRISEIS = {
         "result": null,
         "dates": [
           {
-            "d": "2026-12-17",
-            "d2": "2026-12-18",
-            "k": "off",
-            "t": "Conseil européen. Après le sommet du 27 novembre, son président a annoncé un retour sur le dossier « en décembre ».",
-            "t_en": "European Council. After the 27 November summit, its President said leaders would return to the issue \"in December\".",
+            "d": null,
+            "k": "tbd",
+            "t": "Réunion des dirigeants sur le budget pluriannuel, auquel certains États lient le soutien de 2027, reportée à la seconde moitié de janvier 2027 (date à communiquer).",
+            "t_en": "Leaders' meeting on the multiannual budget, to which some member states link 2027 support, postponed to the second half of January 2027 (date to be announced).",
             "src": "Conseil européen",
-            "url": "https://www.consilium.europa.eu/en/meetings/european-council/2026/12/17-18/",
+            "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/17-18-december-european-council-statement-by-the-spokesperson-for-the-president-of-the-european-council/",
             "rel": "off"
           },
           {
@@ -430,8 +436,8 @@ window.KRISEIS = {
         ],
         "scen": [
           {
-            "t": "Accord à 27 au Conseil européen des 17 et 18 décembre",
-            "t_en": "Agreement among all 27 at the 17-18 December European Council"
+            "t": "Accord à 27 avant le 31 décembre, malgré le report du Conseil européen",
+            "t_en": "Agreement among all 27 before 31 December, despite the postponed European Council"
           },
           {
             "t": "Accord sans la participation de certains États, comme pour le prêt de 2026",
@@ -619,8 +625,8 @@ window.KRISEIS = {
       "title": "Élargissement : Ukraine et Moldavie",
       "status": "actif",
       "since": "2026-06-15",
-      "updated": "2026-11-18",
-      "change": "La Commission juge que l'Ukraine et la Moldavie peuvent ouvrir tous les clusters restants. La Hongrie a levé en novembre son dernier blocage ; l'ouverture des deux derniers clusters est attendue en décembre, à confirmer.",
+      "updated": "2026-12-10",
+      "change": "L'ouverture des deux derniers clusters avec l'Ukraine, attendue le 15 décembre, n'est plus acquise : une douzaine d'États membres ne soutiennent pas encore les positions communes de l'UE (garanties agricoles et transport). La Hongrie avait levé son blocage en novembre.",
       "watch": [
         "Ouverture des clusters agriculture et transition verte (date à déterminer)",
         "Critères intermédiaires sur l'État de droit, prochaine étape après l'ouverture des six clusters",
@@ -628,6 +634,14 @@ window.KRISEIS = {
         "Référendum hongrois promis sur l'adhésion de l'Ukraine en fin de négociation"
       ],
       "events": [
+        {
+          "date": "2026-12-10",
+          "text": "Selon un responsable européen, 12 à 13 États membres sur 27 ne soutiennent pas encore les projets de positions communes nécessaires à l'ouverture des clusters 4 et 5 avec l'Ukraine (la Pologne demande des garanties pour ses agriculteurs et transporteurs, la France des clauses de sauvegarde agricoles). Leur approbation est inscrite à l'ordre du jour provisoire du Coreper II du 11 décembre, pour l'Ukraine comme pour la Moldavie. La conférence intergouvernementale pourrait se tenir plus tard qu'en marge du Conseil Affaires générales du 15 décembre.",
+          "text_en": "According to an EU official, 12 to 13 of the 27 member states do not yet support the draft common positions needed to open clusters 4 and 5 with Ukraine (Poland wants guarantees for its farmers and hauliers, France agricultural safeguards). Their approval is on the provisional agenda of Coreper II on 11 December, for both Ukraine and Moldova. The intergovernmental conference might be held later than on the margins of the 15 December General Affairs Council.",
+          "src": "European Pravda",
+          "url": "https://www.eurointegration.com.ua/eng/news/2026/12/10/7251858",
+          "rel": "press"
+        },
         {
           "date": "2026-11-18",
           "text": "Selon des diplomates, la Hongrie lève son objection à l'ouverture des deux derniers clusters (agriculture, transition verte), qu'elle avait bloqués les 20 octobre et 10 novembre. Les ambassadeurs puis les ministres doivent encore adopter une position commune ; l'ouverture est attendue en décembre.",
@@ -678,7 +692,7 @@ window.KRISEIS = {
         }
       ],
       "title_en": "Enlargement: Ukraine and Moldova",
-      "change_en": "The Commission considers that Ukraine and Moldova can open all remaining clusters. Hungary lifted its last block in November; the opening of the final two clusters is expected in December, to be confirmed.",
+      "change_en": "The opening of the last two clusters with Ukraine, expected on 15 December, is no longer certain: a dozen member states do not yet support the EU's common positions (agricultural and transport safeguards). Hungary lifted its block in November.",
       "watch_en": [
         "Opening of the agriculture and green agenda clusters (date to be determined)",
         "Rule of law interim benchmarks, the next step once all six clusters are open",
@@ -701,13 +715,12 @@ window.KRISEIS = {
             "rel": "press"
           },
           {
-            "d": "2026-12-17",
-            "d2": "2026-12-18",
+            "d": "2026-12-16",
             "k": "off",
-            "t": "Conseil européen, Bruxelles.",
-            "t_en": "European Council, Brussels.",
+            "t": "Réunion des dirigeants de l'UE, réduite au 16 décembre.",
+            "t_en": "EU leaders' meeting, cut to 16 December.",
             "src": "Conseil européen",
-            "url": "https://www.consilium.europa.eu/en/meetings/european-council/2026/12/17-18/",
+            "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/17-18-december-european-council-statement-by-the-spokesperson-for-the-president-of-the-european-council/",
             "rel": "off"
           },
           {
@@ -1251,13 +1264,12 @@ window.KRISEIS = {
             "rel": "off"
           },
           {
-            "d": "2026-12-17",
-            "d2": "2026-12-18",
+            "d": "2026-12-16",
             "k": "off",
-            "t": "Conseil européen, Bruxelles.",
-            "t_en": "European Council, Brussels.",
+            "t": "Réunion des dirigeants de l'UE, réduite au 16 décembre.",
+            "t_en": "EU leaders' meeting, cut to 16 December.",
             "src": "Conseil européen",
-            "url": "https://www.consilium.europa.eu/en/meetings/european-council/2026/12/17-18/",
+            "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/17-18-december-european-council-statement-by-the-spokesperson-for-the-president-of-the-european-council/",
             "rel": "off"
           },
           {
