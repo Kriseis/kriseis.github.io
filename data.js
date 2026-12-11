@@ -2259,5 +2259,140 @@ window.KRISEIS = {
         ]
       }
     }
+  ],
+  "doctrine": [
+    {
+      "date": "2026-12-02",
+      "rel": "analyse",
+      "author": "IISS (Ruben Stewart)",
+      "author_en": "IISS (Ruben Stewart)",
+      "title": "Testing Estonia's Defence: Preparedness and Forward Defence in a 2029 Scenario",
+      "title_en": "Testing Estonia's Defence: Preparedness and Forward Defence in a 2029 Scenario",
+      "keys": [
+        "Jeu de guerre sur table simulant les 72 premières heures d'une invasion russe de l'Estonie en juillet 2029, un an après un cessez-le-feu en Ukraine.",
+        "L'Estonie et l'OTAN contiennent l'offensive initiale autour de Narva, mais au prix de lourdes pertes : la brigade britannique termine à environ 40 % de sa capacité de combat.",
+        "Défendre chaque mètre du territoire serait difficile, même avec la structure de forces de l'OTAN prévue pour 2029."
+      ],
+      "keys_en": [
+        "Tabletop wargame simulating the first 72 hours of a Russian invasion of Estonia in July 2029, a year after a ceasefire in Ukraine.",
+        "Estonia and NATO contain the initial offensive around Narva, but at heavy cost: the British brigade ends at about 40% of its combat effectiveness.",
+        "Defending every metre of territory would be difficult, even with NATO's planned 2029 force structure."
+      ],
+      "url": "https://ukdefencejournal.org.uk/british-brigade-blocks-russian-push-in-estonia/",
+      "via": "compte rendu du UK Defence Journal",
+      "via_en": "report by UK Defence Journal",
+      "dossiers": []
+    },
+    {
+      "date": "2026-12-02",
+      "rel": "off",
+      "author": "Sénat, commission des affaires étrangères et de la défense",
+      "author_en": "French Senate, Foreign Affairs and Defence Committee",
+      "title": "Rapport d'information n° 218 : défense opérationnelle du territoire et résilience de la Nation",
+      "title_en": "Information report No. 218: operational territorial defence and national resilience",
+      "keys": [
+        "Constat d'impréparation de la population face aux menaces hybrides et à un conflit de haute intensité en Europe ; critique d'une « culture du secret ».",
+        "46 recommandations, dont la publication de la Stratégie nationale de résilience et la diffusion massive du guide « Tous responsables ».",
+        "Adopté à l'unanimité par la commission (rapporteurs Hugues Saury et Marie-Arlette Carlotti)."
+      ],
+      "keys_en": [
+        "Finds the population unprepared for hybrid threats and high-intensity conflict in Europe; criticises a \"culture of secrecy\".",
+        "46 recommendations, including publishing the National Resilience Strategy and distributing the \"Tous responsables\" guide on a large scale.",
+        "Adopted unanimously by the committee (rapporteurs Hugues Saury and Marie-Arlette Carlotti)."
+      ],
+      "url": "https://www.senat.fr/notice-rapport/2026/r26-218-notice.html",
+      "dossiers": [
+        "resilience"
+      ]
+    },
+    {
+      "date": "2025-07-14",
+      "rel": "off",
+      "author": "SGDSN (France)",
+      "author_en": "SGDSN (France)",
+      "title": "Revue nationale stratégique 2025",
+      "title_en": "National Strategic Review 2025",
+      "keys": [
+        "Scénario central : la France et les Européens doivent être capables de mieux se défendre et de dissuader la Russie de mener une nouvelle agression sur le continent.",
+        "Onze objectifs, dont une dissuasion nucléaire robuste et crédible et une « France unie et résiliente ».",
+        "Hausse des budgets pour accélérer le réarmement et préparer une Nation résiliente, à l'horizon 2030."
+      ],
+      "keys_en": [
+        "Central scenario: France and Europeans must be able to defend themselves better and deter Russia from a new aggression on the continent.",
+        "Eleven objectives, including a robust and credible nuclear deterrent and a \"united and resilient France\".",
+        "Higher budgets to speed up rearmament and prepare a resilient nation, by 2030."
+      ],
+      "url": "https://www.vie-publique.fr/rapport/299946-revue-nationale-strategique-2025",
+      "dossiers": [
+        "dissuasion",
+        "resilience"
+      ]
+    },
+    {
+      "date": "2025-06-02",
+      "rel": "off",
+      "author": "Ministère de la Défense britannique",
+      "author_en": "UK Ministry of Defence",
+      "title": "Strategic Defence Review 2025 – Making Britain Safer: secure at home, strong abroad",
+      "title_en": "Strategic Defence Review 2025 – Making Britain Safer: secure at home, strong abroad",
+      "keys": [
+        "Revue « de fond en comble » de la défense britannique, conduite par un comité indépendant.",
+        "62 recommandations, toutes acceptées par le gouvernement.",
+        "Priorité à l'OTAN et approche mobilisant l'ensemble de la société."
+      ],
+      "keys_en": [
+        "A \"root-and-branch\" review of UK defence, led by an independent team of reviewers.",
+        "62 recommendations, all accepted by the government.",
+        "NATO-first policy and a whole-of-society approach."
+      ],
+      "url": "https://www.gov.uk/government/publications/the-strategic-defence-review-2025-making-britain-safer-secure-at-home-strong-abroad",
+      "dossiers": [
+        "resilience"
+      ]
+    },
+    {
+      "date": "2025-03-19",
+      "rel": "off",
+      "author": "Commission européenne et Haute représentante",
+      "author_en": "European Commission and High Representative",
+      "title": "Livre blanc sur la défense européenne – Préparation à l'horizon 2030",
+      "title_en": "White Paper for European Defence – Readiness 2030",
+      "keys": [
+        "Objectif : une défense européenne pleinement prête d'ici 2030.",
+        "Sept domaines capacitaires prioritaires retenus par le Conseil européen du 6 mars 2025, dont la défense aérienne et antimissile, l'artillerie et les munitions.",
+        "Préparation aux scénarios les plus extrêmes : mobilité militaire, stocks, frontière terrestre avec la Russie et la Biélorussie. Accompagne le plan ReArm Europe, dont l'instrument SAFE."
+      ],
+      "keys_en": [
+        "Goal: a fully ready European defence by 2030.",
+        "Seven priority capability areas set by the European Council of 6 March 2025, including air and missile defence, artillery and ammunition.",
+        "Readiness for worst-case scenarios: military mobility, stockpiling, the land border with Russia and Belarus. Accompanies the ReArm Europe plan, including the SAFE instrument."
+      ],
+      "url": "https://defence-industry-space.ec.europa.eu/eu-defence-industry/white-paper-european-defence-readiness-2030_en",
+      "dossiers": [
+        "safe"
+      ]
+    },
+    {
+      "date": "2022-06-29",
+      "rel": "off",
+      "author": "OTAN",
+      "author_en": "NATO",
+      "title": "Concept stratégique de l'OTAN 2022",
+      "title_en": "NATO 2022 Strategic Concept",
+      "keys": [
+        "Document directeur de l'Alliance pour la décennie, adopté au sommet de Madrid.",
+        "Désigne la Russie comme la menace la plus importante et la plus directe pour la sécurité des Alliés ; aborde la Chine pour la première fois.",
+        "Réaffirme la défense collective selon une approche à 360 degrés et le caractère nucléaire de l'Alliance."
+      ],
+      "keys_en": [
+        "The Alliance's guiding document for the decade, adopted at the Madrid Summit.",
+        "Names Russia as the most significant and direct threat to Allied security; addresses China for the first time.",
+        "Reaffirms collective defence based on a 360-degree approach and NATO as a nuclear alliance."
+      ],
+      "url": "https://www.nato.int/cps/en/natohq/topics_210907.htm",
+      "dossiers": [
+        "dissuasion"
+      ]
+    }
   ]
 };

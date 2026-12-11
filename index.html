@@ -207,6 +207,12 @@
   .mcards h3 .n{display:inline-block;border:1.5px solid var(--cyan);border-radius:50%;width:20px;height:20px;text-align:center;line-height:18px;font-size:12px;margin-right:6px}
   .mcards p{margin:3px 0;font-size:14px}
   .mcards b{color:var(--ochre);font-weight:400;font-family:var(--mono)}
+  .dfiche{border-left:3px solid var(--cyan-d);padding:2px 0 2px 16px;margin:0 0 26px;max-width:860px}
+  .dfiche h3{font-size:18px;margin:4px 0 8px;line-height:1.3}
+  .dfiche ul{margin:0 0 8px;padding-left:18px}
+  .dfiche li{margin:3px 0}
+  .dfiche .dlinks{font-size:14px;margin:0}
+  .dfiche .muted{color:var(--muted)}
   .mnote{font-size:12px;color:var(--muted);margin:8px 0 0}
   .topright{display:flex;align-items:baseline;gap:14px}
   .social{display:flex;gap:10px;font:12px var(--mono);letter-spacing:.06em}
@@ -228,6 +234,7 @@
     <nav aria-label="Navigation">
       <button data-go="dossiers" data-i18n="nav_dossiers">Dossiers suivis</button>
       <button data-go="chrono" data-i18n="nav_chrono">Chronologie</button>
+      <button data-go="doctrine" data-i18n="nav_doctrine">Doctrine</button>
       <button data-go="sources" data-i18n="nav_sources">Sources</button>
       <button data-go="methode" data-i18n="nav_methode">Méthode</button>
       <!-- Onglet Accès masqué jusqu'au lancement de l'offre e-mail (décision du 10/12/2026) -->
@@ -302,6 +309,12 @@
     <h1 data-i18n="nav_chrono">Chronologie</h1>
     <p class="lead" data-i18n="lead_chrono">Tous les faits, tous dossiers confondus, du plus récent au plus ancien.</p>
     <div class="scroll"><table class="stack"><thead><tr><th data-i18n="th_date">Date</th><th data-i18n="th_dossier">Dossier</th><th data-i18n="th_fait">Fait</th><th data-i18n="th_source">Source</th></tr></thead><tbody id="chrono-body"></tbody></table></div>
+  </section>
+
+  <section id="v-doctrine" hidden>
+    <h1 data-i18n="nav_doctrine">Doctrine</h1>
+    <p class="lead" data-i18n="lead_doctrine">Les textes de référence des États, des institutions et des centres de recherche, pour travailler les sujets de fond. Une fiche par texte : ce qu'il faut retenir et le lien vers l'original.</p>
+    <div id="doctrine-list"></div>
   </section>
 
   <section id="v-sources" hidden>
@@ -385,7 +398,7 @@ const byDate = (a,b) => b.date.localeCompare(a.date);
 
 // ================= Langue =================
 const I18N = {
-  fr:{tagline:"// veille européenne", nav_dossiers:"Dossiers suivis", nav_chrono:"Chronologie", nav_sources:"Sources", nav_methode:"Méthode", nav_acces:"Accès",
+  fr:{tagline:"// veille européenne", nav_dossiers:"Dossiers suivis", nav_chrono:"Chronologie", nav_sources:"Sources", nav_doctrine:"Doctrine", lead_doctrine:"Les textes de référence des États, des institutions et des centres de recherche, pour travailler les sujets de fond. Une fiche par texte : ce qu'il faut retenir et le lien vers l'original.", d_read:"Lire le texte original →", d_linked:"Dossiers liés", nav_methode:"Méthode", nav_acces:"Accès",
       h_situation:"Situation Europe", lead_home:"Les dossiers qui engagent les Européens, suivis dans la durée : ce qui a changé, l'historique daté et les sources. Les plus récents d'abord.",
       h_map:"Carte des dossiers", lead_map:"Points clignotants : dossiers mis à jour ces sept derniers jours. Cliquez pour ouvrir le dossier.", m_none:"Aucun dossier mis à jour ces sept derniers jours.",
       mnote:"Fond Natural Earth (domaine public). Frontières selon le droit international : Crimée rattachée à l'Ukraine.", h_dossiers:"Dossiers suivis",
@@ -401,7 +414,7 @@ const I18N = {
       m_legend:"LÉGENDE", m_panel:"DOSSIERS // CLIQUER POUR AFFICHER", m_dev:"DÉVELOPPEMENTS →", m_dev_card:"Développements →", m_hud:"THÉÂTRE : EUROPE // SOURCES OUVERTES",
       m_credit:"KRISEIS // FAITS SOURCÉS AU {d} // FOND NATURAL EARTH", m_err:"La carte n'a pas pu être chargée.", m_aria:"Carte thématique des dossiers européens", m_leg_card:"Légende",
       lang_btn:"EN", lang_aria:"Switch to English", title:"Kriseis — veille européenne : suivi et prospective"},
-  en:{tagline:"// European watch", nav_dossiers:"Tracked files", nav_chrono:"Timeline", nav_sources:"Sources", nav_methode:"Method", nav_acces:"Access",
+  en:{tagline:"// European watch", nav_dossiers:"Tracked files", nav_chrono:"Timeline", nav_sources:"Sources", nav_doctrine:"Doctrine", lead_doctrine:"Reference texts from states, institutions and research centres, for in-depth work. One sheet per text: key points and a link to the original.", d_read:"Read the original →", d_linked:"Related files", nav_methode:"Method", nav_acces:"Access",
       h_situation:"Europe situation", lead_home:"The files that matter to Europeans, tracked over time: what has changed, dated history and sources. Most recent first.",
       h_map:"Map of the files", lead_map:"Blinking points: files updated in the last seven days. Click to open the file.", m_none:"No file updated in the last seven days.",
       mnote:"Natural Earth base map (public domain). Borders according to international law: Crimea shown as part of Ukraine.", h_dossiers:"Tracked files",
@@ -431,6 +444,16 @@ const REL = {off:["r_off","r-off",0], analyse:["r_analyse","r-analyse",1], press
 const STATUS = {actif:["st_actif","st-actif"], veille:["st_veille","st-veille"], clos:["st_clos",""]};
 const srcHtml = e => `<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.src)}</a> <span class="rel ${REL[e.rel][1]}">${t(REL[e.rel][0])}</span>`;
 
+function renderDoctrine(){
+  const box = $("doctrine-list"); if(!box || !DATA.doctrine) return;
+  box.innerHTML = [...DATA.doctrine].sort((a,b)=>b.date.localeCompare(a.date)).map(x=>{
+    const keys = (LANG==="en" && x.keys_en) ? x.keys_en : x.keys;
+    const linked = (x.dossiers||[]).map(id=>{ const d=DATA.dossiers.find(dd=>dd.id===id); return d?`<a href="#${id}">${esc((LANG==="en"?SHORT_EN:SHORT)[id]||L(d,"title"))}</a>`:""; }).filter(Boolean).join(", ");
+    return `<article class="dfiche"><p class="meta">${fmt(x.date)} · ${esc(L(x,"author"))} <span class="rel ${REL[x.rel][1]}">${t(REL[x.rel][0])}</span></p>`+
+      `<h3>${esc(typo(L(x,"title")))}</h3><ul>${keys.map(k=>`<li>${esc(typo(k))}</li>`).join("")}</ul>`+
+      `<p class="dlinks"><a href="${x.url}" target="_blank" rel="noopener">${t("d_read")}</a>${x.via?` <span class="muted">(${esc(L(x,"via"))})</span>`:""}${linked?` · ${t("d_linked")} : ${linked}`:""}</p></article>`;
+  }).join("");
+}
 function renderTexts(){
   document.documentElement.lang = LANG;
   document.title = t("title");
@@ -438,6 +461,7 @@ function renderTexts(){
   $("lang").textContent = t("lang_btn"); $("lang").setAttribute("aria-label", t("lang_aria"));
   $("map").setAttribute("aria-label", t("m_aria"));
   $("updated").textContent = t("updated") + fmt(DATA.updated);
+  renderDoctrine();
   const lastFact = d => d.events.reduce((m,e)=>e.date>m?e.date:m,"");
   $("dossier-list").innerHTML = [...DATA.dossiers].sort((a,b)=>lastFact(b).localeCompare(lastFact(a))).map(d=>`
     <button class="card" data-dossier="${d.id}">
@@ -665,7 +689,7 @@ document.addEventListener("click", e=>{
   const g = e.target.closest("[data-go]"); if(g){ e.preventDefault(); show(g.dataset.go); history.replaceState(null,"",g.dataset.go==="dossiers"?location.pathname+location.search:"#"+g.dataset.go); return; }
   const c = e.target.closest("[data-dossier]"); if(c){ openDossier(c.dataset.dossier); }
 });
-const VIEWS = ["chrono","sources","methode","legal"]; // "acces" à rajouter au lancement de l'offre e-mail
+const VIEWS = ["chrono","doctrine","sources","methode","legal"]; // "acces" à rajouter au lancement de l'offre e-mail
 function route(){
   const h = location.hash.slice(1);
   if (h && DATA.dossiers.some(d=>d.id===h)) openDossier(h); else if (VIEWS.includes(h)) show(h); else show("dossiers");
