@@ -196,6 +196,9 @@
   #map .legend text{font:11.5px var(--mono);fill:var(--ink)} #map .legend .h{text-transform:uppercase;font-size:12px;letter-spacing:.12em;fill:var(--cyan)}
   #map .credit{font:10.5px var(--mono);fill:var(--muted);text-transform:uppercase;letter-spacing:.1em}
   #map .hud{font:10.5px var(--mono);fill:rgba(63,208,230,.7);letter-spacing:.12em}
+  #map .plabel{fill:#e9f6fb;font-family:var(--mono);letter-spacing:.06em;paint-order:stroke;stroke:#081628;stroke-width:3.5px;stroke-linejoin:round}
+  #map .pt:hover .plabel,#map .pt:focus .plabel{fill:var(--cyan)}
+  #map .pt{outline:none}
   #map .pulse{animation:pulse 1.8s ease-out infinite;transform-box:fill-box;transform-origin:center}
   @keyframes pulse{0%{opacity:.9;transform:scale(.4)}100%{opacity:0;transform:scale(2.2)}}
   @media (prefers-reduced-motion:reduce){#map .pulse{animation:none;opacity:0}}
@@ -242,10 +245,8 @@
 
     <!-- Carte sous les dossiers (décision du 10/12/2026) -->
     <h2 data-i18n="h_map">Carte des dossiers</h2>
-    <p class="lead" data-i18n="lead_map">Choisissez un dossier, puis cliquez sur un encadré pour lire ses développements.</p>
-    <nav class="mtabs" id="mtabs" aria-label="Dossiers"></nav>
+    <p class="lead" data-i18n="lead_map">Points clignotants : dossiers mis à jour ces sept derniers jours. Cliquez pour ouvrir le dossier.</p>
     <figure class="mapfig"><svg id="map" viewBox="0 0 1000 780" role="img" aria-label="Carte"></svg></figure>
-    <div class="mcards" id="mcards"></div>
     <p class="mnote" data-i18n="mnote">Fond Natural Earth (domaine public). Frontières selon le droit international : Crimée rattachée à l'Ukraine.</p>
   </section>
 
@@ -386,7 +387,7 @@ const byDate = (a,b) => b.date.localeCompare(a.date);
 const I18N = {
   fr:{tagline:"// veille européenne", nav_dossiers:"Dossiers suivis", nav_chrono:"Chronologie", nav_sources:"Sources", nav_methode:"Méthode", nav_acces:"Accès",
       h_situation:"Situation Europe", lead_home:"Les dossiers qui engagent les Européens, suivis dans la durée : ce qui a changé, l'historique daté et les sources. Les plus récents d'abord.",
-      h_map:"Carte des dossiers", lead_map:"Choisissez un dossier, puis cliquez sur un encadré pour lire ses développements.",
+      h_map:"Carte des dossiers", lead_map:"Points clignotants : dossiers mis à jour ces sept derniers jours. Cliquez pour ouvrir le dossier.", m_none:"Aucun dossier mis à jour ces sept derniers jours.",
       mnote:"Fond Natural Earth (domaine public). Frontières selon le droit international : Crimée rattachée à l'Ukraine.", h_dossiers:"Dossiers suivis",
       back:"← Tous les dossiers", h_change:"Ce qui a changé", h_history:"Historique", h_onmap:"Sur la carte", onmap_p:"Pays concernés, repères et encadrés datés.", onmap_btn:"Voir sur la carte →",
       h_frise:"Prochaines échéances", frise_p:"Les 30 prochains jours", today:"aujourd'hui", h_watch:"Points à surveiller", h_prosp:"Prospective", p_q:"Question suivie", p_dates:"Échéances", p_scen:"Scénarios", p_bilan:"Résultat",
@@ -402,7 +403,7 @@ const I18N = {
       lang_btn:"EN", lang_aria:"Switch to English", title:"Kriseis — veille européenne : suivi et prospective"},
   en:{tagline:"// European watch", nav_dossiers:"Tracked files", nav_chrono:"Timeline", nav_sources:"Sources", nav_methode:"Method", nav_acces:"Access",
       h_situation:"Europe situation", lead_home:"The files that matter to Europeans, tracked over time: what has changed, dated history and sources. Most recent first.",
-      h_map:"Map of the files", lead_map:"Choose a file, then click a box to read its developments.",
+      h_map:"Map of the files", lead_map:"Blinking points: files updated in the last seven days. Click to open the file.", m_none:"No file updated in the last seven days.",
       mnote:"Natural Earth base map (public domain). Borders according to international law: Crimea shown as part of Ukraine.", h_dossiers:"Tracked files",
       back:"← All files", h_change:"What has changed", h_history:"History", h_onmap:"On the map", onmap_p:"Countries concerned, markers and dated boxes.", onmap_btn:"View on the map →",
       h_frise:"Coming up", frise_p:"The next 30 days", today:"today", h_watch:"Points to watch", h_prosp:"Foresight", p_q:"Tracked question", p_dates:"Upcoming dates", p_scen:"Scenarios", p_bilan:"Outcome",
@@ -508,7 +509,7 @@ function buildBase(){
   G.land = el("g",{},svgEl);
   G.countries = {};
   for (const id in FOND.paths) G.countries[id] = el("path",{class:"country",d:FOND.paths[id]},G.land);
-  ["hatch","outline","labels","stars","call","panel","legend"].forEach(k=>G[k]=el("g",k==="legend"?{class:"legend"}:{},svgEl));
+  G.pts = el("g",{},svgEl);
   const hud = el("g",{"pointer-events":"none"},svgEl);
   [[8,8,1,1],[W-8,8,-1,1],[8,H-8,1,-1],[W-8,H-8,-1,-1]].forEach(([x,y,sx,sy])=>el("path",{d:`M${x},${y+sy*26}V${y}H${x+sx*26}`,stroke:"#3fd0e6","stroke-width":2,fill:"none"},hud));
   G.hud = el("text",{class:"hud",x:44,y:22},hud);
@@ -533,114 +534,47 @@ function swatch(g, kind, x, y){
   if (st.type==="outline") el("rect",{x:x+1.5,y:y+1.5,width:19,height:11,fill:"var(--land)",stroke:st.color,"stroke-width":2.4},g);
 }
 function clear(g){ while(g.firstChild) g.removeChild(g.firstChild); }
+// Carte sobre (décision du 11/12/2026) : un point clignotant par dossier mis à jour récemment
+const PTS={"ukraine-financement":[30.52,50.45],"elargissement":[28.86,47.01],"safe":[4.38,50.84],"sanctions":[37.62,55.75],"energie-russe":[4.38,50.84],"dissuasion":[-4.509,48.307],"resilience":[2.35,48.86],"groenland":[-45.43,61.16]};
+const PT_LEFT={"dissuasion":1};
+const SHORT={"ukraine-financement":"Financement de l'Ukraine","elargissement":"Élargissement","safe":"Réarmement (SAFE)","sanctions":"Sanctions","energie-russe":"Énergies russes","dissuasion":"Dissuasion","resilience":"Résilience","groenland":"Groenland"};
+const SHORT_EN={"ukraine-financement":"Ukraine funding","elargissement":"Enlargement","safe":"Rearmament (SAFE)","sanctions":"Sanctions","energie-russe":"Russian energy","dissuasion":"Deterrence","resilience":"Resilience","groenland":"Greenland"};
+const RECENT_DAYS=7;
+const recent = d => (new Date(DATA.updated) - new Date(d.updated))/864e5 <= RECENT_DAYS;
 function renderMap(){
-  if (!FOND || !MD.length || !G.land) return;
-  const d = MD[cur], m = d.map, narrow = isNarrow();
+  if (!FOND || !G.land) return;
+  const narrow = isNarrow(), fs = narrow ? 26 : 12.5, r0 = narrow ? 7 : 4;
   G.hud.textContent = t("m_hud");
   G.credit.textContent = t("m_credit").replace("{d}", fmtS(DATA.updated));
-  for (const id in G.countries){
-    const s = stateOf(m,id), st = s && STYLES[s];
-    let fill = UE.includes(id) ? "var(--eu)" : "var(--land)";
-    if (st && st.type==="fill") fill = st.color;
-    G.countries[id].setAttribute("fill", fill);
-  }
-  ["hatch","outline","labels","stars","call","panel","legend"].forEach(k=>clear(G[k]));
-  for (const id in G.countries){
-    const s = stateOf(m,id);
-    if (s && STYLES[s] && STYLES[s].type==="outline") el("path",{d:FOND.paths[id],fill:"none",stroke:STYLES[s].color,"stroke-width":2.2,"stroke-linejoin":"round",filter:"url(#glow)"},G.outline);
-    if (s && STYLES[s] && STYLES[s].type==="hatch") el("path",{d:FOND.paths[id],fill:`url(#h-${STYLES[s].color.slice(1)})`,stroke:STYLES[s].color,"stroke-opacity":.45,"stroke-width":.8},G.hatch);
-    const lp = LABEL_POS[id] || FOND.labels[id];
-    if (s && NOMS[id] && lp && !narrow) el("text",{class:"label",x:lp[0],y:lp[1],"text-anchor":"middle",stroke:"#081628"},G.labels,nom(id));
-  }
-  (m.stars||[]).filter(s=>s.from<=DATA.updated).forEach(s=>{
-    const [x,y] = project(s.ll), g = el("g",{transform:`translate(${x},${y})`},G.stars);
-    el("circle",{class:"pulse",r:9,fill:"none",stroke:"#ff4b3e","stroke-width":1.5},g);
-    el("circle",{r:6,fill:"none",stroke:"#ff4b3e","stroke-width":1.4,filter:"url(#glow)"},g);
-    el("circle",{r:2,fill:"#ff4b3e"},g);
-    el("path",{d:"M-11,0H-7M7,0H11M0,-11V-7M0,7V11",stroke:"#ff4b3e","stroke-width":1.2},g);
-    el("title",{},g,L(s,"name"));
-  });
-  const cards = $("mcards"); cards.innerHTML = "";
-  m.callouts.forEach((c,k)=>{
-    const items = c.items.filter(it=>it.from<=DATA.updated); if(!items.length) return;
-    const a = project(c.anchor);
-    if (narrow){
-      const b = el("g",{class:"badge",transform:`translate(${a[0]},${a[1]})`},G.call);
-      el("circle",{r:17},b); el("text",{y:6},b,String(k+1));
-      const box=document.createElement("div"); box.className="box"; box.dataset.dossier=d.id;
-      box.innerHTML=`<h3><span class="n">${k+1}</span>${esc(L(c,"title"))}</h3>`+items.map(it=>`<p><b>${esc(it.d)}</b> — ${esc(L(it,"t"))}</p>`).join("")+`<p class="meta">${t("m_dev_card")}</p>`;
-      cards.appendChild(box); return;
-    }
-    const [bx,by,bw] = c.box, max = Math.floor((bw-26)/5.6), tx = bx+14;
-    const g = el("g",{class:"callout click",tabindex:0,role:"link","aria-label":LANG==="en"?`${L(c,"title")}: view developments`:`${c.title} : voir les développements`},G.call);
-    g.addEventListener("click",()=>openDossier(d.id));
-    g.addEventListener("keydown",e=>{ if(e.key==="Enter") openDossier(d.id); });
-    const lead = el("polyline",{class:"leader"},g);
-    const rect = el("rect",{class:"cbox",fill:"#0c1f35","fill-opacity":.97,stroke:"#3fd0e6","stroke-opacity":.4,"stroke-width":1},g);
-    const bar = el("rect",{fill:"#3fd0e6",width:3},g);
-    let y = 22;
-    el("text",{class:"t",x:tx,y:by+y},g,L(c,"title")); y += 8;
-    items.forEach(it=>{
-      y += 12; el("text",{class:"d",x:tx,y:by+y},g,it.d); y += 15;
-      wrap(L(it,"t"),max).forEach(l=>{ el("text",{class:"b",x:tx,y:by+y},g,l); y+=14; });
-      y -= 3;
+  for (const id in G.countries) G.countries[id].setAttribute("fill", "var(--land)");
+  clear(G.pts);
+  const list = DATA.dossiers.filter(d=>PTS[d.id] && recent(d));
+  const groups = {};
+  list.forEach(d=>{ const k=PTS[d.id].join(","); (groups[k]=groups[k]||[]).push(d); });
+  Object.values(groups).forEach(grp=>{
+    const [x0,y0] = project(PTS[grp[0].id]), step = fs*1.45;
+    grp.forEach((d,k)=>{
+      const y = y0 + (k-(grp.length-1)/2)*step;
+      const name = (LANG==="en"?SHORT_EN:SHORT)[d.id] || L(d,"title");
+      const left = PT_LEFT[d.id] || (x0 + r0 + 8 + name.length*fs*0.62 > W - 12);
+      const g = el("g",{class:"pt click",transform:`translate(${x0},${y})`,tabindex:0,role:"link","aria-label":`${name} — ${t("upd")} ${fmt(d.updated)}`},G.pts);
+      el("circle",{class:"pulse",r:r0*2.6,fill:"none",stroke:"#ff4b3e","stroke-width":narrow?2.4:1.5},g);
+      el("circle",{r:r0,fill:"#ff4b3e"},g);
+      el("text",{class:"plabel",x:left?-(r0+8):(r0+8),y:fs*0.35,"text-anchor":left?"end":"start","font-size":fs},g,name);
+      el("title",{},g,`${L(d,"title")} — ${t("upd")} ${fmt(d.updated)}`);
+      g.addEventListener("click",()=>openDossier(d.id));
+      g.addEventListener("keydown",e=>{ if(e.key==="Enter") openDossier(d.id); });
     });
-    y += 17; el("text",{class:"hint",x:bx+bw-12,y:by+y,"text-anchor":"end"},g,t("m_dev"));
-    const bh = y+10;
-    rect.setAttribute("x",bx); rect.setAttribute("y",by); rect.setAttribute("width",bw); rect.setAttribute("height",bh);
-    bar.setAttribute("x",bx); bar.setAttribute("y",by); bar.setAttribute("height",bh);
-    const cx = Math.max(bx, Math.min(a[0], bx+bw)), cy = Math.max(by, Math.min(a[1], by+bh));
-    const ex = cx + (a[0]>cx?18:a[0]<cx?-18:0);
-    lead.setAttribute("points",`${cx},${cy} ${ex},${cy} ${a[0]},${a[1]}`);
-    el("circle",{cx:a[0],cy:a[1],r:6,fill:"none",stroke:"#3fd0e6","stroke-opacity":.6},g);
-    el("circle",{cx:a[0],cy:a[1],r:2.6,fill:"#3fd0e6"},g);
   });
-  if (narrow){
-    const box=document.createElement("div"); box.className="box"; box.style.cursor="default";
-    box.innerHTML=`<h3>${t("m_leg_card")}</h3>`+m.legend.map(l=>{ const k=l[0];
-      const st=STYLES[k]; let css="background:var(--eu);border:1px solid rgba(63,208,230,.6)";
-      if(st&&st.type==="fill") css=`background:${st.color};border:1px solid ${st.color.replace(/[\d.]+\)$/,"1)")}`;
-      if(st&&st.type==="hatch") css=`background:repeating-linear-gradient(45deg,${st.color}99 0 1.5px,#132b47 1.5px 6px);border:1px solid ${st.color}`;
-      if(st&&st.type==="outline") css=`border:3px solid ${st.color}`;
-      return `<p>${k==="star"?'<span style="color:var(--red);font-size:16px">⊕</span>':`<span style="display:inline-block;width:20px;height:13px;vertical-align:-1px;${css}"></span>`} ${esc(legTxt(l))}</p>`;}).join("");
-    cards.prepend(box);
-    return;
-  }
-  // Légende du dossier (bas droite)
-  const lx=W-352, ly=H-36-m.legend.length*22-14;
-  el("rect",{x:lx-8,y:ly-26,width:344,height:m.legend.length*22+34,fill:"rgba(14,34,58,.92)",stroke:"rgba(63,208,230,.35)"},G.legend);
-  el("text",{class:"h",x:lx,y:ly-8},G.legend,t("m_legend"));
-  m.legend.forEach((l,i)=>{ swatch(G.legend,l[0],lx,ly+i*22); el("text",{x:lx+32,y:ly+i*22+11},G.legend,legTxt(l)); });
-  // Cadre « Dossiers » cliquable (bas gauche)
-  const px=20, py=H-20-MD.length*21-30;
-  el("rect",{class:"pbox",x:px-8,y:py-24,width:330,height:MD.length*21+34,fill:"rgba(14,34,58,.94)",stroke:"rgba(63,208,230,.35)"},G.panel);
-  el("text",{class:"phead",x:px,y:py-6},G.panel,t("m_panel"));
-  MD.forEach((dd,i)=>{
-    const g = el("g",{class:"click",tabindex:0,role:"button","aria-pressed":String(i===cur)},G.panel);
-    el("rect",{x:px-6,y:py+i*21+2,width:326,height:20,fill:i===cur?"rgba(63,208,230,.14)":"transparent"},g);
-    const ti = L(dd,"title"), tt = ti.length>40 ? ti.slice(0,39)+"…" : ti;
-    el("text",{class:"pitem"+(i===cur?" on":""),x:px,y:py+i*21+16},g,(i===cur?"▶ ":"· ")+tt);
-    g.addEventListener("click",()=>selectMap(i));
-    g.addEventListener("keydown",e=>{ if(e.key==="Enter") selectMap(i); });
-  });
-}
-function selectMap(i){
-  cur = i;
-  document.querySelectorAll("#mtabs button").forEach((b,k)=>b.setAttribute("aria-pressed",k===i));
-  renderMap();
-}
-function renderTabs(){
-  const tabs = $("mtabs"); tabs.innerHTML = "";
-  MD.forEach((d,i)=>{const b=document.createElement("button");b.textContent=L(d,"title");b.setAttribute("aria-pressed",String(i===cur));b.onclick=()=>selectMap(i);tabs.appendChild(b);});
+  if (!list.length) el("text",{class:"plabel",x:W/2,y:H/2,"text-anchor":"middle","font-size":fs},G.pts,t("m_none"));
 }
 renderTexts();
 try {
   if (!FOND) throw new Error("fond absent");
   buildBase();
-  renderTabs();
-  selectMap(0);
+  renderMap();
 } catch(err) {
-  $("mcards").innerHTML=`<div class="box"><p>${esc(t("m_err"))}</p></div>`;
+  $("map").insertAdjacentHTML("afterend",`<p class="mnote">${esc(t("m_err"))}</p>`);
 }
 let rz; window.addEventListener("resize",()=>{ clearTimeout(rz); rz=setTimeout(renderMap,150); });
 
@@ -661,7 +595,7 @@ function fillDossier(d){
   $("d-timeline").innerHTML = [...d.events].sort(byDate).map(e=>`<li><div class="date">${fmt(e.date)}</div><div>${esc(L(e,"text"))}</div><div class="src">${srcHtml(e)}</div></li>`).join("");
   const w = L(d,"watch");
   $("d-watch").innerHTML = w.length ? w.map(x=>`<li>${esc(x)}</li>`).join("") : `<li>${t("none")}</li>`;
-  $("d-map").hidden = !d.map; $("d-mapbox").hidden = !d.map;
+  $("d-mapbox").hidden = true;
   fillProsp(d.prospective);
 }
 // Frise : règle des 30 prochains jours, intitulés courts en biais. Même date = un seul repère.
@@ -721,15 +655,10 @@ function openDossier(id){
   show("dossier");
   history.replaceState(null,"","#"+id);
 }
-$("d-map").addEventListener("click",()=>{
-  const i = MD.findIndex(d=>d.id===currentDossier);
-  show("dossiers"); history.replaceState(null,"",location.pathname+location.search);
-  if(i>=0) selectMap(i); document.querySelector("figure.mapfig").scrollIntoView({behavior:"smooth"});
-});
 $("lang").addEventListener("click",()=>{
   LANG = LANG==="fr" ? "en" : "fr";
   try { localStorage.setItem("kriseis-lang", LANG); } catch(e) {}
-  renderTexts(); renderTabs(); renderMap();
+  renderTexts(); renderMap();
   if (currentView==="dossier" && currentDossier) fillDossier(DATA.dossiers.find(x=>x.id===currentDossier));
 });
 document.addEventListener("click", e=>{
