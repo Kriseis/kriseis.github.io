@@ -131,25 +131,15 @@
   [hidden]{display:none!important}
   .scroll{overflow-x:auto}
   /* ---- Frise : règle des 30 prochains jours, intitulés en biais (choix du 10/12/2026) ---- */
-  .frise{background:var(--panel);border:1px solid var(--cyan-d);padding:12px 18px 12px;margin:0 0 24px}
-  .frise .sc{overflow-x:auto;overflow-y:hidden}
-  .frise .bar{position:relative;height:215px;margin:0 120px 26px 6px;border-bottom:1px solid var(--cyan-d);min-width:560px}
-  .frise .tick{position:absolute;bottom:-20px;font:11px var(--mono);color:var(--muted);transform:translateX(-50%);white-space:nowrap}
-  .frise .tick::before{content:"";position:absolute;left:50%;top:-6px;height:5px;border-left:1px solid var(--cyan-d)}
-  .frise .dot{position:absolute;bottom:-6px;width:11px;height:11px;border-radius:50%;background:var(--cyan);transform:translateX(-50%)}
-  .frise .dot.k-ann{background:var(--ochre)}
-  .frise .today{position:absolute;bottom:0;height:215px;border-left:2px solid var(--red)}
-  .frise .today span{position:absolute;top:-2px;left:5px;font:11px var(--mono);color:var(--red);white-space:nowrap}
-  .frise .lab{position:absolute;bottom:9px;transform-origin:0 100%;transform:translateX(-2px) rotate(-60deg);white-space:nowrap;background:none;border:0;padding:0;font:13.5px/1 var(--sans);color:#fff;cursor:pointer;text-decoration:none}
-  .frise .lab time{font:11.5px var(--mono);color:var(--ochre);margin-right:5px}
-  .frise .lab:hover{color:var(--cyan)}
-  .frise .leg{margin:4px 0 0;font-size:13px;color:var(--muted)}
-  .frise .leg i{display:inline-block;width:9px;height:9px;border-radius:50%;margin:0 4px 0 10px;background:var(--cyan)}
-  .frise .leg i:first-child{margin-left:0}
-  .frise .leg i.a{background:var(--ochre)}
+  .frise{background:var(--panel);border:1px solid var(--cyan-d);padding:6px 18px 10px;margin:0 0 24px}
+  .frise .ech{display:flex;align-items:baseline;gap:0;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid rgba(63,208,230,.12);padding:9px 0;font:15px/1.35 var(--sans);color:var(--ink);cursor:pointer;text-decoration:none}
+  .frise .ech:last-of-type{border-bottom:0}
+  .frise .ech time{flex:none;width:6.6em;font:13px var(--mono);color:var(--ochre)}
+  .frise .ech:hover span,.frise .ech:focus span{color:var(--cyan)}
+  .frise .ech-note{margin:6px 0 0;font-size:12px;color:var(--muted)}
   .frise-h{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-top:6px}
   .frise-h p{margin:0;font-size:13px;color:var(--muted)}
-  @media (max-width:640px){.frise-h p{display:none}.frise .sc{mask-image:linear-gradient(90deg,#000 85%,transparent)}.frise{padding:10px 10px}.frise .bar{min-width:620px;margin-right:110px}}
+  @media (max-width:640px){.frise-h p{display:none}.frise{padding:4px 12px 8px}}
   /* ---- Prospective ---- */
   .prosp .q{border-left:3px solid var(--ochre);padding-left:12px;font-size:18px;color:#fff;margin:4px 0 6px}
   .prosp table{background:none;font-size:15px}
@@ -404,7 +394,7 @@ const I18N = {
       h_map:"Carte des dossiers", lead_map:"Points clignotants : dossiers mis à jour ces sept derniers jours. Cliquez pour ouvrir le dossier.", m_none:"Aucun dossier mis à jour ces sept derniers jours.",
       mnote:"Fond Natural Earth (domaine public). Frontières selon le droit international : Crimée rattachée à l'Ukraine.", h_dossiers:"Dossiers suivis",
       back:"← Tous les dossiers", h_change:"Ce qui a changé", h_history:"Historique", h_onmap:"Sur la carte", onmap_p:"Pays concernés, repères et encadrés datés.", onmap_btn:"Voir sur la carte →",
-      h_frise:"Prochaines échéances", frise_p:"Les 30 prochains jours", today:"aujourd'hui", h_watch:"Points à surveiller", h_prosp:"Prospective", p_q:"Question suivie", p_dates:"Échéances", p_scen:"Scénarios", p_bilan:"Résultat",
+      h_frise:"Prochaines échéances", frise_p:"Les 30 prochains jours", ech_note:"~ : date annoncée ou approximative. Cliquer pour ouvrir le dossier.", today:"aujourd'hui", h_watch:"Points à surveiller", h_prosp:"Prospective", p_q:"Question suivie", p_dates:"Échéances", p_scen:"Scénarios", p_bilan:"Résultat",
       p_open:"Issue vérifiée et publiée ici après le {d}.", p_yes:"Oui", p_no:"Non", p_tbd:"à déterminer", p_about:"vers le ",
       k_off:"officielle", k_ann:"annoncée", k_ind:"indicative", k_tbd:"à déterminer", h_rel:"Repères de fiabilité",
       lead_chrono:"Tous les faits, tous dossiers confondus, du plus récent au plus ancien.", th_date:"Date", th_dossier:"Dossier", th_fait:"Fait", th_source:"Source",
@@ -420,7 +410,7 @@ const I18N = {
       h_map:"Map of the files", lead_map:"Blinking points: files updated in the last seven days. Click to open the file.", m_none:"No file updated in the last seven days.",
       mnote:"Natural Earth base map (public domain). Borders according to international law: Crimea shown as part of Ukraine.", h_dossiers:"Tracked files",
       back:"← All files", h_change:"What has changed", h_history:"History", h_onmap:"On the map", onmap_p:"Countries concerned, markers and dated boxes.", onmap_btn:"View on the map →",
-      h_frise:"Coming up", frise_p:"The next 30 days", today:"today", h_watch:"Points to watch", h_prosp:"Foresight", p_q:"Tracked question", p_dates:"Upcoming dates", p_scen:"Scenarios", p_bilan:"Outcome",
+      h_frise:"Coming up", frise_p:"The next 30 days", ech_note:"~: announced or approximate date. Click to open the file.", today:"today", h_watch:"Points to watch", h_prosp:"Foresight", p_q:"Tracked question", p_dates:"Upcoming dates", p_scen:"Scenarios", p_bilan:"Outcome",
       p_open:"Outcome checked and published here after {d}.", p_yes:"Yes", p_no:"No", p_tbd:"to be determined", p_about:"around ",
       k_off:"official", k_ann:"announced", k_ind:"indicative", k_tbd:"to be determined", h_rel:"Reliability labels",
       lead_chrono:"All facts, across all files, from most recent to oldest.", th_date:"Date", th_dossier:"File", th_fait:"Fact", th_source:"Source",
@@ -638,32 +628,25 @@ function fillDossier(d){
 // Frise : règle des 30 prochains jours, intitulés courts en biais. Même date = un seul repère.
 // Fenêtre élargie (120 jours au plus) s'il y a moins de 3 échéances ; les dates passées disparaissent d'elles-mêmes.
 function renderFrise(){
+  // Liste sobre des prochaines échéances (décision du 11/12/2026) : 5 lignes au plus
   const now = new Date(); now.setHours(0,0,0,0);
   const iso = d => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
   const today = iso(now), day = s => Math.round((new Date(s+"T00:00:00") - now)/864e5);
   const up = (DATA.agenda||[]).filter(x=>(x.d2||x.d)>=today).sort((a,b)=>a.d.localeCompare(b.d));
-  let N = 30;
-  if (up.filter(x=>day(x.d)<=N).length < 3 && up.length) N = Math.min(120, Math.max(30, day(up[Math.min(2,up.length-1)].d)+3));
-  const ev = up.filter(x=>day(x.d)<=N);
+  let N = 30, ev = up.filter(x=>day(x.d)<=N);
+  if (ev.length < 3 && up.length){ N = Math.min(120, Math.max(30, day(up[Math.min(2,up.length-1)].d))); ev = up.filter(x=>day(x.d)<=N); }
+  ev = ev.slice(0,5);
   const box = $("frise"); box.previousElementSibling.hidden = box.hidden = !ev.length;
   if (!ev.length) return;
-  const groups = [];
-  ev.forEach(x=>{ const g = groups.find(g=>g.d===x.d); g ? g.items.push(x) : groups.push({d:x.d, items:[x]}); });
-  const pos = d => Math.max(0, day(d))/N*100;
-  const step = N<=35 ? 5 : N<=70 ? 10 : 20;
-  let ticks = "";
-  for (let i=step;i<N;i+=step){ const d = new Date(+now + i*864e5); ticks += `<span class="tick" style="left:${i/N*100}%">${String(d.getDate()).padStart(2,"0")}/${String(d.getMonth()+1).padStart(2,"0")}</span>`; }
-  const marks = groups.map(g=>{
-    const x = g.items[0], k = g.items.some(i=>i.k==="off") ? "off" : "ann", p = pos(g.d);
-    const txt = g.items.map(i=>esc(L(i,"s")||L(i,"t"))).join(" · ");
-    const date = `<time datetime="${g.d}">${(x.approx?"~":"")+pDate({...x,approx:false}).replace(/\/\d{4}$/,"")}</time>`;
-    const title = esc(g.items.map(i=>`${L(i,"t")} (${t("k_"+i.k)} · ${i.src})`).join(" | "));
-    const lab = x.dossier ? `<button class="lab" data-dossier="${x.dossier}" title="${title}" style="left:${p}%">${date}${txt}</button>`
-                          : `<a class="lab" href="${esc(x.url)}" target="_blank" rel="noopener" title="${title}" style="left:${p}%">${date}${txt}</a>`;
-    return `<span class="dot k-${k}" style="left:${p}%"></span>${lab}`;
-  }).join("");
-  box.innerHTML = `<div class="sc"><div class="bar"><div class="today" style="left:0"><span>${t("today")}</span></div>${ticks}${marks}</div></div>
-    <p class="leg"><i></i>${t("k_off")}<i class="a"></i>${t("k_ann")}</p>`;
+  box.innerHTML = ev.map(x=>{
+    const tilde = (x.approx || x.k==="ann") ? "~" : "";
+    const date = `<time datetime="${x.d}">${tilde}${pDate({...x,approx:false}).replace(/\/\d{4}$/,"").replace(/(\d{2}\/\d{2})\/\d{4}/,"$1")}</time>`;
+    const lab = esc(typo(L(x,"t")));
+    const title = esc(`${L(x,"t")} (${t("k_"+x.k)} · ${x.src})`);
+    return x.dossier
+      ? `<button class="ech" data-dossier="${x.dossier}" title="${title}">${date}${icon(x.dossier)}<span>${lab}</span></button>`
+      : `<a class="ech" href="${esc(x.url)}" target="_blank" rel="noopener" title="${title}">${date}<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"></svg><span>${lab}</span></a>`;
+  }).join("") + `<p class="ech-note">${t("ech_note")}</p>`;
   $("frise-p").textContent = N===30 ? t("frise_p") : (LANG==="en" ? `The next ${N} days` : `Les ${N} prochains jours`);
 }
 // Prospective : question datée, échéances étiquetées, scénarios, bilan (gratuit sur le site)
