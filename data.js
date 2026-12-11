@@ -32,15 +32,16 @@ window.KRISEIS = {
     },
     {
       "d": "2026-12-14",
+      "d2": "2026-12-15",
       "k": "ann",
-      "t": "Assemblée nationale : vote du texte de CMP sur la loi « résilience » (NIS 2, REC, DORA)",
-      "t_en": "National Assembly: vote on the joint committee text of the \"resilience\" bill (NIS 2, CER, DORA)",
+      "t": "Lecture définitive de la loi « résilience » (NIS 2, REC, DORA) : Assemblée nationale le 14, Sénat le 15",
+      "t_en": "Final reading of the \"resilience\" bill (NIS 2, CER, DORA): National Assembly on 14th, Senate on 15th",
       "dossier": "resilience",
       "src": "LCP",
       "url": "https://lcp.fr/actualites/cybersecurite-vers-l-adoption-definitive-du-projet-de-loi-cyber-resilience-446624",
       "rel": "press",
-      "s": "Loi résilience : AN",
-      "s_en": "Resilience bill: Assembly"
+      "s": "NIS 2",
+      "s_en": "NIS 2"
     },
     {
       "d": "2026-12-15",
@@ -53,18 +54,6 @@ window.KRISEIS = {
       "rel": "press",
       "s": "Adhésion Ukraine-Moldavie",
       "s_en": "Ukraine-Moldova accession"
-    },
-    {
-      "d": "2026-12-15",
-      "k": "ann",
-      "t": "Sénat : vote définitif de la loi « résilience » (NIS 2, REC, DORA)",
-      "t_en": "Senate: final vote on the \"resilience\" bill (NIS 2, CER, DORA)",
-      "dossier": "resilience",
-      "src": "LCP",
-      "url": "https://lcp.fr/actualites/cybersecurite-vers-l-adoption-definitive-du-projet-de-loi-cyber-resilience-446624",
-      "rel": "press",
-      "s": "Loi résilience : Sénat",
-      "s_en": "Resilience bill: Senate"
     },
     {
       "d": "2026-12-16",
