@@ -4,7 +4,7 @@
 // rel : "off" = source officielle ; "press" = média ; "analyse" = centre de recherche ; "claim" = allégation non confirmée.
 // Bilingue : chaque texte français a son équivalent anglais dans un champ suffixé _en (title_en, change_en, watch_en, text_en, name_en, t_en) ; dans la légende : [style, "texte FR", "texte EN"]. Toute nouvelle entrée doit fournir les deux langues ; à défaut, le site affiche le français.
 window.KRISEIS = {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "agenda": [
     {
       "d": "2026-12-11",
@@ -31,6 +31,18 @@ window.KRISEIS = {
       "s_en": "Foreign Affairs Council"
     },
     {
+      "d": "2026-12-14",
+      "k": "ann",
+      "t": "Assemblée nationale : vote du texte de CMP sur la loi « résilience » (NIS 2, REC, DORA)",
+      "t_en": "National Assembly: vote on the joint committee text of the \"resilience\" bill (NIS 2, CER, DORA)",
+      "dossier": "resilience",
+      "src": "LCP",
+      "url": "https://lcp.fr/actualites/cybersecurite-vers-l-adoption-definitive-du-projet-de-loi-cyber-resilience-446624",
+      "rel": "press",
+      "s": "Loi résilience : AN",
+      "s_en": "Resilience bill: Assembly"
+    },
+    {
       "d": "2026-12-15",
       "k": "ann",
       "t": "Conférences d'adhésion attendues avec l'Ukraine et la Moldavie",
@@ -41,6 +53,18 @@ window.KRISEIS = {
       "rel": "press",
       "s": "Adhésion Ukraine-Moldavie",
       "s_en": "Ukraine-Moldova accession"
+    },
+    {
+      "d": "2026-12-15",
+      "k": "ann",
+      "t": "Sénat : vote définitif de la loi « résilience » (NIS 2, REC, DORA)",
+      "t_en": "Senate: final vote on the \"resilience\" bill (NIS 2, CER, DORA)",
+      "dossier": "resilience",
+      "src": "LCP",
+      "url": "https://lcp.fr/actualites/cybersecurite-vers-l-adoption-definitive-du-projet-de-loi-cyber-resilience-446624",
+      "rel": "press",
+      "s": "Loi résilience : Sénat",
+      "s_en": "Resilience bill: Senate"
     },
     {
       "d": "2026-12-16",
@@ -1823,13 +1847,29 @@ window.KRISEIS = {
       "title": "Dissuasion nucléaire européenne",
       "status": "actif",
       "since": "2025-12-10",
-      "updated": "2026-12-03",
-      "change": "La « dissuasion avancée » se structure : cadres de coopération signés avec les Pays-Bas et le Danemark début décembre, nouveaux groupes de pilotage avec la Pologne et la Finlande, et utilisation croisée d'installations d'essais avec le Royaume-Uni.",
+      "updated": "2026-12-10",
+      "change": "L'OTAN affiche son soutien à la dissuasion française : Mark Rutte et les 32 ambassadeurs alliés visitent l'île Longue, au moment où Vladimir Poutine revendique une supériorité nucléaire sur l'Alliance.",
       "watch": [
         "Nouvelles adhésions et nouveaux groupes de pilotage bilatéraux",
         "Exercices conjoints avec les forces stratégiques françaises"
       ],
       "events": [
+        {
+          "date": "2026-12-10",
+          "text": "Le secrétaire général de l'OTAN, Mark Rutte, et les ambassadeurs des 32 Alliés visitent la base des sous-marins nucléaires de l'île Longue. Selon un diplomate de l'OTAN, l'objectif est de montrer que la dissuasion française est « forte, crédible, modernisée » et contribue à la sécurité de l'Alliance.",
+          "text_en": "NATO Secretary General Mark Rutte and the ambassadors of the 32 Allies visit the Île Longue nuclear submarine base. According to a NATO diplomat, the aim is to show that French deterrence is \"strong, credible, modernised\" and contributes to Alliance security.",
+          "src": "Reuters",
+          "url": "https://kfgo.com/2026/12/10/natos-rutte-and-senior-diplomats-visit-french-nuclear-base/",
+          "rel": "press"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Conférence de presse annuelle de Vladimir Poutine : il affirme que l'arsenal nucléaire russe surpasse largement celui des pays de l'OTAN et annonce un renforcement de la sécurité de l'enclave de Kaliningrad.",
+          "text_en": "Vladimir Putin's annual press conference: he claims Russia's nuclear arsenal far exceeds that of NATO countries and announces stronger security for the Kaliningrad exclave.",
+          "src": "CBS News",
+          "url": "https://www.yahoo.com/news/world/articles/putin-touts-nuclear-arsenal-during-172525106.html",
+          "rel": "claim"
+        },
         {
           "date": "2026-12-03",
           "text": "Déclaration conjointe franco-danoise : un cadre de coopération en matière de dissuasion nucléaire, complémentaire de la mission nucléaire de l'OTAN. Un groupe de pilotage nucléaire franco-danois a tenu sa première réunion à Paris.",
@@ -1936,7 +1976,7 @@ window.KRISEIS = {
         }
       ],
       "title_en": "European nuclear deterrence",
-      "change_en": "\"Forward deterrence\" is taking shape: cooperation frameworks signed with the Netherlands and Denmark in early December, new steering groups with Poland and Finland, and reciprocal use of trials facilities with the United Kingdom.",
+      "change_en": "NATO shows its support for French deterrence: Mark Rutte and the 32 Allied ambassadors visit Île Longue, as Vladimir Putin claims nuclear superiority over the Alliance.",
       "watch_en": [
         "New members and new bilateral steering groups",
         "Joint exercises with French strategic forces"
@@ -1998,6 +2038,14 @@ window.KRISEIS = {
       ],
       "events": [
         {
+          "date": "2026-12-10",
+          "text": "Accord en commission mixte paritaire sur le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (transposition des directives REC, NIS 2 et DORA). Le nombre d'entités soumises à des obligations renforcées passerait d'environ 500 à 15 000-18 000. Votes finaux : Assemblée nationale le 14 décembre, Sénat le 15 décembre.",
+          "text_en": "Joint committee agreement on the bill on critical infrastructure resilience and cybersecurity (transposing the CER, NIS 2 and DORA directives). The number of entities subject to stronger obligations would rise from about 500 to 15,000-18,000. Final votes: National Assembly on 14 December, Senate on 15 December.",
+          "src": "LCP",
+          "url": "https://lcp.fr/actualites/cybersecurite-vers-l-adoption-definitive-du-projet-de-loi-cyber-resilience-446624",
+          "rel": "press"
+        },
+        {
           "date": "2026-12-02",
           "text": "Sénat : rapport d'information n° 218 sur la résilience et la défense opérationnelle du territoire (rapporteurs Hugues Saury et Marie-Arlette Carlotti), adopté à l'unanimité par la commission des affaires étrangères et de la défense. Il formule 46 recommandations, dont la publication de la Stratégie nationale de résilience, la diffusion massive du guide « Tous responsables » et la publication annuelle des dépenses engagées au titre du « 1,5 % OTAN ».",
           "src": "Sénat",
@@ -2053,12 +2101,12 @@ window.KRISEIS = {
             "rel": "off"
           },
           {
-            "d": null,
-            "k": "tbd",
-            "t": "Deuxième lecture au Sénat du projet de loi sur la résilience des infrastructures critiques et la cybersécurité, transmis le 24 novembre 2026.",
-            "t_en": "Senate second reading of the bill on critical infrastructure resilience and cybersecurity, sent on 24 November 2026.",
+            "d": "2026-12-15",
+            "k": "off",
+            "t": "Lecture définitive du texte de CMP sur la loi « résilience » (Assemblée nationale le 14 décembre, Sénat le 15 décembre).",
+            "t_en": "Final reading of the joint committee text on the \"resilience\" bill (National Assembly on 14 December, Senate on 15 December).",
             "src": "Sénat",
-            "url": "https://www.senat.fr/leg/pjl26-189.html",
+            "url": "https://www.senat.fr/travaux-parlementaires/structures-temporaires/commissions-mixtes-paritaires/detail-actualite/projet-de-loi-relatif-a-la-resilience-des-infrastructures-critiques-et-au-renforcement-de-la-cybersecurite-8772.html",
             "rel": "off"
           },
           {
