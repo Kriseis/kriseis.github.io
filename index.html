@@ -213,6 +213,7 @@
   .dfiche li{margin:3px 0}
   .dfiche .dlinks{font-size:14px;margin:0}
   .dfiche .muted{color:var(--muted)}
+  .ico{width:1.35em;height:1.35em;vertical-align:-.28em;margin-right:.45em;fill:none;stroke:var(--cyan);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
   .mnote{font-size:12px;color:var(--muted);margin:8px 0 0}
   .topright{display:flex;align-items:baseline;gap:14px}
   .social{display:flex;gap:10px;font:12px var(--mono);letter-spacing:.06em}
@@ -454,6 +455,18 @@ function renderDoctrine(){
       `<p class="dlinks"><a href="${x.url}" target="_blank" rel="noopener">${t("d_read")}</a>${x.via?` <span class="muted">(${esc(L(x,"via"))})</span>`:""}${linked?` · ${t("d_linked")} : ${linked}`:""}</p></article>`;
   }).join("");
 }
+// Pictogrammes des dossiers (dessins originaux au trait, 24x24)
+const ICONS = {
+  "ukraine-financement":'<circle cx="12" cy="12" r="9"/><path d="M15.5 8.6a4.3 4.3 0 1 0 0 6.8M7 10.7h6.5M7 13.3h6.5"/>',
+  "elargissement":'<path d="M3 21h18M6 21V3h9v18"/><path d="M15 3l4 2v16"/><circle cx="12.5" cy="12" r=".6"/>',
+  "safe":'<path d="M12 3l7 3v5.2c0 4.4-3 8-7 9.8-4-1.8-7-5.4-7-9.8V6z"/><path d="M9 12l2 2 4-4"/>',
+  "sanctions":'<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3M12 15v2"/>',
+  "energie-russe":'<path d="M12 3c1.5 3.5 6 6 6 11a6 6 0 0 1-12 0c0-2.6 1.4-4.6 2.8-6.4.6 1.9 1.7 3 3.2 3.4C12.4 8.3 11.9 5.6 12 3z"/>',
+  "dissuasion":'<path d="M2.5 15c0-2 3.5-3.6 9.5-3.6s9.5 1.6 9.5 3.6-3.5 3.6-9.5 3.6S2.5 17 2.5 15z"/><path d="M9.5 11.5V8h4v3.5M11.5 8V5h2"/>',
+  "resilience":'<path d="M3 11l9-7 9 7"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5h4v5"/>',
+  "groenland":'<path d="M2 14h20"/><path d="M5 14l3.5-7 3 4 2-2.5L19 14"/><path d="M7 14l2 5h6l2-5" stroke-dasharray="2 2"/>'
+};
+const icon = id => ICONS[id] ? `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true">${ICONS[id]}</svg>` : "";
 function renderTexts(){
   document.documentElement.lang = LANG;
   document.title = t("title");
@@ -465,7 +478,7 @@ function renderTexts(){
   const lastFact = d => d.events.reduce((m,e)=>e.date>m?e.date:m,"");
   $("dossier-list").innerHTML = [...DATA.dossiers].sort((a,b)=>lastFact(b).localeCompare(lastFact(a))).map(d=>`
     <button class="card" data-dossier="${d.id}">
-      <h3>${esc(L(d,"title"))}</h3>
+      <h3>${icon(d.id)}${esc(L(d,"title"))}</h3>
       <div class="meta"><span class="tag ${STATUS[d.status][1]}">${t(STATUS[d.status][0])}</span>
       ${d.events.length} ${t("entries")} · <span style="white-space:nowrap">${t("upd")} ${fmt(d.updated)}</span></div>
       <div class="change">${esc(L(d,"change"))}</div>
@@ -613,7 +626,7 @@ function show(view){
   if (view==="dossiers") { renderMap(); renderFrise(); }
 }
 function fillDossier(d){
-  $("d-title").textContent = typo(L(d,"title"));
+  $("d-title").innerHTML = icon(d.id) + esc(typo(L(d,"title")));
   $("d-meta").innerHTML = `<span class="tag ${STATUS[d.status][1]}">${t(STATUS[d.status][0])}</span> ${t("since")} ${fmt(d.since)} · ${t("upd")} ${fmt(d.updated)}`;
   $("d-change").textContent = typo(L(d,"change"));
   $("d-timeline").innerHTML = [...d.events].sort(byDate).map(e=>`<li><div class="date">${fmt(e.date)}</div><div>${esc(L(e,"text"))}</div><div class="src">${srcHtml(e)}</div></li>`).join("");
