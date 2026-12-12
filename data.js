@@ -9,14 +9,14 @@ window.KRISEIS = {
     {
       "d": "2026-12-11",
       "k": "ann",
-      "t": "Ambassadeurs des 27 : nouvel essai sur le 22e paquet de sanctions",
-      "t_en": "EU ambassadors: new attempt on the 22nd sanctions package",
+      "t": "Ambassadeurs des 27 : accord sur le 22e paquet de sanctions",
+      "t_en": "EU ambassadors: agreement on the 22nd sanctions package",
       "dossier": "sanctions",
       "src": "Euronews",
-      "url": "https://www.euronews.com/2026/12/10/bulgaria-and-denmark-hold-up-new-eu-sanctions-package-against-russia",
+      "url": "https://www.euronews.com/2026/12/11/eu-sanctions-russias-banks-soldiers-and-athletes-as-bulgaria-lifts-veto",
       "rel": "press",
-      "s": "Sanctions : ambassadeurs",
-      "s_en": "EU envoys: sanctions"
+      "s": "Sanctions : accord",
+      "s_en": "Sanctions: agreement"
     },
     {
       "d": "2026-12-14",
@@ -1124,8 +1124,8 @@ window.KRISEIS = {
               {
                 "from": "2026-11-23",
                 "d": "23/11/2026",
-                "t": "22e paquet proposé ; bloqué au 9/12 (Bulgarie, Danemark).",
-                "t_en": "22nd package proposed; blocked as of 9/12 (Bulgaria, Denmark)."
+                "t": "22e paquet proposé ; accord des ambassadeurs le 11/12.",
+                "t_en": "22nd package proposed; ambassadors agree on 11/12."
               }
             ],
             "title_en": "Sanctions packages"
@@ -1167,14 +1167,22 @@ window.KRISEIS = {
       "title": "Sanctions de l'UE contre la Russie",
       "status": "actif",
       "since": "2026-04-23",
-      "updated": "2026-12-09",
-      "change": "Après une série record de près de 1 600 inscriptions en octobre, la Commission a proposé le 22e paquet le 23 novembre. Son adoption, qui exige l'unanimité, reste bloquée par la Bulgarie et le Danemark au 9 décembre.",
+      "updated": "2026-12-11",
+      "change": "Proposé le 23 novembre, le 22e paquet a été approuvé par les ambassadeurs des 27 le 11 décembre, une fois levés les blocages de la Bulgarie et du Danemark. Il prolonge les sanctions existantes de 36 mois. Les ministres doivent l'adopter formellement le 14 décembre.",
       "watch": [
-        "Adoption du 22e paquet (Conseil Affaires étrangères du 14 décembre)",
-        "Prolongation des sanctions économiques pour trois ans, prévue par le projet (elles courent aujourd'hui jusqu'au 31 juillet 2027)",
+        "Adoption formelle du 22e paquet (Conseil Affaires étrangères du 14 décembre) et publication du détail des mesures",
+        "Restrictions de visa pour l'ensemble des touristes russes : retirées du paquet, à rediscuter plus tard",
         "1er janvier 2027 : l'interdiction de services aux méthaniers s'étend aux navires de pays tiers"
       ],
       "events": [
+        {
+          "date": "2026-12-11",
+          "text": "Les ambassadeurs des 27 s'accordent sur le 22e paquet après la levée des vetos bulgare et danois : banques, cryptoactifs, sportifs sous drapeau russe, interdiction de visa pour les militaires russes, flotte fantôme. Les sanctions existantes sont prolongées de 36 mois. Les restrictions de visa visant tous les touristes russes, réclamées par le Danemark, sont écartées pour l'instant.",
+          "src": "Euronews",
+          "url": "https://www.euronews.com/2026/12/11/eu-sanctions-russias-banks-soldiers-and-athletes-as-bulgaria-lifts-veto",
+          "rel": "press",
+          "text_en": "The 27 ambassadors agree on the 22nd package after Bulgaria and Denmark lift their vetoes: banks, crypto-assets, athletes under the Russian flag, visa ban for Russian military personnel, shadow fleet. Existing sanctions are extended by 36 months. Visa restrictions on all Russian tourists, sought by Denmark, are set aside for now."
+        },
         {
           "date": "2026-12-09",
           "text": "Les ambassadeurs des 27 ne parviennent pas à l'unanimité sur le 22e paquet : la Bulgarie et le Danemark le bloquent encore. Nouvelle tentative annoncée avant la réunion des ministres des Affaires étrangères du lundi 14 décembre.",
@@ -1233,10 +1241,10 @@ window.KRISEIS = {
         }
       ],
       "title_en": "EU sanctions against Russia",
-      "change_en": "After a record set of nearly 1,600 listings in October, the Commission proposed the 22nd package on 23 November. Its adoption, which requires unanimity, was still held up by Bulgaria and Denmark as of 9 December.",
+      "change_en": "Proposed on 23 November, the 22nd package was approved by the 27 ambassadors on 11 December, once Bulgaria and Denmark lifted their objections. It extends existing sanctions by 36 months. Ministers are due to formally adopt it on 14 December.",
       "watch_en": [
-        "Adoption of the 22nd package (Foreign Affairs Council of 14 December)",
-        "Extension of economic sanctions for three years, as provided in the draft (they currently run until 31 July 2027)",
+        "Formal adoption of the 22nd package (Foreign Affairs Council of 14 December) and publication of the full measures",
+        "Visa restrictions on all Russian tourists: dropped from the package, to be discussed later",
         "1 January 2027: the ban on services to LNG carriers extends to third-country vessels"
       ],
       "prospective": {
@@ -1248,10 +1256,10 @@ window.KRISEIS = {
           {
             "d": "2026-12-11",
             "k": "ann",
-            "t": "Nouvelle réunion des ambassadeurs des 27 sur le paquet.",
-            "t_en": "New meeting of the 27 ambassadors on the package.",
+            "t": "Accord des ambassadeurs des 27 sur le paquet.",
+            "t_en": "The 27 ambassadors agree on the package.",
             "src": "Euronews",
-            "url": "https://www.euronews.com/2026/12/10/bulgaria-and-denmark-hold-up-new-eu-sanctions-package-against-russia",
+            "url": "https://www.euronews.com/2026/12/11/eu-sanctions-russias-banks-soldiers-and-athletes-as-bulgaria-lifts-veto",
             "rel": "press"
           },
           {
@@ -1284,8 +1292,8 @@ window.KRISEIS = {
           {
             "d": "2027-07-31",
             "k": "off",
-            "t": "Fin de la prolongation actuelle des sanctions économiques (12 mois, décidée en juin 2026). Le projet de 22e paquet prévoit trois ans.",
-            "t_en": "End of the current extension of economic sanctions (12 months, decided in June 2026). The draft 22nd package provides for three years.",
+            "t": "Fin de la prolongation actuelle des sanctions économiques (12 mois, décidée en juin 2026). L'accord des ambassadeurs sur le 22e paquet (11 décembre) prévoit 36 mois.",
+            "t_en": "End of the current extension of economic sanctions (12 months, decided in June 2026). The ambassadors' agreement on the 22nd package (11 December) provides for 36 months.",
             "src": "SEAE",
             "url": "https://eeas.europa.eu/delegations/ukraine/russia%E2%80%99s-war-aggression-against-ukraine-council-extends-economic-sanctions-another-year_en",
             "rel": "off"
