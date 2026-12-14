@@ -315,14 +315,22 @@ window.KRISEIS = {
       "title": "Financement de l'Ukraine et avoirs russes gelés",
       "status": "actif",
       "since": "2025-12-12",
-      "updated": "2026-12-10",
-      "change": "Le soutien de 45 milliards d'euros proposé pour 2027 attendra : le Conseil européen a reporté à la seconde moitié de janvier 2027 la discussion sur le budget pluriannuel, auquel certains États lient ce financement. Les versements du prêt de 90 milliards se poursuivent (19,9 milliards versés pour la défense).",
+      "updated": "2026-12-11",
+      "change": "Le Conseil de l'UE a approuvé le 11 décembre le dixième versement de la facilité pour l'Ukraine (un peu moins de 3 milliards d'euros). Le soutien de 45 milliards d'euros proposé pour 2027 attendra : le Conseil européen a reporté à la seconde moitié de janvier 2027 la discussion sur le budget pluriannuel, auquel certains États lient ce financement. Les versements du prêt de 90 milliards se poursuivent (19,9 milliards versés pour la défense).",
       "watch": [
         "Examen par le Conseil et le Parlement de la proposition de 45 Md€ pour 2027",
         "Réunion des dirigeants de la seconde moitié de janvier 2027 (date à communiquer)",
         "Versement du solde 2026 du prêt, soumis à conditions"
       ],
       "events": [
+        {
+          "date": "2026-12-11",
+          "text": "Le Conseil de l'UE approuve le dixième versement de la facilité pour l'Ukraine : un peu moins de 3 milliards d'euros, dont plus des deux tiers au titre du prêt de soutien à l'Ukraine. La décision fait suite à sept réformes ciblées, auxquelles s'ajoutent quatre étapes jusque-là en suspens et trois étapes achevées en avance. Une fois le versement effectué, l'Ukraine aura reçu plus de 43 milliards d'euros au titre du plan pour l'Ukraine depuis mi-2024.",
+          "text_en": "The Council of the EU approves the tenth payment under the Ukraine Facility: just under €3 billion, more than two-thirds of it from the Ukraine Support Loan. The decision follows seven targeted reform steps, plus four previously outstanding steps and three steps completed ahead of schedule. Once paid, Ukraine will have received more than €43 billion under the Ukraine Plan since mid-2024.",
+          "src": "Conseil de l'UE (communiqué), via Brussels Times",
+          "url": "https://www.brusselstimes.com/2446368/eu-approves-e3b-payment-to-ukraine-amid-stringent-reform-demands",
+          "rel": "press"
+        },
         {
           "date": "2026-12-10",
           "text": "Le président du Conseil européen, António Costa, reporte la discussion sur le budget pluriannuel 2028-2034 à une réunion des dirigeants dans la seconde moitié de janvier 2027, l'Espagne, dont le gouvernement est démissionnaire, ne pouvant s'engager. Selon des sources européennes, la décision sur le soutien de 45 milliards d'euros à l'Ukraine pour 2027, liée politiquement au budget par certains États, est reportée d'autant. Le sommet des 17 et 18 décembre est réduit à la seule journée du 16.",
@@ -397,7 +405,7 @@ window.KRISEIS = {
         }
       ],
       "title_en": "Ukraine funding and frozen Russian assets",
-      "change_en": "The €45 billion support proposed for 2027 will have to wait: the European Council has postponed to the second half of January 2027 the discussion on the multiannual budget, to which some member states link this funding. Disbursements under the €90 billion loan continue (€19.9 billion paid out for defence).",
+      "change_en": "On 11 December the Council of the EU approved the tenth payment under the Ukraine Facility (just under €3 billion). The €45 billion support proposed for 2027 will have to wait: the European Council has postponed to the second half of January 2027 the discussion on the multiannual budget, to which some member states link this funding. Disbursements under the €90 billion loan continue (€19.9 billion paid out for defence).",
       "watch_en": [
         "Council and Parliament review of the €45bn proposal for 2027",
         "Leaders' meeting in the second half of January 2027 (date to be announced)",
