@@ -4,7 +4,7 @@
 // rel : "off" = source officielle ; "press" = média ; "analyse" = centre de recherche ; "claim" = allégation non confirmée.
 // Bilingue : chaque texte français a son équivalent anglais dans un champ suffixé _en (title_en, change_en, watch_en, text_en, name_en, t_en) ; dans la légende : [style, "texte FR", "texte EN"]. Toute nouvelle entrée doit fournir les deux langues ; à défaut, le site affiche le français.
 window.KRISEIS = {
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "agenda": [
     {
       "d": "2026-12-11",
@@ -2396,6 +2396,34 @@ window.KRISEIS = {
     }
   ],
   "doctrine": [
+    {
+      "date": "2026-12-14",
+      "date_txt": "Politique étrangère n° 4/2026",
+      "date_txt_en": "Politique étrangère No. 4/2026",
+      "rel": "analyse",
+      "author": "Ifri (Guillaume Garnier)",
+      "author_en": "Ifri (Guillaume Garnier)",
+      "title": "L'OTAN dans cinq ans : une réflexion prospective",
+      "title_en": "NATO in five years' time: a forward-looking reflection",
+      "keys": [
+        "Quatre seuils de désengagement américain, du retrait partiel au retrait total de l'Alliance ; scénario jugé le plus probable : un retrait modéré et ordonné, sous le point bas de 65 000 hommes de 2013-2014 (80 000 à 90 000 aujourd'hui).",
+        "Fenêtre de vulnérabilité de 4 à 5 ans pour les Européens ; combler les capacités critiques (renseignement, transport stratégique, frappe dans la profondeur, défense sol-air) demanderait plutôt dix ans. Les Américains ne semblent pas prêts à lâcher le poste de SACEUR.",
+        "Une sortie du commandement militaire intégré réduirait l'interopérabilité et l'influence de la France ; l'argument de 1966 est jugé anachronique.",
+        "Atouts de la France : dissuasion indépendante, profondeur stratégique ultramarine, niches (espace, très haute altitude, grands fonds) et rôle de « corps de réserve stratégique » de l'OTAN."
+      ],
+      "keys_en": [
+        "Four thresholds of US disengagement, from partial to full withdrawal from the Alliance; the most likely scenario is a moderate, orderly drawdown below the 2013-2014 low of 65,000 troops (80,000 to 90,000 today).",
+        "A 4-to-5-year window of vulnerability for Europeans; closing the critical-enabler gaps (intelligence, strategic transport, deep strike, surface-to-air defence) would take closer to ten years. The Americans do not appear ready to give up the SACEUR post.",
+        "Leaving the integrated military command would reduce France's interoperability and influence; the 1966 argument is judged anachronistic.",
+        "French assets: independent nuclear deterrent, overseas strategic depth, niche capabilities (space, very high altitude, deep sea) and a role as NATO's \"strategic reserve corps\"."
+      ],
+      "url": "https://politique-etrangere.com/wp-content/uploads/2026/12/PE4-2026_Garnier.pdf",
+      "dossiers": [
+        "dissuasion",
+        "groenland",
+        "hybride"
+      ]
+    },
     {
       "date": "2026-12-02",
       "rel": "analyse",

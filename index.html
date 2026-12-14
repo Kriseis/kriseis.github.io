@@ -441,7 +441,7 @@ function renderDoctrine(){
   box.innerHTML = [...DATA.doctrine].sort((a,b)=>b.date.localeCompare(a.date)).map(x=>{
     const keys = (LANG==="en" && x.keys_en) ? x.keys_en : x.keys;
     const linked = (x.dossiers||[]).map(id=>{ const d=DATA.dossiers.find(dd=>dd.id===id); return d?`<a href="#${id}">${esc((LANG==="en"?SHORT_EN:SHORT)[id]||L(d,"title"))}</a>`:""; }).filter(Boolean).join(", ");
-    return `<article class="dfiche"><p class="meta">${fmt(x.date)} · ${esc(L(x,"author"))} <span class="rel ${REL[x.rel][1]}">${t(REL[x.rel][0])}</span></p>`+
+    return `<article class="dfiche"><p class="meta">${x.date_txt?esc(L(x,"date_txt")):fmt(x.date)} · ${esc(L(x,"author"))} <span class="rel ${REL[x.rel][1]}">${t(REL[x.rel][0])}</span></p>`+
       `<h3>${esc(typo(L(x,"title")))}</h3><ul>${keys.map(k=>`<li>${esc(typo(k))}</li>`).join("")}</ul>`+
       `<p class="dlinks"><a href="${x.url}" target="_blank" rel="noopener">${t("d_read")}</a>${x.via?` <span class="muted">(${esc(L(x,"via"))})</span>`:""}${linked?` · ${t("d_linked")} : ${linked}`:""}</p></article>`;
   }).join("");
