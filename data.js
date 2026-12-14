@@ -81,6 +81,18 @@ window.KRISEIS = {
       "s_en": "EU leaders (shortened)"
     },
     {
+      "d": "2026-12-17",
+      "k": "off",
+      "t": "Fin de la procédure écrite d'adoption du 22e paquet de sanctions",
+      "t_en": "End of the written procedure to adopt the 22nd sanctions package",
+      "dossier": "sanctions",
+      "src": "Kyiv Independent",
+      "url": "https://kyivindependent.com/eu-ministers-endorse-22nd-package-of-russia-sanctions-but-denmark-disappointed-with-where-it-fell-short/",
+      "rel": "press",
+      "s": "22e paquet : adoption",
+      "s_en": "22nd package: adoption"
+    },
+    {
       "d": "2027-01-01",
       "k": "off",
       "t": "La Lituanie prend la présidence du Conseil de l'UE",
@@ -1175,14 +1187,23 @@ window.KRISEIS = {
       "title": "Sanctions de l'UE contre la Russie",
       "status": "actif",
       "since": "2026-04-23",
-      "updated": "2026-12-11",
-      "change": "Proposé le 23 novembre, le 22e paquet a été approuvé par les ambassadeurs des 27 le 11 décembre, une fois levés les blocages de la Bulgarie et du Danemark. Il prolonge les sanctions existantes de 36 mois. Les ministres doivent l'adopter formellement le 14 décembre.",
+      "updated": "2026-12-14",
+      "change": "Les ministres des Affaires étrangères ont approuvé politiquement le 22e paquet le 14 décembre, trois jours après l'accord des ambassadeurs. L'adoption juridique passe par une procédure écrite qui doit s'achever le 17 décembre ; le paquet entrera en vigueur à sa publication au Journal officiel. Il prévoit de renouveler les sanctions économiques tous les 36 mois au lieu de tous les six mois.",
       "watch": [
-        "Adoption formelle du 22e paquet (Conseil Affaires étrangères du 14 décembre) et publication du détail des mesures",
+        "Fin de la procédure écrite (17 décembre) et publication du 22e paquet au Journal officiel de l'UE",
+        "Renouvellement sur 36 mois : nouvelle échéance des sanctions économiques à confirmer après publication",
         "Restrictions de visa pour l'ensemble des touristes russes : retirées du paquet, à rediscuter plus tard",
         "1er janvier 2027 : l'interdiction de services aux méthaniers s'étend aux navires de pays tiers"
       ],
       "events": [
+        {
+          "date": "2026-12-14",
+          "text": "Les ministres des Affaires étrangères approuvent politiquement le 22e paquet ; l'adoption formelle se fait par procédure écrite, jusqu'au 17 décembre. Le ministre danois Lars Løkke Rasmussen se dit « un peu déçu » par l'abandon des restrictions de visa visant les touristes russes.",
+          "src": "Kyiv Independent",
+          "url": "https://kyivindependent.com/eu-ministers-endorse-22nd-package-of-russia-sanctions-but-denmark-disappointed-with-where-it-fell-short/",
+          "rel": "press",
+          "text_en": "Foreign ministers politically approve the 22nd package; formal adoption is by written procedure, until 17 December. Danish minister Lars Løkke Rasmussen says he is \"a bit disappointed\" that visa restrictions on Russian tourists were dropped."
+        },
         {
           "date": "2026-12-11",
           "text": "Les ambassadeurs des 27 s'accordent sur le 22e paquet après la levée des vetos bulgare et danois : banques, cryptoactifs, sportifs sous drapeau russe, interdiction de visa pour les militaires russes, flotte fantôme. Les sanctions existantes sont prolongées de 36 mois. Les restrictions de visa visant tous les touristes russes, réclamées par le Danemark, sont écartées pour l'instant.",
@@ -1249,9 +1270,10 @@ window.KRISEIS = {
         }
       ],
       "title_en": "EU sanctions against Russia",
-      "change_en": "Proposed on 23 November, the 22nd package was approved by the 27 ambassadors on 11 December, once Bulgaria and Denmark lifted their objections. It extends existing sanctions by 36 months. Ministers are due to formally adopt it on 14 December.",
+      "change_en": "Foreign ministers politically approved the 22nd package on 14 December, three days after the ambassadors' agreement. Legal adoption goes through a written procedure due to end on 17 December; the package will enter into force on publication in the Official Journal. It provides for economic sanctions to be renewed every 36 months instead of every six months.",
       "watch_en": [
-        "Formal adoption of the 22nd package (Foreign Affairs Council of 14 December) and publication of the full measures",
+        "End of the written procedure (17 December) and publication of the 22nd package in the EU Official Journal",
+        "36-month renewal: new expiry date of economic sanctions to be confirmed after publication",
         "Visa restrictions on all Russian tourists: dropped from the package, to be discussed later",
         "1 January 2027: the ban on services to LNG carriers extends to third-country vessels"
       ],
@@ -1864,13 +1886,21 @@ window.KRISEIS = {
       "title": "Dissuasion nucléaire européenne",
       "status": "actif",
       "since": "2025-12-10",
-      "updated": "2026-12-10",
-      "change": "L'OTAN affiche son soutien à la dissuasion française : Mark Rutte et les 32 ambassadeurs alliés visitent l'île Longue, au moment où Vladimir Poutine revendique une supériorité nucléaire sur l'Alliance.",
+      "updated": "2026-12-14",
+      "change": "Vladimir Poutine affirme que le missile intercontinental Sarmat est en service opérationnel depuis deux mois, sans confirmation indépendante. Le 10 décembre, l'OTAN affichait son soutien à la dissuasion française à l'île Longue.",
       "watch": [
         "Nouvelles adhésions et nouveaux groupes de pilotage bilatéraux",
         "Exercices conjoints avec les forces stratégiques françaises"
       ],
       "events": [
+        {
+          "date": "2026-12-13",
+          "text": "Vladimir Poutine affirme à la télévision d'État que le missile intercontinental lourd Sarmat est en service opérationnel depuis « deux mois ». Ni le lieu ni le nombre de missiles ne sont précisés ; aucune confirmation indépendante. Le développement accuse plusieurs années de retard, avec un essai jugé raté en 2024.",
+          "src": "The Defense Post (d'après TASS)",
+          "url": "https://thedefensepost.com/2026/12/14/russia-sarmat-nuclear-missile/",
+          "rel": "claim",
+          "text_en": "Vladimir Putin tells state TV that the Sarmat heavy intercontinental missile has been on combat duty for \"a couple of months\". Neither location nor number is given; no independent confirmation. Development is years behind schedule, with a test judged to have failed in 2024."
+        },
         {
           "date": "2026-12-10",
           "text": "Le secrétaire général de l'OTAN, Mark Rutte, et les ambassadeurs des 32 Alliés visitent la base des sous-marins nucléaires de l'île Longue. Selon un diplomate de l'OTAN, l'objectif est de montrer que la dissuasion française est « forte, crédible, modernisée » et contribue à la sécurité de l'Alliance.",
@@ -2001,7 +2031,7 @@ window.KRISEIS = {
         }
       ],
       "title_en": "European nuclear deterrence",
-      "change_en": "NATO shows its support for French deterrence: Mark Rutte and the 32 Allied ambassadors visit Île Longue, as Vladimir Putin claims nuclear superiority over the Alliance.",
+      "change_en": "Vladimir Putin claims the Sarmat intercontinental missile has been on combat duty for two months, without independent confirmation. On 10 December, NATO showed its support for French deterrence at Île Longue.",
       "watch_en": [
         "New members and new bilateral steering groups",
         "Joint exercises with French strategic forces"
@@ -2290,9 +2320,9 @@ window.KRISEIS = {
       "title_en": "Hybrid threats against Europe",
       "status": "actif",
       "since": "2026-12-11",
-      "updated": "2026-12-11",
-      "change": "Le Danemark accuse le renseignement russe d'avoir préparé un assassinat sur son sol et expulse l'attaché de défense russe ; quatre jours plus tôt, l'UE avait sanctionné 30 personnes et 2 entités pour manipulation de l'information et cyberattaques.",
-      "change_en": "Denmark accuses Russian intelligence of preparing an assassination on its soil and expels Russia's defence attaché; four days earlier, the EU sanctioned 30 individuals and 2 entities for information manipulation and cyberattacks.",
+      "updated": "2026-12-14",
+      "change": "Le chef d'état-major des armées britanniques, Richard Knighton, rend publique une évaluation du renseignement : en 2027, la Russie devrait intensifier sa pression sur l'Ukraine et ses attaques hybrides contre l'Europe, mais ne veut « presque certainement » pas de guerre avec l'OTAN.",
+      "change_en": "UK Chief of the Defence Staff Richard Knighton discloses an intelligence assessment: in 2027 Russia is likely to step up pressure on Ukraine and hybrid attacks on Europe, but \"almost certainly does not want war with NATO\".",
       "watch": [
         "Suites judiciaires de l'affaire danoise (deux personnes inculpées de tentative de meurtre et d'aide à un service de renseignement étranger)",
         "Nouvelles inscriptions au régime de sanctions de l'UE contre les activités hybrides russes",
@@ -2352,6 +2382,14 @@ window.KRISEIS = {
         ]
       },
       "events": [
+        {
+          "date": "2026-12-14",
+          "text": "Conférence annuelle du chef d'état-major britannique au RUSI : selon le Comité conjoint du renseignement (JIC), Vladimir Poutine intensifiera « très probablement » sa pression sur l'Ukraine en 2027 et la Russie devrait accroître ses attaques hybrides contre l'Europe, sans vouloir de guerre avec l'OTAN. La Russie aurait tiré 120 missiles hypersoniques Zircon en 2026 et augmenté de 42 % ses frappes de missiles balistiques de courte portée.",
+          "src": "UNITED24 Media (d'après Reuters)",
+          "url": "https://united24media.com/world/russia-likely-to-intensify-ukraine-attacks-and-hybrid-war-on-europe-in-2027-uk-warns-25192",
+          "rel": "press",
+          "text_en": "UK Chief of the Defence Staff's annual RUSI lecture: according to the Joint Intelligence Committee (JIC), Vladimir Putin \"will highly likely intensify his pressure on Ukraine\" in 2027 and Russia is likely to step up hybrid attacks on Europe, while not wanting war with NATO. Russia reportedly fired 120 Zircon hypersonic missiles in 2026 and increased short-range ballistic missile strikes by 42%."
+        },
         {
           "date": "2026-11-26",
           "text": "Étude de l'IISS sur la guerre non conventionnelle de la Russie contre l'Europe : la campagne hybride s'intensifie, et les sanctions diplomatiques comme les attributions publiques n'ont pas eu d'effet dissuasif.",
