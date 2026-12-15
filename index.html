@@ -221,7 +221,9 @@
   .ess li{padding:11px 0;border-bottom:1px solid rgba(63,208,230,.12)}
   .ess li:last-child{border-bottom:0}
   .ess .fait{margin:0;font-size:16.5px;line-height:1.45;display:flex;gap:2px;align-items:baseline}
-  .ess .fait a.ess-t{color:#fff;text-decoration:none}
+  .ess .fait .ess-t{color:#fff;text-decoration:none}
+  .ess .fait > span{padding-left:0}
+  .ess li.nod .fait{padding-left:1.9em}
   .ess .fait a.ess-t:hover,.ess .fait a.ess-t:focus{color:var(--cyan)}
   .ess .fait .src{margin-left:6px;white-space:nowrap}
   .ess .more{font-size:13px;color:var(--muted);margin:10px 0 0}
@@ -415,7 +417,7 @@
 <noscript><p class="wrap" style="color:#ffb627">Ce site a besoin de JavaScript pour afficher les dossiers. / This site needs JavaScript to display the files.</p></noscript>
 
 
-<script src="data.js?v=20261215f"></script>
+<script src="data.js?v=20261215g"></script>
 <script src="carte-fond.js?v=20261210a"></script>
 <script>
 const DATA = window.KRISEIS;
@@ -716,7 +718,7 @@ function renderEssentiel(){
   box.hidden = !items.length;
   if (!items.length){ box.innerHTML = ""; return; }
   box.innerHTML = `<div class="ess-h"><h2>${t("h_ess")}</h2><time datetime="${E.date}">${fmtS(E.date)}</time></div><ul>`+
-    items.map(x=>`<li><p class="fait">${icon(x.dossier)}<span><a class="ess-t" href="#${esc(x.dossier)}">${esc(L(x,"t"))}</a> <span class="src">${srcHtml({...x, src:L(x,"src")})}</span></span></p></li>`).join("")+`</ul>`+
+    items.map(x=>`<li${x.dossier?"":' class="nod"'}><p class="fait">${icon(x.dossier)}<span>${x.dossier ? `<a class="ess-t" href="#${esc(x.dossier)}">${esc(L(x,"t"))}</a>` : `<span class="ess-t">${esc(L(x,"t"))}</span>`} <span class="src">${srcHtml({...x, src:L(x,"src")})}</span></span></p></li>`).join("")+`</ul>`+
     `<p class="more">${t("ess_more")}</p>`;
 }
 // Prospective : question datée, échéances étiquetées, scénarios, bilan (gratuit sur le site)
