@@ -5,8 +5,11 @@
 // nouveaux : identifiants des dossiers modifiés lors de la dernière mise à jour quotidienne (points clignotants sur la carte) ; [] si rien de neuf.
 // Bilingue : chaque texte français a son équivalent anglais dans un champ suffixé _en (title_en, change_en, watch_en, text_en, name_en, t_en) ; dans la légende : [style, "texte FR", "texte EN"]. Toute nouvelle entrée doit fournir les deux langues ; à défaut, le site affiche le français.
 window.KRISEIS = {
-  "updated": "2026-12-14",
-  "nouveaux": ["sanctions", "dissuasion", "hybride"],
+  "updated": "2026-12-15",
+  "nouveaux": [
+    "hybride",
+    "elargissement"
+  ],
   "agenda": [
     {
       "d": "2026-12-11",
@@ -23,11 +26,11 @@ window.KRISEIS = {
     {
       "d": "2026-12-14",
       "k": "off",
-      "t": "Conseil Affaires étrangères de l'UE",
-      "t_en": "EU Foreign Affairs Council",
+      "t": "Conseil Affaires étrangères de l'UE : accord politique des ministres sur le 22e paquet de sanctions",
+      "t_en": "EU Foreign Affairs Council: ministers' political agreement on the 22nd sanctions package",
       "dossier": "sanctions",
-      "src": "Conseil de l'UE",
-      "url": "https://www.consilium.europa.eu/en/meetings/fac/2026/12/14/",
+      "src": "SEAE",
+      "url": "https://www.eeas.europa.eu/eeas/foreign-affairs-council-press-conference-high-representative-kaja-kallas-7_en",
       "rel": "off",
       "s": "Conseil Affaires étrangères",
       "s_en": "Foreign Affairs Council"
@@ -36,11 +39,11 @@ window.KRISEIS = {
       "d": "2026-12-14",
       "d2": "2026-12-15",
       "k": "ann",
-      "t": "Lecture définitive de la loi « résilience » (NIS 2, REC, DORA) : Assemblée nationale le 14, Sénat le 15",
-      "t_en": "Final reading of the \"resilience\" bill (NIS 2, CER, DORA): National Assembly on 14th, Senate on 15th",
+      "t": "Lecture définitive de la loi « résilience » (NIS 2, REC, DORA) : texte de CMP adopté par l'Assemblée nationale le 14, vote du Sénat le 15",
+      "t_en": "Final reading of the \"resilience\" bill (NIS 2, CER, DORA): joint committee text adopted by the National Assembly on 14th, Senate vote on 15th",
       "dossier": "resilience",
-      "src": "LCP",
-      "url": "https://lcp.fr/actualites/cybersecurite-vers-l-adoption-definitive-du-projet-de-loi-cyber-resilience-446624",
+      "src": "Datan (données de l'Assemblée nationale)",
+      "url": "https://datan.fr/votes/legislature-17/vote_10427",
       "rel": "press",
       "s": "NIS 2",
       "s_en": "NIS 2"
@@ -48,14 +51,14 @@ window.KRISEIS = {
     {
       "d": "2026-12-15",
       "k": "ann",
-      "t": "Conférences d'adhésion attendues avec l'Ukraine et la Moldavie",
-      "t_en": "Accession conferences expected with Ukraine and Moldova",
+      "t": "Conférences d'adhésion Ukraine-Moldavie prévues ce jour : non tenues (clusters 4 et 5)",
+      "t_en": "Ukraine-Moldova accession conferences planned for this day: not held (clusters 4 and 5)",
       "dossier": "elargissement",
-      "src": "European Western Balkans",
-      "url": "https://europeanwesternbalkans.com/2026/12/10/eu-enlargement-faces-a-crucial-year-end-test/",
+      "src": "New Union Post",
+      "url": "https://newunionpost.eu/2026/12/15/ukraine-moldova-eu-accession-delays/",
       "rel": "press",
-      "s": "Adhésion Ukraine-Moldavie",
-      "s_en": "Ukraine-Moldova accession"
+      "s": "Adhésion : report",
+      "s_en": "Accession: postponed"
     },
     {
       "d": "2026-12-16",
@@ -647,15 +650,23 @@ window.KRISEIS = {
       "title": "Élargissement : Ukraine et Moldavie",
       "status": "actif",
       "since": "2026-06-15",
-      "updated": "2026-12-10",
-      "change": "L'ouverture des deux derniers clusters avec l'Ukraine, attendue le 15 décembre, n'est plus acquise : une douzaine d'États membres ne soutiennent pas encore les positions communes de l'UE (garanties agricoles et transport). La Hongrie avait levé son blocage en novembre.",
+      "updated": "2026-12-15",
+      "change": "Les conférences d'adhésion prévues le 15 décembre avec l'Ukraine et la Moldavie n'ont pas lieu : les ambassadeurs des 27 n'ont pas approuvé, le 11 décembre, les positions communes de l'UE sur les clusters 4 et 5. Selon la presse, la France et la Pologne s'inquiètent de l'impact agricole et la Hongrie lie le dossier au budget pluriannuel et au financement de l'Ukraine. Aucune nouvelle date n'est fixée.",
       "watch": [
-        "Ouverture des clusters agriculture et transition verte (date à déterminer)",
+        "Ouverture des clusters agriculture et transition verte (date à déterminer ; réunions préparatoires attendues les 15 ou 17 décembre selon la presse)",
         "Critères intermédiaires sur l'État de droit, prochaine étape après l'ouverture des six clusters",
         "Découplage éventuel des candidatures moldave et ukrainienne",
         "Référendum hongrois promis sur l'adhésion de l'Ukraine en fin de négociation"
       ],
       "events": [
+        {
+          "date": "2026-12-15",
+          "text": "Pas de conférence d'adhésion avec l'Ukraine ni la Moldavie : les 27 n'ont pas approuvé les positions communes sur les clusters 4 et 5 (échec des ambassadeurs le 11 décembre). Aucune nouvelle date d'ouverture.",
+          "text_en": "No accession conference with Ukraine or Moldova: the 27 have not approved the common positions on clusters 4 and 5 (ambassadors failed to agree on 11 December). No new opening date.",
+          "src": "New Union Post",
+          "url": "https://newunionpost.eu/2026/12/15/ukraine-moldova-eu-accession-delays/",
+          "rel": "press"
+        },
         {
           "date": "2026-12-10",
           "text": "Selon un responsable européen, 12 à 13 États membres sur 27 ne soutiennent pas encore les projets de positions communes nécessaires à l'ouverture des clusters 4 et 5 avec l'Ukraine (la Pologne demande des garanties pour ses agriculteurs et transporteurs, la France des clauses de sauvegarde agricoles). Leur approbation est inscrite à l'ordre du jour provisoire du Coreper II du 11 décembre, pour l'Ukraine comme pour la Moldavie. La conférence intergouvernementale pourrait se tenir plus tard qu'en marge du Conseil Affaires générales du 15 décembre.",
@@ -714,9 +725,9 @@ window.KRISEIS = {
         }
       ],
       "title_en": "Enlargement: Ukraine and Moldova",
-      "change_en": "The opening of the last two clusters with Ukraine, expected on 15 December, is no longer certain: a dozen member states do not yet support the EU's common positions (agricultural and transport safeguards). Hungary lifted its block in November.",
+      "change_en": "The accession conferences planned for 15 December with Ukraine and Moldova are not taking place: on 11 December the 27 ambassadors did not approve the EU's common positions on clusters 4 and 5. According to the press, France and Poland are concerned about the agricultural impact and Hungary links the issue to the multiannual budget and Ukraine's financing. No new date has been set.",
       "watch_en": [
-        "Opening of the agriculture and green agenda clusters (date to be determined)",
+        "Opening of the agriculture and green agenda clusters (date to be determined; preparatory meetings expected on 15 or 17 December according to the press)",
         "Rule of law interim benchmarks, the next step once all six clusters are open",
         "Possible decoupling of the Moldovan and Ukrainian bids",
         "Hungarian referendum promised on Ukraine's accession at the end of negotiations"
@@ -729,11 +740,11 @@ window.KRISEIS = {
         "dates": [
           {
             "d": "2026-12-15",
-            "k": "ann",
-            "t": "Série de conférences intergouvernementales attendue, notamment avec l'Ukraine et la Moldavie.",
-            "t_en": "Series of intergovernmental conferences expected, including with Ukraine and Moldova.",
-            "src": "European Western Balkans",
-            "url": "https://europeanwesternbalkans.com/2026/12/10/eu-enlargement-faces-a-crucial-year-end-test/",
+            "k": "off",
+            "t": "Conférences d'adhésion prévues avec l'Ukraine et la Moldavie : non tenues (positions communes sur les clusters 4 et 5 non approuvées).",
+            "t_en": "Accession conferences planned with Ukraine and Moldova: not held (common positions on clusters 4 and 5 not approved).",
+            "src": "New Union Post",
+            "url": "https://newunionpost.eu/2026/12/15/ukraine-moldova-eu-accession-delays/",
             "rel": "press"
           },
           {
@@ -757,8 +768,8 @@ window.KRISEIS = {
         ],
         "scen": [
           {
-            "t": "Ouverture pour les deux pays à la mi-décembre",
-            "t_en": "Opening for both countries in mid-December"
+            "t": "Ouverture pour les deux pays avant la fin de la présidence irlandaise (31 décembre)",
+            "t_en": "Opening for both countries before the end of the Irish presidency (31 December)"
           },
           {
             "t": "Ouverture pour la Moldavie seule (découplage des candidatures)",
@@ -1297,11 +1308,21 @@ window.KRISEIS = {
           {
             "d": "2026-12-14",
             "k": "off",
-            "t": "Conseil Affaires étrangères, Bruxelles.",
-            "t_en": "Foreign Affairs Council, Brussels.",
-            "src": "Conseil de l'UE",
-            "url": "https://www.consilium.europa.eu/en/meetings/fac/2026/12/14/",
+            "t": "Conseil Affaires étrangères : accord politique des ministres sur le paquet.",
+            "t_en": "Foreign Affairs Council: ministers' political agreement on the package.",
+            "src": "SEAE",
+            "url": "https://www.eeas.europa.eu/eeas/foreign-affairs-council-press-conference-high-representative-kaja-kallas-7_en",
             "rel": "off"
+          },
+          {
+            "d": "2026-12-17",
+            "approx": true,
+            "k": "ann",
+            "t": "Fin de la procédure écrite d'adoption et publication attendue au Journal officiel.",
+            "t_en": "End of the written adoption procedure and publication expected in the Official Journal.",
+            "src": "Agence Europe",
+            "url": "https://agenceurope.eu/en/bulletin/article/14003/6/european-foreign-ministers-approve-22nd-sanctions-package",
+            "rel": "press"
           },
           {
             "d": "2026-12-16",
@@ -1324,8 +1345,8 @@ window.KRISEIS = {
           {
             "d": "2027-07-31",
             "k": "off",
-            "t": "Fin de la prolongation actuelle des sanctions économiques (12 mois, décidée en juin 2026). L'accord des ambassadeurs sur le 22e paquet (11 décembre) prévoit 36 mois.",
-            "t_en": "End of the current extension of economic sanctions (12 months, decided in June 2026). The ambassadors' agreement on the 22nd package (11 December) provides for 36 months.",
+            "t": "Fin de la prolongation actuelle des sanctions économiques (12 mois, décidée en juin 2026). L'accord politique des ministres sur le 22e paquet (14 décembre) prévoit une prolongation de trois ans.",
+            "t_en": "End of the current extension of economic sanctions (12 months, decided in June 2026). The ministers' political agreement on the 22nd package (14 December) provides for a three-year extension.",
             "src": "SEAE",
             "url": "https://eeas.europa.eu/delegations/ukraine/russia%E2%80%99s-war-aggression-against-ukraine-council-extends-economic-sanctions-another-year_en",
             "rel": "off"
@@ -1333,8 +1354,8 @@ window.KRISEIS = {
         ],
         "scen": [
           {
-            "t": "Adoption au plus tard au Conseil du 14 décembre",
-            "t_en": "Adoption by the 14 December Council at the latest"
+            "t": "Adoption formelle par procédure écrite d'ici au 17 décembre",
+            "t_en": "Formal adoption by written procedure by 17 December"
           },
           {
             "t": "Adoption plus tardive, avant le 31 décembre",
@@ -2322,17 +2343,17 @@ window.KRISEIS = {
       "title_en": "Hybrid threats against Europe",
       "status": "actif",
       "since": "2026-12-11",
-      "updated": "2026-12-14",
-      "change": "Le chef d'état-major des armées britanniques, Richard Knighton, rend publique une évaluation du renseignement : en 2027, la Russie devrait intensifier sa pression sur l'Ukraine et ses attaques hybrides contre l'Europe, mais ne veut « presque certainement » pas de guerre avec l'OTAN.",
-      "change_en": "UK Chief of the Defence Staff Richard Knighton discloses an intelligence assessment: in 2027 Russia is likely to step up pressure on Ukraine and hybrid attacks on Europe, but \"almost certainly does not want war with NATO\".",
+      "updated": "2026-12-15",
+      "change": "Le chef d'état-major des armées britanniques, Richard Knighton, rend publique une évaluation du renseignement : en 2027, la Russie devrait intensifier sa pression sur l'Ukraine et ses attaques hybrides contre l'Europe, mais ne veut « presque certainement » pas de guerre avec l'OTAN. Le même jour, le Conseil de l'UE inscrit huit personnes et trois entités pour manipulation de l'information et ingérence, dont quatre hauts responsables de l'administration présidentielle russe : le régime compte désormais 118 personnes et 24 entités.",
+      "change_en": "UK Chief of the Defence Staff Richard Knighton discloses an intelligence assessment: in 2027 Russia is likely to step up pressure on Ukraine and hybrid attacks on Europe, but \"almost certainly does not want war with NATO\". The same day, the Council of the EU lists eight individuals and three entities for information manipulation and interference, including four senior officials of the Russian presidential administration: the regime now covers 118 individuals and 24 entities.",
       "watch": [
         "Suites judiciaires de l'affaire danoise (deux personnes inculpées de tentative de meurtre et d'aide à un service de renseignement étranger)",
-        "Nouvelles inscriptions au régime de sanctions de l'UE contre les activités hybrides russes",
+        "Nouvelles inscriptions au régime de sanctions de l'UE contre les activités hybrides russes (118 personnes et 24 entités inscrites au 14 décembre)",
         "Attributions officielles des incidents en cours (drones, câbles sous-marins, sabotages)"
       ],
       "watch_en": [
         "Judicial follow-up to the Danish case (two people charged with attempted murder and assisting a foreign intelligence service)",
-        "New listings under the EU sanctions regime against Russia's hybrid activities",
+        "New listings under the EU sanctions regime against Russia's hybrid activities (118 individuals and 24 entities listed as of 14 December)",
         "Official attributions of ongoing incidents (drones, undersea cables, sabotage)"
       ],
       "trackers": [
@@ -2347,7 +2368,12 @@ window.KRISEIS = {
         "q": "L'UE adoptera-t-elle de nouvelles sanctions au titre de son régime contre les activités hybrides russes d'ici au 31 mars 2027 ?",
         "q_en": "Will the EU adopt new sanctions under its regime against Russia's hybrid activities by 31 March 2027?",
         "deadline": "2027-03-31",
-        "result": null,
+        "result": {
+          "answer": "oui",
+          "date": "2026-12-14",
+          "note": "Le Conseil a inscrit huit personnes et trois entités le 14 décembre 2026 (décision PESC 2026/2774) ; ces inscriptions ne sont pas liées à l'affaire danoise.",
+          "note_en": "The Council listed eight individuals and three entities on 14 December 2026 (CFSP Decision 2026/2774); these listings are not linked to the Danish case."
+        },
         "dates": [
           {
             "d": null,
@@ -2384,6 +2410,14 @@ window.KRISEIS = {
         ]
       },
       "events": [
+        {
+          "date": "2026-12-14",
+          "text": "Le Conseil de l'UE inscrit huit personnes et trois entités pour manipulation de l'information et ingérence (dont Sergueï Kirienko, Tatiana Matveïeva, Sergueï Novikov et Vadim Petrovitch, hauts responsables de l'administration présidentielle russe ; l'Institut d'experts de recherche sociale, Readovka). Le régime compte désormais 118 personnes et 24 entités.",
+          "text_en": "The Council of the EU lists eight individuals and three entities for foreign information manipulation and interference (including Sergey Kiriyenko, Tatiana Matveyeva, Sergey Novikov and Vadim Petrovich, senior officials of the Russian presidential administration; the Expert Institute for Social Research, Readovka). The regime now covers 118 individuals and 24 entities.",
+          "src": "Conseil de l'UE",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/russian-hybrid-threats-eu-lists-eight-individuals-and-three-entities-over-information-manipulation-and-interference-fimi/",
+          "rel": "off"
+        },
         {
           "date": "2026-12-14",
           "text": "Conférence annuelle du chef d'état-major britannique au RUSI : selon le Comité conjoint du renseignement (JIC), Vladimir Poutine intensifiera « très probablement » sa pression sur l'Ukraine en 2027 et la Russie devrait accroître ses attaques hybrides contre l'Europe, sans vouloir de guerre avec l'OTAN. La Russie aurait tiré 120 missiles hypersoniques Zircon en 2026 et augmenté de 42 % ses frappes de missiles balistiques de courte portée.",
