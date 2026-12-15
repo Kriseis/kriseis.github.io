@@ -13,8 +13,8 @@ window.KRISEIS = {
     "items": [
       {
         "ico": "guerre",
-        "t": "Moscou annonce la suspension de ses frappes du 24 au 26/12, du 31/12 au 2/01 et du 6 au 8/01 ; plus grand échange de prisonniers de guerre les 15 et 16/12 au Bélarus, selon Minsk ; au G20, Poutine nie toute invasion.",
-        "t_en": "Moscow announces a halt to its strikes on 24-26 Dec, 31 Dec-2 Jan and 6-8 Jan; largest exchange of prisoners of war on 15-16 Dec in Belarus, according to Minsk; at the G20, Putin denies any invasion.",
+        "t": "Moscou annonce la suspension de ses frappes du 24/12 à 0 h 01 au 26/12 à 0 h 01 (heure de Moscou), puis du 31/12 au 2/01 et du 6 au 8/01 ; plus grand échange de prisonniers de guerre les 15 et 16/12 au Bélarus, selon Minsk ; au G20, Poutine nie toute invasion.",
+        "t_en": "Moscow announces a halt to its strikes from 00:01 on 24 Dec to 00:01 on 26 Dec (Moscow time), then on 31 Dec-2 Jan and 6-8 Jan; largest exchange of prisoners of war on 15-16 Dec in Belarus, according to Minsk; at the G20, Putin denies any invasion.",
         "srcs": [
           {
             "src": "Euronews",
