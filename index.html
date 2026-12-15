@@ -243,7 +243,7 @@
 
     <!-- Carte sous les dossiers (décision du 10/12/2026) -->
     <h2 data-i18n="h_map">Carte des dossiers</h2>
-    <p class="lead" data-i18n="lead_map">Points clignotants : dossiers mis à jour ces sept derniers jours. Cliquez pour ouvrir le dossier.</p>
+    <p class="lead" data-i18n="lead_map">Carte mise à jour chaque jour. Points clignotants : nouveautés de la dernière mise à jour ; points fixes : autres dossiers. Cliquez pour ouvrir le dossier.</p>
     <figure class="mapfig"><svg id="map" viewBox="0 0 1000 780" role="img" aria-label="Carte"></svg></figure>
     <p class="mnote" data-i18n="mnote">Fond Natural Earth (domaine public). Frontières selon le droit international : Crimée rattachée à l'Ukraine.</p>
   </section>
@@ -377,7 +377,7 @@
 <noscript><p class="wrap" style="color:#ffb627">Ce site a besoin de JavaScript pour afficher les dossiers. / This site needs JavaScript to display the files.</p></noscript>
 
 
-<script src="data.js?v=20261212a"></script>
+<script src="data.js?v=20261215a"></script>
 <script src="carte-fond.js?v=20261210a"></script>
 <script>
 const DATA = window.KRISEIS;
@@ -392,7 +392,7 @@ const byDate = (a,b) => b.date.localeCompare(a.date);
 const I18N = {
   fr:{tagline:"// veille européenne", nav_dossiers:"Dossiers suivis", nav_chrono:"Chronologie", nav_sources:"Sources", nav_doctrine:"Doctrine", h_track:"Suivi en temps réel", lead_doctrine:"Les textes de référence des États, des institutions et des centres de recherche, pour travailler les sujets de fond. Une fiche par texte : ce qu'il faut retenir et le lien vers l'original.", d_read:"Lire le texte original →", d_linked:"Dossiers liés", nav_methode:"Méthode", nav_acces:"Accès",
       h_situation:"Situation Europe", lead_home:"Les dossiers qui engagent les Européens, suivis dans la durée : ce qui a changé, l'historique daté et les sources. Les plus récents d'abord.",
-      h_map:"Carte des dossiers", lead_map:"Points clignotants : dossiers mis à jour ces sept derniers jours. Cliquez pour ouvrir le dossier.", m_none:"Aucun dossier mis à jour ces sept derniers jours.",
+      h_map:"Carte des dossiers", lead_map:"Carte mise à jour chaque jour. Points clignotants : nouveautés de la dernière mise à jour ; points fixes : autres dossiers. Cliquez pour ouvrir le dossier.", m_none:"Aucun dossier à afficher.",
       mnote:"Fond Natural Earth (domaine public). Frontières selon le droit international : Crimée rattachée à l'Ukraine.", h_dossiers:"Dossiers suivis",
       back:"← Tous les dossiers", h_change:"Ce qui a changé", h_history:"Historique", h_onmap:"Sur la carte", onmap_p:"Pays concernés, repères et encadrés datés.", onmap_btn:"Voir sur la carte →",
       h_frise:"Prochaines échéances", frise_p:"Les 30 prochains jours", ech_note:"~ : date annoncée ou approximative. Cliquer pour ouvrir le dossier.", today:"aujourd'hui", h_watch:"Points à surveiller", h_prosp:"Prospective", p_q:"Question suivie", p_dates:"Échéances", p_scen:"Scénarios", p_bilan:"Résultat",
@@ -408,7 +408,7 @@ const I18N = {
       lang_btn:"EN", lang_aria:"Switch to English", title:"Kriseis — veille européenne : suivi et prospective"},
   en:{tagline:"// European watch", nav_dossiers:"Tracked files", nav_chrono:"Timeline", nav_sources:"Sources", nav_doctrine:"Doctrine", h_track:"Live tracking", lead_doctrine:"Reference texts from states, institutions and research centres, for in-depth work. One sheet per text: key points and a link to the original.", d_read:"Read the original →", d_linked:"Related files", nav_methode:"Method", nav_acces:"Access",
       h_situation:"Europe situation", lead_home:"The files that matter to Europeans, tracked over time: what has changed, dated history and sources. Most recent first.",
-      h_map:"Map of the files", lead_map:"Blinking points: files updated in the last seven days. Click to open the file.", m_none:"No file updated in the last seven days.",
+      h_map:"Map of the files", lead_map:"Map updated daily. Blinking points: new in the latest update; steady points: other files. Click to open the file.", m_none:"No file to display.",
       mnote:"Natural Earth base map (public domain). Borders according to international law: Crimea shown as part of Ukraine.", h_dossiers:"Tracked files",
       back:"← All files", h_change:"What has changed", h_history:"History", h_onmap:"On the map", onmap_p:"Countries concerned, markers and dated boxes.", onmap_btn:"View on the map →",
       h_frise:"Coming up", frise_p:"The next 30 days", ech_note:"~: announced or approximate date. Click to open the file.", today:"today", h_watch:"Points to watch", h_prosp:"Foresight", p_q:"Tracked question", p_dates:"Upcoming dates", p_scen:"Scenarios", p_bilan:"Outcome",
@@ -565,11 +565,14 @@ function swatch(g, kind, x, y){
 function clear(g){ while(g.firstChild) g.removeChild(g.firstChild); }
 // Carte sobre (décision du 11/12/2026) : un point clignotant par dossier mis à jour récemment
 const PTS={"ukraine-financement":[30.52,50.45],"elargissement":[28.86,47.01],"safe":[4.38,50.84],"sanctions":[37.62,55.75],"energie-russe":[4.38,50.84],"dissuasion":[-4.509,48.307],"resilience":[2.35,48.86],"groenland":[-45.43,61.16],"hybride":[19.5,57.5]};
-const PT_LEFT={"dissuasion":1};
+const PT_LEFT={"dissuasion":1,"hybride":1};
 const SHORT={"ukraine-financement":"Financement de l'Ukraine","elargissement":"Élargissement","safe":"Réarmement (SAFE)","sanctions":"Sanctions","energie-russe":"Énergies russes","dissuasion":"Dissuasion","resilience":"Résilience","groenland":"Groenland","hybride":"Menaces hybrides"};
 const SHORT_EN={"ukraine-financement":"Ukraine funding","elargissement":"Enlargement","safe":"Rearmament (SAFE)","sanctions":"Sanctions","energie-russe":"Russian energy","dissuasion":"Deterrence","resilience":"Resilience","groenland":"Greenland","hybride":"Hybrid threats"};
-const RECENT_DAYS=7;
-const recent = d => (new Date(DATA.updated) - new Date(d.updated))/864e5 <= RECENT_DAYS;
+// Mise à jour quotidienne (15/12/2026) : tous les dossiers ont un point ; seuls les nouveaux clignotent.
+// Nouveauté = dossier listé dans DATA.nouveaux (écrit à chaque mise à jour quotidienne) ;
+// à défaut, dossier dont le dernier fait date du jour de la mise à jour ou de la veille.
+const isNew = d => Array.isArray(DATA.nouveaux) ? DATA.nouveaux.includes(d.id)
+  : (new Date(DATA.updated) - new Date(d.updated))/864e5 <= 1;
 function renderMap(){
   if (!FOND || !G.land) return;
   const narrow = isNarrow(), fs = narrow ? 26 : 12.5, r0 = narrow ? 7 : 4;
@@ -577,7 +580,7 @@ function renderMap(){
   G.credit.textContent = t("m_credit").replace("{d}", fmtS(DATA.updated));
   for (const id in G.countries) G.countries[id].setAttribute("fill", "var(--land)");
   clear(G.pts);
-  const list = DATA.dossiers.filter(d=>PTS[d.id] && recent(d));
+  const list = DATA.dossiers.filter(d=>PTS[d.id]);
   const groups = {};
   list.forEach(d=>{ const k=PTS[d.id].join(","); (groups[k]=groups[k]||[]).push(d); });
   Object.values(groups).forEach(grp=>{
@@ -587,9 +590,11 @@ function renderMap(){
       const name = (LANG==="en"?SHORT_EN:SHORT)[d.id] || L(d,"title");
       const left = PT_LEFT[d.id] || (x0 + r0 + 8 + name.length*fs*0.62 > W - 12);
       const g = el("g",{class:"pt click",transform:`translate(${x0},${y})`,tabindex:0,role:"link","aria-label":`${name} — ${t("upd")} ${fmt(d.updated)}`},G.pts);
-      el("circle",{class:"pulse",r:r0*2.6,fill:"none",stroke:"#ff4b3e","stroke-width":narrow?2.4:1.5},g);
-      el("circle",{r:r0,fill:"#ff4b3e"},g);
-      el("text",{class:"plabel",x:left?-(r0+8):(r0+8),y:fs*0.35,"text-anchor":left?"end":"start","font-size":fs},g,name);
+      const nw = isNew(d);
+      el("circle",{r:r0*2.6,fill:"#000","fill-opacity":0},g);
+      if (nw) el("circle",{class:"pulse",r:r0*2.6,fill:"none",stroke:"#ff4b3e","stroke-width":narrow?2.4:1.5},g);
+      el("circle",{r:nw?r0:r0*0.75,fill:nw?"#ff4b3e":"#3fd0e6","fill-opacity":nw?1:0.75},g);
+      if (nw || !narrow) el("text",{class:"plabel",x:left?-(r0+8):(r0+8),y:fs*0.35,"text-anchor":left?"end":"start","font-size":fs,"fill-opacity":nw?1:0.7},g,name);
       el("title",{},g,`${L(d,"title")} — ${t("upd")} ${fmt(d.updated)}`);
       g.addEventListener("click",()=>openDossier(d.id));
       g.addEventListener("keydown",e=>{ if(e.key==="Enter") openDossier(d.id); });
