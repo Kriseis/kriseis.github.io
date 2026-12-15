@@ -5,7 +5,7 @@
 // nouveaux : identifiants des dossiers modifiés lors de la dernière mise à jour quotidienne (points clignotants sur la carte) ; [] si rien de neuf.
 // events[].ll : [longitude, latitude] facultatif du lieu que concerne le fait, avec lieu/lieu_en ; le point du dossier sur la carte se place sur le fait le plus récent qui en a un (sinon point fixe).
 // Bilingue : chaque texte français a son équivalent anglais dans un champ suffixé _en (title_en, change_en, watch_en, text_en, name_en, t_en) ; dans la légende : [style, "texte FR", "texte EN"]. Toute nouvelle entrée doit fournir les deux langues ; à défaut, le site affiche le français.
-// essentiel : bloc « L'essentiel » en tête de l'accueil = 3 puces sur l'actualité du jour, chacune un tweet à sélectionner tel quel sur le site (280 signes au plus, « Source : nom », #Kriseis et le hashtag tag/tag_en compris, sans lien) ; le lien source (url) est affiché en clair dessous, pour une réponse sous le tweet. t = fait (et sa conséquence vérifiable, sans opinion), src/url/rel = source, lien cliquable sur le site. Les échéances des dossiers cités sont retirées de « Prochaines échéances ».
+// essentiel : encadré « L'essentiel » en tête de l'accueil = les points élémentaires du jour, en puces, nombre libre, sans hashtag. t = le fait, dit précisément (sa conséquence vérifiable au besoin, jamais d'opinion) ; src/url/rel = source. Mis à jour à chaque revue et dans la journée quand JP fournit de nouvelles infos. Les échéances de ces dossiers datées du jour ou du lendemain ne sont pas répétées dans « Prochaines échéances ».
 window.KRISEIS = {
   "updated": "2026-12-15",
   "essentiel": {
@@ -13,18 +13,24 @@ window.KRISEIS = {
     "items": [
       {
         "dossier": "ukraine-financement",
-        "tag": "#Ukraine",
-        "t": "Ukraine : la réunion des dirigeants de l'UE est réduite au 16 décembre. La discussion sur le budget pluriannuel et sur le soutien de 45 Md€ proposé pour 2027 est reportée à la seconde moitié de janvier.",
-        "t_en": "Ukraine: the EU leaders' meeting is cut to 16 December. Discussion of the multiannual budget and of the €45bn support proposed for 2027 is postponed to the second half of January.",
+        "t": "Conseil européen : le sommet prévu les 17 et 18 décembre est ramené à la seule journée du 16 (dîner avec Narendra Modi, nominations à la BCE). La discussion sur le budget pluriannuel 2028-2034 est reportée à une réunion dans la seconde moitié de janvier. Selon des sources européennes citées par la presse, la décision sur le soutien de 45 Md€ à l'Ukraine pour 2027 attend aussi.",
+        "t_en": "European Council: the summit planned for 17-18 December is cut to a single day, 16 December (dinner with Narendra Modi, ECB appointments). Discussion of the 2028-2034 multiannual budget is postponed to a meeting in the second half of January. According to EU sources quoted by the press, the decision on €45bn support for Ukraine in 2027 is also on hold.",
         "src": "Conseil européen",
         "src_en": "European Council",
         "rel": "off",
         "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/17-18-december-european-council-statement-by-the-spokesperson-for-the-president-of-the-european-council/"
       },
       {
+        "dossier": "sanctions",
+        "t": "Sanctions : les ministres des Affaires étrangères de l'UE ont approuvé politiquement le 22e paquet le 14 décembre ; l'adoption formelle doit suivre par procédure écrite.",
+        "t_en": "Sanctions: EU foreign ministers gave political approval to the 22nd package on 14 December; formal adoption is to follow by written procedure.",
+        "src": "SEAE",
+        "src_en": "EEAS",
+        "rel": "off",
+        "url": "https://www.eeas.europa.eu/eeas/foreign-affairs-council-press-conference-high-representative-kaja-kallas-7_en"
+      },
+      {
         "dossier": "elargissement",
-        "tag": "#Élargissement",
-        "tag_en": "#EUenlargement",
         "t": "Élargissement : les conférences d'adhésion prévues le 15 décembre avec l'Ukraine et la Moldavie n'ont pas lieu, sans nouvelle date. Les clusters agriculture et transition verte restent fermés.",
         "t_en": "Enlargement: the accession conferences planned with Ukraine and Moldova for 15 December are not taking place, with no new date. The agriculture and green transition clusters remain closed.",
         "src": "New Union Post",
@@ -33,10 +39,8 @@ window.KRISEIS = {
       },
       {
         "dossier": "hybride",
-        "tag": "#Hybride",
-        "tag_en": "#HybridThreats",
-        "t": "Menaces hybrides : l'UE sanctionne 8 personnes et 3 entités pour ingérence, dont 4 hauts responsables de l'administration présidentielle russe. Le régime vise désormais 118 personnes et 24 entités.",
-        "t_en": "Hybrid threats: the EU sanctions 8 individuals and 3 entities for interference, including 4 senior officials of Russia's presidential administration. The regime now covers 118 individuals and 24 entities.",
+        "t": "Menaces hybrides : l'UE sanctionne 8 personnes et 3 entités pour ingérence, dont 4 hauts responsables de l'administration présidentielle russe. Son régime de sanctions contre les activités hybrides russes vise désormais 118 personnes et 24 entités.",
+        "t_en": "Hybrid threats: the EU sanctions 8 individuals and 3 entities for interference, including 4 senior officials of Russia's presidential administration. Its sanctions regime against Russian hybrid activities now covers 118 individuals and 24 entities.",
         "src": "Conseil de l'UE",
         "src_en": "Council of the EU",
         "rel": "off",
@@ -114,14 +118,14 @@ window.KRISEIS = {
     {
       "d": "2026-12-16",
       "k": "off",
-      "t": "Dirigeants de l'UE : réunion réduite au 16 décembre (dîner avec Narendra Modi, nominations à la BCE). Budget pluriannuel et soutien 2027 à l'Ukraine reportés à la seconde moitié de janvier 2027",
-      "t_en": "EU leaders: meeting cut to 16 December (dinner with Narendra Modi, ECB appointments). Multiannual budget and 2027 Ukraine support postponed to the second half of January 2027",
+      "t": "Conseil européen ramené à la seule journée du 16 décembre (dîner avec Narendra Modi, nominations à la BCE). Budget pluriannuel reporté à la seconde moitié de janvier 2027",
+      "t_en": "European Council cut to a single day, 16 December (dinner with Narendra Modi, ECB appointments). Multiannual budget postponed to the second half of January 2027",
       "dossier": "ukraine-financement",
       "src": "Conseil européen",
       "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/17-18-december-european-council-statement-by-the-spokesperson-for-the-president-of-the-european-council/",
       "rel": "off",
-      "s": "Dirigeants UE (réduit)",
-      "s_en": "EU leaders (shortened)"
+      "s": "Conseil européen (16/12)",
+      "s_en": "European Council (16/12)"
     },
     {
       "d": "2026-12-17",
