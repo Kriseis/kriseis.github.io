@@ -12,30 +12,31 @@ window.KRISEIS = {
     "date": "2026-12-15",
     "items": [
       {
-        "t": "G20 de Doral (Floride), 14 décembre : intervenant en vidéo, Vladimir Poutine nie toute invasion de l'Ukraine et critique les sanctions. Emmanuel Macron, Andy Burnham et Friedrich Merz l'appellent à mettre fin à la guerre ; selon Emmanuel Macron, pour lever les sanctions, il suffit d'arrêter la guerre. Volodymyr Zelensky n'était pas invité.",
-        "t_en": "G20 in Doral (Florida), 14 December: speaking by video, Vladimir Putin denies any invasion of Ukraine and criticises sanctions. Emmanuel Macron, Andy Burnham and Friedrich Merz urge him to end the war; according to Emmanuel Macron, ending the war is all it takes to lift sanctions. Volodymyr Zelensky was not invited.",
-        "src": "Malay Mail",
-        "rel": "press",
-        "url": "https://www.malaymail.com/news/world/2026/12/15/putin-denies-invasion-in-rare-g20-video-call-as-leaders-condemn-ukraine-war/247220"
-      },
-      {
-        "t": "Trêves de fin d'année : le ministère russe de la Défense annonce la suspension de toutes les frappes sur l'Ukraine du 24 au 26 décembre, du 31 décembre au 2 janvier et du 6 au 8 janvier (heure de Moscou), après un appel de Donald Trump à Vladimir Poutine. Volodymyr Zelensky s'est dit prêt, le 11 décembre, à respecter un cessez-le-feu pendant les fêtes.",
-        "t_en": "Year-end truces: the Russian defence ministry announces a halt to all strikes on Ukraine from 24 to 26 December, 31 December to 2 January and 6 to 8 January (Moscow time), after a call from Donald Trump to Vladimir Putin. Volodymyr Zelensky said on 11 December that Ukraine was ready to observe a holiday ceasefire.",
-        "src": "Euronews",
-        "rel": "press",
-        "url": "https://www.euronews.com/2026/12/14/russian-defence-ministry-confirms-holiday-ceasefires"
-      },
-      {
-        "t": "Prisonniers : selon l'agence d'État bélarusse BelTA, le plus grand échange de prisonniers de guerre entre la Russie et l'Ukraine a lieu les 15 et 16 décembre dans la région de Gomel (Bélarus).",
-        "t_en": "Prisoners: according to Belarus's state news agency BelTA, the largest exchange of prisoners of war between Russia and Ukraine takes place on 15-16 December in the Gomel region (Belarus).",
-        "src": "BelTA",
-        "rel": "press",
-        "url": "https://eng.belta.by/politics/view/belarus-to-host-major-russia-ukraine-pow-exchange-on-1516-december-190400-2026/"
+        "ico": "guerre",
+        "t": "Moscou annonce la suspension de ses frappes du 24 au 26/12, du 31/12 au 2/01 et du 6 au 8/01 ; plus grand échange de prisonniers de guerre les 15 et 16/12 au Bélarus, selon Minsk ; au G20, Poutine nie toute invasion.",
+        "t_en": "Moscow announces a halt to its strikes on 24-26 Dec, 31 Dec-2 Jan and 6-8 Jan; largest exchange of prisoners of war on 15-16 Dec in Belarus, according to Minsk; at the G20, Putin denies any invasion.",
+        "srcs": [
+          {
+            "src": "Euronews",
+            "rel": "press",
+            "url": "https://www.euronews.com/2026/12/14/russian-defence-ministry-confirms-holiday-ceasefires"
+          },
+          {
+            "src": "BelTA",
+            "rel": "press",
+            "url": "https://eng.belta.by/politics/view/belarus-to-host-major-russia-ukraine-pow-exchange-on-1516-december-190400-2026/"
+          },
+          {
+            "src": "Malay Mail",
+            "rel": "press",
+            "url": "https://www.malaymail.com/news/world/2026/12/15/putin-denies-invasion-in-rare-g20-video-call-as-leaders-condemn-ukraine-war/247220"
+          }
+        ]
       },
       {
         "dossier": "ukraine-financement",
-        "t": "Conseil européen : le sommet prévu les 17 et 18 décembre est ramené à la seule journée du 16 (dîner avec Narendra Modi, nominations à la BCE). La discussion sur le budget pluriannuel 2028-2034 est reportée à une réunion dans la seconde moitié de janvier. Selon des sources européennes citées par la presse, la décision sur le soutien de 45 Md€ à l'Ukraine pour 2027 attend aussi.",
-        "t_en": "European Council: the summit planned for 17-18 December is cut to a single day, 16 December (dinner with Narendra Modi, ECB appointments). Discussion of the 2028-2034 multiannual budget is postponed to a meeting in the second half of January. According to EU sources quoted by the press, the decision on €45bn support for Ukraine in 2027 is also on hold.",
+        "t": "Conseil européen ramené au seul 16/12 ; budget 2028-2034 reporté à la seconde moitié de janvier.",
+        "t_en": "European Council cut to 16 Dec only; 2028-2034 budget postponed to the second half of January.",
         "src": "Conseil européen",
         "src_en": "European Council",
         "rel": "off",
@@ -43,8 +44,8 @@ window.KRISEIS = {
       },
       {
         "dossier": "sanctions",
-        "t": "Sanctions : les ministres des Affaires étrangères de l'UE ont approuvé politiquement le 22e paquet le 14 décembre ; l'adoption formelle doit suivre par procédure écrite.",
-        "t_en": "Sanctions: EU foreign ministers gave political approval to the 22nd package on 14 December; formal adoption is to follow by written procedure.",
+        "t": "22e paquet de sanctions approuvé politiquement le 14/12 ; adoption formelle à suivre.",
+        "t_en": "22nd sanctions package politically approved on 14 Dec; formal adoption to follow.",
         "src": "SEAE",
         "src_en": "EEAS",
         "rel": "off",
@@ -52,26 +53,27 @@ window.KRISEIS = {
       },
       {
         "dossier": "hybride",
-        "t": "Menaces hybrides : le Royaume-Uni attribue « presque certainement » au Centre 16 du FSB russe une cyberattaque contre son secteur énergétique en juin (impact limité) et sanctionne cette unité. Le Kremlin dément.",
-        "t_en": "Hybrid threats: the UK says Russia's FSB Centre 16 \"almost certainly\" carried out a cyberattack on its energy sector in June (limited impact) and sanctions the unit. The Kremlin denies it.",
-        "src": "Gouvernement britannique",
-        "src_en": "UK government",
-        "rel": "off",
-        "url": "https://www.gov.uk/government/news/uk-sanctions-russian-spies-behind-cyber-attack-on-britain"
-      },
-      {
-        "dossier": "hybride",
-        "t": "Menaces hybrides : l'UE sanctionne 8 personnes et 3 entités pour ingérence, dont 4 hauts responsables de l'administration présidentielle russe. Son régime de sanctions contre les activités hybrides russes vise désormais 118 personnes et 24 entités.",
-        "t_en": "Hybrid threats: the EU sanctions 8 individuals and 3 entities for interference, including 4 senior officials of Russia's presidential administration. Its sanctions regime against Russian hybrid activities now covers 118 individuals and 24 entities.",
-        "src": "Conseil de l'UE",
-        "src_en": "Council of the EU",
-        "rel": "off",
-        "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/russian-hybrid-threats-eu-lists-eight-individuals-and-three-entities-over-information-manipulation-and-interference-fimi/"
+        "t": "Londres attribue « presque certainement » au FSB (Centre 16) la cyberattaque de juin contre son secteur énergétique, le Kremlin dément ; l'UE sanctionne 8 personnes et 3 entités pour ingérence.",
+        "t_en": "London says the FSB (Centre 16) \"almost certainly\" carried out the June cyberattack on its energy sector, the Kremlin denies it; the EU sanctions 8 individuals and 3 entities for interference.",
+        "srcs": [
+          {
+            "src": "Gouvernement britannique",
+            "src_en": "UK government",
+            "rel": "off",
+            "url": "https://www.gov.uk/government/news/uk-sanctions-russian-spies-behind-cyber-attack-on-britain"
+          },
+          {
+            "src": "Conseil de l'UE",
+            "src_en": "Council of the EU",
+            "rel": "off",
+            "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/russian-hybrid-threats-eu-lists-eight-individuals-and-three-entities-over-information-manipulation-and-interference-fimi/"
+          }
+        ]
       },
       {
         "dossier": "elargissement",
-        "t": "Élargissement : les conférences d'adhésion prévues le 15 décembre avec l'Ukraine et la Moldavie n'ont pas lieu, sans nouvelle date. Les clusters agriculture et transition verte restent fermés.",
-        "t_en": "Enlargement: the accession conferences planned with Ukraine and Moldova for 15 December are not taking place, with no new date. The agriculture and green transition clusters remain closed.",
+        "t": "Les conférences d'adhésion de l'Ukraine et de la Moldavie prévues le 15/12 n'ont pas lieu, sans nouvelle date.",
+        "t_en": "The Ukraine and Moldova accession conferences planned for 15 Dec are not taking place, with no new date.",
         "src": "New Union Post",
         "rel": "press",
         "url": "https://newunionpost.eu/2026/12/15/ukraine-moldova-eu-accession-delays/"

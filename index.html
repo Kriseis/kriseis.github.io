@@ -417,7 +417,7 @@
 <noscript><p class="wrap" style="color:#ffb627">Ce site a besoin de JavaScript pour afficher les dossiers. / This site needs JavaScript to display the files.</p></noscript>
 
 
-<script src="data.js?v=20261215g"></script>
+<script src="data.js?v=20261215h"></script>
 <script src="carte-fond.js?v=20261210a"></script>
 <script>
 const DATA = window.KRISEIS;
@@ -496,6 +496,7 @@ const ICONS = {
   "dissuasion":'<path d="M13.70 9.06L16.70 3.86A9.4 9.4 0 0 0 7.30 3.86L10.30 9.06A3.4 3.4 0 0 1 13.70 9.06zM8.60 12.00L2.60 12.00A9.4 9.4 0 0 0 7.30 20.14L10.30 14.94A3.4 3.4 0 0 1 8.60 12.00zM13.70 14.94L16.70 20.14A9.4 9.4 0 0 0 21.40 12.00L15.40 12.00A3.4 3.4 0 0 1 13.70 14.94z" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.6" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="11"/>',
   "resilience":'<path d="M3 11l9-7 9 7"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5h4v5"/>',
   "hybride":'<path d="M2 12h6M16 12h6"/><path d="M13 5l-3.5 7h4L10 19" />',
+  "guerre":'<path d="M3 12c2.2-3 4.4 3 6.6 0s4.4-3 6.6 0 3.3 1.5 4.8 0"/><path d="M8 4v4M16 16v4"/>',
   "groenland":'<path d="M2 14h20"/><path d="M5 14l3.5-7 3 4 2-2.5L19 14"/><path d="M7 14l2 5h6l2-5" stroke-dasharray="2 2"/>'
 };
 const icon = id => ICONS[id] ? `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true">${ICONS[id]}</svg>` : "";
@@ -718,7 +719,7 @@ function renderEssentiel(){
   box.hidden = !items.length;
   if (!items.length){ box.innerHTML = ""; return; }
   box.innerHTML = `<div class="ess-h"><h2>${t("h_ess")}</h2><time datetime="${E.date}">${fmtS(E.date)}</time></div><ul>`+
-    items.map(x=>`<li${x.dossier?"":' class="nod"'}><p class="fait">${icon(x.dossier)}<span>${x.dossier ? `<a class="ess-t" href="#${esc(x.dossier)}">${esc(L(x,"t"))}</a>` : `<span class="ess-t">${esc(L(x,"t"))}</span>`} <span class="src">${srcHtml({...x, src:L(x,"src")})}</span></span></p></li>`).join("")+`</ul>`+
+    items.map(x=>`<li${(x.dossier||x.ico)?"":' class="nod"'}><p class="fait">${icon(x.dossier||x.ico)}<span>${x.dossier ? `<a class="ess-t" href="#${esc(x.dossier)}">${esc(L(x,"t"))}</a>` : `<span class="ess-t">${esc(L(x,"t"))}</span>`} ${(x.srcs||[x]).map(s=>`<span class="src">${srcHtml({...s, src:L(s,"src")})}</span>`).join(" ")}</span></p></li>`).join("")+`</ul>`+
     `<p class="more">${t("ess_more")}</p>`;
 }
 // Prospective : question datée, échéances étiquetées, scénarios, bilan (gratuit sur le site)
