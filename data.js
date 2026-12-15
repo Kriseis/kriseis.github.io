@@ -5,8 +5,48 @@
 // nouveaux : identifiants des dossiers modifiés lors de la dernière mise à jour quotidienne (points clignotants sur la carte) ; [] si rien de neuf.
 // events[].ll : [longitude, latitude] facultatif du lieu que concerne le fait, avec lieu/lieu_en ; le point du dossier sur la carte se place sur le fait le plus récent qui en a un (sinon point fixe).
 // Bilingue : chaque texte français a son équivalent anglais dans un champ suffixé _en (title_en, change_en, watch_en, text_en, name_en, t_en) ; dans la légende : [style, "texte FR", "texte EN"]. Toute nouvelle entrée doit fournir les deux langues ; à défaut, le site affiche le français.
+// essentiel : bloc « L'essentiel » en tête de l'accueil, 3 lignes au plus. items[] = fait sourcé (t, src, url, rel) + « Constat » (c) : conséquence vérifiable, jamais un jugement. avis : « Avis de Kriseis », facultatif, clairement séparé des faits. Les échéances des dossiers cités ici sont retirées de « Prochaines échéances ».
 window.KRISEIS = {
   "updated": "2026-12-15",
+  "essentiel": {
+    "date": "2026-12-15",
+    "items": [
+      {
+        "dossier": "ukraine-financement",
+        "t": "Ukraine : la réunion des dirigeants de l'UE est réduite au 16 décembre ; budget pluriannuel et soutien 2027 sont reportés à la seconde moitié de janvier.",
+        "t_en": "Ukraine: the EU leaders' meeting is cut to 16 December; the multiannual budget and 2027 support are postponed to the second half of January.",
+        "src": "Conseil européen",
+        "src_en": "European Council",
+        "rel": "off",
+        "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/17-18-december-european-council-statement-by-the-spokesperson-for-the-president-of-the-european-council/",
+        "c": "Le soutien de 45 Md€ proposé pour 2027 n'est plus à l'agenda des dirigeants avant fin janvier ; les versements du prêt en cours se poursuivent.",
+        "c_en": "The €45bn support proposed for 2027 is off the leaders' agenda until late January; payments under the current loan continue."
+      },
+      {
+        "dossier": "elargissement",
+        "t": "Élargissement : les conférences d'adhésion prévues le 15 décembre avec l'Ukraine et la Moldavie n'ont pas lieu ; aucune nouvelle date.",
+        "t_en": "Enlargement: the accession conferences planned with Ukraine and Moldova for 15 December are not taking place; no new date.",
+        "src": "New Union Post",
+        "rel": "press",
+        "url": "https://newunionpost.eu/2026/12/15/ukraine-moldova-eu-accession-delays/",
+        "c": "Les deux derniers clusters (agriculture, transition verte) restent fermés. Selon la presse, la Hongrie lie le dossier au budget pluriannuel.",
+        "c_en": "The last two clusters (agriculture, green transition) remain closed. According to the press, Hungary links the file to the multiannual budget."
+      },
+      {
+        "dossier": "hybride",
+        "t": "Menaces hybrides : l'UE sanctionne 8 personnes et 3 entités pour ingérence, dont quatre hauts responsables de l'administration présidentielle russe.",
+        "t_en": "Hybrid threats: the EU sanctions 8 individuals and 3 entities for interference, including four senior officials of the Russian presidential administration.",
+        "src": "Conseil de l'UE",
+        "src_en": "Council of the EU",
+        "rel": "off",
+        "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/russian-hybrid-threats-eu-lists-eight-individuals-and-three-entities-over-information-manipulation-and-interference-fimi/",
+        "c": "Le régime de sanctions contre les activités hybrides russes vise désormais 118 personnes et 24 entités.",
+        "c_en": "The sanctions regime against Russian hybrid activities now covers 118 individuals and 24 entities."
+      }
+    ],
+    "avis": "Financement 2027 de l'Ukraine, budget pluriannuel et, selon la presse, élargissement dépendent désormais du même rendez-vous : les négociations de fin janvier. C'est là, plus que cette semaine, que se joue la suite.",
+    "avis_en": "Ukraine's 2027 funding, the multiannual budget and, according to the press, enlargement now hinge on the same moment: the negotiations in late January. That, more than this week, is where the next step will be decided."
+  },
   "nouveaux": [
     "hybride",
     "elargissement"
