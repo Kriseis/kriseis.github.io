@@ -3,6 +3,7 @@
 // map : réglages de la carte thématique (légende, statuts datés des pays, repères, encadrés datés). Styles : fillGreen, fillRed, fillBlue, fillOchre, hatchRed, hatchGreen, outlineGreen, outlineOchre, outlineRed ; légende "eu" et "star" en plus.
 // rel : "off" = source officielle ; "press" = média ; "analyse" = centre de recherche ; "claim" = allégation non confirmée.
 // nouveaux : identifiants des dossiers modifiés lors de la dernière mise à jour quotidienne (points clignotants sur la carte) ; [] si rien de neuf.
+// events[].ll : [longitude, latitude] facultatif du lieu que concerne le fait, avec lieu/lieu_en ; le point du dossier sur la carte se place sur le fait le plus récent qui en a un (sinon point fixe).
 // Bilingue : chaque texte français a son équivalent anglais dans un champ suffixé _en (title_en, change_en, watch_en, text_en, name_en, t_en) ; dans la légende : [style, "texte FR", "texte EN"]. Toute nouvelle entrée doit fournir les deux langues ; à défaut, le site affiche le français.
 window.KRISEIS = {
   "updated": "2026-12-15",
