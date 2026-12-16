@@ -814,6 +814,15 @@ window.KRISEIS = {
           {
             "d": "2026-12-15",
             "k": "off",
+            "t": "Conseil Affaires générales : conclusions sur l'élargissement adoptées à l'unanimité. La présidence irlandaise se dit prête à ouvrir les deux derniers clusters « cette semaine ou la semaine prochaine ».",
+            "t_en": "General Affairs Council: enlargement conclusions adopted unanimously. The Irish presidency says it is ready to open the last two clusters \"this week or next week\".",
+            "src": "Agence Europe",
+            "url": "https://agenceurope.eu/en/bulletin/article/14004/24/member-states-unanimously-adopt-conclusions-on-eu-enlargement-at-general-affairs-council",
+            "rel": "press"
+          },
+          {
+            "d": "2026-12-15",
+            "k": "off",
             "t": "Conférences d'adhésion prévues avec l'Ukraine et la Moldavie : non tenues (positions communes sur les clusters 4 et 5 non approuvées).",
             "t_en": "Accession conferences planned with Ukraine and Moldova: not held (common positions on clusters 4 and 5 not approved).",
             "src": "New Union Post",
@@ -1591,8 +1600,8 @@ window.KRISEIS = {
       "title": "Sortie des énergies russes",
       "status": "actif",
       "since": "2025-12-02",
-      "updated": "2026-07-01",
-      "change": "Les interdictions sur les contrats à court terme s'appliquent depuis 2026, mais les importations de gaz russe ont augmenté au premier semestre (environ 12 % de la demande, selon l'ACER). Les contrats à long terme suivent en 2027.",
+      "updated": "2026-12-03",
+      "change": "La Hongrie déclare viser novembre 2027 pour s'approvisionner en gaz sans la Russie, sans date pour le pétrole. L'interdiction du GNL russe sous contrat à long terme s'applique le 1er janvier 2027 ; la proposition législative sur le pétrole russe n'a toujours pas de date.",
       "watch": [
         "1er janvier 2027 : interdiction du GNL russe sous contrat à long terme",
         "30 septembre 2027 : interdiction du gaz russe par gazoduc sous contrat à long terme",
@@ -1601,6 +1610,22 @@ window.KRISEIS = {
         "Second rapport de l'ACER, attendu le 1er juillet 2027"
       ],
       "events": [
+        {
+          "date": "2026-12-03",
+          "text": "Le ministre hongrois István Kapitány déclare viser novembre 2027 pour être en mesure d'approvisionner la Hongrie en gaz sans importations russes ; aucune date pour le pétrole (coopération avec la Croatie sur l'oléoduc Adria-JANAF).",
+          "text_en": "Hungarian minister István Kapitány says Hungary aims to be able to supply itself with gas without Russian imports by November 2027; no date for oil (cooperation with Croatia on the Adria-JANAF pipeline).",
+          "src": "Euronews (entretien)",
+          "url": "https://www.euronews.com/2026/12/03/hungary-says-it-is-ready-to-ditch-russian-gas-by-november-2027",
+          "rel": "press"
+        },
+        {
+          "date": "2026-07-23",
+          "text": "Accord sur le 21e paquet de sanctions, qui comprend une « dérogation pour les transferts de GNL » russe obtenue par la Grèce. Sa portée exacte (contrats, destinations, durée) diffère selon les sources : à déterminer.",
+          "text_en": "Agreement on the 21st sanctions package, which includes a \"derogation for LNG transfers\" of Russian gas secured by Greece. Its exact scope (contracts, destinations, duration) differs between sources: to be determined.",
+          "src": "Euronews",
+          "url": "https://www.euronews.com/my-europe/2026/07/23/eu-agrees-new-sanctions-against-russia-as-greece-secures-lng-exemption",
+          "rel": "press"
+        },
         {
           "date": "2026-07-01",
           "text": "Premier rapport de suivi de l'ACER : le gaz russe représente encore environ 12 % de la demande de l'UE. Depuis le 18 mars 2026, les importations de GNL russe ont augmenté de 17 % et celles par gazoduc de 5 % sur un an ; l'agence juge trop tôt pour conclure.",
@@ -1667,7 +1692,7 @@ window.KRISEIS = {
         }
       ],
       "title_en": "Phasing out Russian energy",
-      "change_en": "Bans on short-term contracts have applied since 2026, yet Russian gas imports rose in the first half of the year (about 12% of demand, according to ACER). Long-term contracts follow in 2027.",
+      "change_en": "Hungary says it aims to secure gas supplies without Russia by November 2027, with no date for oil. The ban on Russian LNG under long-term contracts applies from 1 January 2027; the legislative proposal on Russian oil still has no date.",
       "watch_en": [
         "1 January 2027: ban on Russian LNG under long-term contracts",
         "30 September 2027: ban on Russian pipeline gas under long-term contracts",
