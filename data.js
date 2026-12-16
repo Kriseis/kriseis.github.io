@@ -12,38 +12,38 @@ window.KRISEIS = {
     "date": "2026-12-16",
     "items": [
       {
-        "ico": "guerre",
         "t": "Prisonniers : Kyiv et Moscou annoncent l'échange de 500 prisonniers de guerre de chaque côté le 15 décembre au Bélarus, première étape du plus grand échange de la guerre (convenu à Abou Dhabi en novembre) ; d'autres étapes sont attendues.",
         "t_en": "Prisoners: Kyiv and Moscow announce the exchange of 500 prisoners of war on each side on 15 December in Belarus, the first stage of the largest exchange of the war (agreed in Abu Dhabi in November); further stages are expected.",
         "src": "Kyiv Independent",
         "rel": "press",
-        "url": "https://kyivindependent.com/ukraine-returns-500-pows-on-1st-day-of-largest-exchange-of-this-war-with-russia/"
+        "url": "https://kyivindependent.com/ukraine-returns-500-pows-on-1st-day-of-largest-exchange-of-this-war-with-russia/",
+        "dossier": "guerre-ukraine"
       },
       {
-        "ico": "guerre",
         "t": "G20 : la « Déclaration de Doral », publiée le 15 décembre par la Maison-Blanche, ne mentionne pas l'Ukraine ; elle évoque seulement des « guerres et conflits en cours » (le Brésil ne figure pas parmi les signataires).",
         "t_en": "G20: the \"Doral Declaration\", released on 15 December by the White House, does not mention Ukraine; it refers only to \"ongoing wars and conflicts\" (Brazil is not among the signatories).",
         "src": "Maison-Blanche",
         "src_en": "White House",
         "rel": "off",
-        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/"
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
+        "dossier": "guerre-ukraine"
       },
       {
-        "ico": "guerre",
         "t": "Enfants : la commission d'enquête de l'ONU conclut le 15 décembre que la Russie a commis le crime contre l'humanité de persécution en imposant son système scolaire et l'éducation militaro-patriotique dans les zones occupées d'Ukraine (161 entretiens).",
         "t_en": "Children: the UN commission of inquiry concludes on 15 December that Russia committed the crime against humanity of persecution by imposing its school system and military-patriotic education in occupied areas of Ukraine (161 interviews).",
         "src": "HCDH (ONU)",
         "src_en": "OHCHR (UN)",
         "rel": "off",
-        "url": "https://www.ohchr.org/en/press-releases/2026/12/un-commission-russian-authorities-committed-crime-against-humanity"
+        "url": "https://www.ohchr.org/en/press-releases/2026/12/un-commission-russian-authorities-committed-crime-against-humanity",
+        "dossier": "guerre-ukraine"
       },
       {
-        "ico": "guerre",
         "t": "Défense antimissile : Emmanuel Macron réunit ce 16 décembre à Paris, avec Volodymyr Zelensky, la coalition chargée d'aider l'Ukraine à se protéger des missiles balistiques russes (réunion annoncée le 10 décembre).",
         "t_en": "Missile defence: Emmanuel Macron convenes on 16 December in Paris, with Volodymyr Zelensky, the coalition set up to help Ukraine protect itself against Russian ballistic missiles (meeting announced on 10 December).",
         "src": "Reuters (The Star)",
         "rel": "press",
-        "url": "https://www.thestar.com.my/news/world/2026/12/11/missile-defence-coalition-to-meet-in-paris-on-wednesday-macron-says"
+        "url": "https://www.thestar.com.my/news/world/2026/12/11/missile-defence-coalition-to-meet-in-paris-on-wednesday-macron-says",
+        "dossier": "guerre-ukraine"
       },
       {
         "dossier": "resilience",
@@ -146,6 +146,32 @@ window.KRISEIS = {
       "s_en": "22nd package: adoption"
     },
     {
+      "d": "2026-12-24",
+      "k": "ann",
+      "t": "Trêve annoncée par Moscou : suspension des frappes du 24/12 à 0 h 01 au 26/12 à 0 h 01 (heure de Moscou)",
+      "t_en": "Truce announced by Moscow: strikes halted from 00:01 on 24 Dec to 00:01 on 26 Dec (Moscow time)",
+      "dossier": "guerre-ukraine",
+      "src": "Euronews",
+      "url": "https://www.euronews.com/2026/12/14/russian-defence-ministry-confirms-holiday-ceasefires",
+      "rel": "press",
+      "s": "Trêve de Noël",
+      "s_en": "Christmas truce",
+      "d2": "2026-12-25"
+    },
+    {
+      "d": "2026-12-31",
+      "k": "ann",
+      "t": "Trêve annoncée par Moscou du 31/12 au 2/01",
+      "t_en": "Truce announced by Moscow from 31 Dec to 2 Jan",
+      "dossier": "guerre-ukraine",
+      "src": "Euronews",
+      "url": "https://www.euronews.com/2026/12/14/russian-defence-ministry-confirms-holiday-ceasefires",
+      "rel": "press",
+      "s": "Trêve du Nouvel An",
+      "s_en": "New Year truce",
+      "d2": "2027-01-02"
+    },
+    {
       "d": "2027-01-01",
       "k": "off",
       "t": "La Lituanie prend la présidence du Conseil de l'UE",
@@ -167,6 +193,19 @@ window.KRISEIS = {
       "rel": "off",
       "s": "GNL russe",
       "s_en": "Russian LNG"
+    },
+    {
+      "d": "2027-01-06",
+      "k": "ann",
+      "t": "Trêve annoncée par Moscou du 6 au 8/01",
+      "t_en": "Truce announced by Moscow from 6 to 8 Jan",
+      "dossier": "guerre-ukraine",
+      "src": "Euronews",
+      "url": "https://www.euronews.com/2026/12/14/russian-defence-ministry-confirms-holiday-ceasefires",
+      "rel": "press",
+      "s": "Trêve du Noël orthodoxe",
+      "s_en": "Orthodox Christmas truce",
+      "d2": "2027-01-08"
     },
     {
       "d": "2027-04-18",
@@ -230,6 +269,123 @@ window.KRISEIS = {
     }
   ],
   "dossiers": [
+    {
+      "id": "guerre-ukraine",
+      "zones": [],
+      "places": [
+        {
+          "name": "Kyiv",
+          "name_en": "Kyiv",
+          "lat": 50.45,
+          "lon": 30.52
+        }
+      ],
+      "title": "Guerre en Ukraine",
+      "title_en": "War in Ukraine",
+      "status": "actif",
+      "since": "2026-12-16",
+      "updated": "2026-12-16",
+      "change": "Le 15 décembre, Kyiv et Moscou échangent 500 prisonniers de guerre de chaque côté, première étape du plus grand échange de la guerre ; le même jour, la commission d'enquête de l'ONU conclut à un crime contre l'humanité de persécution par l'école dans les zones occupées, et la Déclaration de Doral du G20 ne mentionne pas l'Ukraine. Le 16, Emmanuel Macron réunit à Paris la coalition antimissile avec Volodymyr Zelensky.",
+      "change_en": "On 15 December, Kyiv and Moscow exchange 500 prisoners of war on each side, the first stage of the largest exchange of the war; the same day, the UN commission of inquiry finds a crime against humanity of persecution through schooling in occupied areas, and the G20 Doral Declaration does not mention Ukraine. On the 16th, Emmanuel Macron convenes the missile defence coalition in Paris with Volodymyr Zelensky.",
+      "watch": [
+        "Étapes suivantes de l'échange de prisonniers",
+        "Respect des trêves annoncées par Moscou (24-25 décembre, 31 décembre-2 janvier, 6-8 janvier)",
+        "Suites de la coalition antimissile réunie à Paris le 16 décembre"
+      ],
+      "watch_en": [
+        "Next stages of the prisoner exchange",
+        "Observance of the truces announced by Moscow (24-25 December, 31 December-2 January, 6-8 January)",
+        "Follow-up to the missile defence coalition convened in Paris on 16 December"
+      ],
+      "events": [
+        {
+          "date": "2026-12-14",
+          "text": "Le ministère russe de la Défense annonce la suspension de toutes les frappes sur l'Ukraine du 24 décembre à 0 h 01 au 26 décembre à 0 h 01 (heure de Moscou), puis du 31 décembre au 2 janvier et du 6 au 8 janvier, après un appel de Donald Trump à Vladimir Poutine.",
+          "text_en": "The Russian defence ministry announces a halt to all strikes on Ukraine from 00:01 on 24 December to 00:01 on 26 December (Moscow time), then from 31 December to 2 January and from 6 to 8 January, after a call from Donald Trump to Vladimir Putin.",
+          "src": "Euronews",
+          "url": "https://www.euronews.com/2026/12/14/russian-defence-ministry-confirms-holiday-ceasefires",
+          "rel": "press",
+          "ll": [
+            37.62,
+            55.75
+          ],
+          "lieu": "Moscou",
+          "lieu_en": "Moscow"
+        },
+        {
+          "date": "2026-12-14",
+          "text": "G20 de Doral (Floride) : intervenant en vidéo, Vladimir Poutine nie toute invasion de l'Ukraine et critique les sanctions ; Emmanuel Macron, Friedrich Merz et Andy Burnham l'appellent à mettre fin à la guerre. Volodymyr Zelensky n'était pas invité.",
+          "text_en": "G20 in Doral (Florida): speaking by video, Vladimir Putin denies any invasion of Ukraine and criticises sanctions; Emmanuel Macron, Friedrich Merz and Andy Burnham urge him to end the war. Volodymyr Zelensky was not invited.",
+          "src": "Malay Mail",
+          "url": "https://www.malaymail.com/news/world/2026/12/15/putin-denies-invasion-in-rare-g20-video-call-as-leaders-condemn-ukraine-war/247220",
+          "rel": "press",
+          "ll": [
+            -80.36,
+            25.82
+          ],
+          "lieu": "Doral",
+          "lieu_en": "Doral"
+        },
+        {
+          "date": "2026-12-15",
+          "text": "Kyiv et Moscou échangent 500 prisonniers de guerre de chaque côté au Bélarus : première étape du plus grand échange de la guerre, convenu à Abou Dhabi les 10 et 11 novembre. Volodymyr Zelensky annonce d'autres étapes « dans les prochains jours ».",
+          "text_en": "Kyiv and Moscow exchange 500 prisoners of war on each side in Belarus: the first stage of the largest exchange of the war, agreed in Abu Dhabi on 10-11 November. Volodymyr Zelensky says further stages are expected \"in the coming days\".",
+          "src": "Kyiv Independent",
+          "url": "https://kyivindependent.com/ukraine-returns-500-pows-on-1st-day-of-largest-exchange-of-this-war-with-russia/",
+          "rel": "press",
+          "ll": [
+            30.98,
+            52.44
+          ],
+          "lieu": "Région de Gomel",
+          "lieu_en": "Gomel region"
+        },
+        {
+          "date": "2026-12-15",
+          "text": "La « Déclaration de Doral » du G20, publiée par la Maison-Blanche, ne mentionne pas l'Ukraine : elle évoque seulement des « guerres et conflits en cours » et la liberté de navigation, notamment en mer Noire. Le Brésil ne figure pas parmi les signataires.",
+          "text_en": "The G20 \"Doral Declaration\", released by the White House, does not mention Ukraine: it refers only to \"ongoing wars and conflicts\" and freedom of navigation, including in the Black Sea. Brazil is not among the signatories.",
+          "src": "Maison-Blanche",
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
+          "rel": "off",
+          "ll": [
+            -80.36,
+            25.82
+          ],
+          "lieu": "Doral",
+          "lieu_en": "Doral",
+          "src_en": "White House"
+        },
+        {
+          "date": "2026-12-15",
+          "text": "La commission d'enquête internationale indépendante de l'ONU sur l'Ukraine conclut que la Russie a commis le crime contre l'humanité de persécution en imposant son système scolaire et l'éducation militaro-patriotique dans les zones occupées, ainsi que le crime de guerre de traitement inhumain (161 entretiens).",
+          "text_en": "The UN Independent International Commission of Inquiry on Ukraine concludes that Russia committed the crime against humanity of persecution by imposing its school system and military-patriotic education in occupied areas, as well as the war crime of inhuman treatment (161 interviews).",
+          "src": "HCDH (ONU)",
+          "url": "https://www.ohchr.org/en/press-releases/2026/12/un-commission-russian-authorities-committed-crime-against-humanity",
+          "rel": "off",
+          "ll": [
+            6.14,
+            46.2
+          ],
+          "lieu": "Genève",
+          "lieu_en": "Geneva",
+          "src_en": "OHCHR (UN)"
+        },
+        {
+          "date": "2026-12-16",
+          "text": "Emmanuel Macron réunit à Paris, avec Volodymyr Zelensky, la coalition chargée d'aider l'Ukraine à se protéger des missiles balistiques russes (réunion annoncée le 10 décembre).",
+          "text_en": "Emmanuel Macron convenes in Paris, with Volodymyr Zelensky, the coalition set up to help Ukraine protect itself against Russian ballistic missiles (meeting announced on 10 December).",
+          "src": "Reuters (The Star)",
+          "url": "https://www.thestar.com.my/news/world/2026/12/11/missile-defence-coalition-to-meet-in-paris-on-wednesday-macron-says",
+          "rel": "press",
+          "ll": [
+            2.35,
+            48.86
+          ],
+          "lieu": "Paris",
+          "lieu_en": "Paris"
+        }
+      ]
+    },
     {
       "id": "ukraine-financement",
       "map": {
