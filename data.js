@@ -9,74 +9,49 @@
 window.KRISEIS = {
   "updated": "2026-12-16",
   "essentiel": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "items": [
       {
         "ico": "guerre",
-        "t": "Moscou annonce la suspension de ses frappes du 24/12 à 0 h 01 au 26/12 à 0 h 01 (heure de Moscou), puis du 31/12 au 2/01 et du 6 au 8/01 ; plus grand échange de prisonniers de guerre les 15 et 16/12 au Bélarus, selon Minsk ; au G20, Poutine nie toute invasion.",
-        "t_en": "Moscow announces a halt to its strikes from 00:01 on 24 Dec to 00:01 on 26 Dec (Moscow time), then on 31 Dec-2 Jan and 6-8 Jan; largest exchange of prisoners of war on 15-16 Dec in Belarus, according to Minsk; at the G20, Putin denies any invasion.",
-        "srcs": [
-          {
-            "src": "Euronews",
-            "rel": "press",
-            "url": "https://www.euronews.com/2026/12/14/russian-defence-ministry-confirms-holiday-ceasefires"
-          },
-          {
-            "src": "BelTA",
-            "rel": "press",
-            "url": "https://eng.belta.by/politics/view/belarus-to-host-major-russia-ukraine-pow-exchange-on-1516-december-190400-2026/"
-          },
-          {
-            "src": "Malay Mail",
-            "rel": "press",
-            "url": "https://www.malaymail.com/news/world/2026/12/15/putin-denies-invasion-in-rare-g20-video-call-as-leaders-condemn-ukraine-war/247220"
-          }
-        ]
-      },
-      {
-        "dossier": "ukraine-financement",
-        "t": "Conseil européen ramené au seul 16/12 ; budget 2028-2034 reporté à la seconde moitié de janvier.",
-        "t_en": "European Council cut to 16 Dec only; 2028-2034 budget postponed to the second half of January.",
-        "src": "Conseil européen",
-        "src_en": "European Council",
-        "rel": "off",
-        "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/17-18-december-european-council-statement-by-the-spokesperson-for-the-president-of-the-european-council/"
-      },
-      {
-        "dossier": "sanctions",
-        "t": "22e paquet de sanctions approuvé politiquement le 14/12 ; adoption formelle à suivre.",
-        "t_en": "22nd sanctions package politically approved on 14 Dec; formal adoption to follow.",
-        "src": "SEAE",
-        "src_en": "EEAS",
-        "rel": "off",
-        "url": "https://www.eeas.europa.eu/eeas/foreign-affairs-council-press-conference-high-representative-kaja-kallas-7_en"
-      },
-      {
-        "dossier": "hybride",
-        "t": "Londres attribue « presque certainement » au FSB (Centre 16) la cyberattaque de juin contre son secteur énergétique, le Kremlin dément ; l'UE sanctionne 8 personnes et 3 entités pour ingérence.",
-        "t_en": "London says the FSB (Centre 16) \"almost certainly\" carried out the June cyberattack on its energy sector, the Kremlin denies it; the EU sanctions 8 individuals and 3 entities for interference.",
-        "srcs": [
-          {
-            "src": "Gouvernement britannique",
-            "src_en": "UK government",
-            "rel": "off",
-            "url": "https://www.gov.uk/government/news/uk-sanctions-russian-spies-behind-cyber-attack-on-britain"
-          },
-          {
-            "src": "Conseil de l'UE",
-            "src_en": "Council of the EU",
-            "rel": "off",
-            "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/russian-hybrid-threats-eu-lists-eight-individuals-and-three-entities-over-information-manipulation-and-interference-fimi/"
-          }
-        ]
-      },
-      {
-        "dossier": "elargissement",
-        "t": "Les conférences d'adhésion de l'Ukraine et de la Moldavie prévues le 15/12 n'ont pas lieu, sans nouvelle date.",
-        "t_en": "The Ukraine and Moldova accession conferences planned for 15 Dec are not taking place, with no new date.",
-        "src": "New Union Post",
+        "t": "Prisonniers : Kyiv et Moscou annoncent l'échange de 500 prisonniers de guerre de chaque côté le 15 décembre au Bélarus, première étape du plus grand échange de la guerre (convenu à Abou Dhabi en novembre) ; d'autres étapes sont attendues.",
+        "t_en": "Prisoners: Kyiv and Moscow announce the exchange of 500 prisoners of war on each side on 15 December in Belarus, the first stage of the largest exchange of the war (agreed in Abu Dhabi in November); further stages are expected.",
+        "src": "Kyiv Independent",
         "rel": "press",
-        "url": "https://newunionpost.eu/2026/12/15/ukraine-moldova-eu-accession-delays/"
+        "url": "https://kyivindependent.com/ukraine-returns-500-pows-on-1st-day-of-largest-exchange-of-this-war-with-russia/"
+      },
+      {
+        "ico": "guerre",
+        "t": "G20 : la « Déclaration de Doral », publiée le 15 décembre par la Maison-Blanche, ne mentionne pas l'Ukraine ; elle évoque seulement des « guerres et conflits en cours » (le Brésil ne figure pas parmi les signataires).",
+        "t_en": "G20: the \"Doral Declaration\", released on 15 December by the White House, does not mention Ukraine; it refers only to \"ongoing wars and conflicts\" (Brazil is not among the signatories).",
+        "src": "Maison-Blanche",
+        "src_en": "White House",
+        "rel": "off",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/"
+      },
+      {
+        "ico": "guerre",
+        "t": "Enfants : la commission d'enquête de l'ONU conclut le 15 décembre que la Russie a commis le crime contre l'humanité de persécution en imposant son système scolaire et l'éducation militaro-patriotique dans les zones occupées d'Ukraine (161 entretiens).",
+        "t_en": "Children: the UN commission of inquiry concludes on 15 December that Russia committed the crime against humanity of persecution by imposing its school system and military-patriotic education in occupied areas of Ukraine (161 interviews).",
+        "src": "HCDH (ONU)",
+        "src_en": "OHCHR (UN)",
+        "rel": "off",
+        "url": "https://www.ohchr.org/en/press-releases/2026/12/un-commission-russian-authorities-committed-crime-against-humanity"
+      },
+      {
+        "ico": "guerre",
+        "t": "Défense antimissile : Emmanuel Macron réunit ce 16 décembre à Paris, avec Volodymyr Zelensky, la coalition chargée d'aider l'Ukraine à se protéger des missiles balistiques russes (réunion annoncée le 10 décembre).",
+        "t_en": "Missile defence: Emmanuel Macron convenes on 16 December in Paris, with Volodymyr Zelensky, the coalition set up to help Ukraine protect itself against Russian ballistic missiles (meeting announced on 10 December).",
+        "src": "Reuters (The Star)",
+        "rel": "press",
+        "url": "https://www.thestar.com.my/news/world/2026/12/11/missile-defence-coalition-to-meet-in-paris-on-wednesday-macron-says"
+      },
+      {
+        "dossier": "resilience",
+        "t": "Résilience : le Parlement adopte définitivement le 15 décembre la loi transposant NIS 2, REC et DORA (Sénat après l'Assemblée) ; plus de 18 000 entités de 18 secteurs critiques sont concernées.",
+        "t_en": "Resilience: Parliament gives final approval on 15 December to the law transposing NIS 2, CER and DORA (Senate after the National Assembly); more than 18,000 entities in 18 critical sectors are covered.",
+        "src": "Banque des Territoires",
+        "rel": "press",
+        "url": "https://www.banquedesterritoires.fr/cybersecurite-le-parlement-enfin-adopte-le-projet-de-loi"
       }
     ]
   },
@@ -2221,7 +2196,10 @@ window.KRISEIS = {
           "src": "Banque des Territoires (Localtis)",
           "url": "https://www.banquedesterritoires.fr/cybersecurite-le-parlement-enfin-adopte-le-projet-de-loi",
           "rel": "press",
-          "ll": [2.35, 48.86],
+          "ll": [
+            2.35,
+            48.86
+          ],
           "lieu": "Paris",
           "lieu_en": "Paris"
         },
