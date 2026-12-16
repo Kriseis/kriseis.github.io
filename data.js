@@ -7,7 +7,7 @@
 // Bilingue : chaque texte français a son équivalent anglais dans un champ suffixé _en (title_en, change_en, watch_en, text_en, name_en, t_en) ; dans la légende : [style, "texte FR", "texte EN"]. Toute nouvelle entrée doit fournir les deux langues ; à défaut, le site affiche le français.
 // essentiel : encadré « L'essentiel » en tête de l'accueil = les points élémentaires du jour, en puces, nombre libre, sans hashtag. t = le fait, dit précisément (sa conséquence vérifiable au besoin, jamais d'opinion) ; src/url/rel = source. Mis à jour à chaque revue et dans la journée quand JP fournit de nouvelles infos. Les échéances de ces dossiers datées du jour ou du lendemain ne sont pas répétées dans « Prochaines échéances ».
 window.KRISEIS = {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "essentiel": {
     "date": "2026-12-15",
     "items": [
@@ -81,8 +81,7 @@ window.KRISEIS = {
     ]
   },
   "nouveaux": [
-    "hybride",
-    "elargissement"
+    "resilience"
   ],
   "agenda": [
     {
@@ -2181,14 +2180,26 @@ window.KRISEIS = {
       "title": "Résilience des nations face à un conflit majeur",
       "status": "actif",
       "since": "2025-11-17",
-      "updated": "2026-12-10",
-      "change": "Un rapport du Sénat juge le dispositif français de résilience trop secret et trop centralisé, et formule 46 recommandations, dont la publication de la Stratégie nationale de résilience.",
+      "updated": "2026-12-15",
+      "change": "Le Parlement adopte définitivement la loi « résilience » (NIS 2, REC, DORA) : plus de 18 000 entités publiques et privées de 18 secteurs critiques sont concernées, et de nombreuses modalités sont renvoyées à des décrets.",
       "watch": [
+        "Promulgation de la loi « résilience » (sous quinze jours, sauf saisine du Conseil constitutionnel) et publication des décrets d'application",
         "Réponse du Gouvernement aux 46 recommandations du Sénat",
         "Publication éventuelle de la Stratégie nationale de résilience, aujourd'hui classifiée",
         "Futur Plan de défense et de sécurité nationale (PDSN)"
       ],
       "events": [
+        {
+          "date": "2026-12-15",
+          "text": "Adoption définitive par le Parlement du projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité : après l'Assemblée nationale le 14 décembre, le Sénat adopte le texte de la commission mixte paritaire le 15 décembre. Plus de 18 000 entités publiques et privées de 18 secteurs critiques (énergie, santé, transports…) sont concernées ; de nombreuses dispositions de NIS 2 sont renvoyées à des décrets.",
+          "text_en": "Parliament gives final approval to the bill on critical infrastructure resilience and cybersecurity: after the National Assembly on 14 December, the Senate adopts the joint committee text on 15 December. More than 18,000 public and private entities in 18 critical sectors (energy, health, transport, etc.) are covered; many NIS 2 provisions are left to decrees.",
+          "src": "Banque des Territoires (Localtis)",
+          "url": "https://www.banquedesterritoires.fr/cybersecurite-le-parlement-enfin-adopte-le-projet-de-loi",
+          "rel": "press",
+          "ll": [2.35, 48.86],
+          "lieu": "Paris",
+          "lieu_en": "Paris"
+        },
         {
           "date": "2026-12-10",
           "text": "Accord en commission mixte paritaire sur le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (transposition des directives REC, NIS 2 et DORA). Le nombre d'entités soumises à des obligations renforcées passerait d'environ 500 à 15 000-18 000. Votes finaux : Assemblée nationale le 14 décembre, Sénat le 15 décembre.",
@@ -2231,8 +2242,9 @@ window.KRISEIS = {
         }
       ],
       "title_en": "Nations' resilience in the face of a major conflict",
-      "change_en": "A French Senate report finds France's resilience system too secretive and too centralised, and makes 46 recommendations, including publishing the National Resilience Strategy.",
+      "change_en": "Parliament gives final approval to the \"resilience\" law (NIS 2, CER, DORA): more than 18,000 public and private entities in 18 critical sectors are covered, and many details are left to decrees.",
       "watch_en": [
+        "Enactment of the \"resilience\" law (within fifteen days, unless referred to the Constitutional Council) and publication of the implementing decrees",
         "Government response to the Senate's 46 recommendations",
         "Possible publication of the National Resilience Strategy, currently classified",
         "Future National Defence and Security Plan (PDSN)"
