@@ -292,18 +292,6 @@ window.KRISEIS = {
       "s_en": "ACER Russian gas report"
     },
     {
-      "d": "2027-07-31",
-      "k": "off",
-      "t": "Échéance actuelle des sanctions économiques de l'UE contre la Russie",
-      "t_en": "Current expiry of EU economic sanctions on Russia",
-      "dossier": "sanctions",
-      "src": "SEAE",
-      "url": "https://eeas.europa.eu/delegations/ukraine/russia%E2%80%99s-war-aggression-against-ukraine-council-extends-economic-sanctions-another-year_en",
-      "rel": "off",
-      "s": "Échéance des sanctions éco.",
-      "s_en": "Economic sanctions expiry"
-    },
-    {
       "d": "2027-09-30",
       "k": "off",
       "t": "Interdiction du gaz russe par gazoduc sous contrat à long terme",
@@ -1072,6 +1060,15 @@ window.KRISEIS = {
         "result": null,
         "dates": [
           {
+            "d": "2026-12-18",
+            "k": "ann",
+            "t": "Conférences intergouvernementales pour ouvrir les clusters 4 et 5 avec l'Ukraine et la Moldavie, après l'accord formel des 27 le 17 décembre.",
+            "t_en": "Intergovernmental conferences to open clusters 4 and 5 with Ukraine and Moldova, after the formal agreement of the 27 on 17 December.",
+            "src": "Interfax-Ukraine (d'après Thomas Byrne)",
+            "url": "https://en.interfax.com.ua/news/general/1253840.html",
+            "rel": "press"
+          },
+          {
             "d": "2026-12-15",
             "k": "off",
             "t": "Conseil Affaires générales : conclusions sur l'élargissement adoptées à l'unanimité. La présidence irlandaise se dit prête à ouvrir les deux derniers clusters « cette semaine ou la semaine prochaine ».",
@@ -1542,15 +1539,23 @@ window.KRISEIS = {
       "title": "Sanctions de l'UE contre la Russie",
       "status": "actif",
       "since": "2026-04-23",
-      "updated": "2026-12-14",
-      "change": "Les ministres des Affaires étrangères ont approuvé politiquement le 22e paquet le 14 décembre, trois jours après l'accord des ambassadeurs. L'adoption juridique passe par une procédure écrite qui doit s'achever le 17 décembre ; le paquet entrera en vigueur à sa publication au Journal officiel. Il prévoit de renouveler les sanctions économiques tous les 36 mois au lieu de tous les six mois.",
+      "updated": "2026-12-17",
+      "change": "Le Conseil a adopté le 22e paquet le 17 décembre et prolongé les sanctions économiques de 36 mois, jusqu'à fin décembre 2029. Les actes entrent en vigueur à leur publication au Journal officiel.",
       "watch": [
-        "Fin de la procédure écrite (17 décembre) et publication du 22e paquet au Journal officiel de l'UE",
-        "Renouvellement sur 36 mois : nouvelle échéance des sanctions économiques à confirmer après publication",
+        "Publication du 22e paquet au Journal officiel de l'UE",
+        "Fin décembre 2029 : nouvelle échéance des sanctions économiques (prolongation de 36 mois)",
         "Restrictions de visa pour l'ensemble des touristes russes : retirées du paquet, à rediscuter plus tard",
         "1er janvier 2027 : l'interdiction de services aux méthaniers s'étend aux navires de pays tiers"
       ],
       "events": [
+        {
+          "date": "2026-12-17",
+          "text": "Le Conseil adopte le 22e paquet de sanctions et prolonge les sanctions économiques de 36 mois, jusqu'à fin décembre 2029. Les actes juridiques doivent être publiés prochainement au Journal officiel.",
+          "src": "Conseil de l'UE",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/",
+          "rel": "off",
+          "text_en": "The Council adopts the 22nd sanctions package and extends economic sanctions by 36 months, until the end of December 2029. The legal acts are to be published shortly in the Official Journal."
+        },
         {
           "date": "2026-12-14",
           "text": "Les ministres des Affaires étrangères approuvent politiquement le 22e paquet ; l'adoption formelle se fait par procédure écrite, jusqu'au 17 décembre. Le ministre danois Lars Løkke Rasmussen se dit « un peu déçu » par l'abandon des restrictions de visa visant les touristes russes.",
@@ -1625,55 +1630,33 @@ window.KRISEIS = {
         }
       ],
       "title_en": "EU sanctions against Russia",
-      "change_en": "Foreign ministers politically approved the 22nd package on 14 December, three days after the ambassadors' agreement. Legal adoption goes through a written procedure due to end on 17 December; the package will enter into force on publication in the Official Journal. It provides for economic sanctions to be renewed every 36 months instead of every six months.",
+      "change_en": "The Council adopted the 22nd package on 17 December and extended economic sanctions by 36 months, until the end of December 2029. The acts enter into force on publication in the Official Journal.",
       "watch_en": [
-        "End of the written procedure (17 December) and publication of the 22nd package in the EU Official Journal",
-        "36-month renewal: new expiry date of economic sanctions to be confirmed after publication",
+        "Publication of the 22nd package in the EU Official Journal",
+        "End of December 2029: new expiry of economic sanctions (36-month extension)",
         "Visa restrictions on all Russian tourists: dropped from the package, to be discussed later",
         "1 January 2027: the ban on services to LNG carriers extends to third-country vessels"
       ],
       "prospective": {
-        "q": "Le Conseil adoptera-t-il le 22e paquet de sanctions d'ici au 31 décembre 2026 ?",
-        "q_en": "Will the Council adopt the 22nd sanctions package by 31 December 2026?",
-        "deadline": "2026-12-31",
+        "q": "Le Conseil adoptera-t-il un 23e paquet de sanctions contre la Russie d'ici au 30 juin 2027 ?",
+        "q_en": "Will the Council adopt a 23rd package of sanctions against Russia by 30 June 2027?",
+        "deadline": "2027-06-30",
         "result": null,
         "dates": [
           {
-            "d": "2026-12-11",
-            "k": "ann",
-            "t": "Accord des ambassadeurs des 27 sur le paquet.",
-            "t_en": "The 27 ambassadors agree on the package.",
-            "src": "Euronews",
-            "url": "https://www.euronews.com/2026/12/11/eu-sanctions-russias-banks-soldiers-and-athletes-as-bulgaria-lifts-veto",
-            "rel": "press"
-          },
-          {
-            "d": "2026-12-14",
-            "k": "off",
-            "t": "Conseil Affaires étrangères : accord politique des ministres sur le paquet.",
-            "t_en": "Foreign Affairs Council: ministers' political agreement on the package.",
-            "src": "SEAE",
-            "url": "https://www.eeas.europa.eu/eeas/foreign-affairs-council-press-conference-high-representative-kaja-kallas-7_en",
-            "rel": "off"
-          },
-          {
             "d": "2026-12-17",
-            "approx": true,
-            "k": "ann",
-            "t": "Fin de la procédure écrite d'adoption et publication attendue au Journal officiel.",
-            "t_en": "End of the written adoption procedure and publication expected in the Official Journal.",
-            "src": "Agence Europe",
-            "url": "https://agenceurope.eu/en/bulletin/article/14003/6/european-foreign-ministers-approve-22nd-sanctions-package",
-            "rel": "press"
+            "k": "off",
+            "t": "Question précédente tranchée : le 22e paquet a été adopté le 17 décembre 2026, avant l'échéance du 31 décembre.",
+            "t_en": "Previous question settled: the 22nd package was adopted on 17 December 2026, before the 31 December deadline.",
+            "src": "Conseil de l'UE",
+            "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/",
+            "rel": "off"
           },
           {
-            "d": "2026-12-16",
-            "k": "off",
-            "t": "Réunion des dirigeants de l'UE, réduite au 16 décembre.",
-            "t_en": "EU leaders' meeting, cut to 16 December.",
-            "src": "Conseil européen",
-            "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/17-18-december-european-council-statement-by-the-spokesperson-for-the-president-of-the-european-council/",
-            "rel": "off"
+            "d": null,
+            "k": "tbd",
+            "t": "Proposition d'un 23e paquet par la Commission et la haute représentante (aucune date annoncée).",
+            "t_en": "Proposal of a 23rd package by the Commission and the High Representative (no date announced)."
           },
           {
             "d": "2027-01-01",
@@ -1685,27 +1668,28 @@ window.KRISEIS = {
             "rel": "press"
           },
           {
-            "d": "2027-07-31",
+            "d": "2029-12-31",
+            "approx": true,
             "k": "off",
-            "t": "Fin de la prolongation actuelle des sanctions économiques (12 mois, décidée en juin 2026). L'accord politique des ministres sur le 22e paquet (14 décembre) prévoit une prolongation de trois ans.",
-            "t_en": "End of the current extension of economic sanctions (12 months, decided in June 2026). The ministers' political agreement on the 22nd package (14 December) provides for a three-year extension.",
-            "src": "SEAE",
-            "url": "https://eeas.europa.eu/delegations/ukraine/russia%E2%80%99s-war-aggression-against-ukraine-council-extends-economic-sanctions-another-year_en",
+            "t": "Fin de la prolongation des sanctions économiques (36 mois, « fin décembre 2029 »).",
+            "t_en": "End of the extension of economic sanctions (36 months, \"end of December 2029\").",
+            "src": "Conseil de l'UE",
+            "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/",
             "rel": "off"
           }
         ],
         "scen": [
           {
-            "t": "Adoption formelle par procédure écrite d'ici au 17 décembre",
-            "t_en": "Formal adoption by written procedure by 17 December"
+            "t": "Adoption d'un 23e paquet avant le 30 juin 2027",
+            "t_en": "A 23rd package adopted before 30 June 2027"
           },
           {
-            "t": "Adoption plus tardive, avant le 31 décembre",
-            "t_en": "Later adoption, before 31 December"
+            "t": "Paquet proposé mais toujours bloqué au 30 juin 2027",
+            "t_en": "Package proposed but still blocked on 30 June 2027"
           },
           {
-            "t": "Report en 2027 ou paquet amputé de ses volets bloquants",
-            "t_en": "Postponed to 2027, or package stripped of the blocked measures"
+            "t": "Aucune proposition d'ici au 30 juin 2027",
+            "t_en": "No proposal by 30 June 2027"
           }
         ]
       }
