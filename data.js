@@ -12,20 +12,43 @@ window.KRISEIS = {
     "date": "2026-12-17",
     "items": [
       {
-        "t": "Kyiv : une frappe russe de missiles balistiques fait 7 morts et 12 blessés le 15 décembre au soir, selon le maire Vitali Klitschko.",
-        "t_en": "Kyiv: a Russian ballistic missile strike kills 7 and injures 12 on the evening of 15 December, according to Mayor Vitali Klitschko.",
-        "src": "Ukrainska Pravda",
-        "rel": "press",
-        "url": "https://www.pravda.com.ua/eng/news/2026/12/15/8067939/",
+        "t": "Défense antimissile : la coalition antibalistique, réunie à l'Élysée le 16 décembre avec Volodymyr Zelensky, vise un premier tir de l'intercepteur Freyja fin 2026 ou début 2027, puis des essais d'interception mi-2027 (calendrier « extrêmement ambitieux », selon l'Élysée).",
+        "t_en": "Missile defence: the anti-ballistic coalition, meeting at the Élysée on 16 December with Volodymyr Zelensky, aims for a first firing of the Freyja interceptor in late 2026 or early 2027, then interception tests in mid-2027 (an \"extremely ambitious\" timetable, according to the Élysée).",
+        "srcs": [
+          {
+            "src": "Ukrinform",
+            "rel": "press",
+            "url": "https://www.ceskenoviny.cz/ukrinform/ukrajinsky/zprava.php?id=1472151"
+          },
+          {
+            "src": "Sud Radio",
+            "rel": "press",
+            "url": "https://www.sudradio.fr/societe/macron-et-zelensky-font-le-point-sur-un-projet-dintercepteur-de-missiles-balistiques-russes"
+          }
+        ],
         "dossier": "guerre-ukraine"
       },
       {
-        "t": "Groenland : le chef du gouvernement Jens-Frederik Nielsen répond le 16 décembre à Donald Trump, qui affirme au G20 « Nous avons le Groenland maintenant, pour toujours » : selon lui, le président américain parle « comme si notre pays était quelque chose que l'on peut prendre et posséder ».",
-        "t_en": "Greenland: head of government Jens-Frederik Nielsen replies on 16 December to Donald Trump, who said at the G20 \"We have Greenland now, forever\": in his words, the US president speaks \"as if our country is something that can be taken over and owned\".",
-        "src": "The Copenhagen Post",
-        "rel": "press",
-        "url": "https://cphpost.dk/2026-12-16/news/round-up/greenlands-leader-rebukes-trump-over-claim-that-us-owns-island-forever",
-        "dossier": "groenland"
+        "t": "Prisonniers : Volodymyr Zelensky annonce le retour de 502 soldats ukrainiens le 16 décembre (1 002 en deux jours), en présence des émissaires américains Steve Witkoff et Jared Kushner ; l'échange complet doit concerner 3 404 personnes, selon S. Witkoff.",
+        "t_en": "Prisoners: Volodymyr Zelensky announces the return of 502 Ukrainian soldiers on 16 December (1,002 over two days), with US envoys Steve Witkoff and Jared Kushner present; the full exchange is to cover 3,404 people, according to S. Witkoff.",
+        "srcs": [
+          {
+            "src": "LB.ua",
+            "rel": "press",
+            "url": "https://en.lb.ua/news/2026/12/16/54786_another_502_ukrainian_prisoners.html"
+          },
+          {
+            "src": "Militarnyi",
+            "rel": "press",
+            "url": "https://militarnyi.com/en/news/ukraine-brings-home-502-more-defenders/"
+          },
+          {
+            "src": "Reuters (Express Tribune)",
+            "rel": "press",
+            "url": "https://tribune.com.pk/story/2645902/ukraine-and-russia-swap-1000-more-prisoners-under-gaze-of-witkoff-and-kushner"
+          }
+        ],
+        "dossier": "guerre-ukraine"
       },
       {
         "t": "Adhésion : le Conseil européen du 16 décembre attend l'ouverture des derniers clusters de négociation avec l'Ukraine et la Moldavie « d'ici la fin de l'année », après le report des conférences du 15 décembre.",
@@ -37,13 +60,31 @@ window.KRISEIS = {
         "dossier": "elargissement"
       },
       {
-        "t": "Financement : selon António Costa, la décision sur le soutien de l'UE à l'Ukraine pour 2027 et au-delà est attendue au Conseil européen de janvier.",
-        "t_en": "Financing: according to António Costa, the decision on EU support for Ukraine for 2027 and beyond is expected at the January European Council.",
-        "src": "Conseil européen",
-        "src_en": "European Council",
-        "rel": "off",
-        "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/remarks-by-president-antonio-costa-at-the-press-conference-following-the-european-council-meeting-of-16-december-2026/",
+        "t": "Financement : selon António Costa, la décision sur le soutien de l'UE à l'Ukraine pour 2027 et au-delà est attendue au Conseil européen de janvier ; le conseil d'administration du FMI doit approuver le 22 décembre une tranche de 1,6 milliard de dollars, selon le Financial Times.",
+        "t_en": "Financing: according to António Costa, the decision on EU support for Ukraine for 2027 and beyond is expected at the January European Council; the IMF Executive Board is due to approve a $1.6 billion tranche on 22 December, according to the Financial Times.",
+        "srcs": [
+          {
+            "src": "Conseil européen",
+            "src_en": "European Council",
+            "rel": "off",
+            "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/remarks-by-president-antonio-costa-at-the-press-conference-following-the-european-council-meeting-of-16-december-2026/"
+          },
+          {
+            "src": "Kyiv Independent (d'après le FT)",
+            "src_en": "Kyiv Independent (citing the FT)",
+            "rel": "press",
+            "url": "https://kyivindependent.com/imf-board-to-sign-1-6-billion-tranche-for-ukraine-next-week-ft-reports/"
+          }
+        ],
         "dossier": "ukraine-financement"
+      },
+      {
+        "t": "Groenland : le chef du gouvernement Jens-Frederik Nielsen répond le 16 décembre à Donald Trump, qui affirme au G20 « Nous avons le Groenland maintenant, pour toujours » : selon lui, le président américain parle « comme si notre pays était quelque chose que l'on peut prendre et posséder ».",
+        "t_en": "Greenland: head of government Jens-Frederik Nielsen replies on 16 December to Donald Trump, who said at the G20 \"We have Greenland now, forever\": in his words, the US president speaks \"as if our country is something that can be taken over and owned\".",
+        "src": "The Copenhagen Post",
+        "rel": "press",
+        "url": "https://cphpost.dk/2026-12-16/news/round-up/greenlands-leader-rebukes-trump-over-claim-that-us-owns-island-forever",
+        "dossier": "groenland"
       }
     ]
   },
@@ -139,6 +180,18 @@ window.KRISEIS = {
       "rel": "press",
       "s": "22e paquet : adoption",
       "s_en": "22nd package: adoption"
+    },
+    {
+      "d": "2026-12-22",
+      "k": "ann",
+      "t": "Conseil d'administration du FMI : approbation attendue d'une tranche de 1,6 milliard de dollars pour l'Ukraine (selon le Financial Times)",
+      "t_en": "IMF Executive Board: expected approval of a $1.6 billion tranche for Ukraine (according to the Financial Times)",
+      "dossier": "ukraine-financement",
+      "src": "Kyiv Independent (d'après le FT)",
+      "url": "https://kyivindependent.com/imf-board-to-sign-1-6-billion-tranche-for-ukraine-next-week-ft-reports/",
+      "rel": "press",
+      "s": "FMI : 1,6 Md$",
+      "s_en": "IMF: $1.6bn"
     },
     {
       "d": "2026-12-24",
@@ -279,18 +332,18 @@ window.KRISEIS = {
       "title_en": "War in Ukraine",
       "status": "actif",
       "since": "2026-12-16",
-      "updated": "2026-12-16",
-      "change": "Le 15 décembre, Kyiv et Moscou échangent 500 prisonniers de guerre de chaque côté, première étape du plus grand échange de la guerre ; le même jour, la commission d'enquête de l'ONU conclut à un crime contre l'humanité de persécution par l'école dans les zones occupées, et la Déclaration de Doral du G20 ne mentionne pas l'Ukraine. Le 16, Emmanuel Macron réunit à Paris la coalition antimissile avec Volodymyr Zelensky. Le 15 au soir, une frappe de missiles balistiques fait 7 morts et 12 blessés à Kyiv.",
-      "change_en": "On 15 December, Kyiv and Moscow exchange 500 prisoners of war on each side, the first stage of the largest exchange of the war; the same day, the UN commission of inquiry finds a crime against humanity of persecution through schooling in occupied areas, and the G20 Doral Declaration does not mention Ukraine. On the 16th, Emmanuel Macron convenes the missile defence coalition in Paris with Volodymyr Zelensky. On the evening of the 15th, a ballistic missile strike kills 7 and injures 12 in Kyiv.",
+      "updated": "2026-12-17",
+      "change": "Le 16 décembre, la coalition antibalistique réunie à l'Élysée fixe un premier tir de l'intercepteur Freyja fin 2026 ou début 2027, et une deuxième étape d'échange ramène 502 soldats ukrainiens (1 002 en deux jours), en présence de Steve Witkoff et Jared Kushner. Le 15 au soir, une frappe de missiles balistiques fait 7 morts et 12 blessés à Kyiv ; le même jour, la commission d'enquête de l'ONU conclut à un crime contre l'humanité de persécution par l'école dans les zones occupées.",
+      "change_en": "On 16 December, the anti-ballistic coalition meeting at the Élysée sets a first firing of the Freyja interceptor for late 2026 or early 2027, and a second exchange stage brings home 502 Ukrainian soldiers (1,002 over two days), with Steve Witkoff and Jared Kushner present. On the evening of the 15th, a ballistic missile strike kills 7 and injures 12 in Kyiv; the same day, the UN commission of inquiry finds a crime against humanity of persecution through schooling in occupied areas.",
       "watch": [
-        "Étapes suivantes de l'échange de prisonniers",
+        "Étapes suivantes de l'échange de prisonniers (environ 700 personnes de plus avant la fin de l'année, selon Kyiv)",
         "Respect des trêves annoncées par Moscou (24-25 décembre, 31 décembre-2 janvier, 6-8 janvier)",
-        "Suites de la coalition antimissile réunie à Paris le 16 décembre"
+        "Premier tir de l'intercepteur Freyja (fin 2026 ou début 2027, selon l'Élysée)"
       ],
       "watch_en": [
-        "Next stages of the prisoner exchange",
+        "Next stages of the prisoner exchange (about 700 more people before the end of the year, according to Kyiv)",
         "Observance of the truces announced by Moscow (24-25 December, 31 December-2 January, 6-8 January)",
-        "Follow-up to the missile defence coalition convened in Paris on 16 December"
+        "First firing of the Freyja interceptor (late 2026 or early 2027, according to the Élysée)"
       ],
       "events": [
         {
@@ -392,6 +445,34 @@ window.KRISEIS = {
           ],
           "lieu": "Paris",
           "lieu_en": "Paris"
+        },
+        {
+          "date": "2026-12-16",
+          "text": "Coalition antibalistique réunie à l'Élysée avec Volodymyr Zelensky. Calendrier présenté par l'Élysée pour l'intercepteur Freyja : premier tir fin 2026 ou début 2027, essais d'interception mi-2027, confirmation du concept industriel et début de production fin 2027 ; un représentant de l'état-major particulier le juge « extrêmement ambitieux ». La coalition, créée le 13 juillet, compte 11 membres selon l'Élysée.",
+          "text_en": "Anti-ballistic coalition meets at the Élysée with Volodymyr Zelensky. Timetable presented by the Élysée for the Freyja interceptor: first firing in late 2026 or early 2027, interception tests in mid-2027, confirmation of the industrial concept and start of production in late 2027; a representative of the president's military staff calls it \"extremely ambitious\". The coalition, created on 13 July, has 11 members according to the Élysée.",
+          "src": "Ukrinform",
+          "rel": "press",
+          "url": "https://www.ceskenoviny.cz/ukrinform/ukrajinsky/zprava.php?id=1472151",
+          "ll": [
+            2.35,
+            48.87
+          ],
+          "lieu": "Paris",
+          "lieu_en": "Paris"
+        },
+        {
+          "date": "2026-12-16",
+          "text": "Deuxième étape de l'échange : 502 soldats ukrainiens rentrent, soit 1 002 en deux jours, annonce Volodymyr Zelensky. Les émissaires américains Steve Witkoff et Jared Kushner sont présents à la frontière ukraino-bélarusse ; selon S. Witkoff, l'échange complet doit concerner 3 404 personnes. Selon Davyd Arakhamia, un accord préliminaire porte sur environ 700 personnes de plus avant la fin de l'année.",
+          "text_en": "Second stage of the exchange: 502 Ukrainian soldiers return, 1,002 over two days, Volodymyr Zelensky announces. US envoys Steve Witkoff and Jared Kushner are present at the Ukraine-Belarus border; according to S. Witkoff, the full exchange is to cover 3,404 people. According to Davyd Arakhamia, a preliminary agreement covers about 700 more people before the end of the year.",
+          "src": "Militarnyi",
+          "rel": "press",
+          "url": "https://militarnyi.com/en/news/ukraine-brings-home-502-more-defenders/",
+          "ll": [
+            30.98,
+            51.9
+          ],
+          "lieu": "Frontière ukraino-bélarusse",
+          "lieu_en": "Ukraine-Belarus border"
         }
       ]
     },
@@ -545,7 +626,7 @@ window.KRISEIS = {
       "title": "Financement de l'Ukraine et avoirs russes gelés",
       "status": "actif",
       "since": "2025-12-12",
-      "updated": "2026-12-16",
+      "updated": "2026-12-17",
       "change": "Le Conseil européen du 16 décembre salue les versements du prêt de 90 milliards d'euros et renvoie à sa prochaine réunion les besoins de financement de l'Ukraine : selon António Costa, la décision sur le soutien pour 2027 et au-delà est attendue en janvier. Le dixième versement de la facilité pour l'Ukraine (un peu moins de 3 milliards d'euros) a été approuvé le 11 décembre.",
       "watch": [
         "Examen par le Conseil et le Parlement de la proposition de 45 Md€ pour 2027",
@@ -647,6 +728,15 @@ window.KRISEIS = {
           "url": "https://www.osw.waw.pl/en/publikacje/analyses/2025-12-19/a-bitter-compromise-over-eus-financial-assistance-to-ukraine",
           "rel": "analyse",
           "text_en": "A Council regulation extends the freeze on Russian Central Bank assets until the end of the war and the payment of reparations."
+        },
+        {
+          "date": "2026-12-15",
+          "text": "Selon le Financial Times, le conseil d'administration du FMI doit approuver le 22 décembre une tranche de 1,6 milliard de dollars (troisième et quatrième tranches du programme de 8,1 milliards), portant les versements à 3,9 milliards.",
+          "text_en": "According to the Financial Times, the IMF Executive Board is due to approve a $1.6 billion tranche on 22 December (third and fourth tranches of the $8.1 billion programme), bringing disbursements to $3.9 billion.",
+          "src": "Kyiv Independent (d'après le FT)",
+          "src_en": "Kyiv Independent (citing the FT)",
+          "rel": "press",
+          "url": "https://kyivindependent.com/imf-board-to-sign-1-6-billion-tranche-for-ukraine-next-week-ft-reports/"
         }
       ],
       "title_en": "Ukraine funding and frozen Russian assets",
