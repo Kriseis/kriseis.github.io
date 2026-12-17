@@ -7,56 +7,51 @@
 // Bilingue : chaque texte français a son équivalent anglais dans un champ suffixé _en (title_en, change_en, watch_en, text_en, name_en, t_en) ; dans la légende : [style, "texte FR", "texte EN"]. Toute nouvelle entrée doit fournir les deux langues ; à défaut, le site affiche le français.
 // essentiel : encadré « L'essentiel » en tête de l'accueil = les points élémentaires du jour, en puces, nombre libre, sans hashtag. t = le fait, dit précisément (sa conséquence vérifiable au besoin, jamais d'opinion) ; src/url/rel = source. Mis à jour à chaque revue et dans la journée quand JP fournit de nouvelles infos. Les échéances de ces dossiers datées du jour ou du lendemain ne sont pas répétées dans « Prochaines échéances ».
 window.KRISEIS = {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "essentiel": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "items": [
       {
-        "t": "Prisonniers : Kyiv et Moscou annoncent l'échange de 500 prisonniers de guerre de chaque côté le 15 décembre au Bélarus, première étape du plus grand échange de la guerre (convenu à Abou Dhabi en novembre) ; d'autres étapes sont attendues.",
-        "t_en": "Prisoners: Kyiv and Moscow announce the exchange of 500 prisoners of war on each side on 15 December in Belarus, the first stage of the largest exchange of the war (agreed in Abu Dhabi in November); further stages are expected.",
-        "src": "Kyiv Independent",
+        "t": "Kyiv : une frappe russe de missiles balistiques fait 7 morts et 12 blessés le 15 décembre au soir, selon le maire Vitali Klitschko.",
+        "t_en": "Kyiv: a Russian ballistic missile strike kills 7 and injures 12 on the evening of 15 December, according to Mayor Vitali Klitschko.",
+        "src": "Ukrainska Pravda",
         "rel": "press",
-        "url": "https://kyivindependent.com/ukraine-returns-500-pows-on-1st-day-of-largest-exchange-of-this-war-with-russia/",
+        "url": "https://www.pravda.com.ua/eng/news/2026/12/15/8067939/",
         "dossier": "guerre-ukraine"
       },
       {
-        "t": "G20 : la « Déclaration de Doral », publiée le 15 décembre par la Maison-Blanche, ne mentionne pas l'Ukraine ; elle évoque seulement des « guerres et conflits en cours » (le Brésil ne figure pas parmi les signataires).",
-        "t_en": "G20: the \"Doral Declaration\", released on 15 December by the White House, does not mention Ukraine; it refers only to \"ongoing wars and conflicts\" (Brazil is not among the signatories).",
-        "src": "Maison-Blanche",
-        "src_en": "White House",
+        "t": "Groenland : le chef du gouvernement Jens-Frederik Nielsen répond le 16 décembre à Donald Trump, qui affirme au G20 « Nous avons le Groenland maintenant, pour toujours » : selon lui, le président américain parle « comme si notre pays était quelque chose que l'on peut prendre et posséder ».",
+        "t_en": "Greenland: head of government Jens-Frederik Nielsen replies on 16 December to Donald Trump, who said at the G20 \"We have Greenland now, forever\": in his words, the US president speaks \"as if our country is something that can be taken over and owned\".",
+        "src": "The Copenhagen Post",
+        "rel": "press",
+        "url": "https://cphpost.dk/2026-12-16/news/round-up/greenlands-leader-rebukes-trump-over-claim-that-us-owns-island-forever",
+        "dossier": "groenland"
+      },
+      {
+        "t": "Adhésion : le Conseil européen du 16 décembre attend l'ouverture des derniers clusters de négociation avec l'Ukraine et la Moldavie « d'ici la fin de l'année », après le report des conférences du 15 décembre.",
+        "t_en": "Accession: the European Council of 16 December expects the last negotiating clusters with Ukraine and Moldova to open \"by the end of the year\", after the 15 December conferences were postponed.",
+        "src": "Conseil européen (conclusions EUCO 20/26)",
+        "src_en": "European Council (conclusions EUCO 20/26)",
         "rel": "off",
-        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
-        "dossier": "guerre-ukraine"
+        "url": "https://data.consilium.europa.eu/doc/document/ST-20-2026-INIT/en/pdf",
+        "dossier": "elargissement"
       },
       {
-        "t": "Enfants : la commission d'enquête de l'ONU conclut le 15 décembre que la Russie a commis le crime contre l'humanité de persécution en imposant son système scolaire et l'éducation militaro-patriotique dans les zones occupées d'Ukraine (161 entretiens).",
-        "t_en": "Children: the UN commission of inquiry concludes on 15 December that Russia committed the crime against humanity of persecution by imposing its school system and military-patriotic education in occupied areas of Ukraine (161 interviews).",
-        "src": "HCDH (ONU)",
-        "src_en": "OHCHR (UN)",
+        "t": "Financement : selon António Costa, la décision sur le soutien de l'UE à l'Ukraine pour 2027 et au-delà est attendue au Conseil européen de janvier.",
+        "t_en": "Financing: according to António Costa, the decision on EU support for Ukraine for 2027 and beyond is expected at the January European Council.",
+        "src": "Conseil européen",
+        "src_en": "European Council",
         "rel": "off",
-        "url": "https://www.ohchr.org/en/press-releases/2026/12/un-commission-russian-authorities-committed-crime-against-humanity",
-        "dossier": "guerre-ukraine"
-      },
-      {
-        "t": "Défense antimissile : Emmanuel Macron réunit ce 16 décembre à Paris, avec Volodymyr Zelensky, la coalition chargée d'aider l'Ukraine à se protéger des missiles balistiques russes (réunion annoncée le 10 décembre).",
-        "t_en": "Missile defence: Emmanuel Macron convenes on 16 December in Paris, with Volodymyr Zelensky, the coalition set up to help Ukraine protect itself against Russian ballistic missiles (meeting announced on 10 December).",
-        "src": "Reuters (The Star)",
-        "rel": "press",
-        "url": "https://www.thestar.com.my/news/world/2026/12/11/missile-defence-coalition-to-meet-in-paris-on-wednesday-macron-says",
-        "dossier": "guerre-ukraine"
-      },
-      {
-        "dossier": "resilience",
-        "t": "Résilience : le Parlement adopte définitivement le 15 décembre la loi transposant NIS 2, REC et DORA (Sénat après l'Assemblée) ; plus de 18 000 entités de 18 secteurs critiques sont concernées.",
-        "t_en": "Resilience: Parliament gives final approval on 15 December to the law transposing NIS 2, CER and DORA (Senate after the National Assembly); more than 18,000 entities in 18 critical sectors are covered.",
-        "src": "Banque des Territoires",
-        "rel": "press",
-        "url": "https://www.banquedesterritoires.fr/cybersecurite-le-parlement-enfin-adopte-le-projet-de-loi"
+        "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/remarks-by-president-antonio-costa-at-the-press-conference-following-the-european-council-meeting-of-16-december-2026/",
+        "dossier": "ukraine-financement"
       }
     ]
   },
   "nouveaux": [
-    "resilience"
+    "guerre-ukraine",
+    "groenland",
+    "elargissement",
+    "ukraine-financement"
   ],
   "agenda": [
     {
@@ -285,8 +280,8 @@ window.KRISEIS = {
       "status": "actif",
       "since": "2026-12-16",
       "updated": "2026-12-16",
-      "change": "Le 15 décembre, Kyiv et Moscou échangent 500 prisonniers de guerre de chaque côté, première étape du plus grand échange de la guerre ; le même jour, la commission d'enquête de l'ONU conclut à un crime contre l'humanité de persécution par l'école dans les zones occupées, et la Déclaration de Doral du G20 ne mentionne pas l'Ukraine. Le 16, Emmanuel Macron réunit à Paris la coalition antimissile avec Volodymyr Zelensky.",
-      "change_en": "On 15 December, Kyiv and Moscow exchange 500 prisoners of war on each side, the first stage of the largest exchange of the war; the same day, the UN commission of inquiry finds a crime against humanity of persecution through schooling in occupied areas, and the G20 Doral Declaration does not mention Ukraine. On the 16th, Emmanuel Macron convenes the missile defence coalition in Paris with Volodymyr Zelensky.",
+      "change": "Le 15 décembre, Kyiv et Moscou échangent 500 prisonniers de guerre de chaque côté, première étape du plus grand échange de la guerre ; le même jour, la commission d'enquête de l'ONU conclut à un crime contre l'humanité de persécution par l'école dans les zones occupées, et la Déclaration de Doral du G20 ne mentionne pas l'Ukraine. Le 16, Emmanuel Macron réunit à Paris la coalition antimissile avec Volodymyr Zelensky. Le 15 au soir, une frappe de missiles balistiques fait 7 morts et 12 blessés à Kyiv.",
+      "change_en": "On 15 December, Kyiv and Moscow exchange 500 prisoners of war on each side, the first stage of the largest exchange of the war; the same day, the UN commission of inquiry finds a crime against humanity of persecution through schooling in occupied areas, and the G20 Doral Declaration does not mention Ukraine. On the 16th, Emmanuel Macron convenes the missile defence coalition in Paris with Volodymyr Zelensky. On the evening of the 15th, a ballistic missile strike kills 7 and injures 12 in Kyiv.",
       "watch": [
         "Étapes suivantes de l'échange de prisonniers",
         "Respect des trêves annoncées par Moscou (24-25 décembre, 31 décembre-2 janvier, 6-8 janvier)",
@@ -298,6 +293,20 @@ window.KRISEIS = {
         "Follow-up to the missile defence coalition convened in Paris on 16 December"
       ],
       "events": [
+        {
+          "date": "2026-12-15",
+          "text": "Frappe russe de missiles balistiques sur Kyiv dans la soirée : selon le maire Vitali Klitschko, 7 morts et 12 blessés ; le quartier d'Obolon est touché et le chauffage menacé dans les quartiers d'Obolon et de Podil.",
+          "text_en": "Russian ballistic missile strike on Kyiv in the evening: according to Mayor Vitali Klitschko, 7 killed and 12 injured; the Obolon district is hit and heating is at risk in the Obolon and Podil districts.",
+          "src": "Ukrainska Pravda",
+          "url": "https://www.pravda.com.ua/eng/news/2026/12/15/8067939/",
+          "rel": "press",
+          "ll": [
+            30.52,
+            50.45
+          ],
+          "lieu": "Kyiv",
+          "lieu_en": "Kyiv"
+        },
         {
           "date": "2026-12-14",
           "text": "Le ministère russe de la Défense annonce la suspension de toutes les frappes sur l'Ukraine du 24 décembre à 0 h 01 au 26 décembre à 0 h 01 (heure de Moscou), puis du 31 décembre au 2 janvier et du 6 au 8 janvier, après un appel de Donald Trump à Vladimir Poutine.",
@@ -536,14 +545,29 @@ window.KRISEIS = {
       "title": "Financement de l'Ukraine et avoirs russes gelés",
       "status": "actif",
       "since": "2025-12-12",
-      "updated": "2026-12-11",
-      "change": "Le Conseil de l'UE a approuvé le 11 décembre le dixième versement de la facilité pour l'Ukraine (un peu moins de 3 milliards d'euros). Le soutien de 45 milliards d'euros proposé pour 2027 attendra : le Conseil européen a reporté à la seconde moitié de janvier 2027 la discussion sur le budget pluriannuel, auquel certains États lient ce financement. Les versements du prêt de 90 milliards se poursuivent (19,9 milliards versés pour la défense).",
+      "updated": "2026-12-16",
+      "change": "Le Conseil européen du 16 décembre salue les versements du prêt de 90 milliards d'euros et renvoie à sa prochaine réunion les besoins de financement de l'Ukraine : selon António Costa, la décision sur le soutien pour 2027 et au-delà est attendue en janvier. Le dixième versement de la facilité pour l'Ukraine (un peu moins de 3 milliards d'euros) a été approuvé le 11 décembre.",
       "watch": [
         "Examen par le Conseil et le Parlement de la proposition de 45 Md€ pour 2027",
         "Réunion des dirigeants de la seconde moitié de janvier 2027 (date à communiquer)",
         "Versement du solde 2026 du prêt, soumis à conditions"
       ],
       "events": [
+        {
+          "date": "2026-12-16",
+          "text": "Conseil européen : les dirigeants saluent les versements du prêt de soutien de 90 milliards d'euros et reviendront sur les besoins de financement de l'Ukraine à leur prochaine réunion. António Costa indique qu'une décision sur le soutien supplémentaire pour 2027 et au-delà est attendue au Conseil européen de janvier.",
+          "text_en": "European Council: leaders welcome the disbursements from the EUR 90 billion Ukraine Support Loan and will return to Ukraine's financing needs at their next meeting. António Costa says a decision on additional support for 2027 and beyond is expected at the January European Council.",
+          "src": "Conseil européen",
+          "src_en": "European Council",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/remarks-by-president-antonio-costa-at-the-press-conference-following-the-european-council-meeting-of-16-december-2026/",
+          "rel": "off",
+          "ll": [
+            4.35,
+            50.85
+          ],
+          "lieu": "Bruxelles",
+          "lieu_en": "Brussels"
+        },
         {
           "date": "2026-12-11",
           "text": "Le Conseil de l'UE approuve le dixième versement de la facilité pour l'Ukraine : un peu moins de 3 milliards d'euros, dont plus des deux tiers au titre du prêt de soutien à l'Ukraine. La décision fait suite à sept réformes ciblées, auxquelles s'ajoutent quatre étapes jusque-là en suspens et trois étapes achevées en avance. Une fois le versement effectué, l'Ukraine aura reçu plus de 43 milliards d'euros au titre du plan pour l'Ukraine depuis mi-2024.",
@@ -626,7 +650,7 @@ window.KRISEIS = {
         }
       ],
       "title_en": "Ukraine funding and frozen Russian assets",
-      "change_en": "On 11 December the Council of the EU approved the tenth payment under the Ukraine Facility (just under €3 billion). The €45 billion support proposed for 2027 will have to wait: the European Council has postponed to the second half of January 2027 the discussion on the multiannual budget, to which some member states link this funding. Disbursements under the €90 billion loan continue (€19.9 billion paid out for defence).",
+      "change_en": "The European Council of 16 December welcomes the disbursements from the EUR 90 billion loan and refers Ukraine's financing needs to its next meeting: according to António Costa, the decision on support for 2027 and beyond is expected in January. The tenth Ukraine Facility payment (just under EUR 3 billion) was approved on 11 December.",
       "watch_en": [
         "Council and Parliament review of the €45bn proposal for 2027",
         "Leaders' meeting in the second half of January 2027 (date to be announced)",
@@ -854,15 +878,30 @@ window.KRISEIS = {
       "title": "Élargissement : Ukraine et Moldavie",
       "status": "actif",
       "since": "2026-06-15",
-      "updated": "2026-12-15",
-      "change": "Les conférences d'adhésion prévues le 15 décembre avec l'Ukraine et la Moldavie n'ont pas lieu : les ambassadeurs des 27 n'ont pas approuvé, le 11 décembre, les positions communes de l'UE sur les clusters 4 et 5. Selon la presse, la France et la Pologne s'inquiètent de l'impact agricole et la Hongrie lie le dossier au budget pluriannuel et au financement de l'Ukraine. Aucune nouvelle date n'est fixée.",
+      "updated": "2026-12-16",
+      "change": "Les conférences d'adhésion prévues le 15 décembre avec l'Ukraine et la Moldavie n'ont pas eu lieu, faute d'accord des 27 sur les clusters 4 et 5. Le Conseil européen du 16 décembre attend toutefois leur ouverture d'ici la fin de l'année, et António Costa juge l'UE « en bonne voie ». Aucune nouvelle date n'est officiellement fixée.",
       "watch": [
-        "Ouverture des clusters agriculture et transition verte (date à déterminer ; réunions préparatoires attendues les 15 ou 17 décembre selon la presse)",
+        "Ouverture des clusters agriculture et transition verte d'ici la fin de l'année (objectif du Conseil européen ; conférence intergouvernementale possible la semaine du 21 décembre selon la presse)",
         "Critères intermédiaires sur l'État de droit, prochaine étape après l'ouverture des six clusters",
         "Découplage éventuel des candidatures moldave et ukrainienne",
         "Référendum hongrois promis sur l'adhésion de l'Ukraine en fin de négociation"
       ],
       "events": [
+        {
+          "date": "2026-12-16",
+          "text": "Conseil européen : les dirigeants « attendent avec intérêt l'ouverture des clusters restants d'ici la fin de l'année » pour l'Ukraine et la Moldavie. Selon le président António Costa, l'UE est « en bonne voie » pour ouvrir tous les clusters avant la fin de l'année.",
+          "text_en": "European Council: leaders \"look forward to the opening of the remaining clusters by the end of the year\" for Ukraine and Moldova. According to President António Costa, the EU is \"on track\" to open all clusters by the end of the year.",
+          "src": "Conseil européen (conclusions EUCO 20/26)",
+          "src_en": "European Council (conclusions EUCO 20/26)",
+          "url": "https://data.consilium.europa.eu/doc/document/ST-20-2026-INIT/en/pdf",
+          "rel": "off",
+          "ll": [
+            4.35,
+            50.85
+          ],
+          "lieu": "Bruxelles",
+          "lieu_en": "Brussels"
+        },
         {
           "date": "2026-12-15",
           "text": "Pas de conférence d'adhésion avec l'Ukraine ni la Moldavie : les 27 n'ont pas approuvé les positions communes sur les clusters 4 et 5 (échec des ambassadeurs le 11 décembre). Aucune nouvelle date d'ouverture.",
@@ -929,9 +968,9 @@ window.KRISEIS = {
         }
       ],
       "title_en": "Enlargement: Ukraine and Moldova",
-      "change_en": "The accession conferences planned for 15 December with Ukraine and Moldova are not taking place: on 11 December the 27 ambassadors did not approve the EU's common positions on clusters 4 and 5. According to the press, France and Poland are concerned about the agricultural impact and Hungary links the issue to the multiannual budget and Ukraine's financing. No new date has been set.",
+      "change_en": "The accession conferences planned for 15 December with Ukraine and Moldova did not take place, as the 27 did not agree on clusters 4 and 5. The European Council of 16 December nevertheless expects them to open by the end of the year, and António Costa says the EU is \"on track\". No new date has been officially set.",
       "watch_en": [
-        "Opening of the agriculture and green agenda clusters (date to be determined; preparatory meetings expected on 15 or 17 December according to the press)",
+        "Opening of the agriculture and green transition clusters by the end of the year (European Council objective; intergovernmental conference possible in the week of 21 December according to the press)",
         "Rule of law interim benchmarks, the next step once all six clusters are open",
         "Possible decoupling of the Moldovan and Ukrainian bids",
         "Hungarian referendum promised on Ukraine's accession at the end of negotiations"
@@ -2487,14 +2526,28 @@ window.KRISEIS = {
       "title": "Groenland : accord de défense avec les États-Unis",
       "status": "actif",
       "since": "2026-09-22",
-      "updated": "2026-12-10",
-      "change": "L'accord est en phase de mise en œuvre. Le Premier ministre groenlandais dit ignorer l'ampleur et les intentions américaines pour les deux nouvelles bases prévues, à Narsarsuaq et Mestersvig.",
+      "updated": "2026-12-16",
+      "change": "L'accord est en phase de mise en œuvre. Le 16 décembre, le chef du gouvernement groenlandais reproche à Donald Trump, qui affirme que les États-Unis ont le Groenland « pour toujours », de parler du pays comme d'un bien que l'on peut posséder.",
       "watch": [
         "Précisions américaines sur les bases de Narsarsuaq et Mestersvig",
         "Entrée en vigueur de l'accord (notification diplomatique du Danemark aux États-Unis)",
         "Suites des réunions trilatérales de mise en œuvre"
       ],
       "events": [
+        {
+          "date": "2026-12-16",
+          "text": "Le chef du gouvernement groenlandais, Jens-Frederik Nielsen, répond sur Facebook à Donald Trump, qui a affirmé lors d'une conférence de presse au sommet du G20 : « Nous avons le Groenland maintenant, pour toujours ». Selon lui, le président américain « a une fois de plus parlé comme si notre pays était quelque chose que l'on peut prendre et posséder ».",
+          "text_en": "Greenland's head of government, Jens-Frederik Nielsen, replies on Facebook to Donald Trump, who said at a G20 summit press conference: \"We have Greenland now, forever\". In his words, the US president \"has once again spoken as if our country is something that can be taken over and owned\".",
+          "src": "The Copenhagen Post",
+          "url": "https://cphpost.dk/2026-12-16/news/round-up/greenlands-leader-rebukes-trump-over-claim-that-us-owns-island-forever",
+          "rel": "press",
+          "ll": [
+            -51.72,
+            64.18
+          ],
+          "lieu": "Nuuk",
+          "lieu_en": "Nuuk"
+        },
         {
           "date": "2026-12-08",
           "text": "Première réunion de mise en œuvre entre diplomates groenlandais, danois et américains. Le lendemain, à Copenhague, le Premier ministre Jens-Frederik Nielsen déclare ne pas connaître « l'ampleur ni les intentions » des États-Unis pour les deux nouvelles bases.",
@@ -2529,7 +2582,7 @@ window.KRISEIS = {
         }
       ],
       "title_en": "Greenland: defence agreement with the United States",
-      "change_en": "The agreement is being implemented. Greenland's Prime Minister says he does not know the scale or US intentions for the two planned new bases, at Narsarsuaq and Mestersvig.",
+      "change_en": "The agreement is being implemented. On 16 December, Greenland's head of government rebukes Donald Trump, who claims the United States has Greenland \"forever\", for speaking of the country as something that can be owned.",
       "watch_en": [
         "US details on the Narsarsuaq and Mestersvig bases",
         "Entry into force (Denmark's diplomatic notification to the United States)",

@@ -417,7 +417,7 @@
 <noscript><p class="wrap" style="color:#ffb627">Ce site a besoin de JavaScript pour afficher les dossiers. / This site needs JavaScript to display the files.</p></noscript>
 
 
-<script src="data.js?v=20261216c"></script>
+<script src="data.js?v=20261217a"></script>
 <script src="carte-fond.js?v=20261210a"></script>
 <script>
 const DATA = window.KRISEIS;
@@ -608,7 +608,9 @@ function swatch(g, kind, x, y){
 function clear(g){ while(g.firstChild) g.removeChild(g.firstChild); }
 // Carte sobre (décision du 11/12/2026) : un point clignotant par dossier mis à jour récemment
 const PTS={"guerre-ukraine":[30.52,50.45],"ukraine-financement":[30.52,50.45],"elargissement":[28.86,47.01],"safe":[4.38,50.84],"sanctions":[37.62,55.75],"energie-russe":[4.38,50.84],"dissuasion":[-4.509,48.307],"resilience":[2.35,48.86],"groenland":[-45.43,61.16],"hybride":[19.5,57.5]};
-const PT_LEFT={"dissuasion":1,"hybride":1};
+const PT_LEFT={"dissuasion":1,"hybride":1,"guerre-ukraine":1};
+// Décalage vertical du libellé, en hauteurs de police (évite un chevauchement entre libellés voisins).
+const PT_DY={"dissuasion":1};
 const SHORT={"guerre-ukraine":"Guerre en Ukraine","ukraine-financement":"Financement de l'Ukraine","elargissement":"Élargissement","safe":"Réarmement (SAFE)","sanctions":"Sanctions","energie-russe":"Énergies russes","dissuasion":"Dissuasion","resilience":"Résilience","groenland":"Groenland","hybride":"Menaces hybrides"};
 const SHORT_EN={"guerre-ukraine":"War in Ukraine","ukraine-financement":"Ukraine funding","elargissement":"Enlargement","safe":"Rearmament (SAFE)","sanctions":"Sanctions","energie-russe":"Russian energy","dissuasion":"Deterrence","resilience":"Resilience","groenland":"Greenland","hybride":"Hybrid threats"};
 // Mise à jour quotidienne (15/12/2026) : tous les dossiers ont un point ; seuls les nouveaux clignotent.
@@ -646,7 +648,7 @@ function renderMap(){
       el("circle",{r:r0*2.6,fill:"#000","fill-opacity":0},g);
       if (nw) el("circle",{class:"pulse",r:r0*2.6,fill:"none",stroke:"#ff4b3e","stroke-width":narrow?2.4:1.5},g);
       el("circle",{r:nw?r0:r0*0.75,fill:nw?"#ff4b3e":"#3fd0e6","fill-opacity":nw?1:0.75},g);
-      if (nw || !narrow) el("text",{class:"plabel",x:left?-(r0+8):(r0+8),y:fs*0.35,"text-anchor":left?"end":"start","font-size":fs,"fill-opacity":nw?1:0.7},g,name);
+      if (nw || !narrow) el("text",{class:"plabel",x:left?-(r0+8):(r0+8),y:fs*(0.35+(PT_DY[d.id]||0)),"text-anchor":left?"end":"start","font-size":fs,"fill-opacity":nw?1:0.7},g,name);
       el("title",{},g,`${L(d,"title")}${lieux[k]?" — "+lieux[k]:""} — ${t("upd")} ${fmt(d.updated)}`);
       g.addEventListener("click",()=>openDossier(d.id));
       g.addEventListener("keydown",e=>{ if(e.key==="Enter") openDossier(d.id); });
