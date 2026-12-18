@@ -55,6 +55,24 @@ window.KRISEIS = {
         "rel": "off",
         "url": "https://enlargement.ec.europa.eu/news/commission-disburses-nearly-eur3-billion-under-ukraine-facility-and-signs-eu-ukraine-defence-2026-12-17_en",
         "dossier": "ukraine-financement"
+      },
+      {
+        "t": "Hybride : le renseignement et la Défense roumains déclarent le 17 décembre avoir empêché plusieurs sabotages « coordonnés depuis la Russie » (base aérienne, sites d'explosifs et de drones, énergie) ; le même jour, une cyberattaque perturbe Orlen en Pologne, Lituanie et Tchéquie (auteur non confirmé officiellement).",
+        "t_en": "Hybrid: Romania's intelligence service and defence ministry say on 17 December they prevented several sabotage attempts \"coordinated from Russia\" (an air base, explosives and drone sites, energy); the same day, a cyberattack disrupts Orlen in Poland, Lithuania and Czechia (perpetrator not officially confirmed).",
+        "srcs": [
+          {
+            "src": "Euronews (Roumanie)",
+            "src_en": "Euronews (Romania)",
+            "rel": "press",
+            "url": "https://www.euronews.com/2026/12/17/romania-uncovers-alleged-russian-plots-targeting-military-and-energy-sites"
+          },
+          {
+            "src": "Euronews (Orlen)",
+            "rel": "press",
+            "url": "https://www.euronews.com/2026/12/18/cyberattack-on-polish-oil-giant-orlen-disrupts-operations-in-three-european-countries"
+          }
+        ],
+        "dossier": "hybride"
       }
     ]
   },
@@ -62,7 +80,8 @@ window.KRISEIS = {
     "sanctions",
     "safe",
     "ukraine-financement",
-    "guerre-ukraine"
+    "guerre-ukraine",
+    "hybride"
   ],
   "agenda": [
     {
@@ -297,6 +316,31 @@ window.KRISEIS = {
       "rel": "off",
       "s": "Plans SAFE",
       "s_en": "SAFE plans"
+    },
+    {
+      "d": "2027-01-21",
+      "k": "ann",
+      "t": "Sommet européen sur le budget 2028-2034 : António Costa vise un accord à l'unanimité (le Conseil européen du 16/12 a aussi renvoyé à sa prochaine réunion les besoins de financement de l'Ukraine)",
+      "t_en": "EU summit on the 2028-2034 budget: António Costa seeks a unanimous deal (the 16/12 European Council also referred Ukraine's financing needs to its next meeting)",
+      "dossier": "ukraine-financement",
+      "src": "Brussels Signal",
+      "url": "https://brusselssignal.eu/2026/12/costa-vows-eu-budget-deal-for-sure-in-january-after-record-short-summit/",
+      "rel": "press",
+      "s": "Sommet budget UE",
+      "s_en": "EU budget summit"
+    },
+    {
+      "d": "2027-01-28",
+      "k": "off",
+      "t": "Conférence pour la reconstruction de l'Ukraine à Tallinn (28-29 janvier)",
+      "t_en": "Ukraine Recovery Conference in Tallinn (28-29 January)",
+      "dossier": "ukraine-financement",
+      "src": "Conseil européen, conclusions du 16/12",
+      "src_en": "European Council, conclusions of 16/12",
+      "url": "https://www.consilium.europa.eu/media/pfmelf4j/european-council-2026-12-16-en.pdf",
+      "rel": "off",
+      "s": "Conférence de Tallinn",
+      "s_en": "Tallinn conference"
     }
   ],
   "dossiers": [
@@ -2750,15 +2794,17 @@ window.KRISEIS = {
       "title_en": "Hybrid threats against Europe",
       "status": "actif",
       "since": "2026-12-11",
-      "updated": "2026-12-15",
-      "change": "Le 14 décembre, le gouvernement britannique attribue au Centre 16 du FSB russe une cyberattaque menée en juin contre son secteur énergétique et sanctionne cette unité ; le Kremlin dément. Le même jour, le Conseil de l'UE inscrit huit personnes et trois entités pour manipulation de l'information et ingérence, dont quatre hauts responsables de l'administration présidentielle russe : le régime compte désormais 118 personnes et 24 entités. Le chef d'état-major britannique, Richard Knighton, rend aussi publique une évaluation du renseignement : en 2027, la Russie devrait intensifier ses attaques hybrides contre l'Europe.",
-      "change_en": "On 14 December, the UK government attributes to Russia's FSB Centre 16 a June cyberattack on its energy sector and sanctions the unit; the Kremlin denies it. The same day, the Council of the EU lists eight individuals and three entities for information manipulation and interference, including four senior officials of the Russian presidential administration: the regime now covers 118 individuals and 24 entities. UK Chief of the Defence Staff Richard Knighton also discloses an intelligence assessment: in 2027, Russia is expected to step up hybrid attacks on Europe.",
+      "updated": "2026-12-18",
+      "change": "Le 17 décembre, le service roumain de renseignement (SRI) et le ministère de la Défense déclarent avoir empêché ces derniers mois plusieurs tentatives de sabotage « coordonnées depuis la Fédération de Russie » contre des sites militaires, industriels et énergétiques. Le même jour, une cyberattaque perturbe le groupe pétrolier polonais Orlen dans trois pays ; Varsovie la juge « sérieuse » mais ne l'a pas attribuée officiellement. Le 14 décembre, Londres avait attribué au Centre 16 du FSB une cyberattaque contre son secteur énergétique.",
+      "change_en": "On 17 December, Romania's intelligence service (SRI) and defence ministry say they prevented in recent months several sabotage attempts \"coordinated from the Russian Federation\" against military, industrial and energy sites. The same day, a cyberattack disrupts Polish oil group Orlen in three countries; Warsaw calls it \"serious\" but has not officially attributed it. On 14 December, London had attributed a cyberattack on its energy sector to FSB Centre 16.",
       "watch": [
+        "Enquête polonaise sur la cyberattaque contre Orlen (17 décembre) : attribution officielle ou non",
         "Suites judiciaires de l'affaire danoise (deux personnes inculpées de tentative de meurtre et d'aide à un service de renseignement étranger)",
         "Nouvelles inscriptions au régime de sanctions de l'UE contre les activités hybrides russes (118 personnes et 24 entités inscrites au 14 décembre)",
         "Attributions officielles des incidents en cours (drones, câbles sous-marins, sabotages)"
       ],
       "watch_en": [
+        "Polish investigation into the cyberattack on Orlen (17 December): official attribution or not",
         "Judicial follow-up to the Danish case (two people charged with attempted murder and assisting a foreign intelligence service)",
         "New listings under the EU sanctions regime against Russia's hybrid activities (118 individuals and 24 entities listed as of 14 December)",
         "Official attributions of ongoing incidents (drones, undersea cables, sabotage)"
@@ -2817,6 +2863,34 @@ window.KRISEIS = {
         ]
       },
       "events": [
+        {
+          "date": "2026-12-17",
+          "text": "Roumanie : le service de renseignement (SRI) et le ministère de la Défense déclarent, dans un communiqué commun, avoir documenté et empêché ces derniers mois plusieurs tentatives de sabotage « coordonnées depuis la Fédération de Russie » : une base aérienne (fin novembre), des sites de production d'explosifs et de drones et des infrastructures énergétiques (décembre). Recrutement via des canaux Telegram ; aucune arrestation annoncée.",
+          "text_en": "Romania: the intelligence service (SRI) and the defence ministry say in a joint statement they documented and prevented in recent months several sabotage attempts \"coordinated from the Russian Federation\": an air base (late November), explosives and drone production sites and energy infrastructure (December). Recruitment via Telegram channels; no arrests announced.",
+          "src": "Euronews",
+          "url": "https://www.euronews.com/2026/12/17/romania-uncovers-alleged-russian-plots-targeting-military-and-energy-sites",
+          "rel": "press",
+          "ll": [
+            26.1,
+            44.43
+          ],
+          "lieu": "Bucarest",
+          "lieu_en": "Bucharest"
+        },
+        {
+          "date": "2026-12-17",
+          "text": "Pologne : une cyberattaque frappe le groupe pétrolier Orlen. Échanges de gaz suspendus à la Bourse polonaise de l'énergie, 30 stations-service fermées par précaution en Lituanie, perturbations chez Orlen Unipetrol (Tchéquie) ; les raffineries continuent de fonctionner. Donald Tusk réunit d'urgence le gouvernement, qui juge la situation « sérieuse ». Aucune attribution officielle : une source citée par l'AFP évoque « probablement » un groupe russe.",
+          "text_en": "Poland: a cyberattack hits oil group Orlen. Gas trading suspended on the Polish Power Exchange, 30 petrol stations closed as a precaution in Lithuania, disruption at Orlen Unipetrol (Czechia); refineries keep running. Donald Tusk convenes an emergency government meeting; the government calls the situation \"serious\". No official attribution: a source quoted by AFP says a Russian group was \"probably\" behind it.",
+          "src": "Euronews",
+          "url": "https://www.euronews.com/2026/12/18/cyberattack-on-polish-oil-giant-orlen-disrupts-operations-in-three-european-countries",
+          "rel": "press",
+          "ll": [
+            19.7,
+            52.55
+          ],
+          "lieu": "Płock",
+          "lieu_en": "Płock"
+        },
         {
           "date": "2026-12-14",
           "text": "Le gouvernement britannique attribue au Centre 16 du FSB russe une cyberattaque menée en juin 2026 contre une cible du secteur énergétique britannique (« presque certainement », selon Londres ; impact limité, sans menace pour l'approvisionnement) et sanctionne cette unité. Londres et Varsovie attribuent à la même unité l'opération de décembre 2025 contre le réseau électrique polonais. Le Kremlin dément.",
