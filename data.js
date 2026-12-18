@@ -1064,15 +1064,23 @@ window.KRISEIS = {
       "title": "Élargissement : Ukraine et Moldavie",
       "status": "actif",
       "since": "2026-06-15",
-      "updated": "2026-12-16",
-      "change": "Les conférences d'adhésion prévues le 15 décembre avec l'Ukraine et la Moldavie n'ont pas eu lieu, faute d'accord des 27 sur les clusters 4 et 5. Le Conseil européen du 16 décembre attend toutefois leur ouverture d'ici la fin de l'année, et António Costa juge l'UE « en bonne voie ». Aucune nouvelle date n'est officiellement fixée.",
+      "updated": "2026-12-18",
+      "change": "Le 18 décembre, l'UE a ouvert les clusters 4 (transition verte) et 5 (agriculture, cohésion) avec l'Ukraine et la Moldavie : les six clusters sont désormais ouverts pour les deux pays. Avant de clore un chapitre, l'Ukraine doit remplir les critères intermédiaires sur l'État de droit.",
       "watch": [
-        "Ouverture des clusters agriculture et transition verte d'ici la fin de l'année (objectif du Conseil européen ; conférence intergouvernementale possible la semaine du 21 décembre selon la presse)",
+        "Clôture provisoire des premiers chapitres de négociation (aucune date fixée)",
         "Critères intermédiaires sur l'État de droit, prochaine étape après l'ouverture des six clusters",
         "Découplage éventuel des candidatures moldave et ukrainienne",
         "Référendum hongrois promis sur l'adhésion de l'Ukraine en fin de négociation"
       ],
       "events": [
+        {
+          "date": "2026-12-18",
+          "text": "Conférences d'adhésion à Bruxelles : l'UE ouvre les clusters 4 (programme vert et connectivité durable) et 5 (ressources, agriculture et cohésion) avec l'Ukraine et la Moldavie. Les six clusters sont ouverts pour les deux pays.",
+          "text_en": "Accession conferences in Brussels: the EU opens clusters 4 (green agenda and sustainable connectivity) and 5 (resources, agriculture and cohesion) with Ukraine and Moldova. All six clusters are now open for both countries.",
+          "src": "Conseil de l'UE",
+          "url": "https://www.consilium.europa.eu/en/press/news/20261218-moldova-and-ukraine-accession-conferences/",
+          "rel": "off"
+        },
         {
           "date": "2026-12-16",
           "text": "Conseil européen : les dirigeants « attendent avec intérêt l'ouverture des clusters restants d'ici la fin de l'année » pour l'Ukraine et la Moldavie. Selon le président António Costa, l'UE est « en bonne voie » pour ouvrir tous les clusters avant la fin de l'année.",
@@ -1154,77 +1162,57 @@ window.KRISEIS = {
         }
       ],
       "title_en": "Enlargement: Ukraine and Moldova",
-      "change_en": "The accession conferences planned for 15 December with Ukraine and Moldova did not take place, as the 27 did not agree on clusters 4 and 5. The European Council of 16 December nevertheless expects them to open by the end of the year, and António Costa says the EU is \"on track\". No new date has been officially set.",
+      "change_en": "On 18 December the EU opened clusters 4 (green agenda) and 5 (agriculture, cohesion) with Ukraine and Moldova: all six clusters are now open for both countries. Before closing any chapter, Ukraine must meet the interim benchmarks on the rule of law.",
       "watch_en": [
-        "Opening of the agriculture and green transition clusters by the end of the year (European Council objective; intergovernmental conference possible in the week of 21 December according to the press)",
+        "Provisional closure of the first negotiating chapters (no date set)",
         "Rule of law interim benchmarks, the next step once all six clusters are open",
         "Possible decoupling of the Moldovan and Ukrainian bids",
         "Hungarian referendum promised on Ukraine's accession at the end of negotiations"
       ],
       "prospective": {
-        "q": "Les deux derniers clusters (agriculture, transition verte) seront-ils ouverts avec l'Ukraine et la Moldavie d'ici au 31 décembre 2026 ?",
-        "q_en": "Will the last two clusters (agriculture, green transition) be opened with Ukraine and Moldova by 31 December 2026?",
-        "deadline": "2026-12-31",
+        "q": "Un premier chapitre de négociation sera-t-il provisoirement clos avec l'Ukraine d'ici au 30 juin 2027 ?",
+        "q_en": "Will a first negotiating chapter be provisionally closed with Ukraine by 30 June 2027?",
+        "deadline": "2027-06-30",
         "result": null,
         "dates": [
           {
             "d": "2026-12-18",
-            "k": "ann",
-            "t": "Conférences intergouvernementales pour ouvrir les clusters 4 et 5 avec l'Ukraine et la Moldavie, après l'accord formel des 27 le 17 décembre.",
-            "t_en": "Intergovernmental conferences to open clusters 4 and 5 with Ukraine and Moldova, after the formal agreement of the 27 on 17 December.",
-            "src": "Interfax-Ukraine (d'après Thomas Byrne)",
-            "url": "https://en.interfax.com.ua/news/general/1253840.html",
-            "rel": "press"
-          },
-          {
-            "d": "2026-12-15",
             "k": "off",
-            "t": "Conseil Affaires générales : conclusions sur l'élargissement adoptées à l'unanimité. La présidence irlandaise se dit prête à ouvrir les deux derniers clusters « cette semaine ou la semaine prochaine ».",
-            "t_en": "General Affairs Council: enlargement conclusions adopted unanimously. The Irish presidency says it is ready to open the last two clusters \"this week or next week\".",
-            "src": "Agence Europe",
-            "url": "https://agenceurope.eu/en/bulletin/article/14004/24/member-states-unanimously-adopt-conclusions-on-eu-enlargement-at-general-affairs-council",
-            "rel": "press"
-          },
-          {
-            "d": "2026-12-15",
-            "k": "off",
-            "t": "Conférences d'adhésion prévues avec l'Ukraine et la Moldavie : non tenues (positions communes sur les clusters 4 et 5 non approuvées).",
-            "t_en": "Accession conferences planned with Ukraine and Moldova: not held (common positions on clusters 4 and 5 not approved).",
-            "src": "New Union Post",
-            "url": "https://newunionpost.eu/2026/12/15/ukraine-moldova-eu-accession-delays/",
-            "rel": "press"
-          },
-          {
-            "d": "2026-12-16",
-            "k": "off",
-            "t": "Réunion des dirigeants de l'UE, réduite au 16 décembre.",
-            "t_en": "EU leaders' meeting, cut to 16 December.",
-            "src": "Conseil européen",
-            "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/17-18-december-european-council-statement-by-the-spokesperson-for-the-president-of-the-european-council/",
+            "t": "Question précédente tranchée : les clusters 4 et 5 ont été ouverts avec l'Ukraine et la Moldavie le 18 décembre 2026, avant l'échéance du 31 décembre.",
+            "t_en": "Previous question settled: clusters 4 and 5 were opened with Ukraine and Moldova on 18 December 2026, before the 31 December deadline.",
+            "src": "Conseil de l'UE",
+            "url": "https://www.consilium.europa.eu/en/press/news/20261218-moldova-and-ukraine-accession-conferences/",
             "rel": "off"
           },
           {
-            "d": "2026-12-31",
-            "k": "off",
-            "t": "Fin de la présidence irlandaise du Conseil, qui vise l'ouverture des derniers clusters avant de passer la main à la Lituanie.",
-            "t_en": "End of the Irish Council presidency, which aims to open the last clusters before handing over to Lithuania.",
-            "src": "European Western Balkans",
-            "url": "https://europeanwesternbalkans.com/2026/12/10/eu-enlargement-faces-a-crucial-year-end-test/",
+            "d": "2027-02-28",
+            "approx": true,
+            "k": "ann",
+            "t": "Fin des travaux sur les critères intermédiaires relatifs à l'État de droit, selon l'estimation du gouvernement ukrainien. Ces critères doivent être remplis avant toute clôture de chapitre.",
+            "t_en": "Completion of work on the rule-of-law interim benchmarks, according to the Ukrainian government's estimate. These benchmarks must be met before any chapter can be closed.",
+            "src": "Kyiv Independent",
+            "url": "https://kyivindependent.com/ukraine-unlocks-all-six-eu-membership-clusters-as-focus-shifts-to-rule-of-law-reforms/",
             "rel": "press"
+          },
+          {
+            "d": null,
+            "k": "tbd",
+            "t": "Évaluation par la Commission du respect des critères intermédiaires, puis décision des 27 sur la clôture provisoire de chapitres.",
+            "t_en": "Commission assessment of the interim benchmarks, then decision by the 27 on the provisional closure of chapters."
           }
         ],
         "scen": [
           {
-            "t": "Ouverture pour les deux pays avant la fin de la présidence irlandaise (31 décembre)",
-            "t_en": "Opening for both countries before the end of the Irish presidency (31 December)"
+            "t": "Au moins un chapitre provisoirement clos avant le 30 juin 2027",
+            "t_en": "At least one chapter provisionally closed before 30 June 2027"
           },
           {
-            "t": "Ouverture pour la Moldavie seule (découplage des candidatures)",
-            "t_en": "Opening for Moldova only (decoupling of the bids)"
+            "t": "Critères intermédiaires remplis, mais aucun chapitre clos au 30 juin 2027",
+            "t_en": "Interim benchmarks met, but no chapter closed by 30 June 2027"
           },
           {
-            "t": "Report en 2027",
-            "t_en": "Postponed to 2027"
+            "t": "Critères intermédiaires toujours pas remplis au 30 juin 2027",
+            "t_en": "Interim benchmarks still not met by 30 June 2027"
           }
         ]
       }
