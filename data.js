@@ -1085,6 +1085,15 @@ window.KRISEIS = {
         "result": null,
         "dates": [
           {
+            "d": "2026-12-18",
+            "k": "ann",
+            "t": "Conférences intergouvernementales pour ouvrir les clusters 4 et 5 avec l'Ukraine et la Moldavie, après l'accord formel des 27 le 17 décembre.",
+            "t_en": "Intergovernmental conferences to open clusters 4 and 5 with Ukraine and Moldova, after the formal agreement of the 27 on 17 December.",
+            "src": "Interfax-Ukraine (d'après Thomas Byrne)",
+            "url": "https://en.interfax.com.ua/news/general/1253840.html",
+            "rel": "press"
+          },
+          {
             "d": "2026-12-15",
             "k": "off",
             "t": "Conseil Affaires générales : conclusions sur l'élargissement adoptées à l'unanimité. La présidence irlandaise se dit prête à ouvrir les deux derniers clusters « cette semaine ou la semaine prochaine ».",
@@ -1674,47 +1683,25 @@ window.KRISEIS = {
         "1 January 2027: the ban on services to LNG carriers extends to third-country vessels"
       ],
       "prospective": {
-        "q": "Le Conseil adoptera-t-il le 22e paquet de sanctions d'ici au 31 décembre 2026 ?",
-        "q_en": "Will the Council adopt the 22nd sanctions package by 31 December 2026?",
-        "deadline": "2026-12-31",
+        "q": "Le Conseil adoptera-t-il un 23e paquet de sanctions contre la Russie d'ici au 30 juin 2027 ?",
+        "q_en": "Will the Council adopt a 23rd package of sanctions against Russia by 30 June 2027?",
+        "deadline": "2027-06-30",
         "result": null,
         "dates": [
           {
-            "d": "2026-12-11",
-            "k": "ann",
-            "t": "Accord des ambassadeurs des 27 sur le paquet.",
-            "t_en": "The 27 ambassadors agree on the package.",
-            "src": "Euronews",
-            "url": "https://www.euronews.com/2026/12/11/eu-sanctions-russias-banks-soldiers-and-athletes-as-bulgaria-lifts-veto",
-            "rel": "press"
-          },
-          {
-            "d": "2026-12-14",
-            "k": "off",
-            "t": "Conseil Affaires étrangères : accord politique des ministres sur le paquet.",
-            "t_en": "Foreign Affairs Council: ministers' political agreement on the package.",
-            "src": "SEAE",
-            "url": "https://www.eeas.europa.eu/eeas/foreign-affairs-council-press-conference-high-representative-kaja-kallas-7_en",
-            "rel": "off"
-          },
-          {
             "d": "2026-12-17",
-            "approx": true,
-            "k": "ann",
-            "t": "Fin de la procédure écrite d'adoption et publication attendue au Journal officiel.",
-            "t_en": "End of the written adoption procedure and publication expected in the Official Journal.",
-            "src": "Agence Europe",
-            "url": "https://agenceurope.eu/en/bulletin/article/14003/6/european-foreign-ministers-approve-22nd-sanctions-package",
-            "rel": "press"
+            "k": "off",
+            "t": "Question précédente tranchée : le 22e paquet a été adopté le 17 décembre 2026, avant l'échéance du 31 décembre.",
+            "t_en": "Previous question settled: the 22nd package was adopted on 17 December 2026, before the 31 December deadline.",
+            "src": "Conseil de l'UE",
+            "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/",
+            "rel": "off"
           },
           {
-            "d": "2026-12-16",
-            "k": "off",
-            "t": "Réunion des dirigeants de l'UE, réduite au 16 décembre.",
-            "t_en": "EU leaders' meeting, cut to 16 December.",
-            "src": "Conseil européen",
-            "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/17-18-december-european-council-statement-by-the-spokesperson-for-the-president-of-the-european-council/",
-            "rel": "off"
+            "d": null,
+            "k": "tbd",
+            "t": "Proposition d'un 23e paquet par la Commission et la haute représentante (aucune date annoncée).",
+            "t_en": "Proposal of a 23rd package by the Commission and the High Representative (no date announced)."
           },
           {
             "d": "2027-01-01",
@@ -1724,29 +1711,20 @@ window.KRISEIS = {
             "src": "Baird Maritime",
             "url": "https://www.bairdmaritime.com/security/incidents/piracy/factbox-the-eus-20th-package-of-russia-sanctions-in-detail",
             "rel": "press"
-          },
-          {
-            "d": "2027-07-31",
-            "k": "off",
-            "t": "Fin de la prolongation actuelle des sanctions économiques (12 mois, décidée en juin 2026). L'accord politique des ministres sur le 22e paquet (14 décembre) prévoit une prolongation de trois ans.",
-            "t_en": "End of the current extension of economic sanctions (12 months, decided in June 2026). The ministers' political agreement on the 22nd package (14 December) provides for a three-year extension.",
-            "src": "SEAE",
-            "url": "https://eeas.europa.eu/delegations/ukraine/russia%E2%80%99s-war-aggression-against-ukraine-council-extends-economic-sanctions-another-year_en",
-            "rel": "off"
           }
         ],
         "scen": [
           {
-            "t": "Adoption formelle par procédure écrite d'ici au 17 décembre",
-            "t_en": "Formal adoption by written procedure by 17 December"
+            "t": "Adoption d'un 23e paquet avant le 30 juin 2027",
+            "t_en": "A 23rd package adopted before 30 June 2027"
           },
           {
-            "t": "Adoption plus tardive, avant le 31 décembre",
-            "t_en": "Later adoption, before 31 December"
+            "t": "Paquet proposé mais toujours bloqué au 30 juin 2027",
+            "t_en": "Package proposed but still blocked on 30 June 2027"
           },
           {
-            "t": "Report en 2027 ou paquet amputé de ses volets bloquants",
-            "t_en": "Postponed to 2027, or package stripped of the blocked measures"
+            "t": "Aucune proposition d'ici au 30 juin 2027",
+            "t_en": "No proposal by 30 June 2027"
           }
         ]
       }
