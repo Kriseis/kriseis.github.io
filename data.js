@@ -7,92 +7,62 @@
 // Bilingue : chaque texte français a son équivalent anglais dans un champ suffixé _en (title_en, change_en, watch_en, text_en, name_en, t_en) ; dans la légende : [style, "texte FR", "texte EN"]. Toute nouvelle entrée doit fournir les deux langues ; à défaut, le site affiche le français.
 // essentiel : encadré « L'essentiel » en tête de l'accueil = les points élémentaires du jour, en puces, nombre libre, sans hashtag. t = le fait, dit précisément (sa conséquence vérifiable au besoin, jamais d'opinion) ; src/url/rel = source. Mis à jour à chaque revue et dans la journée quand JP fournit de nouvelles infos. Les échéances de ces dossiers datées du jour ou du lendemain ne sont pas répétées dans « Prochaines échéances ».
 window.KRISEIS = {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "essentiel": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "items": [
       {
-        "t": "Défense antimissile : la coalition antibalistique, réunie à l'Élysée le 16 décembre avec Volodymyr Zelensky, vise un premier tir de l'intercepteur Freyja fin 2026 ou début 2027, puis des essais d'interception mi-2027 (calendrier « extrêmement ambitieux », selon l'Élysée).",
-        "t_en": "Missile defence: the anti-ballistic coalition, meeting at the Élysée on 16 December with Volodymyr Zelensky, aims for a first firing of the Freyja interceptor in late 2026 or early 2027, then interception tests in mid-2027 (an \"extremely ambitious\" timetable, according to the Élysée).",
+        "t": "Sanctions : l'UE adopte le 17 décembre son 22e paquet contre la Russie (82 personnes et 81 entités, 64 institutions financières et 74 navires de plus) ; les sanctions économiques sont prolongées pour 36 mois, jusqu'à fin décembre 2029 selon la presse.",
+        "t_en": "Sanctions: the EU adopts its 22nd package against Russia on 17 December (82 individuals and 81 entities, 64 more financial institutions and 74 more vessels); economic sanctions are extended for 36 months, until the end of December 2029 according to the press.",
         "srcs": [
           {
-            "src": "Ukrinform",
-            "rel": "press",
-            "url": "https://www.ceskenoviny.cz/ukrinform/ukrajinsky/zprava.php?id=1472151"
-          },
-          {
-            "src": "Sud Radio",
-            "rel": "press",
-            "url": "https://www.sudradio.fr/societe/macron-et-zelensky-font-le-point-sur-un-projet-dintercepteur-de-missiles-balistiques-russes"
-          }
-        ],
-        "dossier": "guerre-ukraine"
-      },
-      {
-        "t": "Prisonniers : Volodymyr Zelensky annonce le retour de 502 soldats ukrainiens le 16 décembre (1 002 en deux jours), en présence des émissaires américains Steve Witkoff et Jared Kushner ; l'échange complet doit concerner 3 404 personnes, selon S. Witkoff.",
-        "t_en": "Prisoners: Volodymyr Zelensky announces the return of 502 Ukrainian soldiers on 16 December (1,002 over two days), with US envoys Steve Witkoff and Jared Kushner present; the full exchange is to cover 3,404 people, according to S. Witkoff.",
-        "srcs": [
-          {
-            "src": "LB.ua",
-            "rel": "press",
-            "url": "https://en.lb.ua/news/2026/12/16/54786_another_502_ukrainian_prisoners.html"
-          },
-          {
-            "src": "Militarnyi",
-            "rel": "press",
-            "url": "https://militarnyi.com/en/news/ukraine-brings-home-502-more-defenders/"
-          },
-          {
-            "src": "Reuters (Express Tribune)",
-            "rel": "press",
-            "url": "https://tribune.com.pk/story/2645902/ukraine-and-russia-swap-1000-more-prisoners-under-gaze-of-witkoff-and-kushner"
-          }
-        ],
-        "dossier": "guerre-ukraine"
-      },
-      {
-        "t": "Adhésion : le Conseil européen du 16 décembre attend l'ouverture des derniers clusters de négociation avec l'Ukraine et la Moldavie « d'ici la fin de l'année », après le report des conférences du 15 décembre.",
-        "t_en": "Accession: the European Council of 16 December expects the last negotiating clusters with Ukraine and Moldova to open \"by the end of the year\", after the 15 December conferences were postponed.",
-        "src": "Conseil européen (conclusions EUCO 20/26)",
-        "src_en": "European Council (conclusions EUCO 20/26)",
-        "rel": "off",
-        "url": "https://data.consilium.europa.eu/doc/document/ST-20-2026-INIT/en/pdf",
-        "dossier": "elargissement"
-      },
-      {
-        "t": "Financement : selon António Costa, la décision sur le soutien de l'UE à l'Ukraine pour 2027 et au-delà est attendue au Conseil européen de janvier ; le conseil d'administration du FMI doit approuver le 22 décembre une tranche de 1,6 milliard de dollars, selon le Financial Times.",
-        "t_en": "Financing: according to António Costa, the decision on EU support for Ukraine for 2027 and beyond is expected at the January European Council; the IMF Executive Board is due to approve a $1.6 billion tranche on 22 December, according to the Financial Times.",
-        "srcs": [
-          {
-            "src": "Conseil européen",
-            "src_en": "European Council",
+            "src": "Commission européenne",
+            "src_en": "European Commission",
             "rel": "off",
-            "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/remarks-by-president-antonio-costa-at-the-press-conference-following-the-european-council-meeting-of-16-december-2026/"
+            "url": "https://finance.ec.europa.eu/news/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17_en"
           },
           {
-            "src": "Kyiv Independent (d'après le FT)",
-            "src_en": "Kyiv Independent (citing the FT)",
+            "src": "Eunews",
             "rel": "press",
-            "url": "https://kyivindependent.com/imf-board-to-sign-1-6-billion-tranche-for-ukraine-next-week-ft-reports/"
+            "url": "https://www.eunews.it/en/2026/12/17/council-formally-approves-22nd-sanctions-package-against-moscow-kallas-pressure-will-continue-for-as-long-as-necessary/"
           }
         ],
-        "dossier": "ukraine-financement"
+        "dossier": "sanctions"
       },
       {
-        "t": "Groenland : le chef du gouvernement Jens-Frederik Nielsen répond le 16 décembre à Donald Trump, qui affirme au G20 « Nous avons le Groenland maintenant, pour toujours » : selon lui, le président américain parle « comme si notre pays était quelque chose que l'on peut prendre et posséder ».",
-        "t_en": "Greenland: head of government Jens-Frederik Nielsen replies on 16 December to Donald Trump, who said at the G20 \"We have Greenland now, forever\": in his words, the US president speaks \"as if our country is something that can be taken over and owned\".",
-        "src": "The Copenhagen Post",
-        "rel": "press",
-        "url": "https://cphpost.dk/2026-12-16/news/round-up/greenlands-leader-rebukes-trump-over-claim-that-us-owns-island-forever",
-        "dossier": "groenland"
+        "t": "Réarmement : la Commission alloue provisoirement les 12,7 milliards d'euros restants de l'instrument SAFE à dix États (Slovaquie 3 Md€, Roumanie 2,6 Md€, Tchéquie 2,34 Md€…) ; 21 États recourent désormais à plus de 141 milliards d'euros de prêts.",
+        "t_en": "Rearmament: the Commission tentatively allocates the remaining €12.7 billion of the SAFE instrument to ten Member States (Slovakia €3bn, Romania €2.6bn, Czechia €2.34bn…); 21 Member States now take up over €141 billion in loans.",
+        "src": "Commission européenne, DG DEFIS",
+        "src_en": "European Commission, DG DEFIS",
+        "rel": "off",
+        "url": "https://defence-industry-space.ec.europa.eu/commission-announces-tentative-allocation-remaining-eur127-billion-under-safe-2026-12-17_en",
+        "dossier": "safe"
+      },
+      {
+        "t": "Ukraine : à Bruxelles le 17 décembre, Volodymyr Zelensky et Ursula von der Leyen signent un partenariat stratégique dans l'industrie de défense (drones, antimissile, jusqu'à 1 milliard d'euros de plus d'ici fin 2027).",
+        "t_en": "Ukraine: in Brussels on 17 December, Volodymyr Zelensky and Ursula von der Leyen sign a strategic defence industrial partnership (drones, missile defence, up to €1 billion more by the end of 2027).",
+        "src": "Présidence ukrainienne",
+        "src_en": "Office of the President of Ukraine",
+        "rel": "off",
+        "url": "https://www.president.gov.ua/en/news/ukrayina-ta-yevrosoyuz-pidpisali-memorandum-pro-strategichne-107861",
+        "dossier": "guerre-ukraine"
+      },
+      {
+        "t": "Financement : la Commission verse 2,9 milliards d'euros à l'Ukraine (dixième versement de la facilité pour l'Ukraine, dont 2,2 milliards au titre du prêt de soutien).",
+        "t_en": "Funding: the Commission disburses €2.9 billion to Ukraine (tenth Ukraine Facility payment, of which €2.2 billion under the Support Loan).",
+        "src": "Commission européenne, DG ENEST",
+        "src_en": "European Commission, DG ENEST",
+        "rel": "off",
+        "url": "https://enlargement.ec.europa.eu/news/commission-disburses-nearly-eur3-billion-under-ukraine-facility-and-signs-eu-ukraine-defence-2026-12-17_en",
+        "dossier": "ukraine-financement"
       }
     ]
   },
   "nouveaux": [
-    "guerre-ukraine",
-    "groenland",
-    "elargissement",
-    "ukraine-financement"
+    "sanctions",
+    "safe",
+    "ukraine-financement",
+    "guerre-ukraine"
   ],
   "agenda": [
     {
@@ -292,16 +262,17 @@ window.KRISEIS = {
       "s_en": "ACER Russian gas report"
     },
     {
-      "d": "2027-07-31",
-      "k": "off",
-      "t": "Échéance actuelle des sanctions économiques de l'UE contre la Russie",
-      "t_en": "Current expiry of EU economic sanctions on Russia",
+      "d": "2029-12-31",
+      "k": "ann",
+      "t": "Nouvelle échéance des sanctions économiques de l'UE contre la Russie (fin décembre 2029, selon la presse)",
+      "t_en": "New expiry of EU economic sanctions on Russia (end of December 2029, according to the press)",
       "dossier": "sanctions",
-      "src": "SEAE",
-      "url": "https://eeas.europa.eu/delegations/ukraine/russia%E2%80%99s-war-aggression-against-ukraine-council-extends-economic-sanctions-another-year_en",
-      "rel": "off",
+      "src": "Eunews",
+      "url": "https://www.eunews.it/en/2026/12/17/council-formally-approves-22nd-sanctions-package-against-moscow-kallas-pressure-will-continue-for-as-long-as-necessary/",
+      "rel": "press",
       "s": "Échéance des sanctions éco.",
-      "s_en": "Economic sanctions expiry"
+      "s_en": "Economic sanctions expiry",
+      "approx": true
     },
     {
       "d": "2027-09-30",
@@ -314,6 +285,18 @@ window.KRISEIS = {
       "rel": "off",
       "s": "Fin du gaz russe par gazoduc",
       "s_en": "End of Russian pipeline gas"
+    },
+    {
+      "d": "2027-02-15",
+      "k": "off",
+      "t": "SAFE : date limite des plans nationaux d'investissement du second appel (dix États)",
+      "t_en": "SAFE: deadline for national investment plans under the second call (ten Member States)",
+      "dossier": "safe",
+      "src": "Commission européenne, DG DEFIS",
+      "url": "https://defence-industry-space.ec.europa.eu/commission-announces-tentative-allocation-remaining-eur127-billion-under-safe-2026-12-17_en",
+      "rel": "off",
+      "s": "Plans SAFE",
+      "s_en": "SAFE plans"
     }
   ],
   "dossiers": [
@@ -333,8 +316,8 @@ window.KRISEIS = {
       "status": "actif",
       "since": "2026-12-16",
       "updated": "2026-12-17",
-      "change": "Le 16 décembre, la coalition antibalistique réunie à l'Élysée fixe un premier tir de l'intercepteur Freyja fin 2026 ou début 2027, et une deuxième étape d'échange ramène 502 soldats ukrainiens (1 002 en deux jours), en présence de Steve Witkoff et Jared Kushner. Le 15 au soir, une frappe de missiles balistiques fait 7 morts et 12 blessés à Kyiv ; le même jour, la commission d'enquête de l'ONU conclut à un crime contre l'humanité de persécution par l'école dans les zones occupées.",
-      "change_en": "On 16 December, the anti-ballistic coalition meeting at the Élysée sets a first firing of the Freyja interceptor for late 2026 or early 2027, and a second exchange stage brings home 502 Ukrainian soldiers (1,002 over two days), with Steve Witkoff and Jared Kushner present. On the evening of the 15th, a ballistic missile strike kills 7 and injures 12 in Kyiv; the same day, the UN commission of inquiry finds a crime against humanity of persecution through schooling in occupied areas.",
+      "change": "Le 17 décembre à Bruxelles, Volodymyr Zelensky signe avec l'UE un partenariat stratégique dans l'industrie de défense, au lendemain de propos accusant Donald Trump de « prendre le parti de la Russie ». Le 16, la coalition antibalistique réunie à l'Élysée fixe un premier tir de l'intercepteur Freyja fin 2026 ou début 2027, et une deuxième étape d'échange ramène 502 soldats ukrainiens (1 002 en deux jours).",
+      "change_en": "On 17 December in Brussels, Volodymyr Zelensky signs a strategic defence industrial partnership with the EU, a day after accusing Donald Trump of \"taking Russia's side\". On 16 December, the anti-ballistic coalition meeting at the Élysée set a first firing of the Freyja interceptor for late 2026 or early 2027, and a second exchange stage brought home 502 Ukrainian soldiers (1,002 over two days).",
       "watch": [
         "Étapes suivantes de l'échange de prisonniers (environ 700 personnes de plus avant la fin de l'année, selon Kyiv)",
         "Respect des trêves annoncées par Moscou (24-25 décembre, 31 décembre-2 janvier, 6-8 janvier)",
@@ -473,6 +456,21 @@ window.KRISEIS = {
           ],
           "lieu": "Frontière ukraino-bélarusse",
           "lieu_en": "Ukraine-Belarus border"
+        },
+        {
+          "date": "2026-12-17",
+          "text": "À Bruxelles, Volodymyr Zelensky et Ursula von der Leyen signent le protocole d'accord sur un partenariat stratégique UE-Ukraine dans l'industrie de défense (achats conjoints, production de moyens contre les drones et les missiles, contribution supplémentaire possible d'un milliard d'euros d'ici fin 2027). Il rencontre aussi António Costa, puis Mark Rutte à l'OTAN. La veille au soir, sur X, il jugeait « absurde » l'affirmation de Donald Trump selon laquelle il ne veut pas la paix : « Cela montre qu'il prend le parti de la Russie ».",
+          "text_en": "In Brussels, Volodymyr Zelensky and Ursula von der Leyen sign the memorandum of understanding on an EU-Ukraine strategic defence industrial partnership (joint procurement, production of counter-drone and counter-missile capabilities, a possible additional €1 billion by the end of 2027). He also meets António Costa, then Mark Rutte at NATO. The previous evening, on X, he called Donald Trump's claim that he does not want peace \"nonsense\": \"It shows that he is taking Russia's side.\"",
+          "src": "Présidence ukrainienne",
+          "src_en": "Office of the President of Ukraine",
+          "rel": "off",
+          "url": "https://www.president.gov.ua/en/news/ukrayina-ta-yevrosoyuz-pidpisali-memorandum-pro-strategichne-107861",
+          "ll": [
+            4.35,
+            50.85
+          ],
+          "lieu": "Bruxelles",
+          "lieu_en": "Brussels"
         }
       ]
     },
@@ -627,7 +625,7 @@ window.KRISEIS = {
       "status": "actif",
       "since": "2025-12-12",
       "updated": "2026-12-17",
-      "change": "Le Conseil européen du 16 décembre salue les versements du prêt de 90 milliards d'euros et renvoie à sa prochaine réunion les besoins de financement de l'Ukraine : selon António Costa, la décision sur le soutien pour 2027 et au-delà est attendue en janvier. Le dixième versement de la facilité pour l'Ukraine (un peu moins de 3 milliards d'euros) a été approuvé le 11 décembre.",
+      "change": "Le Conseil européen du 16 décembre salue les versements du prêt de 90 milliards d'euros et renvoie à sa prochaine réunion les besoins de financement de l'Ukraine : selon António Costa, la décision sur le soutien pour 2027 et au-delà est attendue en janvier. Le dixième versement de la facilité pour l'Ukraine, approuvé le 11 décembre, est versé le 17 : 2,9 milliards d'euros, dont 2,2 milliards au titre du prêt de soutien.",
       "watch": [
         "Examen par le Conseil et le Parlement de la proposition de 45 Md€ pour 2027",
         "Réunion des dirigeants de la seconde moitié de janvier 2027 (date à communiquer)",
@@ -737,10 +735,25 @@ window.KRISEIS = {
           "src_en": "Kyiv Independent (citing the FT)",
           "rel": "press",
           "url": "https://kyivindependent.com/imf-board-to-sign-1-6-billion-tranche-for-ukraine-next-week-ft-reports/"
+        },
+        {
+          "date": "2026-12-17",
+          "text": "La Commission verse 2,9 milliards d'euros à l'Ukraine, dixième versement de la facilité pour l'Ukraine, dont 2,2 milliards au titre du prêt de soutien à l'Ukraine. Le soutien total de l'UE au titre du plan pour l'Ukraine dépasse ainsi 43 milliards d'euros. Un milliard d'euros du prêt de soutien est réaffecté à l'instrument de soutien à l'Ukraine (défense).",
+          "text_en": "The Commission disburses €2.9 billion to Ukraine, the tenth payment under the Ukraine Facility, of which €2.2 billion under the Ukraine Support Loan. Total EU support under the Ukraine Plan thus exceeds €43 billion. €1 billion of the Support Loan is shifted to the Ukraine Support Instrument (defence).",
+          "src": "Commission européenne, DG ENEST",
+          "src_en": "European Commission, DG ENEST",
+          "rel": "off",
+          "url": "https://enlargement.ec.europa.eu/news/commission-disburses-nearly-eur3-billion-under-ukraine-facility-and-signs-eu-ukraine-defence-2026-12-17_en",
+          "ll": [
+            4.35,
+            50.85
+          ],
+          "lieu": "Bruxelles",
+          "lieu_en": "Brussels"
         }
       ],
       "title_en": "Ukraine funding and frozen Russian assets",
-      "change_en": "The European Council of 16 December welcomes the disbursements from the EUR 90 billion loan and refers Ukraine's financing needs to its next meeting: according to António Costa, the decision on support for 2027 and beyond is expected in January. The tenth Ukraine Facility payment (just under EUR 3 billion) was approved on 11 December.",
+      "change_en": "The European Council of 16 December welcomes the disbursements from the EUR 90 billion loan and refers Ukraine's financing needs to its next meeting: according to António Costa, the decision on support for 2027 and beyond is expected in January. The tenth Ukraine Facility payment, approved on 11 December, is disbursed on the 17th: EUR 2.9 billion, of which EUR 2.2 billion under the Support Loan.",
       "watch_en": [
         "Council and Parliament review of the €45bn proposal for 2027",
         "Leaders' meeting in the second half of January 2027 (date to be announced)",
@@ -1296,10 +1309,10 @@ window.KRISEIS = {
       "title": "Réarmement européen : l'instrument SAFE",
       "status": "actif",
       "since": "2025-05-29",
-      "updated": "2026-12-02",
-      "change": "Les versements ont commencé le 29 mai 2026 avec la Pologne. Fin octobre, près de 13,5 milliards d'euros avaient été versés à 11 États ; un second appel porte sur les 21,3 milliards non alloués.",
+      "updated": "2026-12-17",
+      "change": "Le 17 décembre, la Commission alloue provisoirement les 12,7 milliards d'euros restants à dix États membres, dont près de 3,2 milliards pour la coopération avec l'Ukraine. Au total, 21 États ont recours à plus de 141 milliards d'euros de prêts ; 18,3 milliards ont été versés à 13 États au titre du premier appel.",
       "watch": [
-        "Allocations provisoires du second appel, annoncées pour la mi-décembre 2026",
+        "Plans nationaux d'investissement du second appel, attendus au plus tard le 15 février 2027",
         "Signature des 3 accords de prêt restants (date à déterminer)",
         "Fin des versements prévue au 31 décembre 2030"
       ],
@@ -1359,12 +1372,27 @@ window.KRISEIS = {
           "url": "https://www.consilium.europa.eu/en/policies/safe/",
           "rel": "off",
           "text_en": "Entry into force of the SAFE regulation: up to €150 billion in loans for joint defence procurement."
+        },
+        {
+          "date": "2026-12-17",
+          "text": "La Commission adopte l'allocation provisoire des 12,7 milliards d'euros restants à dix États membres : Slovaquie (3 Md€), Roumanie (2,6 Md€), Tchéquie (2,34 Md€), Hongrie (1,69 Md€), Lituanie (1,44 Md€), Grèce (700 M€), Irlande (600 M€), Chypre (200 M€), Slovénie (100 M€), Danemark (6,6 M€). Près de 3,2 milliards doivent servir à la coopération de défense avec l'Ukraine. Au total, 21 États ont recours à plus de 141 milliards d'euros de prêts SAFE.",
+          "text_en": "The Commission adopts the tentative allocation of the remaining €12.7 billion to ten Member States: Slovakia (€3bn), Romania (€2.6bn), Czechia (€2.34bn), Hungary (€1.69bn), Lithuania (€1.44bn), Greece (€700m), Ireland (€600m), Cyprus (€200m), Slovenia (€100m), Denmark (€6.6m). Almost €3.2 billion is to go to defence cooperation with Ukraine. In total, 21 Member States are taking up over €141 billion in SAFE loans.",
+          "src": "Commission européenne, DG DEFIS",
+          "src_en": "European Commission, DG DEFIS",
+          "rel": "off",
+          "url": "https://defence-industry-space.ec.europa.eu/commission-announces-tentative-allocation-remaining-eur127-billion-under-safe-2026-12-17_en",
+          "ll": [
+            4.35,
+            50.85
+          ],
+          "lieu": "Bruxelles",
+          "lieu_en": "Brussels"
         }
       ],
       "title_en": "European rearmament: the SAFE instrument",
-      "change_en": "Disbursements began on 29 May 2026 with Poland. By end of October, almost €13.5 billion had been paid to 11 states; a second call covers the €21.3 billion not yet allocated.",
+      "change_en": "On 17 December, the Commission tentatively allocated the remaining €12.7 billion to ten Member States, including almost €3.2 billion for cooperation with Ukraine. In total, 21 Member States are taking up over €141 billion in loans; €18.3 billion has been disbursed to 13 of them under the first call.",
       "watch_en": [
-        "Provisional allocations under the second call, announced for mid-December 2026",
+        "National investment plans for the second call, due by 15 February 2027",
         "Signature of the 3 remaining loan agreements (date to be determined)",
         "End of disbursements scheduled for 31 December 2030"
       ],
@@ -1542,11 +1570,10 @@ window.KRISEIS = {
       "title": "Sanctions de l'UE contre la Russie",
       "status": "actif",
       "since": "2026-04-23",
-      "updated": "2026-12-14",
-      "change": "Les ministres des Affaires étrangères ont approuvé politiquement le 22e paquet le 14 décembre, trois jours après l'accord des ambassadeurs. L'adoption juridique passe par une procédure écrite qui doit s'achever le 17 décembre ; le paquet entrera en vigueur à sa publication au Journal officiel. Il prévoit de renouveler les sanctions économiques tous les 36 mois au lieu de tous les six mois.",
+      "updated": "2026-12-17",
+      "change": "Le 22e paquet est adopté depuis le 17 décembre, au terme de la procédure écrite : 82 personnes et 81 entités inscrites, 64 institutions financières de plus sous interdiction de transactions, 74 navires de la flotte fantôme de plus, premier usage de l'outil anti-contournement contre des plateformes de cryptoactifs. Les sanctions économiques sont désormais prolongées pour 36 mois, jusqu'à fin décembre 2029 selon la presse.",
       "watch": [
-        "Fin de la procédure écrite (17 décembre) et publication du 22e paquet au Journal officiel de l'UE",
-        "Renouvellement sur 36 mois : nouvelle échéance des sanctions économiques à confirmer après publication",
+        "Publication du 22e paquet au Journal officiel de l'UE et date exacte de la nouvelle échéance des sanctions économiques",
         "Restrictions de visa pour l'ensemble des touristes russes : retirées du paquet, à rediscuter plus tard",
         "1er janvier 2027 : l'interdiction de services aux méthaniers s'étend aux navires de pays tiers"
       ],
@@ -1622,13 +1649,27 @@ window.KRISEIS = {
           "url": "https://www.eeas.europa.eu/eeas/russian-energy-revenues-trade-crypto-and-military-industries-targeted-20th-round-eu-sanctions_en",
           "rel": "off",
           "text_en": "Adoption of the 20th package: energy revenues, financial services and cryptocurrencies, trade, circumvention."
+        },
+        {
+          "date": "2026-12-17",
+          "text": "Le Conseil de l'UE adopte formellement le 22e paquet : 82 personnes et 81 entités inscrites (plus de 4 800 au total), interdiction de transactions pour 64 institutions financières supplémentaires, 74 navires de la flotte fantôme de plus (plus de 735), premier recours à l'outil anti-contournement visant les cryptoactifs (plateformes au Kirghizistan), refus de visa aux combattants russes. La durée des sanctions économiques passe de 12 à 36 mois ; elles sont prolongées jusqu'à fin décembre 2029, selon Eunews et LB.ua. « La pression économique de l'Europe se poursuivra aussi longtemps que nécessaire », déclare Kaja Kallas.",
+          "text_en": "The EU Council formally adopts the 22nd package: 82 individuals and 81 entities listed (over 4,800 in total), transaction bans on 64 more financial institutions, 74 more shadow-fleet vessels (over 735), first use of the anti-circumvention tool targeting crypto-assets (platforms in Kyrgyzstan), visa refusals for Russian combatants. The duration of economic sanctions goes from 12 to 36 months; they are extended until the end of December 2029, according to Eunews and LB.ua. \"Europe's economic pressure will continue for as long as necessary,\" says Kaja Kallas.",
+          "src": "Commission européenne (DG FISMA)",
+          "src_en": "European Commission (DG FISMA)",
+          "rel": "off",
+          "url": "https://finance.ec.europa.eu/news/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17_en",
+          "ll": [
+            4.35,
+            50.85
+          ],
+          "lieu": "Bruxelles",
+          "lieu_en": "Brussels"
         }
       ],
       "title_en": "EU sanctions against Russia",
-      "change_en": "Foreign ministers politically approved the 22nd package on 14 December, three days after the ambassadors' agreement. Legal adoption goes through a written procedure due to end on 17 December; the package will enter into force on publication in the Official Journal. It provides for economic sanctions to be renewed every 36 months instead of every six months.",
+      "change_en": "The 22nd package has been adopted since 17 December, at the end of the written procedure: 82 individuals and 81 entities listed, 64 more financial institutions under transaction bans, 74 more shadow-fleet vessels, first use of the anti-circumvention tool against crypto-asset platforms. Economic sanctions are now extended for 36 months, until the end of December 2029 according to the press.",
       "watch_en": [
-        "End of the written procedure (17 December) and publication of the 22nd package in the EU Official Journal",
-        "36-month renewal: new expiry date of economic sanctions to be confirmed after publication",
+        "Publication of the 22nd package in the EU Official Journal and exact new expiry date of economic sanctions",
         "Visa restrictions on all Russian tourists: dropped from the package, to be discussed later",
         "1 January 2027: the ban on services to LNG carriers extends to third-country vessels"
       ],
