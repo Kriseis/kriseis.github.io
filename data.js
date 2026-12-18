@@ -73,6 +73,14 @@ window.KRISEIS = {
           }
         ],
         "dossier": "hybride"
+      },
+      {
+        "t": "Kaliningrad : le renseignement militaire ukrainien (HUR) annonce un projet russe d'armée de plus de 40 000 hommes dans l'enclave ; l'ISW juge le 15 décembre que Moscou n'a très probablement pas ces troupes disponibles et n'a pas constaté de redéploiement significatif.",
+        "t_en": "Kaliningrad: Ukraine's military intelligence (HUR) reports a Russian plan for an army of over 40,000 troops in the exclave; on 15 December ISW assesses that Moscow very likely lacks these troops and has not observed a significant redeployment.",
+        "src": "ISW",
+        "rel": "analyse",
+        "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-15-2026/",
+        "dossier": "guerre-ukraine"
       }
     ]
   },
@@ -359,20 +367,36 @@ window.KRISEIS = {
       "title_en": "War in Ukraine",
       "status": "actif",
       "since": "2026-12-16",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "change": "Le 17 décembre à Bruxelles, Volodymyr Zelensky signe avec l'UE un partenariat stratégique dans l'industrie de défense, au lendemain de propos accusant Donald Trump de « prendre le parti de la Russie ». Le 16, la coalition antibalistique réunie à l'Élysée fixe un premier tir de l'intercepteur Freyja fin 2026 ou début 2027, et une deuxième étape d'échange ramène 502 soldats ukrainiens (1 002 en deux jours).",
       "change_en": "On 17 December in Brussels, Volodymyr Zelensky signs a strategic defence industrial partnership with the EU, a day after accusing Donald Trump of \"taking Russia's side\". On 16 December, the anti-ballistic coalition meeting at the Élysée set a first firing of the Freyja interceptor for late 2026 or early 2027, and a second exchange stage brought home 502 Ukrainian soldiers (1,002 over two days).",
       "watch": [
+        "Kaliningrad : redéploiement effectif ou non de troupes russes (projet d'armée de plus de 40 000 hommes selon Kiev)",
         "Étapes suivantes de l'échange de prisonniers (environ 700 personnes de plus avant la fin de l'année, selon Kyiv)",
         "Respect des trêves annoncées par Moscou (24-25 décembre, 31 décembre-2 janvier, 6-8 janvier)",
         "Premier tir de l'intercepteur Freyja (fin 2026 ou début 2027, selon l'Élysée)"
       ],
       "watch_en": [
+        "Kaliningrad: whether Russian troops are actually redeployed (planned army of over 40,000 according to Kyiv)",
         "Next stages of the prisoner exchange (about 700 more people before the end of the year, according to Kyiv)",
         "Observance of the truces announced by Moscow (24-25 December, 31 December-2 January, 6-8 January)",
         "First firing of the Freyja interceptor (late 2026 or early 2027, according to the Élysée)"
       ],
       "events": [
+        {
+          "date": "2026-12-15",
+          "text": "Kaliningrad : selon le renseignement militaire ukrainien (HUR), cité par Volodymyr Zelensky, la Russie prévoit d'y créer une armée interarmes de plus de 40 000 hommes ; une source russe affirme qu'environ 3 000 militaires y ont été acheminés par avion depuis le 9 décembre. L'ISW juge que Moscou n'a très probablement pas 40 000 soldats disponibles : il devrait les prélever sur des secteurs du front comme le nord des régions de Soumy et de Kharkiv. L'ISW n'a pas constaté de redéploiement significatif.",
+          "text_en": "Kaliningrad: according to Ukraine's military intelligence (HUR), cited by Volodymyr Zelensky, Russia plans to create a combined-arms army of over 40,000 troops there; a Russian source claims about 3,000 servicemembers have been flown in since 9 December. ISW assesses that Moscow very likely lacks 40,000 uncommitted troops and would have to draw them from front sectors such as northern Sumy and Kharkiv oblasts. ISW has not observed a significant redeployment.",
+          "src": "ISW",
+          "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-15-2026/",
+          "rel": "analyse",
+          "ll": [
+            20.51,
+            54.71
+          ],
+          "lieu": "Kaliningrad",
+          "lieu_en": "Kaliningrad"
+        },
         {
           "date": "2026-12-15",
           "text": "Frappe russe de missiles balistiques sur Kyiv dans la soirée : selon le maire Vitali Klitschko, 7 morts et 12 blessés ; le quartier d'Obolon est touché et le chauffage menacé dans les quartiers d'Obolon et de Podil.",
