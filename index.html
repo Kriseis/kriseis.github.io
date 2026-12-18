@@ -261,7 +261,7 @@
 
     <!-- Carte sous les dossiers (décision du 10/12/2026) -->
     <h2 data-i18n="h_map">Carte des dossiers</h2>
-    <p class="lead" data-i18n="lead_map">Carte mise à jour chaque jour. Chaque dossier a son point, placé sur un lieu qui le symbolise (celui des menaces hybrides suit le dernier incident). Points clignotants : nouveautés de la dernière mise à jour. Cliquez pour ouvrir le dossier.</p>
+    <p class="lead" data-i18n="lead_map">Carte mise à jour chaque jour. Chaque dossier a son point, placé sur un lieu qui le symbolise (celui des menaces hybrides suit le dernier incident) ; quelques lieux à suivre ont leur propre point. Points clignotants : nouveautés de la dernière mise à jour. Cliquez pour ouvrir le dossier.</p>
     <figure class="mapfig"><svg id="map" viewBox="0 0 1000 780" role="img" aria-label="Carte"></svg></figure>
     <p class="mnote" data-i18n="mnote">Fond Natural Earth (domaine public). Frontières selon le droit international : Crimée rattachée à l'Ukraine.</p>
   </section>
@@ -432,7 +432,7 @@ const byDate = (a,b) => b.date.localeCompare(a.date);
 const I18N = {
   fr:{tagline:"// veille européenne", nav_dossiers:"Dossiers suivis", nav_chrono:"Chronologie", nav_sources:"Sources", nav_doctrine:"Doctrine", h_track:"Suivi en temps réel", lead_doctrine:"Les textes de référence des États, des institutions et des centres de recherche, pour travailler les sujets de fond. Une fiche par texte : ce qu'il faut retenir et le lien vers l'original.", d_read:"Lire le texte original →", d_linked:"Dossiers liés", nav_methode:"Méthode", nav_apropos:"À propos", nav_acces:"Accès",
       h_situation:"Situation Europe", lead_home:"Les dossiers qui engagent les Européens, suivis dans la durée : ce qui a changé, l'historique daté et les sources. Les plus récents d'abord.",
-      h_map:"Carte des dossiers", lead_map:"Carte mise à jour chaque jour. Chaque dossier a son point, placé sur un lieu qui le symbolise (celui des menaces hybrides suit le dernier incident). Points clignotants : nouveautés de la dernière mise à jour. Cliquez pour ouvrir le dossier.", m_none:"Aucun dossier à afficher.",
+      h_map:"Carte des dossiers", lead_map:"Carte mise à jour chaque jour. Chaque dossier a son point, placé sur un lieu qui le symbolise (celui des menaces hybrides suit le dernier incident) ; quelques lieux à suivre ont leur propre point. Points clignotants : nouveautés de la dernière mise à jour. Cliquez pour ouvrir le dossier.", m_none:"Aucun dossier à afficher.",
       mnote:"Fond Natural Earth (domaine public). Frontières selon le droit international : Crimée rattachée à l'Ukraine.", h_dossiers:"Dossiers suivis",
       back:"← Tous les dossiers", h_change:"Ce qui a changé", h_history:"Historique", h_onmap:"Sur la carte", onmap_p:"Pays concernés, repères et encadrés datés.", onmap_btn:"Voir sur la carte →",
       h_ess:"L'essentiel", ess_src:"Source :", ess_more:"Le détail, les sources et l'historique sont dans chaque dossier ci-dessous.", h_frise:"Prochaines échéances", frise_p:"Les 30 prochains jours", ech_note:"~ : date annoncée ou approximative. Cliquer pour ouvrir le dossier.", today:"aujourd'hui", h_watch:"Points à surveiller", h_prosp:"Prospective", p_q:"Question suivie", p_dates:"Échéances", p_scen:"Scénarios", p_bilan:"Résultat",
@@ -448,7 +448,7 @@ const I18N = {
       lang_btn:"EN", lang_aria:"Switch to English", title:"Kriseis — veille européenne : suivi et prospective"},
   en:{tagline:"// European watch", nav_dossiers:"Tracked files", nav_chrono:"Timeline", nav_sources:"Sources", nav_doctrine:"Doctrine", h_track:"Live tracking", lead_doctrine:"Reference texts from states, institutions and research centres, for in-depth work. One sheet per text: key points and a link to the original.", d_read:"Read the original →", d_linked:"Related files", nav_methode:"Method", nav_apropos:"About", nav_acces:"Access",
       h_situation:"Europe situation", lead_home:"The files that matter to Europeans, tracked over time: what has changed, dated history and sources. Most recent first.",
-      h_map:"Map of the files", lead_map:"Map updated daily. Each file has its own point, placed on a location that stands for it (the hybrid threats point follows the latest incident). Blinking points: new in the latest update. Click to open the file.", m_none:"No file to display.",
+      h_map:"Map of the files", lead_map:"Map updated daily. Each file has its own point, placed on a location that stands for it (the hybrid threats point follows the latest incident); a few places to watch have their own point. Blinking points: new in the latest update. Click to open the file.", m_none:"No file to display.",
       mnote:"Natural Earth base map (public domain). Borders according to international law: Crimea shown as part of Ukraine.", h_dossiers:"Tracked files",
       back:"← All files", h_change:"What has changed", h_history:"History", h_onmap:"On the map", onmap_p:"Countries concerned, markers and dated boxes.", onmap_btn:"View on the map →",
       h_ess:"At a glance", ess_src:"Source:", ess_more:"Details, sources and history are in each file below.", h_frise:"Coming up", frise_p:"The next 30 days", ech_note:"~: announced or approximate date. Click to open the file.", today:"today", h_watch:"Points to watch", h_prosp:"Foresight", p_q:"Tracked question", p_dates:"Upcoming dates", p_scen:"Scenarios", p_bilan:"Outcome",
@@ -640,23 +640,29 @@ function renderMap(){
     return PTS[d.id] ? {p:project(PTS[d.id]), lieu:""} : null;
   };
   const list = DATA.dossiers.map(d=>({d, w:where(d)})).filter(o=>o.w);
+  // Repères ponctuels (DATA.spots) : un point de plus, rattaché à un dossier, pour un lieu à suivre (ex. Kaliningrad, 18/12/2026).
+  (DATA.spots||[]).forEach(sp=>{
+    const d = DATA.dossiers.find(x=>x.id===sp.dossier); if (!d || !Array.isArray(sp.ll)) return;
+    const p = project(sp.ll); if (p[0]<0 || p[0]>W || p[1]<0 || p[1]>H) return;
+    list.push({d, w:{p, lieu:L(sp,"lieu")||""}, name:L(sp,"label"), nw:!!sp.nouveau});
+  });
   const step = fs*1.45, groups = [];
   list.forEach(o=>{
     const g = groups.find(g=>Math.hypot(g.p[0]-o.w.p[0], g.p[1]-o.w.p[1]) < step);
     if (g) g.items.push(o); else groups.push({p:o.w.p, items:[o]});
   });
   groups.forEach(gr=>{
-    const [x0,y0] = gr.p, grp = gr.items.map(o=>o.d), lieux = gr.items.map(o=>o.w.lieu);
+    const [x0,y0] = gr.p, grp = gr.items.map(o=>o.d), lieux = gr.items.map(o=>o.w.lieu), its = gr.items;
     grp.forEach((d,k)=>{
       const y = y0 + (k-(grp.length-1)/2)*step;
-      const name = (LANG==="en"?SHORT_EN:SHORT)[d.id] || L(d,"title");
-      const left = PT_LEFT[d.id] || (narrow && PT_LEFT_N[d.id]) || (x0 + r0 + 8 + name.length*fs*0.62 > W - 12);
+      const name = its[k].name || (LANG==="en"?SHORT_EN:SHORT)[d.id] || L(d,"title");
+      const left = (!its[k].name && PT_LEFT[d.id]) || (narrow && PT_LEFT_N[d.id]) || (x0 + r0 + 8 + name.length*fs*0.62 > W - 12);
       const g = el("g",{class:"pt click",transform:`translate(${x0},${y})`,tabindex:0,role:"link","aria-label":`${name}${lieux[k]?" — "+lieux[k]:""} — ${t("upd")} ${fmt(d.updated)}`},G.pts);
-      const nw = isNew(d);
+      const nw = its[k].name ? its[k].nw : isNew(d);
       el("circle",{r:r0*2.6,fill:"#000","fill-opacity":0},g);
       if (nw) el("circle",{class:"pulse",r:r0*2.6,fill:"none",stroke:"#ff4b3e","stroke-width":narrow?2.4:1.5},g);
       el("circle",{r:nw?r0:r0*0.75,fill:nw?"#ff4b3e":"#3fd0e6","fill-opacity":nw?1:0.75},g);
-      if (nw || !narrow) el("text",{class:"plabel",x:left?-(r0+8):(r0+8),y:fs*(0.35+((narrow?PT_DY_N:PT_DY)[d.id]||0)),"text-anchor":left?"end":"start","font-size":fs,"fill-opacity":nw?1:0.7},g,name);
+      if (nw || !narrow) el("text",{class:"plabel",x:left?-(r0+8):(r0+8),y:fs*(0.35+(its[k].name?0:((narrow?PT_DY_N:PT_DY)[d.id]||0))),"text-anchor":left?"end":"start","font-size":fs,"fill-opacity":nw?1:0.7},g,name);
       el("title",{},g,`${L(d,"title")}${lieux[k]?" — "+lieux[k]:""} — ${t("upd")} ${fmt(d.updated)}`);
       g.addEventListener("click",()=>openDossier(d.id));
       g.addEventListener("keydown",e=>{ if(e.key==="Enter") openDossier(d.id); });

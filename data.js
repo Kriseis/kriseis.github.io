@@ -5,6 +5,7 @@
 // nouveaux : identifiants des dossiers modifiés lors de la dernière mise à jour quotidienne (points clignotants sur la carte) ; [] si rien de neuf.
 // events[].ll : [longitude, latitude] facultatif du lieu que concerne le fait, avec lieu/lieu_en ; le point du dossier sur la carte se place sur le fait le plus récent qui en a un (sinon point fixe).
 // Bilingue : chaque texte français a son équivalent anglais dans un champ suffixé _en (title_en, change_en, watch_en, text_en, name_en, t_en) ; dans la légende : [style, "texte FR", "texte EN"]. Toute nouvelle entrée doit fournir les deux langues ; à défaut, le site affiche le français.
+// spots : repères ponctuels sur la carte (lieu à suivre), rattachés à un dossier : label/label_en (libellé), lieu/lieu_en (infobulle), ll [lon, lat], nouveau (clignote). À retirer quand le sujet retombe.
 // essentiel : encadré « L'essentiel » en tête de l'accueil = les points élémentaires du jour, en puces, nombre libre, sans hashtag. t = le fait, dit précisément (sa conséquence vérifiable au besoin, jamais d'opinion) ; src/url/rel = source. Mis à jour à chaque revue et dans la journée quand JP fournit de nouvelles infos. Les échéances de ces dossiers datées du jour ou du lendemain ne sont pas répétées dans « Prochaines échéances ».
 window.KRISEIS = {
   "updated": "2026-12-18",
@@ -90,6 +91,20 @@ window.KRISEIS = {
     "ukraine-financement",
     "guerre-ukraine",
     "hybride"
+  ],
+  "spots": [
+    {
+      "label": "Kaliningrad",
+      "label_en": "Kaliningrad",
+      "lieu": "Kaliningrad : projet russe d'armée de plus de 40 000 hommes selon Kiev (ISW, 15/12)",
+      "lieu_en": "Kaliningrad: planned Russian army of over 40,000 according to Kyiv (ISW, 15/12)",
+      "ll": [
+        20.51,
+        54.71
+      ],
+      "dossier": "guerre-ukraine",
+      "nouveau": true
+    }
   ],
   "agenda": [
     {
