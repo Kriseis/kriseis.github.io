@@ -1164,75 +1164,49 @@ window.KRISEIS = {
         "Hungarian referendum promised on Ukraine's accession at the end of negotiations"
       ],
       "prospective": {
-        "q": "Les deux derniers clusters (agriculture, transition verte) seront-ils ouverts avec l'Ukraine et la Moldavie d'ici au 31 décembre 2026 ?",
-        "q_en": "Will the last two clusters (agriculture, green transition) be opened with Ukraine and Moldova by 31 December 2026?",
-        "deadline": "2026-12-31",
-        "result": {
-          "answer": "oui",
-          "date": "2026-12-18",
-          "note": "Les clusters 4 et 5 ont été ouverts avec l'Ukraine et la Moldavie lors des conférences d'adhésion du 18 décembre 2026 (Conseil de l'UE).",
-          "note_en": "Clusters 4 and 5 were opened with Ukraine and Moldova at the accession conferences of 18 December 2026 (Council of the EU)."
-        },
+        "q": "Un premier chapitre de négociation sera-t-il provisoirement clos avec l'Ukraine d'ici au 30 juin 2027 ?",
+        "q_en": "Will a first negotiating chapter be provisionally closed with Ukraine by 30 June 2027?",
+        "deadline": "2027-06-30",
+        "result": null,
         "dates": [
           {
             "d": "2026-12-18",
             "k": "off",
-            "t": "Conférences d'adhésion : ouverture des clusters 4 et 5 avec l'Ukraine et la Moldavie.",
-            "t_en": "Accession conferences: clusters 4 and 5 opened with Ukraine and Moldova.",
+            "t": "Question précédente tranchée : les clusters 4 et 5 ont été ouverts avec l'Ukraine et la Moldavie le 18 décembre 2026, avant l'échéance du 31 décembre.",
+            "t_en": "Previous question settled: clusters 4 and 5 were opened with Ukraine and Moldova on 18 December 2026, before the 31 December deadline.",
             "src": "Conseil de l'UE",
             "url": "https://www.consilium.europa.eu/en/press/news/20261218-moldova-and-ukraine-accession-conferences/",
-            "rel": "off",
-            "src_en": "Council of the EU"
-          },
-          {
-            "d": "2026-12-15",
-            "k": "off",
-            "t": "Conseil Affaires générales : conclusions sur l'élargissement adoptées à l'unanimité. La présidence irlandaise se dit prête à ouvrir les deux derniers clusters « cette semaine ou la semaine prochaine ».",
-            "t_en": "General Affairs Council: enlargement conclusions adopted unanimously. The Irish presidency says it is ready to open the last two clusters \"this week or next week\".",
-            "src": "Agence Europe",
-            "url": "https://agenceurope.eu/en/bulletin/article/14004/24/member-states-unanimously-adopt-conclusions-on-eu-enlargement-at-general-affairs-council",
-            "rel": "press"
-          },
-          {
-            "d": "2026-12-15",
-            "k": "off",
-            "t": "Conférences d'adhésion prévues avec l'Ukraine et la Moldavie : non tenues (positions communes sur les clusters 4 et 5 non approuvées).",
-            "t_en": "Accession conferences planned with Ukraine and Moldova: not held (common positions on clusters 4 and 5 not approved).",
-            "src": "New Union Post",
-            "url": "https://newunionpost.eu/2026/12/15/ukraine-moldova-eu-accession-delays/",
-            "rel": "press"
-          },
-          {
-            "d": "2026-12-16",
-            "k": "off",
-            "t": "Réunion des dirigeants de l'UE, réduite au 16 décembre.",
-            "t_en": "EU leaders' meeting, cut to 16 December.",
-            "src": "Conseil européen",
-            "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/17-18-december-european-council-statement-by-the-spokesperson-for-the-president-of-the-european-council/",
             "rel": "off"
           },
           {
-            "d": "2026-12-31",
-            "k": "off",
-            "t": "Fin de la présidence irlandaise du Conseil, qui vise l'ouverture des derniers clusters avant de passer la main à la Lituanie.",
-            "t_en": "End of the Irish Council presidency, which aims to open the last clusters before handing over to Lithuania.",
-            "src": "European Western Balkans",
-            "url": "https://europeanwesternbalkans.com/2026/12/10/eu-enlargement-faces-a-crucial-year-end-test/",
+            "d": "2027-02-28",
+            "approx": true,
+            "k": "ann",
+            "t": "Fin des travaux sur les critères intermédiaires relatifs à l'État de droit, selon l'estimation du gouvernement ukrainien. Ces critères doivent être remplis avant toute clôture de chapitre.",
+            "t_en": "Completion of work on the rule-of-law interim benchmarks, according to the Ukrainian government's estimate. These benchmarks must be met before any chapter can be closed.",
+            "src": "Kyiv Independent",
+            "url": "https://kyivindependent.com/ukraine-unlocks-all-six-eu-membership-clusters-as-focus-shifts-to-rule-of-law-reforms/",
             "rel": "press"
+          },
+          {
+            "d": null,
+            "k": "tbd",
+            "t": "Évaluation par la Commission du respect des critères intermédiaires, puis décision des 27 sur la clôture provisoire de chapitres.",
+            "t_en": "Commission assessment of the interim benchmarks, then decision by the 27 on the provisional closure of chapters."
           }
         ],
         "scen": [
           {
-            "t": "Ouverture pour les deux pays avant la fin de la présidence irlandaise (31 décembre)",
-            "t_en": "Opening for both countries before the end of the Irish presidency (31 December)"
+            "t": "Au moins un chapitre provisoirement clos avant le 30 juin 2027",
+            "t_en": "At least one chapter provisionally closed before 30 June 2027"
           },
           {
-            "t": "Ouverture pour la Moldavie seule (découplage des candidatures)",
-            "t_en": "Opening for Moldova only (decoupling of the bids)"
+            "t": "Critères intermédiaires remplis, mais aucun chapitre clos au 30 juin 2027",
+            "t_en": "Interim benchmarks met, but no chapter closed by 30 June 2027"
           },
           {
-            "t": "Report en 2027",
-            "t_en": "Postponed to 2027"
+            "t": "Critères intermédiaires toujours pas remplis au 30 juin 2027",
+            "t_en": "Interim benchmarks still not met by 30 June 2027"
           }
         ]
       }
