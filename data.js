@@ -3004,6 +3004,32 @@ window.KRISEIS = {
   ],
   "doctrine": [
     {
+      "date": "2026-12-01",
+      "date_txt": "Kiel Policy Brief n° 221, décembre 2026",
+      "date_txt_en": "Kiel Policy Brief No. 221, December 2026",
+      "rel": "analyse",
+      "author": "Kiel Institute (Moritz Schularick)",
+      "author_en": "Kiel Institute (Moritz Schularick)",
+      "title": "Europe's Defence in 2050",
+      "title_en": "Europe's Defence in 2050",
+      "keys": [
+        "Avec près de 500 milliards d'euros en 2025, l'Europe est le deuxième budget de défense mondial, devant la Chine et derrière les États-Unis ; mais les États de l'UE n'ont consacré que 25 % de leurs dépenses de défense aux équipements et 3 à 4 % à la recherche et au développement.",
+        "Dix lacunes capacitaires à combler sans les États-Unis, dont le commandement résilient, les drones produits en masse, la frappe dans la profondeur, la défense sol-air et antimissile, et les satellites ; coût estimé : 150 à 200 Md€ d'ici 2030 et environ 500 Md€ sur dix ans.",
+        "Thèse centrale : la défense européenne de 2050 demande plus de haute technologie, plus d'échelle industrielle et plus d'intégration européenne ; l'argent ne suffit pas.",
+        "Proposition : échanger des ressources budgétaires allemandes contre une intégration de la défense européenne, via des obligations européennes de défense à responsabilité solidaire ; il reproche à SAFE, comme à NextGenerationEU, de lever des fonds en commun pour les verser aux budgets nationaux, ce qui entretient la fragmentation."
+      ],
+      "keys_en": [
+        "With close to €500 billion in 2025, Europe is the world's second-largest defence spender, ahead of China and behind the United States; but EU member states allocated only 25% of defence spending to equipment and 3-4% to research and development.",
+        "Ten capability gaps to close without the United States, including resilient command and control, mass-produced drones, deep strike, air and missile defence, and satellites; estimated cost: €150-200 billion by 2030 and around €500 billion over ten years.",
+        "Central thesis: Europe's defence in 2050 requires more high technology, greater industrial scale and European integration; money alone is not enough.",
+        "Proposal: exchange German fiscal resources for European defence integration, through European defence bonds with joint and several liability; he criticises SAFE, like NextGenerationEU, for raising money in common and channelling it into national budgets, which perpetuates fragmentation."
+      ],
+      "url": "https://www.kielinstitut.de/fileadmin/Dateiverwaltung/IfW-Publications/fis-import/5710a6a8-af1e-4eb6-b801-15267682595a-KPB-221_EN.pdf",
+      "dossiers": [
+        "safe"
+      ]
+    },
+    {
       "date": "2026-12-14",
       "date_txt": "Politique étrangère n° 4/2026",
       "date_txt_en": "Politique étrangère No. 4/2026",
