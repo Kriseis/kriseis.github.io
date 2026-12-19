@@ -8,10 +8,35 @@
 // spots : repères ponctuels sur la carte (lieu à suivre), rattachés à un dossier : label/label_en (libellé), lieu/lieu_en (infobulle), ll [lon, lat], nouveau (clignote). À retirer quand le sujet retombe.
 // essentiel : encadré « L'essentiel » en tête de l'accueil = les points élémentaires du jour, en puces, nombre libre, sans hashtag. t = le fait, dit précisément (sa conséquence vérifiable au besoin, jamais d'opinion) ; src/url/rel = source. Mis à jour à chaque revue et dans la journée quand JP fournit de nouvelles infos. Les échéances de ces dossiers datées du jour ou du lendemain ne sont pas répétées dans « Prochaines échéances ».
 window.KRISEIS = {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "essentiel": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "items": [
+      {
+        "t": "Élargissement : le 18 décembre, l'UE ouvre avec l'Ukraine et la Moldavie les deux derniers clusters (transition verte, agriculture et cohésion) ; les négociations portent désormais sur les 33 chapitres pour les deux pays.",
+        "t_en": "Enlargement: on 18 December, the EU opens the last two clusters (green agenda, agriculture and cohesion) with Ukraine and Moldova; negotiations now cover all 33 chapters for both countries.",
+        "src": "Conseil de l'UE",
+        "src_en": "Council of the EU",
+        "rel": "off",
+        "url": "https://www.consilium.europa.eu/en/press/news/20261218-moldova-and-ukraine-accession-conferences/",
+        "dossier": "elargissement"
+      },
+      {
+        "t": "Ukraine : le Kremlin déclare le 17 décembre que les trêves des fêtes (24-26 décembre, 31 décembre-2 janvier, 6-8 janvier) s'appliqueront aussi à la mer Noire, si l'Ukraine n'y frappe pas.",
+        "t_en": "Ukraine: the Kremlin says on 17 December that the holiday truces (24-26 December, 31 December-2 January, 6-8 January) will also apply to the Black Sea, if Ukraine does not strike there.",
+        "src": "The Moscow Times",
+        "rel": "press",
+        "url": "https://www.themoscowtimes.com/2026/12/17/reversing-course-kremlin-says-holiday-ceasefire-includes-black-sea-a812550",
+        "dossier": "guerre-ukraine"
+      },
+      {
+        "t": "Hybride : le renseignement finlandais (Supo) avertit le 17 décembre que des services russes tentent de détourner, par hameçonnage, les comptes Signal d'agents de l'État et de cadres de la défense.",
+        "t_en": "Hybrid: Finnish intelligence (Supo) warns on 17 December that Russian services are trying to hijack, through phishing, the Signal accounts of government employees and defence managers.",
+        "src": "Supo",
+        "rel": "off",
+        "url": "https://supo.fi/en/-/state-intelligence-gathering-in-messaging-applications-has-increased",
+        "dossier": "hybride"
+      },
       {
         "t": "Sanctions : l'UE adopte le 17 décembre son 22e paquet contre la Russie (82 personnes et 81 entités, 64 institutions financières et 74 navires de plus) ; les sanctions économiques sont prolongées pour 36 mois, jusqu'à fin décembre 2029 selon la presse.",
         "t_en": "Sanctions: the EU adopts its 22nd package against Russia on 17 December (82 individuals and 81 entities, 64 more financial institutions and 74 more vessels); economic sanctions are extended for 36 months, until the end of December 2029 according to the press.",
@@ -38,57 +63,11 @@ window.KRISEIS = {
         "rel": "off",
         "url": "https://defence-industry-space.ec.europa.eu/commission-announces-tentative-allocation-remaining-eur127-billion-under-safe-2026-12-17_en",
         "dossier": "safe"
-      },
-      {
-        "t": "Ukraine : à Bruxelles le 17 décembre, Volodymyr Zelensky et Ursula von der Leyen signent un partenariat stratégique dans l'industrie de défense (drones, antimissile, jusqu'à 1 milliard d'euros de plus d'ici fin 2027).",
-        "t_en": "Ukraine: in Brussels on 17 December, Volodymyr Zelensky and Ursula von der Leyen sign a strategic defence industrial partnership (drones, missile defence, up to €1 billion more by the end of 2027).",
-        "src": "Présidence ukrainienne",
-        "src_en": "Office of the President of Ukraine",
-        "rel": "off",
-        "url": "https://www.president.gov.ua/en/news/ukrayina-ta-yevrosoyuz-pidpisali-memorandum-pro-strategichne-107861",
-        "dossier": "guerre-ukraine"
-      },
-      {
-        "t": "Financement : la Commission verse 2,9 milliards d'euros à l'Ukraine (dixième versement de la facilité pour l'Ukraine, dont 2,2 milliards au titre du prêt de soutien).",
-        "t_en": "Funding: the Commission disburses €2.9 billion to Ukraine (tenth Ukraine Facility payment, of which €2.2 billion under the Support Loan).",
-        "src": "Commission européenne, DG ENEST",
-        "src_en": "European Commission, DG ENEST",
-        "rel": "off",
-        "url": "https://enlargement.ec.europa.eu/news/commission-disburses-nearly-eur3-billion-under-ukraine-facility-and-signs-eu-ukraine-defence-2026-12-17_en",
-        "dossier": "ukraine-financement"
-      },
-      {
-        "t": "Hybride : le renseignement et la Défense roumains déclarent le 17 décembre avoir empêché plusieurs sabotages « coordonnés depuis la Russie » (base aérienne, sites d'explosifs et de drones, énergie) ; le même jour, une cyberattaque perturbe Orlen en Pologne, Lituanie et Tchéquie (auteur non confirmé officiellement).",
-        "t_en": "Hybrid: Romania's intelligence service and defence ministry say on 17 December they prevented several sabotage attempts \"coordinated from Russia\" (an air base, explosives and drone sites, energy); the same day, a cyberattack disrupts Orlen in Poland, Lithuania and Czechia (perpetrator not officially confirmed).",
-        "srcs": [
-          {
-            "src": "Euronews (Roumanie)",
-            "src_en": "Euronews (Romania)",
-            "rel": "press",
-            "url": "https://www.euronews.com/2026/12/17/romania-uncovers-alleged-russian-plots-targeting-military-and-energy-sites"
-          },
-          {
-            "src": "Euronews (Orlen)",
-            "rel": "press",
-            "url": "https://www.euronews.com/2026/12/18/cyberattack-on-polish-oil-giant-orlen-disrupts-operations-in-three-european-countries"
-          }
-        ],
-        "dossier": "hybride"
-      },
-      {
-        "t": "Kaliningrad : le renseignement militaire ukrainien (HUR) annonce un projet russe d'armée de plus de 40 000 hommes dans l'enclave ; l'ISW juge le 15 décembre que Moscou n'a très probablement pas ces troupes disponibles et n'a pas constaté de redéploiement significatif.",
-        "t_en": "Kaliningrad: Ukraine's military intelligence (HUR) reports a Russian plan for an army of over 40,000 troops in the exclave; on 15 December ISW assesses that Moscow very likely lacks these troops and has not observed a significant redeployment.",
-        "src": "ISW",
-        "rel": "analyse",
-        "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-15-2026/",
-        "dossier": "guerre-ukraine"
       }
     ]
   },
   "nouveaux": [
-    "sanctions",
-    "safe",
-    "ukraine-financement",
+    "elargissement",
     "guerre-ukraine",
     "hybride"
   ],
@@ -103,7 +82,7 @@ window.KRISEIS = {
         54.71
       ],
       "dossier": "guerre-ukraine",
-      "nouveau": true
+      "nouveau": false
     }
   ],
   "agenda": [
@@ -383,21 +362,29 @@ window.KRISEIS = {
       "status": "actif",
       "since": "2026-12-16",
       "updated": "2026-12-18",
-      "change": "Le 17 décembre à Bruxelles, Volodymyr Zelensky signe avec l'UE un partenariat stratégique dans l'industrie de défense, au lendemain de propos accusant Donald Trump de « prendre le parti de la Russie ». Le 16, la coalition antibalistique réunie à l'Élysée fixe un premier tir de l'intercepteur Freyja fin 2026 ou début 2027, et une deuxième étape d'échange ramène 502 soldats ukrainiens (1 002 en deux jours).",
-      "change_en": "On 17 December in Brussels, Volodymyr Zelensky signs a strategic defence industrial partnership with the EU, a day after accusing Donald Trump of \"taking Russia's side\". On 16 December, the anti-ballistic coalition meeting at the Élysée set a first firing of the Freyja interceptor for late 2026 or early 2027, and a second exchange stage brought home 502 Ukrainian soldiers (1,002 over two days).",
+      "change": "Le 17 décembre, le Kremlin étend à la mer Noire les trêves des fêtes annoncées par Moscou, sous condition que l'Ukraine n'y frappe pas, après avoir d'abord indiqué le contraire. Le même jour à Bruxelles, Volodymyr Zelensky signe avec l'UE un partenariat stratégique dans l'industrie de défense. Le 16, la coalition antibalistique réunie à l'Élysée fixe un premier tir de l'intercepteur Freyja fin 2026 ou début 2027, et une deuxième étape d'échange ramène 502 soldats ukrainiens (1 002 en deux jours).",
+      "change_en": "On 17 December, the Kremlin extends the holiday truces announced by Moscow to the Black Sea, on condition that Ukraine does not strike there, after first indicating the opposite. The same day in Brussels, Volodymyr Zelensky signs a strategic defence industrial partnership with the EU. On 16 December, the anti-ballistic coalition meeting at the Élysée set a first firing of the Freyja interceptor for late 2026 or early 2027, and a second exchange stage brought home 502 Ukrainian soldiers (1,002 over two days).",
       "watch": [
         "Kaliningrad : redéploiement effectif ou non de troupes russes (projet d'armée de plus de 40 000 hommes selon Kiev)",
         "Étapes suivantes de l'échange de prisonniers (environ 700 personnes de plus avant la fin de l'année, selon Kyiv)",
-        "Respect des trêves annoncées par Moscou (24-25 décembre, 31 décembre-2 janvier, 6-8 janvier)",
+        "Respect des trêves annoncées par Moscou (24-25 décembre, 31 décembre-2 janvier, 6-8 janvier), y compris en mer Noire selon le Kremlin",
         "Premier tir de l'intercepteur Freyja (fin 2026 ou début 2027, selon l'Élysée)"
       ],
       "watch_en": [
         "Kaliningrad: whether Russian troops are actually redeployed (planned army of over 40,000 according to Kyiv)",
         "Next stages of the prisoner exchange (about 700 more people before the end of the year, according to Kyiv)",
-        "Observance of the truces announced by Moscow (24-25 December, 31 December-2 January, 6-8 January)",
+        "Compliance with the truces announced by Moscow (24-25 December, 31 December-2 January, 6-8 January), including in the Black Sea according to the Kremlin",
         "First firing of the Freyja interceptor (late 2026 or early 2027, according to the Élysée)"
       ],
       "events": [
+        {
+          "date": "2026-12-17",
+          "text": "Le porte-parole du Kremlin, Dmitri Peskov, déclare à Interfax que les trêves des fêtes s'appliqueront aussi à la mer Noire, « à condition, bien sûr, que l'Ukraine n'y mène aucune frappe ». Plus tôt le même jour, il avait relevé que l'annonce du ministère russe de la Défense ne mentionnait pas la mer Noire.",
+          "text_en": "Kremlin spokesman Dmitry Peskov tells Interfax that the holiday truces will also apply to the Black Sea, \"provided, of course, that Ukraine doesn't carry out any strikes there\". Earlier the same day, he had noted that the Russian defence ministry's announcement did not mention the Black Sea.",
+          "src": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/17/reversing-course-kremlin-says-holiday-ceasefire-includes-black-sea-a812550",
+          "rel": "press"
+        },
         {
           "date": "2026-12-15",
           "text": "Kaliningrad : selon le renseignement militaire ukrainien (HUR), cité par Volodymyr Zelensky, la Russie prévoit d'y créer une armée interarmes de plus de 40 000 hommes ; une source russe affirme qu'environ 3 000 militaires y ont été acheminés par avion depuis le 9 décembre. L'ISW juge que Moscou n'a très probablement pas 40 000 soldats disponibles : il devrait les prélever sur des secteurs du front comme le nord des régions de Soumy et de Kharkiv. L'ISW n'a pas constaté de redéploiement significatif.",
@@ -997,6 +984,12 @@ window.KRISEIS = {
                 "d": "04/11/2026",
                 "t": "Commission : conditions remplies pour ouvrir tous les clusters restants.",
                 "t_en": "Commission: conditions met to open all remaining clusters."
+              },
+              {
+                "from": "2026-12-18",
+                "d": "18/12/2026",
+                "t": "Ouverture des clusters 4 et 5 : les six sont ouverts.",
+                "t_en": "Clusters 4 and 5 opened: all six are open."
               }
             ],
             "title_en": "Ukraine and Moldova"
@@ -1064,15 +1057,24 @@ window.KRISEIS = {
       "title": "Élargissement : Ukraine et Moldavie",
       "status": "actif",
       "since": "2026-06-15",
-      "updated": "2026-12-16",
-      "change": "Les conférences d'adhésion prévues le 15 décembre avec l'Ukraine et la Moldavie n'ont pas eu lieu, faute d'accord des 27 sur les clusters 4 et 5. Le Conseil européen du 16 décembre attend toutefois leur ouverture d'ici la fin de l'année, et António Costa juge l'UE « en bonne voie ». Aucune nouvelle date n'est officiellement fixée.",
+      "updated": "2026-12-18",
+      "change": "Le 18 décembre, l'UE ouvre avec l'Ukraine et la Moldavie les deux derniers clusters (transition verte, agriculture et cohésion), après l'accord formel des 27 la veille : les six clusters et les 33 chapitres sont ouverts pour les deux pays. Chaque pays avance désormais à son rythme ; la feuille de route de la Commission prévoit la clôture provisoire de premiers chapitres en 2027, la Moldavie devant l'Ukraine, selon Agence Europe.",
       "watch": [
-        "Ouverture des clusters agriculture et transition verte d'ici la fin de l'année (objectif du Conseil européen ; conférence intergouvernementale possible la semaine du 21 décembre selon la presse)",
+        "Clôture provisoire des premiers chapitres en 2027 (feuille de route de la Commission, Moldavie devant l'Ukraine, selon Agence Europe)",
         "Critères intermédiaires sur l'État de droit, prochaine étape après l'ouverture des six clusters",
         "Découplage éventuel des candidatures moldave et ukrainienne",
         "Référendum hongrois promis sur l'adhésion de l'Ukraine en fin de négociation"
       ],
       "events": [
+        {
+          "date": "2026-12-18",
+          "text": "L'UE tient des conférences d'adhésion avec l'Ukraine et la Moldavie et ouvre les clusters 4 (transition verte et connectivité durable) et 5 (ressources, agriculture et cohésion). Les négociations sont désormais ouvertes sur les six clusters et les 33 chapitres pour les deux pays.",
+          "text_en": "The EU holds accession conferences with Ukraine and Moldova and opens clusters 4 (green agenda and sustainable connectivity) and 5 (resources, agriculture and cohesion). Negotiations are now open on all six clusters and all 33 chapters for both countries.",
+          "src": "Conseil de l'UE",
+          "src_en": "Council of the EU",
+          "url": "https://www.consilium.europa.eu/en/press/news/20261218-moldova-and-ukraine-accession-conferences/",
+          "rel": "off"
+        },
         {
           "date": "2026-12-16",
           "text": "Conseil européen : les dirigeants « attendent avec intérêt l'ouverture des clusters restants d'ici la fin de l'année » pour l'Ukraine et la Moldavie. Selon le président António Costa, l'UE est « en bonne voie » pour ouvrir tous les clusters avant la fin de l'année.",
@@ -1154,9 +1156,9 @@ window.KRISEIS = {
         }
       ],
       "title_en": "Enlargement: Ukraine and Moldova",
-      "change_en": "The accession conferences planned for 15 December with Ukraine and Moldova did not take place, as the 27 did not agree on clusters 4 and 5. The European Council of 16 December nevertheless expects them to open by the end of the year, and António Costa says the EU is \"on track\". No new date has been officially set.",
+      "change_en": "On 18 December, the EU opens the last two clusters (green agenda, agriculture and cohesion) with Ukraine and Moldova, after the formal agreement of the 27 the day before: all six clusters and 33 chapters are open for both countries. Each country now moves at its own pace; the Commission's roadmap foresees the provisional closure of the first chapters in 2027, with Moldova ahead of Ukraine, according to Agence Europe.",
       "watch_en": [
-        "Opening of the agriculture and green transition clusters by the end of the year (European Council objective; intergovernmental conference possible in the week of 21 December according to the press)",
+        "Provisional closure of the first chapters in 2027 (Commission roadmap, Moldova ahead of Ukraine, according to Agence Europe)",
         "Rule of law interim benchmarks, the next step once all six clusters are open",
         "Possible decoupling of the Moldovan and Ukrainian bids",
         "Hungarian referendum promised on Ukraine's accession at the end of negotiations"
@@ -1165,16 +1167,22 @@ window.KRISEIS = {
         "q": "Les deux derniers clusters (agriculture, transition verte) seront-ils ouverts avec l'Ukraine et la Moldavie d'ici au 31 décembre 2026 ?",
         "q_en": "Will the last two clusters (agriculture, green transition) be opened with Ukraine and Moldova by 31 December 2026?",
         "deadline": "2026-12-31",
-        "result": null,
+        "result": {
+          "answer": "oui",
+          "date": "2026-12-18",
+          "note": "Les clusters 4 et 5 ont été ouverts avec l'Ukraine et la Moldavie lors des conférences d'adhésion du 18 décembre 2026 (Conseil de l'UE).",
+          "note_en": "Clusters 4 and 5 were opened with Ukraine and Moldova at the accession conferences of 18 December 2026 (Council of the EU)."
+        },
         "dates": [
           {
             "d": "2026-12-18",
-            "k": "ann",
-            "t": "Conférences intergouvernementales pour ouvrir les clusters 4 et 5 avec l'Ukraine et la Moldavie, après l'accord formel des 27 le 17 décembre.",
-            "t_en": "Intergovernmental conferences to open clusters 4 and 5 with Ukraine and Moldova, after the formal agreement of the 27 on 17 December.",
-            "src": "Interfax-Ukraine (d'après Thomas Byrne)",
-            "url": "https://en.interfax.com.ua/news/general/1253840.html",
-            "rel": "press"
+            "k": "off",
+            "t": "Conférences d'adhésion : ouverture des clusters 4 et 5 avec l'Ukraine et la Moldavie.",
+            "t_en": "Accession conferences: clusters 4 and 5 opened with Ukraine and Moldova.",
+            "src": "Conseil de l'UE",
+            "url": "https://www.consilium.europa.eu/en/press/news/20261218-moldova-and-ukraine-accession-conferences/",
+            "rel": "off",
+            "src_en": "Council of the EU"
           },
           {
             "d": "2026-12-15",
@@ -2834,8 +2842,8 @@ window.KRISEIS = {
       "status": "actif",
       "since": "2026-12-11",
       "updated": "2026-12-18",
-      "change": "Le 17 décembre, le service roumain de renseignement (SRI) et le ministère de la Défense déclarent avoir empêché ces derniers mois plusieurs tentatives de sabotage « coordonnées depuis la Fédération de Russie » contre des sites militaires, industriels et énergétiques. Le même jour, une cyberattaque perturbe le groupe pétrolier polonais Orlen dans trois pays ; Varsovie la juge « sérieuse » mais ne l'a pas attribuée officiellement. Le 14 décembre, Londres avait attribué au Centre 16 du FSB une cyberattaque contre son secteur énergétique.",
-      "change_en": "On 17 December, Romania's intelligence service (SRI) and defence ministry say they prevented in recent months several sabotage attempts \"coordinated from the Russian Federation\" against military, industrial and energy sites. The same day, a cyberattack disrupts Polish oil group Orlen in three countries; Warsaw calls it \"serious\" but has not officially attributed it. On 14 December, London had attributed a cyberattack on its energy sector to FSB Centre 16.",
+      "change": "Le 17 décembre, le renseignement finlandais (Supo) avertit que des services russes tentent de détourner les comptes Signal d'agents de l'État et de cadres de la défense par hameçonnage. Le même jour, le service roumain de renseignement (SRI) et le ministère de la Défense déclarent avoir empêché ces derniers mois plusieurs tentatives de sabotage « coordonnées depuis la Fédération de Russie » contre des sites militaires, industriels et énergétiques, et une cyberattaque perturbe le groupe pétrolier polonais Orlen dans trois pays ; Varsovie la juge « sérieuse » mais ne l'a pas attribuée officiellement.",
+      "change_en": "On 17 December, Finnish intelligence (Supo) warns that Russian services are trying to hijack the Signal accounts of government employees and defence managers through phishing. The same day, Romania's intelligence service (SRI) and defence ministry say they prevented in recent months several sabotage attempts \"coordinated from the Russian Federation\" against military, industrial and energy sites, and a cyberattack disrupts Polish oil group Orlen in three countries; Warsaw calls it \"serious\" but has not officially attributed it.",
       "watch": [
         "Enquête polonaise sur la cyberattaque contre Orlen (17 décembre) : attribution officielle ou non",
         "Suites judiciaires de l'affaire danoise (deux personnes inculpées de tentative de meurtre et d'aide à un service de renseignement étranger)",
@@ -2902,6 +2910,21 @@ window.KRISEIS = {
         ]
       },
       "events": [
+        {
+          "date": "2026-12-17",
+          "text": "Finlande : le service de sécurité et de renseignement (Supo) avertit que des services de renseignement russes mènent des campagnes d'hameçonnage pour détourner les comptes Signal et d'autres messageries d'agents de l'État, notamment ceux chargés de la politique étrangère et de sécurité, de cadres d'entreprises de défense et de personnalités. Les attaquants se font passer pour le support de Signal ou pour des proches (codes QR) ; le chiffrement de Signal n'est pas cassé. Supo ne dit pas si des comptes ont été compromis.",
+          "text_en": "Finland: the Security and Intelligence Service (Supo) warns that Russian intelligence services are running phishing campaigns to hijack Signal and other messaging accounts of government employees, especially those working on foreign and security policy, of defence company managers and of public figures. Attackers pose as Signal support or as acquaintances (QR codes); Signal's encryption is not broken. Supo does not say whether any accounts were compromised.",
+          "src": "Supo",
+          "src_en": "Supo (Finnish Security and Intelligence Service)",
+          "url": "https://supo.fi/en/-/state-intelligence-gathering-in-messaging-applications-has-increased",
+          "rel": "off",
+          "ll": [
+            24.94,
+            60.17
+          ],
+          "lieu": "Finlande",
+          "lieu_en": "Finland"
+        },
         {
           "date": "2026-12-17",
           "text": "Roumanie : le service de renseignement (SRI) et le ministère de la Défense déclarent, dans un communiqué commun, avoir documenté et empêché ces derniers mois plusieurs tentatives de sabotage « coordonnées depuis la Fédération de Russie » : une base aérienne (fin novembre), des sites de production d'explosifs et de drones et des infrastructures énergétiques (décembre). Recrutement via des canaux Telegram ; aucune arrestation annoncée.",
