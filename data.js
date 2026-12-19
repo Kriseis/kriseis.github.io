@@ -9,6 +9,18 @@
 // essentiel : encadré « L'essentiel » en tête de l'accueil = les points élémentaires du jour, en puces, nombre libre, sans hashtag. t = le fait, dit précisément (sa conséquence vérifiable au besoin, jamais d'opinion) ; src/url/rel = source. Mis à jour à chaque revue et dans la journée quand JP fournit de nouvelles infos. Les échéances de ces dossiers datées du jour ou du lendemain ne sont pas répétées dans « Prochaines échéances ».
 window.KRISEIS = {
   "updated": "2026-12-19",
+  "chiffres": {
+    "note": "Pertes militaires : noms recensés un par un, donc des minimums. Les estimations des renseignements occidentaux sont bien plus élevées et contestées (Russie : plus de 600 000 tués selon le MI6, 05/12/2026 ; environ 700 000 selon l'OTAN, 07/12/2026).",
+    "note_en": "Military losses: names counted one by one, hence minimums. Western intelligence estimates are much higher and disputed (Russia: over 600,000 killed according to MI6, 05/12/2026; about 700,000 according to NATO, 07/12/2026).",
+    "items": [
+      { "calc": "jours", "t": "jours de guerre depuis l'invasion à grande échelle", "t_en": "days of war since the full-scale invasion", "src": "depuis le 24/02/2022", "src_en": "since 24/02/2022" },
+      { "v": "454 Md€", "v_en": "€454bn", "t": "dépenses de défense des 27 prévues en 2026 (2,4 % du PIB)", "t_en": "EU-27 defence spending projected for 2026 (2.4% of GDP)", "src": "AED", "src_en": "EDA", "date": "16/07/2026", "url": "https://eda.europa.eu/news-and-events/news/2026/07/16/eu-defence-spending---418-billion-in-2025--projected-to--454-billion-in-2026" },
+      { "v": "> 300 000", "v_en": "> 300,000", "t": "militaires russes tués, identifiés par leur nom", "t_en": "Russian soldiers killed, identified by name", "src": "Mediazona / BBC", "date": "18/12/2026", "url": "https://en.zona.media/article/2026/12/18/casualties_eng-trl" },
+      { "v": "115 952", "v_en": "115,952", "t": "militaires ukrainiens tués, identifiés par leur nom (+ 105 788 disparus)", "t_en": "Ukrainian soldiers killed, identified by name (+ 105,788 missing)", "src": "UALosses", "date": "au 25/10/2026", "date_en": "as of 25/10/2026", "url": "https://ualosses.org/en/" },
+      { "v": "≈ 18 000", "v_en": "≈ 18,000", "t": "civils tués en Ukraine, chiffre vérifié (minimum)", "t_en": "civilians killed in Ukraine, verified figure (minimum)", "src": "ONU (HRMMU)", "src_en": "UN (HRMMU)", "date": "17/11/2026", "url": "https://news.un.org/en/story/2026/11/1168828" },
+      { "v": "4,37 M", "v_en": "4.37m", "t": "personnes ayant fui l'Ukraine, sous protection temporaire dans l'UE", "t_en": "people who fled Ukraine, under temporary protection in the EU", "src": "Eurostat", "date": "au 30/09/2026", "date_en": "as of 30/09/2026", "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261110-1" }
+    ]
+  },
   "essentiel": {
     "date": "2026-12-19",
     "items": [
