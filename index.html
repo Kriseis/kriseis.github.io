@@ -238,6 +238,12 @@
   .ess .fait .src{margin-left:6px;white-space:nowrap}
   .ess .more{font-size:13px;color:var(--muted);margin:10px 0 0}
   @media (max-width:640px){.ess{padding:10px 12px 12px}.ess .fait{font-size:16px}}
+  /* ---- Vœux de fin d'année (demande de JP, 20/12/2026) : encart sobre, masqué automatiquement à partir du 7/01/2027 ---- */
+  .voeux{margin:14px 0 4px;padding:8px 14px;border-left:3px solid var(--ochre);background:rgba(255,182,39,.05);font-size:14px;line-height:1.5;color:var(--ink)}
+  .voeux p{margin:0}
+  .voeux strong{font:600 13px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ochre);margin-right:8px}
+  .voeux .s{color:var(--muted)}
+  .voeux a{color:var(--cyan)}
   html:lang(fr) [data-lang="en"], html:lang(en) [data-lang="fr"]{display:none!important}
 </style>
 </head>
@@ -262,6 +268,10 @@
 
 <main class="wrap">
   <section id="v-dossiers">
+    <aside class="voeux" id="voeux" aria-label="Vœux">
+      <p data-lang="fr"><strong>Bonnes fêtes</strong>Kriseis vous souhaite de belles fêtes de fin d'année. <span class="s">Site jeune, encore en transformation, Kriseis a un objectif simple : informer et recenser, pour suivre l'actualité européenne, la comprendre et l'anticiper. Si ce travail vous est utile, faites-le connaître.</span></p>
+      <p data-lang="en"><strong>Season's greetings</strong>Kriseis wishes you a happy festive season. <span class="s">A young site, still taking shape, Kriseis has a simple aim: to inform and to record, so that European affairs can be followed, understood and anticipated. If you find it useful, please spread the word.</span></p>
+    </aside>
     <div class="kpi" id="kpi" hidden></div>
     <div class="ess" id="ess" hidden></div>
     <div class="frise-h"><h2 style="margin-top:0" data-i18n="h_frise">Prochaines échéances</h2><p id="frise-p">Les 30 prochains jours</p></div>
@@ -522,6 +532,7 @@ function renderTexts(){
   $("map").setAttribute("aria-label", t("m_aria"));
   $("updated").textContent = t("updated") + fmt(DATA.updated);
   renderDoctrine();
+  $("voeux").hidden = new Date() >= new Date(2027,0,7); // vœux masqués à partir du 7 janvier 2027 (heure locale du visiteur)
   renderChiffres();
   renderEssentiel();
   const lastFact = d => d.events.reduce((m,e)=>e.date>m?e.date:m,"");
