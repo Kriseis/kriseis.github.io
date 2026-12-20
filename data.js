@@ -9,7 +9,7 @@
 // essentiel : encadré « L'essentiel » en tête de l'accueil = les points élémentaires du jour, en puces, nombre libre, sans hashtag. t = le fait, dit précisément (sa conséquence vérifiable au besoin, jamais d'opinion) ; src/url/rel = source. Mis à jour à chaque revue et dans la journée quand JP fournit de nouvelles infos. Les échéances de ces dossiers datées du jour ou du lendemain ne sont pas répétées dans « Prochaines échéances ».
 // chiffres : bandeau « Chiffres clés » au-dessus de L'essentiel (validé par JP le 19/12/2026) : v = valeur, t = libellé court, tip = infobulle, src/url/date = source datée. calc "jours" = compteur automatique depuis le 24/02/2022 (jour 1). Les autres chiffres se mettent à jour à la main lors des revues. Pertes militaires : décomptes nominatifs (minimums), estimations en note.
 window.KRISEIS = {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "chiffres": {
     "note": "Tués identifiés : noms recensés un par un, donc des minimums. Estimations des renseignements occidentaux pour la Russie : plus de 600 000 tués (MI6, 05/12/2026), environ 700 000 (OTAN, 07/12/2026).",
     "note_en": "Identified dead: names counted one by one, hence minimums. Western intelligence estimates for Russia: over 600,000 killed (MI6, 05/12/2026), about 700,000 (NATO, 07/12/2026).",
@@ -23,36 +23,35 @@ window.KRISEIS = {
     ]
   },
   "essentiel": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "items": [
       {
-        "t": "Élargissement : le 18 décembre, l'UE ouvre avec l'Ukraine et la Moldavie les deux derniers clusters (transition verte, agriculture et cohésion) ; les négociations portent désormais sur les 33 chapitres pour les deux pays.",
-        "t_en": "Enlargement: on 18 December, the EU opens the last two clusters (green agenda, agriculture and cohesion) with Ukraine and Moldova; negotiations now cover all 33 chapters for both countries.",
-        "src": "Conseil de l'UE",
-        "src_en": "Council of the EU",
-        "rel": "off",
-        "url": "https://www.consilium.europa.eu/en/press/news/20261218-moldova-and-ukraine-accession-conferences/",
-        "dossier": "elargissement"
-      },
-      {
-        "t": "Ukraine : le Kremlin déclare le 17 décembre que les trêves des fêtes (24-26 décembre, 31 décembre-2 janvier, 6-8 janvier) s'appliqueront aussi à la mer Noire, si l'Ukraine n'y frappe pas.",
-        "t_en": "Ukraine: the Kremlin says on 17 December that the holiday truces (24-26 December, 31 December-2 January, 6-8 January) will also apply to the Black Sea, if Ukraine does not strike there.",
-        "src": "The Moscow Times",
+        "t": "Mer Noire : le 18 décembre, des drones frappent trois navires de commerce dans les eaux territoriales roumaines, près de Sulina ; le président Nicușor Dan accuse la Russie de les avoir lancés depuis la Crimée, ce que Moscou dément.",
+        "t_en": "Black Sea: on 18 December, drones strike three merchant ships in Romanian territorial waters near Sulina; President Nicușor Dan accuses Russia of launching them from Crimea, which Moscow denies.",
+        "src": "AP (ABC News)",
         "rel": "press",
-        "url": "https://www.themoscowtimes.com/2026/12/17/reversing-course-kremlin-says-holiday-ceasefire-includes-black-sea-a812550",
+        "url": "https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914",
         "dossier": "guerre-ukraine"
       },
       {
-        "t": "Hybride : le renseignement finlandais (Supo) avertit le 17 décembre que des services russes tentent de détourner, par hameçonnage, les comptes Signal d'agents de l'État et de cadres de la défense.",
-        "t_en": "Hybrid: Finnish intelligence (Supo) warns on 17 December that Russian services are trying to hijack, through phishing, the Signal accounts of government employees and defence managers.",
-        "src": "Supo",
-        "rel": "off",
-        "url": "https://supo.fi/en/-/state-intelligence-gathering-in-messaging-applications-has-increased",
-        "dossier": "hybride"
+        "t": "Ukraine : Volodymyr Zelensky dit le 18 décembre attendre de nouveaux pourparlers tripartites à Abou Dhabi après le Nouvel An et propose un cessez-le-feu continu du 24 décembre au 8 janvier ; pas de signal positif de Moscou à ce stade.",
+        "t_en": "Ukraine: Volodymyr Zelensky says on 18 December he expects new trilateral talks in Abu Dhabi after the New Year and proposes a continuous ceasefire from 24 December to 8 January; no positive signal from Moscow so far.",
+        "src": "Kyiv Post",
+        "rel": "press",
+        "url": "https://www.kyivpost.com/post/93411",
+        "dossier": "guerre-ukraine"
       },
       {
-        "t": "Sanctions : l'UE adopte le 17 décembre son 22e paquet contre la Russie (82 personnes et 81 entités, 64 institutions financières et 74 navires de plus) ; les sanctions économiques sont prolongées pour 36 mois, jusqu'à fin décembre 2029 selon la presse.",
-        "t_en": "Sanctions: the EU adopts its 22nd package against Russia on 17 December (82 individuals and 81 entities, 64 more financial institutions and 74 more vessels); economic sanctions are extended for 36 months, until the end of December 2029 according to the press.",
+        "t": "Dissuasion : la France et la Belgique adoptent le 16 décembre un cadre de coopération bilatérale sur la dissuasion avancée, complémentaire de la mission nucléaire de l'OTAN, après les Pays-Bas et le Danemark début décembre.",
+        "t_en": "Deterrence: France and Belgium adopt on 16 December a framework for bilateral cooperation on forward deterrence, complementary to NATO's nuclear mission, after the Netherlands and Denmark in early December.",
+        "src": "Élysée",
+        "rel": "off",
+        "url": "https://www.elysee.fr/en/emmanuel-macron/2026/12/16/joint-statement-on-strengthening-franco-belgian-cooperation-on-forward-deterrence",
+        "dossier": "dissuasion"
+      },
+      {
+        "t": "Sanctions : l'UE adopte le 17 décembre son 22e paquet contre la Russie (82 personnes et 81 entités, 64 institutions financières et 74 navires de plus) ; selon la décision publiée au Journal officiel, les sanctions économiques courent désormais jusqu'au 19 décembre 2029.",
+        "t_en": "Sanctions: the EU adopts its 22nd package against Russia on 17 December (82 individuals and 81 entities, 64 more financial institutions and 74 more vessels); according to the decision published in the Official Journal, economic sanctions now run until 19 December 2029.",
         "srcs": [
           {
             "src": "Commission européenne",
@@ -61,28 +60,28 @@ window.KRISEIS = {
             "url": "https://finance.ec.europa.eu/news/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17_en"
           },
           {
-            "src": "Eunews",
-            "rel": "press",
-            "url": "https://www.eunews.it/en/2026/12/17/council-formally-approves-22nd-sanctions-package-against-moscow-kallas-pressure-will-continue-for-as-long-as-necessary/"
+            "src": "EUR-Lex",
+            "rel": "off",
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026D2847"
           }
         ],
         "dossier": "sanctions"
       },
       {
-        "t": "Réarmement : la Commission alloue provisoirement les 12,7 milliards d'euros restants de l'instrument SAFE à dix États (Slovaquie 3 Md€, Roumanie 2,6 Md€, Tchéquie 2,34 Md€…) ; 21 États recourent désormais à plus de 141 milliards d'euros de prêts.",
-        "t_en": "Rearmament: the Commission tentatively allocates the remaining €12.7 billion of the SAFE instrument to ten Member States (Slovakia €3bn, Romania €2.6bn, Czechia €2.34bn…); 21 Member States now take up over €141 billion in loans.",
-        "src": "Commission européenne, DG DEFIS",
-        "src_en": "European Commission, DG DEFIS",
+        "t": "Élargissement : le 18 décembre, l'UE ouvre avec l'Ukraine et la Moldavie les deux derniers clusters (transition verte, agriculture et cohésion) ; les négociations portent désormais sur les 33 chapitres pour les deux pays.",
+        "t_en": "Enlargement: on 18 December, the EU opens the last two clusters (green agenda, agriculture and cohesion) with Ukraine and Moldova; negotiations now cover all 33 chapters for both countries.",
+        "src": "Conseil de l'UE",
+        "src_en": "Council of the EU",
         "rel": "off",
-        "url": "https://defence-industry-space.ec.europa.eu/commission-announces-tentative-allocation-remaining-eur127-billion-under-safe-2026-12-17_en",
-        "dossier": "safe"
+        "url": "https://www.consilium.europa.eu/en/press/news/20261218-moldova-and-ukraine-accession-conferences/",
+        "dossier": "elargissement"
       }
     ]
   },
   "nouveaux": [
-    "elargissement",
     "guerre-ukraine",
-    "hybride"
+    "dissuasion",
+    "sanctions"
   ],
   "spots": [
     {
@@ -296,17 +295,16 @@ window.KRISEIS = {
       "s_en": "ACER Russian gas report"
     },
     {
-      "d": "2029-12-31",
-      "k": "ann",
-      "t": "Nouvelle échéance des sanctions économiques de l'UE contre la Russie (fin décembre 2029, selon la presse)",
-      "t_en": "New expiry of EU economic sanctions on Russia (end of December 2029, according to the press)",
+      "d": "2029-12-19",
+      "k": "off",
+      "t": "Échéance des sanctions économiques de l'UE contre la Russie (décision (PESC) 2026/2847)",
+      "t_en": "Expiry of EU economic sanctions on Russia (Decision (CFSP) 2026/2847)",
       "dossier": "sanctions",
-      "src": "Eunews",
-      "url": "https://www.eunews.it/en/2026/12/17/council-formally-approves-22nd-sanctions-package-against-moscow-kallas-pressure-will-continue-for-as-long-as-necessary/",
-      "rel": "press",
+      "src": "EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026D2847",
+      "rel": "off",
       "s": "Échéance des sanctions éco.",
-      "s_en": "Economic sanctions expiry",
-      "approx": true
+      "s_en": "Economic sanctions expiry"
     },
     {
       "d": "2027-09-30",
@@ -375,21 +373,72 @@ window.KRISEIS = {
       "status": "actif",
       "since": "2026-12-16",
       "updated": "2026-12-18",
-      "change": "Le 17 décembre, le Kremlin étend à la mer Noire les trêves des fêtes annoncées par Moscou, sous condition que l'Ukraine n'y frappe pas, après avoir d'abord indiqué le contraire. Le même jour à Bruxelles, Volodymyr Zelensky signe avec l'UE un partenariat stratégique dans l'industrie de défense. Le 16, la coalition antibalistique réunie à l'Élysée fixe un premier tir de l'intercepteur Freyja fin 2026 ou début 2027, et une deuxième étape d'échange ramène 502 soldats ukrainiens (1 002 en deux jours).",
-      "change_en": "On 17 December, the Kremlin extends the holiday truces announced by Moscow to the Black Sea, on condition that Ukraine does not strike there, after first indicating the opposite. The same day in Brussels, Volodymyr Zelensky signs a strategic defence industrial partnership with the EU. On 16 December, the anti-ballistic coalition meeting at the Élysée set a first firing of the Freyja interceptor for late 2026 or early 2027, and a second exchange stage brought home 502 Ukrainian soldiers (1,002 over two days).",
+      "change": "Le 18 décembre, des drones frappent trois navires de commerce dans les eaux territoriales roumaines près de Sulina ; le président roumain accuse la Russie, qui dément. Le même jour, Volodymyr Zelensky dit attendre de nouveaux pourparlers à Abou Dhabi après le Nouvel An et propose un cessez-le-feu continu du 24 décembre au 8 janvier. Le 17 décembre, le Kremlin étend à la mer Noire les trêves des fêtes annoncées par Moscou, sous condition que l'Ukraine n'y frappe pas, après avoir d'abord indiqué le contraire. Le même jour à Bruxelles, Volodymyr Zelensky signe avec l'UE un partenariat stratégique dans l'industrie de défense. Le 16, la coalition antibalistique réunie à l'Élysée fixe un premier tir de l'intercepteur Freyja fin 2026 ou début 2027, et une deuxième étape d'échange ramène 502 soldats ukrainiens (1 002 en deux jours).",
+      "change_en": "On 18 December, drones strike three merchant ships in Romanian territorial waters near Sulina; Romania's president blames Russia, which denies it. The same day, Volodymyr Zelensky says he expects new talks in Abu Dhabi after the New Year and proposes a continuous ceasefire from 24 December to 8 January. On 17 December, the Kremlin extends the holiday truces announced by Moscow to the Black Sea, on condition that Ukraine does not strike there, after first indicating the opposite. The same day in Brussels, Volodymyr Zelensky signs a strategic defence industrial partnership with the EU. On 16 December, the anti-ballistic coalition meeting at the Élysée set a first firing of the Freyja interceptor for late 2026 or early 2027, and a second exchange stage brought home 502 Ukrainian soldiers (1,002 over two days).",
       "watch": [
         "Kaliningrad : redéploiement effectif ou non de troupes russes (projet d'armée de plus de 40 000 hommes selon Kiev)",
         "Étapes suivantes de l'échange de prisonniers (environ 700 personnes de plus avant la fin de l'année, selon Kyiv)",
         "Respect des trêves annoncées par Moscou (24-25 décembre, 31 décembre-2 janvier, 6-8 janvier), y compris en mer Noire selon le Kremlin",
-        "Premier tir de l'intercepteur Freyja (fin 2026 ou début 2027, selon l'Élysée)"
+        "Premier tir de l'intercepteur Freyja (fin 2026 ou début 2027, selon l'Élysée)",
+        "Nouveau cycle de pourparlers tripartites à Abou Dhabi (après le Nouvel An, selon Kyiv ; date à déterminer)",
+        "Mer Noire : nouvelles frappes de drones près des côtes roumaines et réponse de l'OTAN"
       ],
       "watch_en": [
         "Kaliningrad: whether Russian troops are actually redeployed (planned army of over 40,000 according to Kyiv)",
         "Next stages of the prisoner exchange (about 700 more people before the end of the year, according to Kyiv)",
         "Compliance with the truces announced by Moscow (24-25 December, 31 December-2 January, 6-8 January), including in the Black Sea according to the Kremlin",
-        "First firing of the Freyja interceptor (late 2026 or early 2027, according to the Élysée)"
+        "First firing of the Freyja interceptor (late 2026 or early 2027, according to the Élysée)",
+        "New round of trilateral talks in Abu Dhabi (after the New Year, according to Kyiv; date to be determined)",
+        "Black Sea: further drone strikes near the Romanian coast and NATO's response"
       ],
       "events": [
+        {
+          "date": "2026-12-18",
+          "text": "Des drones frappent trois navires de commerce dans les eaux territoriales roumaines, près de Sulina, à l'embouchure du Danube : l'Oris Sofi (Panama, en route vers le port ukrainien d'Izmaïl), le GMA Sultan (Togo) et le Queen B II (Chypre). Incendies à bord, le capitaine de l'Oris Sofi est blessé. Le 19, le président Nicușor Dan affirme que ce sont « sans aucun doute » des drones russes lancés depuis la Crimée ; la Russie dément toute implication. Le ministère roumain de la Défense indique que des F-16 ont abattu le 19 un drone entré dans l'espace aérien roumain.",
+          "text_en": "Drones strike three merchant ships in Romanian territorial waters near Sulina, at the mouth of the Danube: the Oris Sofi (Panama, bound for Ukraine's port of Izmail), the GMA Sultan (Togo) and the Queen B II (Cyprus). Fires broke out on board; the Oris Sofi's captain was injured. On 19 December, President Nicușor Dan says they were \"without a doubt\" Russian drones launched from Crimea; Russia denies any involvement. Romania's defence ministry says F-16s shot down a drone that entered Romanian airspace on 19 December.",
+          "src": "AP (ABC News)",
+          "url": "https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "AP (ABC News)",
+              "rel": "press",
+              "url": "https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914"
+            },
+            {
+              "src": "Kyiv Independent",
+              "rel": "press",
+              "url": "https://kyivindependent.com/drones-strike-3-ships-off-romanias-black-sea-coast/"
+            }
+          ],
+          "ll": [
+            29.66,
+            45.16
+          ],
+          "lieu": "Sulina (Roumanie)",
+          "lieu_en": "Sulina (Romania)"
+        },
+        {
+          "date": "2026-12-18",
+          "text": "Volodymyr Zelensky déclare que Kyiv propose de poursuivre à Abou Dhabi les pourparlers tripartites avec les États-Unis et la Russie et s'attend à une réunion « après les fêtes du Nouvel An », si Washington la soutient. Il indique que l'Ukraine respectera les trêves des fêtes par réciprocité, y compris en mer Noire, et que Kyiv a proposé un cessez-le-feu continu du 24 décembre au 8 janvier, sans signal positif de Moscou à ce stade.",
+          "text_en": "Volodymyr Zelensky says Kyiv proposes continuing the trilateral talks with the United States and Russia in Abu Dhabi and expects a meeting \"after the New Year holidays\", if Washington backs it. He says Ukraine will observe the holiday truces on a reciprocal basis, including in the Black Sea, and that Kyiv has proposed a continuous ceasefire from 24 December to 8 January, with no positive signal from Moscow so far.",
+          "src": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/93411",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "Kyiv Post",
+              "rel": "press",
+              "url": "https://www.kyivpost.com/post/93411"
+            },
+            {
+              "src": "The Defense Post (d'après Ukrinform)",
+              "src_en": "The Defense Post (citing Ukrinform)",
+              "rel": "press",
+              "url": "https://thedefensepost.com/2026/12/19/zelensky-wants-holiday-ceasefires-with-russia-extended-beyond-january-8/"
+            }
+          ]
+        },
         {
           "date": "2026-12-17",
           "text": "Le porte-parole du Kremlin, Dmitri Peskov, déclare à Interfax que les trêves des fêtes s'appliqueront aussi à la mer Noire, « à condition, bien sûr, que l'Ukraine n'y mène aucune frappe ». Plus tôt le même jour, il avait relevé que l'annonce du ministère russe de la Défense ne mentionnait pas la mer Noire.",
@@ -1658,9 +1707,9 @@ window.KRISEIS = {
       "status": "actif",
       "since": "2026-04-23",
       "updated": "2026-12-17",
-      "change": "Le 22e paquet est adopté depuis le 17 décembre, au terme de la procédure écrite : 82 personnes et 81 entités inscrites, 64 institutions financières de plus sous interdiction de transactions, 74 navires de la flotte fantôme de plus, premier usage de l'outil anti-contournement contre des plateformes de cryptoactifs. Les sanctions économiques sont désormais prolongées pour 36 mois, jusqu'à fin décembre 2029 selon la presse.",
+      "change": "Le 22e paquet est adopté depuis le 17 décembre, au terme de la procédure écrite : 82 personnes et 81 entités inscrites, 64 institutions financières de plus sous interdiction de transactions, 74 navires de la flotte fantôme de plus, premier usage de l'outil anti-contournement contre des plateformes de cryptoactifs. Les sanctions économiques sont désormais prolongées pour 36 mois, jusqu'au 19 décembre 2029 selon la décision publiée au Journal officiel.",
       "watch": [
-        "Publication du 22e paquet au Journal officiel de l'UE et date exacte de la nouvelle échéance des sanctions économiques",
+        "Réexamen des sanctions économiques, désormais au moins tous les 12 mois (échéance : 19 décembre 2029)",
         "Restrictions de visa pour l'ensemble des touristes russes : retirées du paquet, à rediscuter plus tard",
         "1er janvier 2027 : l'interdiction de services aux méthaniers s'étend aux navires de pays tiers"
       ],
@@ -1739,6 +1788,15 @@ window.KRISEIS = {
         },
         {
           "date": "2026-12-17",
+          "text": "Publication au Journal officiel de l'UE de la décision (PESC) 2026/2847 : la date d'expiration des sanctions économiques passe du 31 juillet 2027 au 19 décembre 2029 ; les mesures seront réexaminées au moins tous les 12 mois.",
+          "text_en": "Council Decision (CFSP) 2026/2847 is published in the EU Official Journal: the expiry date of economic sanctions moves from 31 July 2027 to 19 December 2029; the measures will be reviewed at least every 12 months.",
+          "src": "EUR-Lex (JO L, 2026/2847)",
+          "src_en": "EUR-Lex (OJ L, 2026/2847)",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026D2847",
+          "rel": "off"
+        },
+        {
+          "date": "2026-12-17",
           "text": "Le Conseil de l'UE adopte formellement le 22e paquet : 82 personnes et 81 entités inscrites (plus de 4 800 au total), interdiction de transactions pour 64 institutions financières supplémentaires, 74 navires de la flotte fantôme de plus (plus de 735), premier recours à l'outil anti-contournement visant les cryptoactifs (plateformes au Kirghizistan), refus de visa aux combattants russes. La durée des sanctions économiques passe de 12 à 36 mois ; elles sont prolongées jusqu'à fin décembre 2029, selon Eunews et LB.ua. « La pression économique de l'Europe se poursuivra aussi longtemps que nécessaire », déclare Kaja Kallas.",
           "text_en": "The EU Council formally adopts the 22nd package: 82 individuals and 81 entities listed (over 4,800 in total), transaction bans on 64 more financial institutions, 74 more shadow-fleet vessels (over 735), first use of the anti-circumvention tool targeting crypto-assets (platforms in Kyrgyzstan), visa refusals for Russian combatants. The duration of economic sanctions goes from 12 to 36 months; they are extended until the end of December 2029, according to Eunews and LB.ua. \"Europe's economic pressure will continue for as long as necessary,\" says Kaja Kallas.",
           "src": "Commission européenne (DG FISMA)",
@@ -1754,9 +1812,9 @@ window.KRISEIS = {
         }
       ],
       "title_en": "EU sanctions against Russia",
-      "change_en": "The 22nd package has been adopted since 17 December, at the end of the written procedure: 82 individuals and 81 entities listed, 64 more financial institutions under transaction bans, 74 more shadow-fleet vessels, first use of the anti-circumvention tool against crypto-asset platforms. Economic sanctions are now extended for 36 months, until the end of December 2029 according to the press.",
+      "change_en": "The 22nd package has been adopted since 17 December, at the end of the written procedure: 82 individuals and 81 entities listed, 64 more financial institutions under transaction bans, 74 more shadow-fleet vessels, first use of the anti-circumvention tool against crypto-asset platforms. Economic sanctions are now extended for 36 months, until 19 December 2029 according to the decision published in the Official Journal.",
       "watch_en": [
-        "Publication of the 22nd package in the EU Official Journal and exact new expiry date of economic sanctions",
+        "Review of economic sanctions, now at least every 12 months (expiry: 19 December 2029)",
         "Visa restrictions on all Russian tourists: dropped from the package, to be discussed later",
         "1 January 2027: the ban on services to LNG carriers extends to third-country vessels"
       ],
@@ -2364,13 +2422,21 @@ window.KRISEIS = {
       "title": "Dissuasion nucléaire européenne",
       "status": "actif",
       "since": "2025-12-10",
-      "updated": "2026-12-14",
-      "change": "Vladimir Poutine affirme que le missile intercontinental Sarmat est en service opérationnel depuis deux mois, sans confirmation indépendante. Le 10 décembre, l'OTAN affichait son soutien à la dissuasion française à l'île Longue.",
+      "updated": "2026-12-16",
+      "change": "Le 16 décembre, la France et la Belgique adoptent un cadre de coopération bilatérale sur la dissuasion avancée, après les Pays-Bas (2 décembre) et le Danemark (3 décembre). Le 13, Vladimir Poutine affirme que le missile intercontinental Sarmat est en service opérationnel depuis deux mois, sans confirmation indépendante. Le 10 décembre, l'OTAN affichait son soutien à la dissuasion française à l'île Longue.",
       "watch": [
         "Nouvelles adhésions et nouveaux groupes de pilotage bilatéraux",
         "Exercices conjoints avec les forces stratégiques françaises"
       ],
       "events": [
+        {
+          "date": "2026-12-16",
+          "text": "Déclaration conjointe franco-belge d'Emmanuel Macron et du Premier ministre Bart De Wever : un cadre de coopération bilatérale sur la dissuasion avancée, dans le respect de l'indépendance de la dissuasion française, complémentaire de la mission nucléaire de l'OTAN, à laquelle la Belgique contribue avec des avions à double capacité.",
+          "text_en": "Franco-Belgian joint statement by Emmanuel Macron and Prime Minister Bart De Wever: a framework for bilateral cooperation on forward deterrence, respecting the independence of the French deterrent and complementary to NATO's nuclear mission, to which Belgium contributes Dual Capable Aircraft.",
+          "src": "Élysée",
+          "url": "https://www.elysee.fr/en/emmanuel-macron/2026/12/16/joint-statement-on-strengthening-franco-belgian-cooperation-on-forward-deterrence",
+          "rel": "off"
+        },
         {
           "date": "2026-12-13",
           "text": "Vladimir Poutine affirme à la télévision d'État que le missile intercontinental lourd Sarmat est en service opérationnel depuis « deux mois ». Ni le lieu ni le nombre de missiles ne sont précisés ; aucune confirmation indépendante. Le développement accuse plusieurs années de retard, avec un essai jugé raté en 2024.",
@@ -2509,7 +2575,7 @@ window.KRISEIS = {
         }
       ],
       "title_en": "European nuclear deterrence",
-      "change_en": "Vladimir Putin claims the Sarmat intercontinental missile has been on combat duty for two months, without independent confirmation. On 10 December, NATO showed its support for French deterrence at Île Longue.",
+      "change_en": "On 16 December, France and Belgium adopt a framework for bilateral cooperation on forward deterrence, after the Netherlands (2 December) and Denmark (3 December). On 13 December, Vladimir Putin claims the Sarmat intercontinental missile has been on combat duty for two months, without independent confirmation. On 10 December, NATO showed its support for French deterrence at Île Longue.",
       "watch_en": [
         "New members and new bilateral steering groups",
         "Joint exercises with French strategic forces"
