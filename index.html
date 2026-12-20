@@ -27,6 +27,40 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon.ico" sizes="32x32">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<!-- Données structurées (schema.org) : aident Google à reconnaître Kriseis, son logo et ses comptes -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://kriseis.eu/#organisation",
+      "name": "Kriseis",
+      "url": "https://kriseis.eu/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://kriseis.eu/apple-touch-icon.png",
+        "width": 180,
+        "height": 180
+      },
+      "description": "Veille européenne : les dossiers qui engagent les Européens, suivis dans la durée (historique daté, sources vérifiées, points à surveiller).",
+      "sameAs": [
+        "https://x.com/KRISEISEU",
+        "https://bsky.app/profile/kriseis.bsky.social",
+        "https://www.linkedin.com/company/147115908"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://kriseis.eu/#site",
+      "name": "Kriseis",
+      "url": "https://kriseis.eu/",
+      "inLanguage": ["fr", "en"],
+      "publisher": { "@id": "https://kriseis.eu/#organisation" }
+    }
+  ]
+}
+</script>
 <meta name="color-scheme" content="dark">
 <!-- Site déjà sombre : demande aux modes nuit des navigateurs (Dark Reader, Brave) de ne pas recolorer la page -->
 <meta name="darkreader-lock">
