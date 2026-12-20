@@ -285,6 +285,7 @@
       <div>
         <h2 data-i18n="h_change">Ce qui a changé</h2>
         <p id="d-change"></p>
+        <div class="prosp" id="d-ech" hidden></div>
         <h2 data-i18n="h_history">Historique</h2>
         <ol class="timeline" id="d-timeline"></ol>
       </div>
@@ -365,7 +366,7 @@
   <section id="v-apropos" hidden>
     <h1 data-i18n="nav_apropos">À propos</h1>
     <div class="prose" data-lang="fr">
-      <p><strong>Ce qu'est Kriseis.</strong> Kriseis suit dans la durée dix dossiers qui engagent la sécurité de l'Europe : guerre en Ukraine, financement de l'Ukraine, sanctions contre la Russie, élargissement, réarmement, sortie des énergies russes, dissuasion nucléaire, résilience, Groenland et menaces hybrides. Pour chacun : ce qui a changé, l'historique daté, les prochaines échéances et une question suivie jusqu'à sa date limite.</p>
+      <p><strong>Ce qu'est Kriseis.</strong> Kriseis suit dans la durée onze dossiers qui engagent la sécurité de l'Europe : guerre en Ukraine, financement de l'Ukraine, sanctions contre la Russie, élargissement, réarmement, sortie des énergies russes, dissuasion nucléaire, résilience, Groenland, menaces hybrides et élections en Europe. Pour chacun : ce qui a changé, l'historique daté, les prochaines échéances et une question suivie jusqu'à sa date limite.</p>
       <p><strong>Pourquoi ce nom.</strong> Kriseis vient du grec κρίσεις, « les crises ». Il fait écho à Jean Monnet, pour qui l'Europe se construit dans les crises.</p>
       <p><strong>Un regard français.</strong> Kriseis est écrit depuis la France, en français et en anglais. La veille part en grande partie de l'actualité française ; chaque fait est ensuite rattaché à sa source primaire, de préférence officielle, européenne ou nationale.</p>
       <p><strong>Qui.</strong> Kriseis est un projet personnel, non professionnel, édité par une personne qui a choisi l'anonymat (voir les <a href="#legal" data-go="legal">mentions légales</a>). À ce jour, il ne reçoit aucun financement et ne contient pas de publicité.</p>
@@ -374,7 +375,7 @@
       <p><strong>Contact.</strong> <a href="mailto:contact@kriseis.eu">contact@kriseis.eu</a>. Toute correction apparaît dans l'historique du dossier concerné.</p>
     </div>
     <div class="prose" data-lang="en">
-      <p><strong>What Kriseis is.</strong> Kriseis tracks, over time, ten files that shape Europe's security: the war in Ukraine, funding for Ukraine, sanctions on Russia, enlargement, rearmament, the exit from Russian energy, nuclear deterrence, resilience, Greenland and hybrid threats. Each file shows what has changed, a dated history, upcoming deadlines and a question followed until its deadline.</p>
+      <p><strong>What Kriseis is.</strong> Kriseis tracks, over time, eleven files that shape Europe's security: the war in Ukraine, funding for Ukraine, sanctions on Russia, enlargement, rearmament, the exit from Russian energy, nuclear deterrence, resilience, Greenland, hybrid threats and elections in Europe. Each file shows what has changed, a dated history, upcoming deadlines and a question followed until its deadline.</p>
       <p><strong>Why the name.</strong> Kriseis comes from the Greek κρίσεις, "crises". It echoes Jean Monnet's view that Europe is built through crises.</p>
       <p><strong>A view from France.</strong> Kriseis is written from France, in French and English. Its watch starts largely from French news; every fact is then linked to its primary source, preferably official, European or national.</p>
       <p><strong>Who.</strong> Kriseis is a personal, non-professional project by a publisher who has chosen to remain anonymous (see the <a href="#legal" data-go="legal">legal notice</a>). To date, it has no funding and no advertising.</p>
@@ -428,7 +429,7 @@
 <noscript><p class="wrap" style="color:#ffb627">Ce site a besoin de JavaScript pour afficher les dossiers. / This site needs JavaScript to display the files.</p></noscript>
 
 
-<script src="data.js?v=20261220a"></script>
+<script src="data.js?v=20261220b"></script>
 <script src="carte-fond.js?v=20261210a"></script>
 <script>
 const DATA = window.KRISEIS;
@@ -445,7 +446,7 @@ const I18N = {
       h_situation:"Situation Europe", lead_home:"Les dossiers qui engagent les Européens, suivis dans la durée : ce qui a changé, l'historique daté et les sources. Les plus récents d'abord.",
       h_map:"Carte des dossiers", lead_map:"Carte mise à jour chaque jour. Chaque dossier a son point, placé sur un lieu qui le symbolise (celui des menaces hybrides suit le dernier incident) ; quelques lieux à suivre ont leur propre point. Points clignotants : nouveautés de la dernière mise à jour. Cliquez pour ouvrir le dossier.", m_none:"Aucun dossier à afficher.",
       mnote:"Fond Natural Earth (domaine public). Frontières selon le droit international : Crimée rattachée à l'Ukraine.", h_dossiers:"Dossiers suivis",
-      back:"← Tous les dossiers", h_change:"Ce qui a changé", h_history:"Historique", h_onmap:"Sur la carte", onmap_p:"Pays concernés, repères et encadrés datés.", onmap_btn:"Voir sur la carte →",
+      back:"← Tous les dossiers", h_change:"Ce qui a changé", h_history:"Historique", h_ech:"Échéances", h_onmap:"Sur la carte", onmap_p:"Pays concernés, repères et encadrés datés.", onmap_btn:"Voir sur la carte →",
       h_ess:"L'essentiel", ess_src:"Source :", ess_more:"Le détail, les sources et l'historique sont dans chaque dossier ci-dessous.", h_frise:"Prochaines échéances", frise_p:"Les 30 prochains jours", ech_note:"~ : date annoncée ou approximative. Cliquer pour ouvrir le dossier.", today:"aujourd'hui", h_watch:"Points à surveiller", h_prosp:"Prospective", p_q:"Question suivie", p_dates:"Échéances", p_scen:"Scénarios", p_bilan:"Résultat",
       p_open:"Issue vérifiée et publiée ici après le {d}.", p_yes:"Oui", p_no:"Non", p_tbd:"à déterminer", p_about:"vers le ",
       k_off:"officielle", k_ann:"annoncée", k_ind:"indicative", k_tbd:"à déterminer", h_rel:"Repères de fiabilité",
@@ -461,7 +462,7 @@ const I18N = {
       h_situation:"Europe situation", lead_home:"The files that matter to Europeans, tracked over time: what has changed, dated history and sources. Most recent first.",
       h_map:"Map of the files", lead_map:"Map updated daily. Each file has its own point, placed on a location that stands for it (the hybrid threats point follows the latest incident); a few places to watch have their own point. Blinking points: new in the latest update. Click to open the file.", m_none:"No file to display.",
       mnote:"Natural Earth base map (public domain). Borders according to international law: Crimea shown as part of Ukraine.", h_dossiers:"Tracked files",
-      back:"← All files", h_change:"What has changed", h_history:"History", h_onmap:"On the map", onmap_p:"Countries concerned, markers and dated boxes.", onmap_btn:"View on the map →",
+      back:"← All files", h_change:"What has changed", h_history:"History", h_ech:"Upcoming dates", h_onmap:"On the map", onmap_p:"Countries concerned, markers and dated boxes.", onmap_btn:"View on the map →",
       h_ess:"At a glance", ess_src:"Source:", ess_more:"Details, sources and history are in each file below.", h_frise:"Coming up", frise_p:"The next 30 days", ech_note:"~: announced or approximate date. Click to open the file.", today:"today", h_watch:"Points to watch", h_prosp:"Foresight", p_q:"Tracked question", p_dates:"Upcoming dates", p_scen:"Scenarios", p_bilan:"Outcome",
       p_open:"Outcome checked and published here after {d}.", p_yes:"Yes", p_no:"No", p_tbd:"to be determined", p_about:"around ",
       k_off:"official", k_ann:"announced", k_ind:"indicative", k_tbd:"to be determined", h_rel:"Reliability labels",
@@ -509,6 +510,7 @@ const ICONS = {
   "hybride":'<path d="M2 12h6M16 12h6"/><path d="M13 5l-3.5 7h4L10 19" />',
   "guerre":'<path d="M4 4l11 11M12.5 17.5l5-5M15 15l4.5 4.5"/><path d="M20 4L9 15M6.5 12.5l5 5M9 15l-4.5 4.5"/><circle cx="20" cy="20" r=".8"/><circle cx="4" cy="20" r=".8"/>',
   "guerre-ukraine":'<path d="M4 4l11 11M12.5 17.5l5-5M15 15l4.5 4.5"/><path d="M20 4L9 15M6.5 12.5l5 5M9 15l-4.5 4.5"/><circle cx="20" cy="20" r=".8"/><circle cx="4" cy="20" r=".8"/>',
+  "elections":'<path d="M4 12h16v8H4z"/><path d="M8 12V4h8v8"/><path d="M10 8l1.5 1.5L14 7"/>',
   "groenland":'<path d="M2 14h20"/><path d="M5 14l3.5-7 3 4 2-2.5L19 14"/><path d="M7 14l2 5h6l2-5" stroke-dasharray="2 2"/>'
 };
 const icon = id => ICONS[id] ? `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true">${ICONS[id]}</svg>` : "";
@@ -622,17 +624,18 @@ function clear(g){ while(g.firstChild) g.removeChild(g.firstChild); }
 // Points fixes et distincts par dossier (18/12/2026, à la demande de JP : les points ne doivent plus s'empiler à Bruxelles).
 // Guerre : front du Donbass ; financement : Kyiv ; élargissement : Chișinău ; SAFE : Bruxelles ; sanctions : Moscou ;
 // énergies russes : Budapest (dernier gros importateur) ; dissuasion : Île Longue ; résilience : Paris ; Groenland : Narsarsuaq.
-const PTS={"guerre-ukraine":[37.6,48.4],"ukraine-financement":[30.52,50.45],"elargissement":[28.86,47.01],"safe":[4.38,50.84],"sanctions":[37.62,55.75],"energie-russe":[19.04,47.50],"dissuasion":[-4.509,48.307],"resilience":[2.35,48.86],"groenland":[-45.43,61.16],"hybride":[19.5,57.5]};
+const PTS={"guerre-ukraine":[37.6,48.4],"ukraine-financement":[30.52,50.45],"elargissement":[28.86,47.01],"safe":[4.38,50.84],"sanctions":[37.62,55.75],"energie-russe":[19.04,47.50],"dissuasion":[-4.509,48.307],"resilience":[2.35,48.86],"groenland":[-45.43,61.16],"hybride":[19.5,57.5],"elections":[13.38,52.52]};
+// Élections : point fixe à Berlin (zone libre de la carte ; un point mobile sortait du cadre à Athènes).
 // Seul le dossier hybride suit le lieu de son dernier incident (events[].ll), qui change d'un fait à l'autre.
 const PT_DYN={"hybride":1};
-const PT_LEFT={"dissuasion":1,"hybride":1,"ukraine-financement":1,"energie-russe":1};
+const PT_LEFT={"dissuasion":1,"hybride":1,"ukraine-financement":1,"energie-russe":1,"elections":1};
 // Décalage vertical du libellé, en hauteurs de police (évite un chevauchement entre libellés voisins).
 const PT_DY={};
 // Sur mobile (libellés plus grands) : financement au-dessus de son point, guerre en dessous.
 const PT_DY_N={"ukraine-financement":-1.1,"guerre-ukraine":1};
 const PT_LEFT_N={"safe":1};
-const SHORT={"guerre-ukraine":"Guerre en Ukraine","ukraine-financement":"Financement de l'Ukraine","elargissement":"Élargissement","safe":"Réarmement (SAFE)","sanctions":"Sanctions","energie-russe":"Énergies russes","dissuasion":"Dissuasion","resilience":"Résilience","groenland":"Groenland","hybride":"Menaces hybrides"};
-const SHORT_EN={"guerre-ukraine":"War in Ukraine","ukraine-financement":"Ukraine funding","elargissement":"Enlargement","safe":"Rearmament (SAFE)","sanctions":"Sanctions","energie-russe":"Russian energy","dissuasion":"Deterrence","resilience":"Resilience","groenland":"Greenland","hybride":"Hybrid threats"};
+const SHORT={"guerre-ukraine":"Guerre en Ukraine","ukraine-financement":"Financement de l'Ukraine","elargissement":"Élargissement","safe":"Réarmement (SAFE)","sanctions":"Sanctions","energie-russe":"Énergies russes","dissuasion":"Dissuasion","resilience":"Résilience","groenland":"Groenland","hybride":"Menaces hybrides","elections":"Élections"};
+const SHORT_EN={"guerre-ukraine":"War in Ukraine","ukraine-financement":"Ukraine funding","elargissement":"Enlargement","safe":"Rearmament (SAFE)","sanctions":"Sanctions","energie-russe":"Russian energy","dissuasion":"Deterrence","resilience":"Resilience","groenland":"Greenland","hybride":"Hybrid threats","elections":"Elections"};
 // Mise à jour quotidienne (15/12/2026) : tous les dossiers ont un point ; seuls les nouveaux clignotent.
 // Nouveauté = dossier listé dans DATA.nouveaux (écrit à chaque mise à jour quotidienne) ;
 // à défaut, dossier dont le dernier fait date du jour de la mise à jour ou de la veille.
@@ -712,7 +715,19 @@ function fillDossier(d){
   $("d-mapbox").hidden = true;
   const tr = d.trackers||[]; $("d-track").hidden = !tr.length;
   $("d-track-list").innerHTML = tr.map(x=>`<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a><br><span class="muted" style="font-size:13px">${esc(L(x,"t"))}</span></li>`).join("");
+  fillEch(d);
   fillProsp(d.prospective);
+}
+// Échéances d'un dossier (dossier Élections, 20/12/2026) : lignes propres au dossier (d.echeances) + agenda rattaché ; dates passées masquées.
+function fillEch(d){
+  const box = $("d-ech");
+  if (!d.echeances){ box.hidden = true; box.innerHTML = ""; return; }
+  const n = new Date(), today = `${n.getFullYear()}-${String(n.getMonth()+1).padStart(2,"0")}-${String(n.getDate()).padStart(2,"0")}`;
+  const rows = [...d.echeances, ...(DATA.agenda||[]).filter(x=>x.dossier===d.id)]
+    .filter(x=>!x.d || (x.d2||x.d)>=today)
+    .sort((a,b)=>(a.d||"9999").localeCompare(b.d||"9999"));
+  box.hidden = !rows.length;
+  box.innerHTML = `<h2>${t("h_ech")}</h2><div class="scroll"><table>${rows.map(x=>`<tr><td>${esc(L(x,"dtxt")||pDate(x))} <span class="rel k-${x.k}">${t("k_"+x.k)}</span></td><td>${esc(typo(L(x,"t")))}${x.url?`<div class="src">${srcHtml({...x, src:L(x,"src")})}</div>`:""}</td></tr>`).join("")}</table></div>`;
 }
 // Frise : règle des 30 prochains jours, intitulés courts en biais. Même date = un seul repère.
 // Fenêtre élargie (120 jours au plus) s'il y a moins de 3 échéances ; les dates passées disparaissent d'elles-mêmes.

@@ -7,6 +7,7 @@
 // Bilingue : chaque texte français a son équivalent anglais dans un champ suffixé _en (title_en, change_en, watch_en, text_en, name_en, t_en) ; dans la légende : [style, "texte FR", "texte EN"]. Toute nouvelle entrée doit fournir les deux langues ; à défaut, le site affiche le français.
 // spots : repères ponctuels sur la carte (lieu à suivre), rattachés à un dossier : label/label_en (libellé), lieu/lieu_en (infobulle), ll [lon, lat], nouveau (clignote). À retirer quand le sujet retombe.
 // essentiel : encadré « L'essentiel » en tête de l'accueil = les points élémentaires du jour, en puces, nombre libre, sans hashtag. t = le fait, dit précisément (sa conséquence vérifiable au besoin, jamais d'opinion) ; src/url/rel = source. Mis à jour à chaque revue et dans la journée quand JP fournit de nouvelles infos. Les échéances de ces dossiers datées du jour ou du lendemain ne sont pas répétées dans « Prochaines échéances ».
+// dossiers[].echeances (facultatif, dossier Élections, 20/12/2026) : tableau « Échéances » de la page du dossier = ces lignes + les échéances de l'agenda rattachées au dossier ; mêmes champs que l'agenda (d, d2, k, t/t_en, src, url, rel) ; dtxt/dtxt_en remplace la date affichée (fenêtre, saison), d ne sert alors qu'au tri ; d null = à déterminer. Les dates passées disparaissent d'elles-mêmes.
 // chiffres : bandeau « Chiffres clés » au-dessus de L'essentiel (validé par JP le 19/12/2026) : v = valeur, t = libellé court, tip = infobulle, src/url/date = source datée. calc "jours" = compteur automatique depuis le 24/02/2022 (jour 1). Les autres chiffres se mettent à jour à la main lors des revues. Pertes militaires : décomptes nominatifs (minimums), estimations en note.
 window.KRISEIS = {
   "updated": "2026-12-20",
@@ -79,6 +80,7 @@ window.KRISEIS = {
     ]
   },
   "nouveaux": [
+    "elections",
     "guerre-ukraine",
     "dissuasion",
     "sanctions"
@@ -197,6 +199,18 @@ window.KRISEIS = {
       "s_en": "IMF: $1.6bn"
     },
     {
+      "d": "2026-12-23",
+      "k": "off",
+      "t": "Espagne : sessions constitutives des nouvelles Cortes, avant les consultations du roi et l'investiture",
+      "t_en": "Spain: constituent sessions of the new Cortes, ahead of the King's consultations and the investiture",
+      "dossier": "elections",
+      "src": "La Moncloa",
+      "url": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2026/20261005-referencia-convocatoria-elecciones.aspx",
+      "rel": "off",
+      "s": "Cortes espagnoles",
+      "s_en": "Spanish Cortes"
+    },
+    {
       "d": "2026-12-24",
       "k": "ann",
       "t": "Trêve annoncée par Moscou : suspension des frappes du 24/12 à 0 h 01 au 26/12 à 0 h 01 (heure de Moscou)",
@@ -259,11 +273,36 @@ window.KRISEIS = {
       "d2": "2027-01-08"
     },
     {
+      "d": "2027-01-30",
+      "k": "off",
+      "t": "Allemagne : l'Assemblée fédérale élit le président de la République fédérale",
+      "t_en": "Germany: the Federal Convention elects the Federal President",
+      "dossier": "elections",
+      "src": "Bundestag",
+      "url": "https://www.bundestag.de/presse/pressemitteilungen/2026/pm-260226-bundesversammlung-1150358",
+      "rel": "off",
+      "s": "Président allemand",
+      "s_en": "German president"
+    },
+    {
+      "d": "2027-03-07",
+      "k": "off",
+      "t": "Estonie : élections législatives (Riigikogu), vote électronique anticipé du 1er au 6 mars",
+      "t_en": "Estonia: general election (Riigikogu), early e-voting from 1 to 6 March",
+      "dossier": "elections",
+      "src": "Commission électorale estonienne",
+      "src_en": "Estonian Electoral Commission",
+      "url": "https://www.valimised.ee/en/riigikogu-elections-2027",
+      "rel": "off",
+      "s": "Législatives estoniennes",
+      "s_en": "Estonian election"
+    },
+    {
       "d": "2027-04-18",
       "k": "off",
       "t": "Présidentielle française, premier tour",
       "t_en": "French presidential election, first round",
-      "dossier": "dissuasion",
+      "dossier": "elections",
       "src": "info.gouv.fr",
       "url": "https://www.info.gouv.fr/actualite/presidentielle-2027-date-a-retenir-et-informations-cles",
       "rel": "off",
@@ -271,11 +310,24 @@ window.KRISEIS = {
       "s_en": "French election, 1st round"
     },
     {
+      "d": "2027-04-18",
+      "k": "off",
+      "t": "Finlande : élections législatives (vote anticipé du 7 au 13 avril)",
+      "t_en": "Finland: general election (early voting from 7 to 13 April)",
+      "dossier": "elections",
+      "src": "Ville d'Helsinki",
+      "src_en": "City of Helsinki",
+      "url": "https://www.hel.fi/en/decision-making/get-involved/elections-and-voting/parliamentary-elections-2027",
+      "rel": "off",
+      "s": "Législatives finlandaises",
+      "s_en": "Finnish election"
+    },
+    {
       "d": "2027-05-02",
       "k": "off",
       "t": "Présidentielle française, second tour",
       "t_en": "French presidential election, second round",
-      "dossier": "dissuasion",
+      "dossier": "elections",
       "src": "info.gouv.fr",
       "url": "https://www.info.gouv.fr/actualite/presidentielle-2027-date-a-retenir-et-informations-cles",
       "rel": "off",
@@ -293,6 +345,19 @@ window.KRISEIS = {
       "rel": "off",
       "s": "Rapport ACER gaz russe",
       "s_en": "ACER Russian gas report"
+    },
+    {
+      "d": "2027-09-25",
+      "k": "ann",
+      "t": "Slovaquie : élections législatives, date annoncée par le président du Parlement, Richard Raši",
+      "t_en": "Slovakia: general election, date announced by the Speaker, Richard Raši",
+      "dossier": "elections",
+      "src": "Edition.mv (d'après STVR)",
+      "src_en": "Edition.mv (via STVR)",
+      "url": "https://edition.mv/world/55210",
+      "rel": "press",
+      "s": "Législatives slovaques",
+      "s_en": "Slovak election"
     },
     {
       "d": "2029-12-19",
@@ -357,6 +422,179 @@ window.KRISEIS = {
     }
   ],
   "dossiers": [
+    {
+      "id": "elections",
+      "zones": [],
+      "places": [],
+      "title": "Élections en Europe",
+      "title_en": "Elections in Europe",
+      "status": "actif",
+      "since": "2026-12-20",
+      "updated": "2026-12-20",
+      "change": "L'Espagne n'a pas encore de gouvernement après les législatives du 29 novembre : les nouvelles Cortes se réunissent le 23 décembre. En Estonie, à trois mois des législatives du 7 mars, Kristen Michal renonce le 14 décembre à briguer un nouveau mandat de Premier ministre. En Grèce, Kyriakos Mitsotakis annonce le 15 décembre des élections au printemps 2027.",
+      "change_en": "Spain still has no government after the general election of 29 November: the new Cortes meet on 23 December. In Estonia, three months before the general election of 7 March, Kristen Michal says on 14 December he will not seek a new term as prime minister. In Greece, Kyriakos Mitsotakis announces on 15 December an election in spring 2027.",
+      "watch": [
+        "Investiture d'Alberto Núñez Feijóo en Espagne et position de Vox",
+        "Nouvelle prolongation, ou non, de la loi martiale en Ukraine avant le 29 janvier",
+        "Date exacte des législatives grecques, polonaises et italiennes",
+        "Ingérences étrangères signalées pendant les campagnes (voir le dossier Menaces hybrides)"
+      ],
+      "watch_en": [
+        "Investiture of Alberto Núñez Feijóo in Spain and Vox's position",
+        "Whether martial law in Ukraine is extended again before 29 January",
+        "Exact dates of the Greek, Polish and Italian general elections",
+        "Foreign interference reported during the campaigns (see the Hybrid threats file)"
+      ],
+      "echeances": [
+        {
+          "d": "2027-01-15",
+          "d2": "2027-01-20",
+          "k": "ann",
+          "t": "Espagne : débat d'investiture d'Alberto Núñez Feijóo souhaité par le président du Sénat, Pedro Rollán (« calendrier ambitieux »)",
+          "t_en": "Spain: investiture debate for Alberto Núñez Feijóo hoped for by Senate President Pedro Rollán (\"an ambitious timing\")",
+          "src": "Infobae (d'après Europa Press)",
+          "src_en": "Infobae (via Europa Press)",
+          "url": "https://www.infobae.com/espana/2026/12/04/el-presidente-del-senado-pone-fecha-en-el-calendario-para-la-investidura-de-feijoo-confio-que-entre-el-15-20-de-enero-es-un-timing-ambicioso/",
+          "rel": "press"
+        },
+        {
+          "d": "2027-01-29",
+          "k": "off",
+          "t": "Ukraine : fin de la loi martiale en vigueur, sauf nouvelle prolongation. La loi ukrainienne interdit toute élection présidentielle tant qu'elle s'applique",
+          "t_en": "Ukraine: current martial law ends unless extended again. Ukrainian law bars any presidential election while it applies",
+          "src": "Verkhovna Rada (portail officiel)",
+          "src_en": "Verkhovna Rada (official portal)",
+          "url": "https://www.rada.gov.ua/news/news_fr/276211.html",
+          "rel": "off"
+        },
+        {
+          "d": "2027-04-01",
+          "dtxt": "Printemps 2027",
+          "dtxt_en": "Spring 2027",
+          "k": "ann",
+          "t": "Grèce : législatives au printemps, selon Kyriakos Mitsotakis (15/12/2026) ; jour non fixé",
+          "t_en": "Greece: general election in spring, according to Kyriakos Mitsotakis (15/12/2026); day not set",
+          "src": "Greek Reporter",
+          "url": "https://greekreporter.com/2026/12/15/greece-elections-spring-mitsotakis/",
+          "rel": "press"
+        },
+        {
+          "d": "2027-10-17",
+          "d2": "2027-11-11",
+          "dtxt": "17/10-11/11/2027",
+          "k": "ind",
+          "t": "Pologne : législatives, à une date choisie par le président Karol Nawrocki dans cette fenêtre (sauf élections anticipées)",
+          "t_en": "Poland: general election, on a date chosen by President Karol Nawrocki within this window (barring a snap election)",
+          "src": "Notes from Poland",
+          "url": "https://notesfrompoland.com/2026/10/15/everything-you-need-to-know-one-year-ahead-of-polands-parliamentary-elections/",
+          "rel": "press"
+        },
+        {
+          "d": "2027-12-22",
+          "dtxt": "D'ici décembre 2027",
+          "dtxt_en": "By December 2027",
+          "k": "ind",
+          "t": "Italie : législatives au plus tard en décembre (fin de la législature le 13/10/2027) ; jour non fixé",
+          "t_en": "Italy: general election by December at the latest (parliament's term ends on 13/10/2027); day not set",
+          "src": "TuttoItalia",
+          "url": "https://www.tuttoitalia.ch/news/elections-in-italy-in-2027-and-2028-all-the-dates-that-matter-to-italians-abroad",
+          "rel": "press"
+        },
+        {
+          "d": null,
+          "k": "tbd",
+          "t": "Ukraine : élection présidentielle (reportée depuis 2024 en raison de la loi martiale)",
+          "t_en": "Ukraine: presidential election (postponed since 2024 because of martial law)"
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-02-26",
+          "text": "La présidente du Bundestag, Julia Klöckner, convoque la 18e Assemblée fédérale le samedi 30 janvier 2027 pour élire le successeur de Frank-Walter Steinmeier à la présidence de l'Allemagne.",
+          "text_en": "Bundestag President Julia Klöckner convenes the 18th Federal Convention on Saturday 30 January 2027 to elect Frank-Walter Steinmeier's successor as President of Germany.",
+          "src": "Bundestag",
+          "url": "https://www.bundestag.de/presse/pressemitteilungen/2026/pm-260226-bundesversammlung-1150358",
+          "rel": "off",
+          "ll": [
+            13.38,
+            52.52
+          ],
+          "lieu": "Berlin",
+          "lieu_en": "Berlin"
+        },
+        {
+          "date": "2026-10-25",
+          "text": "Le président du Parlement slovaque, Richard Raši, annonce des législatives le 25 septembre 2027, selon la radio-télévision publique STVR.",
+          "text_en": "The Speaker of the Slovak parliament, Richard Raši, announces a general election on 25 September 2027, according to public broadcaster STVR.",
+          "src": "Edition.mv (d'après STVR)",
+          "src_en": "Edition.mv (via STVR)",
+          "url": "https://edition.mv/world/55210",
+          "rel": "press",
+          "ll": [
+            17.11,
+            48.15
+          ],
+          "lieu": "Bratislava",
+          "lieu_en": "Bratislava"
+        },
+        {
+          "date": "2026-10-26",
+          "text": "La Rada ukrainienne prolonge la loi martiale et la mobilisation de 90 jours, jusqu'au 29 janvier 2027 (293 voix pour la loi martiale). La loi ukrainienne interdit l'élection présidentielle tant que la loi martiale s'applique.",
+          "text_en": "Ukraine's Rada extends martial law and mobilisation by 90 days, until 29 January 2027 (293 votes for martial law). Ukrainian law bars the presidential election while martial law applies.",
+          "src": "Ukrainska Pravda",
+          "url": "https://www.pravda.com.ua/eng/news/2026/10/26/8059735/",
+          "rel": "press",
+          "ll": [
+            30.52,
+            50.45
+          ],
+          "lieu": "Kyiv",
+          "lieu_en": "Kyiv"
+        },
+        {
+          "date": "2026-11-29",
+          "text": "Législatives anticipées en Espagne : le Parti populaire obtient 132 sièges, le PSOE 116 et Vox 52 (sur 350). Sans majorité, Alberto Núñez Feijóo a besoin de Vox ; Pedro Sánchez reste chef du gouvernement par intérim.",
+          "text_en": "Snap general election in Spain: the People's Party wins 132 seats, PSOE 116 and Vox 52 (out of 350). Without a majority, Alberto Núñez Feijóo needs Vox; Pedro Sánchez remains acting prime minister.",
+          "src": "LSE European Politics",
+          "url": "https://blogs.lse.ac.uk/europpblog/2026/12/01/what-happened-in-spains-2026-general-election/",
+          "rel": "analyse",
+          "ll": [
+            -3.7,
+            40.42
+          ],
+          "lieu": "Madrid",
+          "lieu_en": "Madrid"
+        },
+        {
+          "date": "2026-12-14",
+          "text": "Estonie : le Premier ministre Kristen Michal annonce qu'il ne sera pas le candidat de son Parti de la réforme au poste de Premier ministre aux législatives de mars 2027 ; l'ancien ministre des Affaires étrangères Urmas Paet le remplace. Le parti est en retrait dans les sondages.",
+          "text_en": "Estonia: Prime Minister Kristen Michal says he will not be his Reform Party's candidate for prime minister in the March 2027 general election; former foreign minister Urmas Paet replaces him. The party is trailing in the polls.",
+          "src": "Reuters (The Star)",
+          "url": "https://www.thestar.com.my/news/world/2026/12/14/estonia039s-prime-minister-michal-says-he-won039t-seek-new-term-as-pm-in-2027-election",
+          "rel": "press",
+          "ll": [
+            24.75,
+            59.44
+          ],
+          "lieu": "Tallinn",
+          "lieu_en": "Tallinn"
+        },
+        {
+          "date": "2026-12-15",
+          "text": "Grèce : devant le Parlement, à l'issue du débat budgétaire, Kyriakos Mitsotakis annonce des élections législatives au printemps 2027 et écarte un scrutin anticipé.",
+          "text_en": "Greece: in parliament, at the close of the budget debate, Kyriakos Mitsotakis announces a general election in spring 2027 and rules out an early vote.",
+          "src": "Greek Reporter",
+          "url": "https://greekreporter.com/2026/12/15/greece-elections-spring-mitsotakis/",
+          "rel": "press",
+          "ll": [
+            23.73,
+            37.98
+          ],
+          "lieu": "Athènes",
+          "lieu_en": "Athens"
+        }
+      ]
+    },
     {
       "id": "guerre-ukraine",
       "zones": [],
