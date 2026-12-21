@@ -10,7 +10,7 @@
 // dossiers[].echeances (facultatif, dossier Élections, 20/12/2026) : tableau « Échéances » de la page du dossier = ces lignes + les échéances de l'agenda rattachées au dossier ; mêmes champs que l'agenda (d, d2, k, t/t_en, src, url, rel) ; dtxt/dtxt_en remplace la date affichée (fenêtre, saison), d ne sert alors qu'au tri ; d null = à déterminer. Les dates passées disparaissent d'elles-mêmes.
 // chiffres : bandeau « Chiffres clés » au-dessus de L'essentiel (validé par JP le 19/12/2026) : v = valeur, t = libellé court, tip = infobulle, src/url/date = source datée. calc "jours" = compteur automatique depuis le 24/02/2022 (jour 1). Les autres chiffres sont vérifiés CHAQUE JOUR par la revue quotidienne auprès de leur source primaire (dernière vérification complète : 21/12/2026) ; date = date réelle de la donnée, jamais la date de vérification. Pertes militaires : décomptes nominatifs (minimums), estimations en note.
 window.KRISEIS = {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "chiffres": {
     "note": "Tués identifiés : noms recensés un par un, donc des minimums. Estimations des renseignements occidentaux pour la Russie : plus de 600 000 tués (MI6, 05/12/2026), environ 700 000 (OTAN, 07/12/2026).",
     "note_en": "Identified dead: names counted one by one, hence minimums. Western intelligence estimates for Russia: over 600,000 killed (MI6, 05/12/2026), about 700,000 (NATO, 07/12/2026).",
@@ -24,8 +24,33 @@ window.KRISEIS = {
     ]
   },
   "essentiel": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "items": [
+      {
+        "t": "Crimée : le 20 décembre, l'Ukraine attaque de nouveau le pont de Kertch, la deuxième fois en trois jours ; l'administration installée par Moscou fait état de plus de 200 drones et missiles et suspend le trafic. Dégâts non vérifiables de façon indépendante.",
+        "t_en": "Crimea: on 20 December, Ukraine again attacks the Kerch bridge, the second time in three days; the Moscow-installed administration reports more than 200 drones and missiles and suspends traffic. Damage cannot be independently verified.",
+        "src": "ABC News (AFP)",
+        "rel": "press",
+        "url": "https://www.abc.net.au/news/2026-12-21/ukraine-hits-crimea-bridge-again/107522344",
+        "dossier": "guerre-ukraine"
+      },
+      {
+        "t": "Serbie : selon le New York Times (19 décembre), le renseignement américain attribue au GRU russe les explosions du 12 décembre à l'usine d'explosifs de Barič (au moins 16 morts) ; Belgrade n'a pas annoncé de cause et n'exclut pas un sabotage.",
+        "t_en": "Serbia: according to the New York Times (19 December), US intelligence attributes to Russia's GRU the 12 December explosions at the Barič explosives plant (at least 16 dead); Belgrade has not announced a cause and does not rule out sabotage.",
+        "src": "Vreme (d'après le New York Times)",
+        "src_en": "Vreme (citing the New York Times)",
+        "rel": "claim",
+        "url": "https://vreme.com/en/vesti/njujork-tajms-gru-odgovoran-za-eksplozije-u-baricu/",
+        "dossier": "hybride"
+      },
+      {
+        "t": "Énergie : l'interdiction du GNL russe sous contrat à long terme entre en vigueur le 1er janvier 2027 ; selon le CREA, les importations de GNL russe de l'UE ont bondi de 84 % en novembre sur un mois.",
+        "t_en": "Energy: the ban on Russian LNG under long-term contracts takes effect on 1 January 2027; according to CREA, EU imports of Russian LNG jumped 84% month on month in November.",
+        "src": "CREA",
+        "rel": "analyse",
+        "url": "https://energyandcleanair.org/november-2026-monthly-analysis-of-russian-fossil-fuel-exports-and-sanctions/",
+        "dossier": "energie-russe"
+      },
       {
         "t": "Mer Noire : le 18 décembre, des drones frappent trois navires de commerce dans les eaux territoriales roumaines, près de Sulina ; le président Nicușor Dan accuse la Russie de les avoir lancés depuis la Crimée, ce que Moscou dément.",
         "t_en": "Black Sea: on 18 December, drones strike three merchant ships in Romanian territorial waters near Sulina; President Nicușor Dan accuses Russia of launching them from Crimea, which Moscow denies.",
@@ -80,10 +105,9 @@ window.KRISEIS = {
     ]
   },
   "nouveaux": [
-    "elections",
     "guerre-ukraine",
-    "dissuasion",
-    "sanctions"
+    "hybride",
+    "energie-russe"
   ],
   "spots": [
     {
@@ -610,9 +634,9 @@ window.KRISEIS = {
       "title_en": "War in Ukraine",
       "status": "actif",
       "since": "2026-12-16",
-      "updated": "2026-12-18",
-      "change": "Le 18 décembre, des drones frappent trois navires de commerce dans les eaux territoriales roumaines près de Sulina ; le président roumain accuse la Russie, qui dément. Le même jour, Volodymyr Zelensky dit attendre de nouveaux pourparlers à Abou Dhabi après le Nouvel An et propose un cessez-le-feu continu du 24 décembre au 8 janvier. Le 17 décembre, le Kremlin étend à la mer Noire les trêves des fêtes annoncées par Moscou, sous condition que l'Ukraine n'y frappe pas, après avoir d'abord indiqué le contraire. Le même jour à Bruxelles, Volodymyr Zelensky signe avec l'UE un partenariat stratégique dans l'industrie de défense. Le 16, la coalition antibalistique réunie à l'Élysée fixe un premier tir de l'intercepteur Freyja fin 2026 ou début 2027, et une deuxième étape d'échange ramène 502 soldats ukrainiens (1 002 en deux jours).",
-      "change_en": "On 18 December, drones strike three merchant ships in Romanian territorial waters near Sulina; Romania's president blames Russia, which denies it. The same day, Volodymyr Zelensky says he expects new talks in Abu Dhabi after the New Year and proposes a continuous ceasefire from 24 December to 8 January. On 17 December, the Kremlin extends the holiday truces announced by Moscow to the Black Sea, on condition that Ukraine does not strike there, after first indicating the opposite. The same day in Brussels, Volodymyr Zelensky signs a strategic defence industrial partnership with the EU. On 16 December, the anti-ballistic coalition meeting at the Élysée set a first firing of the Freyja interceptor for late 2026 or early 2027, and a second exchange stage brought home 502 Ukrainian soldiers (1,002 over two days).",
+      "updated": "2026-12-20",
+      "change": "Le 20 décembre, l'Ukraine attaque de nouveau le pont de Kertch (plus de 200 drones et missiles selon l'administration installée par Moscou, trafic suspendu). La veille, des F-16 roumains abattent un drone entré dans l'espace aérien roumain au-dessus de la mer Noire. Le 18 décembre, des drones frappent trois navires de commerce dans les eaux territoriales roumaines près de Sulina ; le président roumain accuse la Russie, qui dément. Le même jour, Volodymyr Zelensky dit attendre de nouveaux pourparlers à Abou Dhabi après le Nouvel An et propose un cessez-le-feu continu du 24 décembre au 8 janvier. Le 17 décembre, le Kremlin étend à la mer Noire les trêves des fêtes annoncées par Moscou, sous condition que l'Ukraine n'y frappe pas, après avoir d'abord indiqué le contraire. Le même jour à Bruxelles, Volodymyr Zelensky signe avec l'UE un partenariat stratégique dans l'industrie de défense. Le 16, la coalition antibalistique réunie à l'Élysée fixe un premier tir de l'intercepteur Freyja fin 2026 ou début 2027, et une deuxième étape d'échange ramène 502 soldats ukrainiens (1 002 en deux jours).",
+      "change_en": "On 20 December, Ukraine again attacks the Kerch bridge (more than 200 drones and missiles according to the Moscow-installed administration, traffic suspended). The day before, Romanian F-16s shoot down a drone that had entered Romanian airspace over the Black Sea. On 18 December, drones strike three merchant ships in Romanian territorial waters near Sulina; Romania's president blames Russia, which denies it. The same day, Volodymyr Zelensky says he expects new talks in Abu Dhabi after the New Year and proposes a continuous ceasefire from 24 December to 8 January. On 17 December, the Kremlin extends the holiday truces announced by Moscow to the Black Sea, on condition that Ukraine does not strike there, after first indicating the opposite. The same day in Brussels, Volodymyr Zelensky signs a strategic defence industrial partnership with the EU. On 16 December, the anti-ballistic coalition meeting at the Élysée set a first firing of the Freyja interceptor for late 2026 or early 2027, and a second exchange stage brought home 502 Ukrainian soldiers (1,002 over two days).",
       "watch": [
         "Kaliningrad : redéploiement effectif ou non de troupes russes (projet d'armée de plus de 40 000 hommes selon Kiev)",
         "Étapes suivantes de l'échange de prisonniers (environ 700 personnes de plus avant la fin de l'année, selon Kyiv)",
@@ -841,6 +865,28 @@ window.KRISEIS = {
           ],
           "lieu": "Bruxelles",
           "lieu_en": "Brussels"
+        },
+        {
+          "date": "2026-12-19",
+          "text": "Mer Noire : vers 16 h, des F-16 roumains abattent au-dessus de la mer Noire un drone entré dans l'espace aérien roumain, annonce le ministère roumain de la Défense, sans préciser son type ni son origine. La porte-parole de l'OTAN, Allison Hart, assure que l'Alliance reste aux côtés de la Roumanie après les frappes du 18 décembre près de Sulina, sans les attribuer formellement à la Russie.",
+          "text_en": "Black Sea: at around 4 p.m., Romanian F-16s shoot down over the Black Sea a drone that had entered Romanian airspace, Romania's defence ministry announces, without specifying its type or origin. NATO spokesperson Allison Hart says the Alliance stands by Romania after the 18 December strikes near Sulina, without formally attributing them to Russia.",
+          "src": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/93479",
+          "rel": "press"
+        },
+        {
+          "date": "2026-12-20",
+          "text": "Crimée : nouvelle attaque ukrainienne contre le pont de Kertch, la deuxième en trois jours. Le chef de l'administration installée par Moscou, Sergueï Aksionov, fait état de plus de 200 drones et missiles et de la suspension du trafic ; l'armée ukrainienne confirme une « attaque massive » de drones. L'ampleur des dégâts n'est pas vérifiable de façon indépendante.",
+          "text_en": "Crimea: new Ukrainian attack on the Kerch bridge, the second in three days. The Moscow-installed head of Crimea, Sergei Aksyonov, reports more than 200 drones and missiles and the suspension of traffic; the Ukrainian army confirms a \"mass attack\" by drones. The extent of the damage cannot be independently verified.",
+          "src": "ABC News (AFP)",
+          "url": "https://www.abc.net.au/news/2026-12-21/ukraine-hits-crimea-bridge-again/107522344",
+          "rel": "press",
+          "ll": [
+            36.51,
+            45.3
+          ],
+          "lieu": "Pont de Crimée (Kertch)",
+          "lieu_en": "Crimean Bridge (Kerch)"
         }
       ]
     },
@@ -2253,8 +2299,8 @@ window.KRISEIS = {
       "title": "Sortie des énergies russes",
       "status": "actif",
       "since": "2025-12-02",
-      "updated": "2026-12-03",
-      "change": "La Hongrie déclare viser novembre 2027 pour s'approvisionner en gaz sans la Russie, sans date pour le pétrole. L'interdiction du GNL russe sous contrat à long terme s'applique le 1er janvier 2027 ; la proposition législative sur le pétrole russe n'a toujours pas de date.",
+      "updated": "2026-12-17",
+      "change": "À deux semaines de l'interdiction du GNL russe sous contrat à long terme (1er janvier 2027), la Commission rappelle le 17 décembre que ces achats restent légaux jusqu'à cette date. Selon le CREA, les importations de GNL russe de l'UE ont bondi de 84 % en novembre sur un mois (18 cargaisons de Yamal). La Hongrie déclare viser novembre 2027 pour s'approvisionner en gaz sans la Russie, sans date pour le pétrole. L'interdiction du GNL russe sous contrat à long terme s'applique le 1er janvier 2027 ; la proposition législative sur le pétrole russe n'a toujours pas de date.",
       "watch": [
         "1er janvier 2027 : interdiction du GNL russe sous contrat à long terme",
         "30 septembre 2027 : interdiction du gaz russe par gazoduc sous contrat à long terme",
@@ -2263,6 +2309,22 @@ window.KRISEIS = {
         "Second rapport de l'ACER, attendu le 1er juillet 2027"
       ],
       "events": [
+        {
+          "date": "2026-12-17",
+          "text": "Une porte-parole de la Commission, Anna-Kaisa Itkonen, indique que les entreprises européennes peuvent légalement continuer d'acheter du GNL russe sous contrat à long terme jusqu'à l'entrée en vigueur de l'interdiction, le 1er janvier 2027.",
+          "text_en": "A Commission spokesperson, Anna-Kaisa Itkonen, says European companies may legally keep buying Russian LNG under long-term contracts until the ban takes effect on 1 January 2027.",
+          "src": "IntelliNews",
+          "url": "https://www.intellinews.com/eu-says-buying-russian-lng-ahead-of-jan-1-long-term-ban-is-legal-as-imports-jump-84/",
+          "rel": "press"
+        },
+        {
+          "date": "2026-12-11",
+          "text": "Selon le CREA, 18 cargaisons de GNL russe de Yamal (1,3 million de tonnes) sont déchargées dans l'UE en novembre 2026 : les importations de GNL russe de l'UE augmentent de 84 % sur un mois, avant l'interdiction du 1er janvier 2027.",
+          "text_en": "According to CREA, 18 cargoes of Russian Yamal LNG (1.3 million tonnes) are unloaded in the EU in November 2026: EU imports of Russian LNG rise 84% month on month, ahead of the 1 January 2027 ban.",
+          "src": "CREA",
+          "url": "https://energyandcleanair.org/november-2026-monthly-analysis-of-russian-fossil-fuel-exports-and-sanctions/",
+          "rel": "analyse"
+        },
         {
           "date": "2026-12-03",
           "text": "Le ministre hongrois István Kapitány déclare viser novembre 2027 pour être en mesure d'approvisionner la Hongrie en gaz sans importations russes ; aucune date pour le pétrole (coopération avec la Croatie sur l'oléoduc Adria-JANAF).",
@@ -2345,7 +2407,7 @@ window.KRISEIS = {
         }
       ],
       "title_en": "Phasing out Russian energy",
-      "change_en": "Hungary says it aims to secure gas supplies without Russia by November 2027, with no date for oil. The ban on Russian LNG under long-term contracts applies from 1 January 2027; the legislative proposal on Russian oil still has no date.",
+      "change_en": "Two weeks before the ban on Russian LNG under long-term contracts (1 January 2027), the Commission recalls on 17 December that such purchases remain legal until then. According to CREA, EU imports of Russian LNG jumped 84% month on month in November (18 Yamal cargoes). Hungary says it aims to secure gas supplies without Russia by November 2027, with no date for oil. The ban on Russian LNG under long-term contracts applies from 1 January 2027; the legislative proposal on Russian oil still has no date.",
       "watch_en": [
         "1 January 2027: ban on Russian LNG under long-term contracts",
         "30 September 2027: ban on Russian pipeline gas under long-term contracts",
@@ -3132,16 +3194,18 @@ window.KRISEIS = {
       "title_en": "Hybrid threats against Europe",
       "status": "actif",
       "since": "2026-12-11",
-      "updated": "2026-12-18",
-      "change": "Le 17 décembre, le renseignement finlandais (Supo) avertit que des services russes tentent de détourner les comptes Signal d'agents de l'État et de cadres de la défense par hameçonnage. Le même jour, le service roumain de renseignement (SRI) et le ministère de la Défense déclarent avoir empêché ces derniers mois plusieurs tentatives de sabotage « coordonnées depuis la Fédération de Russie » contre des sites militaires, industriels et énergétiques, et une cyberattaque perturbe le groupe pétrolier polonais Orlen dans trois pays ; Varsovie la juge « sérieuse » mais ne l'a pas attribuée officiellement.",
-      "change_en": "On 17 December, Finnish intelligence (Supo) warns that Russian services are trying to hijack the Signal accounts of government employees and defence managers through phishing. The same day, Romania's intelligence service (SRI) and defence ministry say they prevented in recent months several sabotage attempts \"coordinated from the Russian Federation\" against military, industrial and energy sites, and a cyberattack disrupts Polish oil group Orlen in three countries; Warsaw calls it \"serious\" but has not officially attributed it.",
+      "updated": "2026-12-19",
+      "change": "Le 19 décembre, selon le New York Times, le renseignement américain attribue au GRU les explosions meurtrières du 12 décembre à l'usine d'explosifs Prva Iskra de Barič, en Serbie (au moins 16 morts) ; Belgrade n'a pas annoncé de cause et n'exclut pas un sabotage. Le 17 décembre, le renseignement finlandais (Supo) avertit que des services russes tentent de détourner les comptes Signal d'agents de l'État et de cadres de la défense par hameçonnage. Le même jour, le service roumain de renseignement (SRI) et le ministère de la Défense déclarent avoir empêché ces derniers mois plusieurs tentatives de sabotage « coordonnées depuis la Fédération de Russie » contre des sites militaires, industriels et énergétiques, et une cyberattaque perturbe le groupe pétrolier polonais Orlen dans trois pays ; Varsovie la juge « sérieuse » mais ne l'a pas attribuée officiellement.",
+      "change_en": "On 19 December, according to the New York Times, US intelligence attributes to the GRU the deadly 12 December explosions at the Prva Iskra explosives plant in Barič, Serbia (at least 16 dead); Belgrade has not announced a cause and does not rule out sabotage. On 17 December, Finnish intelligence (Supo) warns that Russian services are trying to hijack the Signal accounts of government employees and defence managers through phishing. The same day, Romania's intelligence service (SRI) and defence ministry say they prevented in recent months several sabotage attempts \"coordinated from the Russian Federation\" against military, industrial and energy sites, and a cyberattack disrupts Polish oil group Orlen in three countries; Warsaw calls it \"serious\" but has not officially attributed it.",
       "watch": [
+        "Serbie : conclusions de l'enquête sur les explosions de Barič (12 décembre) et position officielle de Belgrade sur la piste du GRU",
         "Enquête polonaise sur la cyberattaque contre Orlen (17 décembre) : attribution officielle ou non",
         "Suites judiciaires de l'affaire danoise (deux personnes inculpées de tentative de meurtre et d'aide à un service de renseignement étranger)",
         "Nouvelles inscriptions au régime de sanctions de l'UE contre les activités hybrides russes (118 personnes et 24 entités inscrites au 14 décembre)",
         "Attributions officielles des incidents en cours (drones, câbles sous-marins, sabotages)"
       ],
       "watch_en": [
+        "Serbia: findings of the investigation into the Barič explosions (12 December) and Belgrade's official position on the GRU lead",
         "Polish investigation into the cyberattack on Orlen (17 December): official attribution or not",
         "Judicial follow-up to the Danish case (two people charged with attempted murder and assisting a foreign intelligence service)",
         "New listings under the EU sanctions regime against Russia's hybrid activities (118 individuals and 24 entities listed as of 14 December)",
@@ -3201,6 +3265,21 @@ window.KRISEIS = {
         ]
       },
       "events": [
+        {
+          "date": "2026-12-19",
+          "text": "Serbie : selon le New York Times, le renseignement américain attribue au GRU, le renseignement militaire russe, les explosions du 12 décembre à l'usine d'explosifs Prva Iskra de Barič, près de Belgrade (au moins 16 morts et plus de 1 700 blessés). Les éléments à l'appui ne sont pas publics ; les autorités serbes n'ont pas annoncé de cause, n'excluent pas un sabotage et n'ont pas commenté.",
+          "text_en": "Serbia: according to the New York Times, US intelligence attributes to the GRU, Russia's military intelligence, the 12 December explosions at the Prva Iskra explosives plant in Barič, near Belgrade (at least 16 dead and more than 1,700 injured). The supporting evidence is not public; Serbian authorities have not announced a cause, do not rule out sabotage and have not commented.",
+          "src": "Vreme (d'après le New York Times)",
+          "src_en": "Vreme (citing the New York Times)",
+          "url": "https://vreme.com/en/vesti/njujork-tajms-gru-odgovoran-za-eksplozije-u-baricu/",
+          "rel": "claim",
+          "ll": [
+            20.26,
+            44.65
+          ],
+          "lieu": "Barič (Serbie)",
+          "lieu_en": "Barič (Serbia)"
+        },
         {
           "date": "2026-12-17",
           "text": "Finlande : le service de sécurité et de renseignement (Supo) avertit que des services de renseignement russes mènent des campagnes d'hameçonnage pour détourner les comptes Signal et d'autres messageries d'agents de l'État, notamment ceux chargés de la politique étrangère et de sécurité, de cadres d'entreprises de défense et de personnalités. Les attaquants se font passer pour le support de Signal ou pour des proches (codes QR) ; le chiffrement de Signal n'est pas cassé. Supo ne dit pas si des comptes ont été compromis.",
