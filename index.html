@@ -756,7 +756,7 @@ function show(view){
 }
 function fillDossier(d){
   $("d-title").innerHTML = icon(d.id) + esc(typo(L(d,"title")));
-  $("d-meta").innerHTML = `<span class="tag ${STATUS[d.status][1]}">${t(STATUS[d.status][0])}</span> ${t("since")} ${fmt(d.since)} · ${t("upd")} ${fmt(d.updated)}`;
+  $("d-meta").innerHTML = `<span class="tag ${STATUS[d.status][1]}">${t(STATUS[d.status][0])}</span> ${t("since")} ${fmt(d.since)} · ${t("upd")} ${fmt(d.updated)} · <a href="/dossiers/${esc(d.id)}/">${LANG==="fr"?"Page du dossier (à partager)":"Dossier page (to share)"}</a>`;
   $("d-change").textContent = typo(L(d,"change"));
   $("d-timeline").innerHTML = [...d.events].sort(byDate).map(e=>`<li><div class="date">${fmt(e.date)}</div><div>${esc(L(e,"text"))}</div><div class="src">${srcHtml(e)}</div></li>`).join("");
   const w = L(d,"watch");

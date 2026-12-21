@@ -1,0 +1,29 @@
+# Régénère les pages de dossier (dossiers/<id>/) et le sitemap quand data.js change.
+name: Pages de dossier
+on:
+  push:
+    branches: [main]
+    paths: [data.js, outils/pages-dossiers.js]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: pages-dossiers
+  cancel-in-progress: false
+jobs:
+  generer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node outils/pages-dossiers.js
+      - name: Enregistrer les pages si elles ont changé
+        run: |
+          git add dossiers sitemap.xml
+          if git diff --cached --quiet; then echo "Rien à mettre à jour."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Pages de dossier régénérées depuis data.js"
+          git push

@@ -1,4 +1,5 @@
 // Données du site Kriseis. Ce fichier est le seul à mettre à jour pour faire vivre le site.
+// Pages de dossier (kriseis.eu/dossiers/<id>/) et sitemap : générées depuis ce fichier par « node outils/pages-dossiers.js ». Relancer la commande après chaque modification (une action GitHub le fait aussi après fusion).
 // zones : codes pays ISO 3166 numériques (carte) ; places : lieux ponctuels.
 // map : réglages de la carte thématique (légende, statuts datés des pays, repères, encadrés datés). Styles : fillGreen, fillRed, fillBlue, fillOchre, hatchRed, hatchGreen, outlineGreen, outlineOchre, outlineRed ; légende "eu" et "star" en plus.
 // rel : "off" = source officielle ; "press" = média ; "analyse" = centre de recherche ; "claim" = allégation non confirmée.
