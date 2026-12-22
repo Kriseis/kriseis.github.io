@@ -27,6 +27,22 @@ window.KRISEIS = {
     "date": "2026-12-22",
     "items": [
       {
+        "t": "Missile : Volodymyr Zelensky annonce le 22 décembre « la première frappe à cent pour cent réussie » d'un missile balistique ukrainien, le FP-7, contre une cible militaire russe non précisée (affirmation non vérifiée de façon indépendante).",
+        "t_en": "Missile: on 22 December, Volodymyr Zelensky announces \"the first 100% effective strike\" by a Ukrainian ballistic missile, the FP-7, against an unspecified Russian military target (claim not independently verified).",
+        "src": "Euronews",
+        "rel": "claim",
+        "url": "https://www.euronews.com/2026/12/22/zelenskyy-claims-first-strike-on-russian-target-using-domestically-produced-missile",
+        "dossier": "guerre-ukraine"
+      },
+      {
+        "t": "Financement : le FMI approuve le 22 décembre environ 1,6 milliard de dollars pour l'Ukraine (3,9 milliards décaissés au total) ; il prévoit un recul de l'économie ukrainienne de 0,8 % en 2026 et de 1 % en 2027.",
+        "t_en": "Financing: on 22 December, the IMF approves about $1.6 billion for Ukraine ($3.9 billion disbursed in total); it expects Ukraine's economy to shrink by 0.8% in 2026 and 1% in 2027.",
+        "src": "Reuters (Investing.com)",
+        "rel": "press",
+        "url": "https://www.investing.com/news/economy-news/imf-approves-16-billion-for-ukraine-as-russian-attacks-strain-economy-5100875",
+        "dossier": "ukraine-financement"
+      },
+      {
         "t": "Ukraine : le 21 décembre, les autorités locales font état de six morts et 17 blessés en 24 heures dans la région de Zaporijjia ; selon Volodymyr Zelensky, les frappes contre la ville ont été multipliées.",
         "t_en": "Ukraine: on 21 December, local authorities report six dead and 17 injured in 24 hours in the Zaporizhzhia region; according to Volodymyr Zelensky, strikes on the city have increased severalfold.",
         "srcs": [
@@ -53,6 +69,24 @@ window.KRISEIS = {
         "dossier": "guerre-ukraine"
       },
       {
+        "t": "Crimée : après les attaques ukrainiennes des 18 et 20 décembre, les trains de grande ligne restent suspendus sur le pont de Kertch le 22 ; des trains de banlieue y circulent de nouveau depuis la veille, selon les autorités installées par Moscou.",
+        "t_en": "Crimea: after the Ukrainian attacks of 18 and 20 December, long-distance trains remain suspended on the Kerch bridge on 22 December; suburban trains have been running again since the previous day, according to the Moscow-installed authorities.",
+        "srcs": [
+          {
+            "src": "ForPost (média de Sébastopol)",
+            "src_en": "ForPost (Sevastopol outlet)",
+            "rel": "press",
+            "url": "https://sevastopol.su/news/mintrans-zapustil-cherez-krymskiy-most-dopolnitelnye-prigorodnye-poezda"
+          },
+          {
+            "src": "ABC News (AFP)",
+            "rel": "press",
+            "url": "https://www.abc.net.au/news/2026-12-21/ukraine-hits-crimea-bridge-again/107522344"
+          }
+        ],
+        "dossier": "guerre-ukraine"
+      },
+      {
         "t": "Serbie : une équipe d'Eurojust est attendue pour appuyer l'enquête sur les explosions du 12 décembre à Barič (au moins 16 morts). Selon le New York Times, le renseignement américain soupçonne le GRU russe ; Moscou dément, Belgrade n'a pas annoncé de cause.",
         "t_en": "Serbia: a Eurojust team is due to support the investigation into the 12 December explosions in Barič (at least 16 dead). According to the New York Times, US intelligence suspects Russia's GRU; Moscow denies it, and Belgrade has not announced a cause.",
         "src": "Al Jazeera",
@@ -67,52 +101,11 @@ window.KRISEIS = {
         "rel": "press",
         "url": "https://www.eldiario.es/politica/pp-presidira-congreso-senado-llegar-primer-acuerdo-vox_1_13751086.html",
         "dossier": "elections"
-      },
-      {
-        "t": "Crimée : le 20 décembre, l'Ukraine attaque de nouveau le pont de Kertch, la deuxième fois en trois jours ; l'administration installée par Moscou fait état de plus de 200 drones et missiles et suspend le trafic. Dégâts non vérifiables de façon indépendante.",
-        "t_en": "Crimea: on 20 December, Ukraine again attacks the Kerch bridge, the second time in three days; the Moscow-installed administration reports more than 200 drones and missiles and suspends traffic. Damage cannot be independently verified.",
-        "src": "ABC News (AFP)",
-        "rel": "press",
-        "url": "https://www.abc.net.au/news/2026-12-21/ukraine-hits-crimea-bridge-again/107522344",
-        "dossier": "guerre-ukraine"
-      },
-      {
-        "t": "Mer Noire : le 18 décembre, des drones frappent trois navires de commerce dans les eaux territoriales roumaines, près de Sulina ; le président Nicușor Dan accuse la Russie de les avoir lancés depuis la Crimée, ce que Moscou dément.",
-        "t_en": "Black Sea: on 18 December, drones strike three merchant ships in Romanian territorial waters near Sulina; President Nicușor Dan accuses Russia of launching them from Crimea, which Moscow denies.",
-        "src": "AP (ABC News)",
-        "rel": "press",
-        "url": "https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914",
-        "dossier": "guerre-ukraine"
-      },
-      {
-        "t": "Énergie : l'interdiction du GNL russe sous contrat à long terme entre en vigueur le 1er janvier 2027 ; selon le CREA, les importations de GNL russe de l'UE ont bondi de 84 % en novembre sur un mois.",
-        "t_en": "Energy: the ban on Russian LNG under long-term contracts takes effect on 1 January 2027; according to CREA, EU imports of Russian LNG jumped 84% month on month in November.",
-        "src": "CREA",
-        "rel": "analyse",
-        "url": "https://energyandcleanair.org/november-2026-monthly-analysis-of-russian-fossil-fuel-exports-and-sanctions/",
-        "dossier": "energie-russe"
-      },
-      {
-        "t": "Sanctions : l'UE adopte le 17 décembre son 22e paquet contre la Russie (82 personnes et 81 entités, 64 institutions financières et 74 navires de plus) ; selon la décision publiée au Journal officiel, les sanctions économiques courent désormais jusqu'au 19 décembre 2029.",
-        "t_en": "Sanctions: the EU adopts its 22nd package against Russia on 17 December (82 individuals and 81 entities, 64 more financial institutions and 74 more vessels); according to the decision published in the Official Journal, economic sanctions now run until 19 December 2029.",
-        "srcs": [
-          {
-            "src": "Commission européenne",
-            "src_en": "European Commission",
-            "rel": "off",
-            "url": "https://finance.ec.europa.eu/news/eu-adopts-22nd-package-sanctions-against-russia-2026-12-17_en"
-          },
-          {
-            "src": "EUR-Lex",
-            "rel": "off",
-            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026D2847"
-          }
-        ],
-        "dossier": "sanctions"
       }
     ]
   },
   "nouveaux": [
+    "ukraine-financement",
     "guerre-ukraine",
     "hybride",
     "elections",
@@ -224,11 +217,11 @@ window.KRISEIS = {
     {
       "d": "2026-12-22",
       "k": "ann",
-      "t": "Conseil d'administration du FMI : approbation attendue d'une tranche de 1,6 milliard de dollars pour l'Ukraine (selon le Financial Times)",
-      "t_en": "IMF Executive Board: expected approval of a $1.6 billion tranche for Ukraine (according to the Financial Times)",
+      "t": "Conseil d'administration du FMI : environ 1,6 milliard de dollars approuvés pour l'Ukraine",
+      "t_en": "IMF Executive Board: about $1.6 billion approved for Ukraine",
       "dossier": "ukraine-financement",
-      "src": "Kyiv Independent (d'après le FT)",
-      "url": "https://kyivindependent.com/imf-board-to-sign-1-6-billion-tranche-for-ukraine-next-week-ft-reports/",
+      "src": "Reuters (Investing.com)",
+      "url": "https://www.investing.com/news/economy-news/imf-approves-16-billion-for-ukraine-as-russian-attacks-strain-economy-5100875",
       "rel": "press",
       "s": "FMI : 1,6 Md$",
       "s_en": "IMF: $1.6bn"
@@ -660,8 +653,8 @@ window.KRISEIS = {
       "status": "actif",
       "since": "2026-12-16",
       "updated": "2026-12-22",
-      "change": "Dans la nuit du 21 au 22 décembre, la Russie lance 154 drones contre l'Ukraine, dont 114 neutralisés, selon l'armée de l'air ukrainienne ; une personne est tuée dans la région de Dnipropetrovsk, selon les autorités régionales. Le 21 décembre, les autorités locales font état de six morts en 24 heures dans la région de Zaporijjia, où Volodymyr Zelensky signale une forte hausse des frappes. Le même jour, le Kremlin s'en tient à trois trêves distinctes pendant les fêtes et dit ignorer la proposition ukrainienne de cessez-le-feu continu. Le 20 décembre, l'Ukraine attaque de nouveau le pont de Kertch (plus de 200 drones et missiles selon l'administration installée par Moscou, trafic suspendu). La veille, des F-16 roumains abattent un drone entré dans l'espace aérien roumain au-dessus de la mer Noire. Le 18 décembre, des drones frappent trois navires de commerce dans les eaux territoriales roumaines près de Sulina ; le président roumain accuse la Russie, qui dément. Le même jour, Volodymyr Zelensky dit attendre de nouveaux pourparlers à Abou Dhabi après le Nouvel An et propose un cessez-le-feu continu du 24 décembre au 8 janvier. Le 17 décembre, le Kremlin a étendu à la mer Noire les trêves annoncées par Moscou, sous condition que l'Ukraine n'y frappe pas.",
-      "change_en": "Overnight from 21 to 22 December, Russia launches 154 drones at Ukraine, 114 of them neutralised, according to the Ukrainian Air Force; one person is killed in the Dnipropetrovsk region, according to regional authorities. On 21 December, local authorities report six dead in 24 hours in the Zaporizhzhia region, where Volodymyr Zelensky reports a sharp rise in strikes. The same day, the Kremlin sticks to three separate truces over the holidays and says it is unaware of Ukraine's proposal for a continuous ceasefire. On 20 December, Ukraine again attacks the Kerch bridge (more than 200 drones and missiles according to the Moscow-installed administration, traffic suspended). The day before, Romanian F-16s shoot down a drone that had entered Romanian airspace over the Black Sea. On 18 December, drones strike three merchant ships in Romanian territorial waters near Sulina; Romania's president blames Russia, which denies it. The same day, Volodymyr Zelensky says he expects new talks in Abu Dhabi after the New Year and proposes a continuous ceasefire from 24 December to 8 January. On 17 December, the Kremlin extended the truces announced by Moscow to the Black Sea, on condition that Ukraine does not strike there.",
+      "change": "Le 22 décembre, Volodymyr Zelensky annonce une première frappe réussie avec un missile balistique ukrainien, le FP-7, sans vérification indépendante. Dans la nuit du 21 au 22 décembre, la Russie lance 154 drones contre l'Ukraine, dont 114 neutralisés, selon l'armée de l'air ukrainienne ; une personne est tuée dans la région de Dnipropetrovsk, selon les autorités régionales. Le 21 décembre, les autorités locales font état de six morts en 24 heures dans la région de Zaporijjia, où Volodymyr Zelensky signale une forte hausse des frappes. Le même jour, le Kremlin s'en tient à trois trêves distinctes pendant les fêtes et dit ignorer la proposition ukrainienne de cessez-le-feu continu. Le 20 décembre, l'Ukraine attaque de nouveau le pont de Kertch (plus de 200 drones et missiles selon l'administration installée par Moscou, trafic suspendu). La veille, des F-16 roumains abattent un drone entré dans l'espace aérien roumain au-dessus de la mer Noire. Le 18 décembre, des drones frappent trois navires de commerce dans les eaux territoriales roumaines près de Sulina ; le président roumain accuse la Russie, qui dément. Le même jour, Volodymyr Zelensky dit attendre de nouveaux pourparlers à Abou Dhabi après le Nouvel An et propose un cessez-le-feu continu du 24 décembre au 8 janvier. Le 17 décembre, le Kremlin a étendu à la mer Noire les trêves annoncées par Moscou, sous condition que l'Ukraine n'y frappe pas.",
+      "change_en": "On 22 December, Volodymyr Zelensky announces a first successful strike with a Ukrainian ballistic missile, the FP-7, with no independent verification. Overnight from 21 to 22 December, Russia launches 154 drones at Ukraine, 114 of them neutralised, according to the Ukrainian Air Force; one person is killed in the Dnipropetrovsk region, according to regional authorities. On 21 December, local authorities report six dead in 24 hours in the Zaporizhzhia region, where Volodymyr Zelensky reports a sharp rise in strikes. The same day, the Kremlin sticks to three separate truces over the holidays and says it is unaware of Ukraine's proposal for a continuous ceasefire. On 20 December, Ukraine again attacks the Kerch bridge (more than 200 drones and missiles according to the Moscow-installed administration, traffic suspended). The day before, Romanian F-16s shoot down a drone that had entered Romanian airspace over the Black Sea. On 18 December, drones strike three merchant ships in Romanian territorial waters near Sulina; Romania's president blames Russia, which denies it. The same day, Volodymyr Zelensky says he expects new talks in Abu Dhabi after the New Year and proposes a continuous ceasefire from 24 December to 8 January. On 17 December, the Kremlin extended the truces announced by Moscow to the Black Sea, on condition that Ukraine does not strike there.",
       "watch": [
         "Kaliningrad : redéploiement effectif ou non de troupes russes (projet d'armée de plus de 40 000 hommes selon Kiev)",
         "Étapes suivantes de l'échange de prisonniers (environ 700 personnes de plus avant la fin de l'année, selon Kyiv)",
@@ -679,6 +672,59 @@ window.KRISEIS = {
         "Black Sea: further drone strikes near the Romanian coast and entry into service, expected in January, of counter-drone equipment sent by NATO allies"
       ],
       "events": [
+        {
+          "date": "2026-12-22",
+          "text": "Volodymyr Zelensky annonce, vidéo à l'appui, « la première frappe à cent pour cent réussie avec notre propre missile balistique » : un FP-7 du fabricant ukrainien Fire Point, contre une cible militaire russe qu'il ne précise pas. En octobre, il avait annoncé un premier emploi au combat du FP-7 sans dire si une cible avait été touchée. Affirmation non vérifiée de façon indépendante.",
+          "text_en": "Volodymyr Zelensky announces, with a video, \"the first 100% effective strike with our own ballistic missile\": an FP-7 made by Ukraine's Fire Point, against a Russian military target he does not specify. In October, he had announced the FP-7's first combat use without saying whether a target had been hit. The claim has not been independently verified.",
+          "src": "Euronews",
+          "url": "https://www.euronews.com/2026/12/22/zelenskyy-claims-first-strike-on-russian-target-using-domestically-produced-missile",
+          "rel": "claim",
+          "srcs": [
+            {
+              "src": "Euronews",
+              "rel": "press",
+              "url": "https://www.euronews.com/2026/12/22/zelenskyy-claims-first-strike-on-russian-target-using-domestically-produced-missile"
+            },
+            {
+              "src": "Meduza",
+              "rel": "press",
+              "url": "https://meduza.io/news/2026/12/22/zelenskiy-zayavil-chto-ukraina-vpervye-uspeshno-porazila-tsel-sobstvennoy-ballisticheskoy-raketoy-fp-7"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Pont de Kertch : les trains de grande ligne restent suspendus sur le pont ; des trains de banlieue, qui y circulent de nouveau depuis le 21 décembre, relient Kertch à Taman et à Anapa, selon les autorités de transport de Crimée installées par Moscou. Le 21, le gouvernement russe avait annoncé le transport par bateau des passagers des trains entre la région de Krasnodar et la Crimée. Le service de sécurité ukrainien (SBU) avait affirmé le 20 avoir mis la voie ferrée hors service.",
+          "text_en": "Kerch bridge: long-distance trains remain suspended on the bridge; suburban trains, running across it again since 21 December, link Kerch with Taman and Anapa, according to Crimea's Moscow-installed transport authorities. On 21 December, the Russian government had announced that passengers on trains between the Krasnodar region and Crimea would be carried by boat. Ukraine's Security Service (SBU) had claimed on 20 December to have put the railway out of action.",
+          "src": "ForPost (média de Sébastopol)",
+          "url": "https://sevastopol.su/news/mintrans-zapustil-cherez-krymskiy-most-dopolnitelnye-prigorodnye-poezda",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "ForPost (média de Sébastopol)",
+              "src_en": "ForPost (Sevastopol outlet)",
+              "rel": "press",
+              "url": "https://sevastopol.su/news/mintrans-zapustil-cherez-krymskiy-most-dopolnitelnye-prigorodnye-poezda"
+            },
+            {
+              "src": "RBC (média russe)",
+              "src_en": "RBC (Russian outlet)",
+              "rel": "press",
+              "url": "https://www.rbc.ru/politics/21/12/2026/6b28eaf2b05ac210876bc6b7"
+            },
+            {
+              "src": "LIGA.net",
+              "rel": "press",
+              "url": "https://news.liga.net/en/war/news/defense-forces-disabled-the-railway-section-of-the-kerch-bridge"
+            }
+          ],
+          "ll": [
+            36.51,
+            45.31
+          ],
+          "lieu": "Pont de Kertch",
+          "lieu_en": "Kerch bridge"
+        },
         {
           "date": "2026-12-22",
           "text": "Dnipropetrovsk : des attaques russes menées dans la nuit du 21 au 22 décembre contre quatre districts font un mort dans la communauté de Bohdanivka, près de Pavlohrad, et un blessé de 87 ans à Marhanets, selon le chef de l'administration régionale, Oleksandr Hanja.",
@@ -736,6 +782,27 @@ window.KRISEIS = {
         },
         {
           "date": "2026-12-21",
+          "text": "Kaliningrad : selon une analyse de l'AFP fondée sur des données de suivi aérien, au moins 24 vols militaires ont relié l'enclave à la Russie continentale en décembre, contre 6 à 9 par mois habituellement ; un avion-cargo An-124 a volé au moins une fois tous les quatre jours. Les données ne disent rien de la cargaison ni des effectifs transportés.",
+          "text_en": "Kaliningrad: according to an AFP analysis based on flight-tracking data, at least 24 military flights linked the exclave with mainland Russia in December, compared with 6 to 9 a month usually; an An-124 cargo aircraft flew at least once every four days. The data say nothing about the cargo or personnel carried.",
+          "src": "Kyiv Post (AFP)",
+          "url": "https://www.kyivpost.com/post/93602",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "Kyiv Post (AFP)",
+              "rel": "press",
+              "url": "https://www.kyivpost.com/post/93602"
+            }
+          ],
+          "ll": [
+            20.51,
+            54.71
+          ],
+          "lieu": "Kaliningrad",
+          "lieu_en": "Kaliningrad"
+        },
+        {
+          "date": "2026-12-21",
           "text": "Zaporijjia : les attaques russes tuent six personnes et en blessent 17 en 24 heures dans la région, selon les autorités locales. Volodymyr Zelensky déclare que les frappes de drones et de bombes aériennes contre la ville ont été multipliées ; selon le gouverneur Mykhaïlo Semikine, les ponts reliant les deux rives sont visés.",
           "text_en": "Zaporizhzhia: Russian attacks kill six people and injure 17 in 24 hours in the region, according to local authorities. Volodymyr Zelensky says drone and aerial bomb strikes on the city have increased severalfold; according to Governor Mykhailo Semikin, the bridges linking the two banks are being targeted.",
           "src": "Kyiv Independent",
@@ -789,6 +856,27 @@ window.KRISEIS = {
           ],
           "lieu": "Roumanie",
           "lieu_en": "Romania"
+        },
+        {
+          "date": "2026-12-19",
+          "text": "F-16 : selon la radio-télévision publique néerlandaise NOS, qui cite des sources anonymes, les Pays-Bas envisagent d'assurer une partie de la maintenance des F-16 ukrainiens sur la base de Woensdrecht, au plus tôt au printemps, en raison de retards chez l'entreprise belge Sabena. Plus de 20 appareils y attendraient une révision. Dans une lettre au Parlement, le ministère de la Défense indique que la question est à l'étude ; aucune décision n'est prise.",
+          "text_en": "F-16s: according to Dutch public broadcaster NOS, citing unnamed sources, the Netherlands is considering carrying out part of the maintenance of Ukrainian F-16s at Woensdrecht air base, in the spring at the earliest, because of delays at the Belgian company Sabena. More than 20 aircraft are reportedly awaiting overhaul there. In a letter to Parliament, the Defence Ministry says the matter is under review; no decision has been taken.",
+          "src": "LIGA.net (d'après NOS)",
+          "url": "https://news.liga.net/en/war/news/nos-the-netherlands-may-take-on-maintenance-of-f-16s-from-ukraine-due-to-belgiums-delay",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "LIGA.net (d'après NOS)",
+              "src_en": "LIGA.net (via NOS)",
+              "rel": "press",
+              "url": "https://news.liga.net/en/war/news/nos-the-netherlands-may-take-on-maintenance-of-f-16s-from-ukraine-due-to-belgiums-delay"
+            },
+            {
+              "src": "The Defense Post",
+              "rel": "press",
+              "url": "https://thedefensepost.com/2026/12/19/netherlands-explores-domestic-maintenance-for-ukrainian-f-16-fleet/"
+            }
+          ]
         },
         {
           "date": "2026-12-18",
@@ -1176,14 +1264,34 @@ window.KRISEIS = {
       "title": "Financement de l'Ukraine et avoirs russes gelés",
       "status": "actif",
       "since": "2025-12-12",
-      "updated": "2026-12-17",
-      "change": "Le Conseil européen du 16 décembre salue les versements du prêt de 90 milliards d'euros et renvoie à sa prochaine réunion les besoins de financement de l'Ukraine : selon António Costa, la décision sur le soutien pour 2027 et au-delà est attendue en janvier. Le dixième versement de la facilité pour l'Ukraine, approuvé le 11 décembre, est versé le 17 : 2,9 milliards d'euros, dont 2,2 milliards au titre du prêt de soutien.",
+      "updated": "2026-12-22",
+      "change": "Le 22 décembre, le FMI approuve environ 1,6 milliard de dollars pour l'Ukraine, ce qui porte le total des décaissements du programme à environ 3,9 milliards. Le Conseil européen du 16 décembre salue les versements du prêt de 90 milliards d'euros et renvoie à sa prochaine réunion les besoins de financement de l'Ukraine : selon António Costa, la décision sur le soutien pour 2027 et au-delà est attendue en janvier. Le dixième versement de la facilité pour l'Ukraine, approuvé le 11 décembre, est versé le 17 : 2,9 milliards d'euros, dont 2,2 milliards au titre du prêt de soutien.",
       "watch": [
         "Examen par le Conseil et le Parlement de la proposition de 45 Md€ pour 2027",
         "Réunion des dirigeants de la seconde moitié de janvier 2027 (date à communiquer)",
         "Versement du solde 2026 du prêt, soumis à conditions"
       ],
       "events": [
+        {
+          "date": "2026-12-22",
+          "text": "Le conseil d'administration du FMI achève les deuxième et troisième revues du programme de prêt sur quatre ans et approuve environ 1,6 milliard de dollars pour l'Ukraine ; le total des décaissements atteint environ 3,9 milliards. Tous les critères quantitatifs de fin septembre sont respectés, quatre repères structurels sur six sont atteints. Le FMI prévoit un recul de l'économie ukrainienne de 0,8 % en 2026 et de 1 % en 2027.",
+          "text_en": "The IMF Executive Board completes the second and third reviews of the four-year loan programme and approves about $1.6 billion for Ukraine; total disbursements reach about $3.9 billion. All end-September quantitative criteria are met, as are four of six structural benchmarks. The IMF expects Ukraine's economy to shrink by 0.8% in 2026 and 1% in 2027.",
+          "src": "Reuters (Investing.com)",
+          "url": "https://www.investing.com/news/economy-news/imf-approves-16-billion-for-ukraine-as-russian-attacks-strain-economy-5100875",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "Reuters (Investing.com)",
+              "rel": "press",
+              "url": "https://www.investing.com/news/economy-news/imf-approves-16-billion-for-ukraine-as-russian-attacks-strain-economy-5100875"
+            },
+            {
+              "src": "Ukrinform",
+              "rel": "press",
+              "url": "https://www.ukrinform.net/rubric-economy/4198030-ukraine-to-receive-nearly-16-bn-from-imf-koretskyi.html"
+            }
+          ]
+        },
         {
           "date": "2026-12-16",
           "text": "Conseil européen : les dirigeants saluent les versements du prêt de soutien de 90 milliards d'euros et reviendront sur les besoins de financement de l'Ukraine à leur prochaine réunion. António Costa indique qu'une décision sur le soutien supplémentaire pour 2027 et au-delà est attendue au Conseil européen de janvier.",
@@ -1305,7 +1413,7 @@ window.KRISEIS = {
         }
       ],
       "title_en": "Ukraine funding and frozen Russian assets",
-      "change_en": "The European Council of 16 December welcomes the disbursements from the EUR 90 billion loan and refers Ukraine's financing needs to its next meeting: according to António Costa, the decision on support for 2027 and beyond is expected in January. The tenth Ukraine Facility payment, approved on 11 December, is disbursed on the 17th: EUR 2.9 billion, of which EUR 2.2 billion under the Support Loan.",
+      "change_en": "On 22 December, the IMF approves about $1.6 billion for Ukraine, bringing total programme disbursements to about $3.9 billion. The European Council of 16 December welcomes the disbursements from the EUR 90 billion loan and refers Ukraine's financing needs to its next meeting: according to António Costa, the decision on support for 2027 and beyond is expected in January. The tenth Ukraine Facility payment, approved on 11 December, is disbursed on the 17th: EUR 2.9 billion, of which EUR 2.2 billion under the Support Loan.",
       "watch_en": [
         "Council and Parliament review of the €45bn proposal for 2027",
         "Leaders' meeting in the second half of January 2027 (date to be announced)",
