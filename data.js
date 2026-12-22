@@ -659,9 +659,9 @@ window.KRISEIS = {
       "title_en": "War in Ukraine",
       "status": "actif",
       "since": "2026-12-16",
-      "updated": "2026-12-21",
-      "change": "Le 21 décembre, les autorités locales font état de six morts en 24 heures dans la région de Zaporijjia, où Volodymyr Zelensky signale une forte hausse des frappes. Le même jour, le Kremlin s'en tient à trois trêves distinctes pendant les fêtes et dit ignorer la proposition ukrainienne de cessez-le-feu continu. Le 20 décembre, l'Ukraine attaque de nouveau le pont de Kertch (plus de 200 drones et missiles selon l'administration installée par Moscou, trafic suspendu). La veille, des F-16 roumains abattent un drone entré dans l'espace aérien roumain au-dessus de la mer Noire. Le 18 décembre, des drones frappent trois navires de commerce dans les eaux territoriales roumaines près de Sulina ; le président roumain accuse la Russie, qui dément. Le même jour, Volodymyr Zelensky dit attendre de nouveaux pourparlers à Abou Dhabi après le Nouvel An et propose un cessez-le-feu continu du 24 décembre au 8 janvier. Le 17 décembre, le Kremlin a étendu à la mer Noire les trêves annoncées par Moscou, sous condition que l'Ukraine n'y frappe pas.",
-      "change_en": "On 21 December, local authorities report six dead in 24 hours in the Zaporizhzhia region, where Volodymyr Zelensky reports a sharp rise in strikes. The same day, the Kremlin sticks to three separate truces over the holidays and says it is unaware of Ukraine's proposal for a continuous ceasefire. On 20 December, Ukraine again attacks the Kerch bridge (more than 200 drones and missiles according to the Moscow-installed administration, traffic suspended). The day before, Romanian F-16s shoot down a drone that had entered Romanian airspace over the Black Sea. On 18 December, drones strike three merchant ships in Romanian territorial waters near Sulina; Romania's president blames Russia, which denies it. The same day, Volodymyr Zelensky says he expects new talks in Abu Dhabi after the New Year and proposes a continuous ceasefire from 24 December to 8 January. On 17 December, the Kremlin extended the truces announced by Moscow to the Black Sea, on condition that Ukraine does not strike there.",
+      "updated": "2026-12-22",
+      "change": "Dans la nuit du 21 au 22 décembre, la Russie lance 154 drones contre l'Ukraine, dont 114 neutralisés, selon l'armée de l'air ukrainienne ; une personne est tuée dans la région de Dnipropetrovsk, selon les autorités régionales. Le 21 décembre, les autorités locales font état de six morts en 24 heures dans la région de Zaporijjia, où Volodymyr Zelensky signale une forte hausse des frappes. Le même jour, le Kremlin s'en tient à trois trêves distinctes pendant les fêtes et dit ignorer la proposition ukrainienne de cessez-le-feu continu. Le 20 décembre, l'Ukraine attaque de nouveau le pont de Kertch (plus de 200 drones et missiles selon l'administration installée par Moscou, trafic suspendu). La veille, des F-16 roumains abattent un drone entré dans l'espace aérien roumain au-dessus de la mer Noire. Le 18 décembre, des drones frappent trois navires de commerce dans les eaux territoriales roumaines près de Sulina ; le président roumain accuse la Russie, qui dément. Le même jour, Volodymyr Zelensky dit attendre de nouveaux pourparlers à Abou Dhabi après le Nouvel An et propose un cessez-le-feu continu du 24 décembre au 8 janvier. Le 17 décembre, le Kremlin a étendu à la mer Noire les trêves annoncées par Moscou, sous condition que l'Ukraine n'y frappe pas.",
+      "change_en": "Overnight from 21 to 22 December, Russia launches 154 drones at Ukraine, 114 of them neutralised, according to the Ukrainian Air Force; one person is killed in the Dnipropetrovsk region, according to regional authorities. On 21 December, local authorities report six dead in 24 hours in the Zaporizhzhia region, where Volodymyr Zelensky reports a sharp rise in strikes. The same day, the Kremlin sticks to three separate truces over the holidays and says it is unaware of Ukraine's proposal for a continuous ceasefire. On 20 December, Ukraine again attacks the Kerch bridge (more than 200 drones and missiles according to the Moscow-installed administration, traffic suspended). The day before, Romanian F-16s shoot down a drone that had entered Romanian airspace over the Black Sea. On 18 December, drones strike three merchant ships in Romanian territorial waters near Sulina; Romania's president blames Russia, which denies it. The same day, Volodymyr Zelensky says he expects new talks in Abu Dhabi after the New Year and proposes a continuous ceasefire from 24 December to 8 January. On 17 December, the Kremlin extended the truces announced by Moscow to the Black Sea, on condition that Ukraine does not strike there.",
       "watch": [
         "Kaliningrad : redéploiement effectif ou non de troupes russes (projet d'armée de plus de 40 000 hommes selon Kiev)",
         "Étapes suivantes de l'échange de prisonniers (environ 700 personnes de plus avant la fin de l'année, selon Kyiv)",
@@ -679,6 +679,61 @@ window.KRISEIS = {
         "Black Sea: further drone strikes near the Romanian coast and entry into service, expected in January, of counter-drone equipment sent by NATO allies"
       ],
       "events": [
+        {
+          "date": "2026-12-22",
+          "text": "Dnipropetrovsk : des attaques russes menées dans la nuit du 21 au 22 décembre contre quatre districts font un mort dans la communauté de Bohdanivka, près de Pavlohrad, et un blessé de 87 ans à Marhanets, selon le chef de l'administration régionale, Oleksandr Hanja.",
+          "text_en": "Dnipropetrovsk: overnight Russian attacks from 21 to 22 December on four districts kill one person in the Bohdanivka community, near Pavlohrad, and injure an 87-year-old in Marhanets, according to the head of the regional administration, Oleksandr Hanzha.",
+          "src": "Dnipro Operatyvnyi",
+          "url": "https://dnepr.express/ua/post/dniprovskij-ta-she-tri-rajoni-poterpali-vid-udariv-yak-minula-nich-na-22-grudnya",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "Dnipro Operatyvnyi",
+              "rel": "press",
+              "url": "https://dnepr.express/ua/post/dniprovskij-ta-she-tri-rajoni-poterpali-vid-udariv-yak-minula-nich-na-22-grudnya"
+            },
+            {
+              "src": "Focus",
+              "rel": "press",
+              "url": "https://focus.ua/uk/voennye-novosti/779069-ataki-rf-na-ukrajinu-22-grudnya-ye-zhertvi-ta-ruynuvannya-fokus"
+            }
+          ],
+          "ll": [
+            35.87,
+            48.53
+          ],
+          "lieu": "Région de Pavlohrad",
+          "lieu_en": "Pavlohrad area"
+        },
+        {
+          "date": "2026-12-22",
+          "text": "L'armée de l'air ukrainienne annonce que la Russie a lancé 154 drones depuis le 21 décembre à 18 heures, dont 112 à réaction ; 114 sont abattus ou neutralisés à 8 heures (heure de Kyiv) le 22. Des impacts sont enregistrés sur 19 sites.",
+          "text_en": "The Ukrainian Air Force announces that Russia has launched 154 drones since 6 pm on 21 December, 112 of them jet-powered; 114 are shot down or neutralised as of 8 am (Kyiv time) on 22 December. Hits are recorded at 19 sites.",
+          "src": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/22/790124_vid_vechora_rf_atakuvala_154.html",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "LB.ua",
+              "rel": "press",
+              "url": "https://lb.ua/society/2026/12/22/790124_vid_vechora_rf_atakuvala_154.html"
+            },
+            {
+              "src": "Censor.net",
+              "rel": "press",
+              "url": "https://censor.net/ua/news/4039907/nichna-ataka-22-hrudnia-ppo-zbyla-ta-podavyla-114-vorozhykh-bpla"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Le ministère russe de la Défense affirme avoir abattu 73 drones ukrainiens dans la nuit au-dessus du territoire de Krasnodar, des régions de Briansk, Koursk et Smolensk, de la Crimée occupée et de la mer d'Azov. Chiffre non vérifié de façon indépendante.",
+          "text_en": "Russia's Defence Ministry claims to have shot down 73 Ukrainian drones overnight over Krasnodar Krai, the Bryansk, Kursk and Smolensk regions, occupied Crimea and the Sea of Azov. The figure has not been independently verified.",
+          "src": "Kuban 24 (média régional russe)",
+          "src_en": "Kuban 24 (Russian regional media)",
+          "url": "https://kuban24.tv/item/nad-azovskim-morem-kubanyu-i-eshhe-4-regionami-nochyu-22-dekabrya-sbili-73-bpla",
+          "rel": "claim"
+        },
         {
           "date": "2026-12-21",
           "text": "Zaporijjia : les attaques russes tuent six personnes et en blessent 17 en 24 heures dans la région, selon les autorités locales. Volodymyr Zelensky déclare que les frappes de drones et de bombes aériennes contre la ville ont été multipliées ; selon le gouverneur Mykhaïlo Semikine, les ponts reliant les deux rives sont visés.",
