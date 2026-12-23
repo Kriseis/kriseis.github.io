@@ -27,33 +27,37 @@ window.KRISEIS = {
     "date": "2026-12-23",
     "items": [
       {
-        "t": "Ukraine : le 22 décembre au soir, des missiles balistiques russes font deux morts et 18 blessés à Kyiv, et des frappes sept morts et neuf blessés à Zaporijjia, selon les autorités ukrainiennes (bilans provisoires).",
-        "t_en": "Ukraine: on the evening of 22 December, Russian ballistic missiles leave two dead and 18 injured in Kyiv, and strikes seven dead and nine injured in Zaporizhzhia, according to Ukrainian authorities (provisional tolls).",
+        "t": "Ukraine : des attaques russes font au moins 19 morts entre le 22 décembre au soir et le 23 après-midi, selon Reuters, à quelques heures de la trêve ; à Kyiv, deux personnes sont tuées dans la nuit et cinq dans la journée (bilans provisoires).",
+        "t_en": "Ukraine: Russian attacks leave at least 19 dead between the evening of 22 December and the afternoon of the 23rd, according to Reuters, hours before the truce; in Kyiv, two people are killed overnight and five during the day (provisional tolls).",
         "srcs": [
           {
-            "src": "Ukrainski Novyny",
+            "src": "Reuters (AOL)",
             "rel": "press",
-            "url": "https://ukranews.com/ua/news/1195648-rf-atakuvala-kyiv-balistykoiu-zahynuly-dvoie-liudei"
+            "url": "https://www.aol.com/articles/russia-launches-heavy-missile-attack-090558000.html"
           },
           {
-            "src": "Al Jazeera (AFP, Reuters)",
+            "src": "AP (Yahoo)",
             "rel": "press",
-            "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire"
-          },
-          {
-            "src": "ArmyInform",
-            "rel": "press",
-            "url": "https://armyinform.com.ua/2026/12/23/kilkist-zagyblyh-vnaslidok-rosijskyh-udariv-po-zaporizhzhyu-zrosla-do-7/"
+            "url": "https://www.yahoo.com/news/world/articles/10-killed-ukraine-hours-christmas-121310802.html"
           }
         ],
         "dossier": "guerre-ukraine"
       },
       {
-        "t": "Trêve : la première des trois trêves des fêtes doit débuter le 24 décembre à 0 h 01, heure de Moscou (le 23 à 22 h 01, heure de Bruxelles) et durer 48 heures ; les deux camps se sont engagés à la respecter.",
-        "t_en": "Truce: the first of three holiday truces is due to start on 24 December at 00:01 Moscow time (22:01 on the 23rd, Brussels time) and last 48 hours; both sides have pledged to observe it.",
-        "src": "Al Jazeera (AFP, Reuters)",
-        "rel": "press",
-        "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire",
+        "t": "Trêve : le Kremlin déclare le 23 décembre qu'il respectera la première trêve des fêtes si l'Ukraine la respecte aussi ; elle est prévue pour 48 heures, du 23 décembre à 22 h 01 au 25 à la même heure (heure de Bruxelles).",
+        "t_en": "Truce: the Kremlin says on 23 December it will observe the first holiday truce if Ukraine does too; it is due to last 48 hours, from 23 December at 22:01 to the 25th at the same time (Brussels time).",
+        "srcs": [
+          {
+            "src": "Reuters (AOL)",
+            "rel": "press",
+            "url": "https://www.aol.com/articles/kremlin-says-russia-stick-holiday-113956000.html"
+          },
+          {
+            "src": "Türkiye Today",
+            "rel": "press",
+            "url": "https://www.turkiyetoday.com/world/kremlin-vows-immediate-large-scale-response-to-any-christmas-truce-breach-3235126"
+          }
+        ],
         "dossier": "guerre-ukraine"
       },
       {
@@ -95,60 +99,36 @@ window.KRISEIS = {
         "dossier": "guerre-ukraine"
       },
       {
-        "t": "Missile : Volodymyr Zelensky annonce le 22 décembre « la première frappe à cent pour cent réussie » d'un missile balistique ukrainien, le FP-7, contre une cible militaire russe non précisée (affirmation non vérifiée de façon indépendante).",
-        "t_en": "Missile: on 22 December, Volodymyr Zelensky announces \"the first 100% effective strike\" by a Ukrainian ballistic missile, the FP-7, against an unspecified Russian military target (claim not independently verified).",
-        "src": "Euronews",
-        "rel": "claim",
-        "url": "https://www.euronews.com/2026/12/22/zelenskyy-claims-first-strike-on-russian-target-using-domestically-produced-missile",
-        "dossier": "guerre-ukraine"
-      },
-      {
-        "t": "Financement : le FMI approuve le 22 décembre environ 1,6 milliard de dollars pour l'Ukraine (3,9 milliards décaissés au total) ; il prévoit un recul de l'économie ukrainienne de 0,8 % en 2026 et de 1 % en 2027.",
-        "t_en": "Financing: on 22 December, the IMF approves about $1.6 billion for Ukraine ($3.9 billion disbursed in total); it expects Ukraine's economy to shrink by 0.8% in 2026 and 1% in 2027.",
-        "src": "Reuters (Investing.com)",
-        "rel": "press",
-        "url": "https://www.investing.com/news/economy-news/imf-approves-16-billion-for-ukraine-as-russian-attacks-strain-economy-5100875",
-        "dossier": "ukraine-financement"
-      },
-      {
-        "t": "Serbie : le bilan des explosions du 12 décembre à Barič passe à 20 morts ; une équipe d'Eurojust est sur place depuis le 21. Selon le New York Times, le renseignement américain soupçonne le GRU russe ; Moscou dément, Belgrade n'a pas annoncé de cause.",
-        "t_en": "Serbia: the death toll from the 12 December explosions in Barič rises to 20; a Eurojust team has been there since the 21st. According to the New York Times, US intelligence suspects Russia's GRU; Moscow denies it, and Belgrade has not announced a cause.",
-        "src": "Euronews",
-        "rel": "press",
-        "url": "https://www.euronews.com/2026/12/22/death-toll-from-serbian-explosives-factory-blasts-climbs-to-20-interior-minister-says",
-        "dossier": "hybride"
-      },
-      {
-        "t": "Pologne : quatre Polonais sont inculpés de sabotage, annonce le parquet le 21 décembre ; selon Varsovie, le GRU russe avait commandité l'incendie, déjoué, d'un entrepôt de Gdańsk servant à l'armée ukrainienne.",
-        "t_en": "Poland: four Poles are charged with sabotage, prosecutors announce on 21 December; according to Warsaw, Russia's GRU ordered the foiled arson of a Gdańsk warehouse used for the Ukrainian army.",
+        "t": "Serbie : selon le New York Times, des drones armés auraient provoqué, sur ordre du GRU russe, les explosions du 12 décembre à Barič (20 morts) ; ces éléments sont préliminaires, Moscou dément et Belgrade n'a pas annoncé de cause.",
+        "t_en": "Serbia: according to the New York Times, armed drones apparently caused, on the orders of Russia's GRU, the 12 December explosions in Barič (20 dead); the evidence is preliminary, Moscow denies it and Belgrade has not announced a cause.",
         "srcs": [
           {
-            "src": "24Kurier (PAP)",
-            "rel": "press",
-            "url": "https://24kurier.pl/aktualnosci/kraj/czterej-polacy-zatrzymani-za-sabotaz-uslyszeli-zarzuty/"
+            "src": "European Western Balkans",
+            "rel": "claim",
+            "url": "https://europeanwesternbalkans.com/2026/12/23/new-york-times-russia-apparently-ordered-a-drone-attack-on-baric/"
           },
           {
-            "src": "Notes from Poland",
-            "rel": "press",
-            "url": "https://notesfrompoland.com/2026/12/21/poland-says-it-has-foiled-planned-russian-arson-attack-on-ukrainian-supply-store/"
+            "src": "RFE/RL",
+            "rel": "claim",
+            "url": "https://www.rferl.org/a/33926004.html"
           }
         ],
         "dossier": "hybride"
       },
       {
-        "t": "Espagne : les nouvelles Cortes se constituent le 23 décembre ; le PP a choisi Cayetana Álvarez de Toledo pour présider le Congrès. Vox garantit ses voix à l'investiture d'Alberto Núñez Feijóo, sans accord de programme à ce stade.",
-        "t_en": "Spain: the new Cortes are constituted on 23 December; the PP has chosen Cayetana Álvarez de Toledo to preside over Congress. Vox guarantees its votes for Alberto Núñez Feijóo's investiture, with no programme agreement at this stage.",
+        "t": "Espagne : Cayetana Álvarez de Toledo (PP) est élue le 23 décembre présidente du Congrès avec 186 voix, dont celles de Vox ; Alberto Núñez Feijóo prévoit son investiture la semaine du 11 janvier (date non officielle).",
+        "t_en": "Spain: on 23 December, Cayetana Álvarez de Toledo (PP) is elected President of Congress with 186 votes, including Vox's; Alberto Núñez Feijóo expects his investiture in the week of 11 January (not an official date).",
         "srcs": [
           {
-            "src": "elDiario.es",
+            "src": "Moncloa.com",
             "rel": "press",
-            "url": "https://www.eldiario.es/politica/feijoo-elige-cayetana-alvarez-toledo-presidenta-congreso_1_13753468.html"
+            "url": "https://www.moncloa.com/2026/12/23/presidenta-congreso-alvarez-toledo-3492622"
           },
           {
-            "src": "Infobae (d'après Europa Press)",
-            "src_en": "Infobae (via Europa Press)",
+            "src": "Infobae (d'après EFE)",
+            "src_en": "Infobae (via EFE)",
             "rel": "press",
-            "url": "https://www.infobae.com/espana/agencias/2026/12/22/abascal-da-por-hecha-la-investidura-de-feijoo-y-cree-pp-y-vox-podrian-llegar-a-las-consultas-con-el-rey-sin-acuerdo/"
+            "url": "https://www.infobae.com/espana/agencias/2026/12/23/feijoo-preve-que-su-investidura-sea-la-semana-del-11-de-enero/"
           }
         ],
         "dossier": "elections"
@@ -158,7 +138,9 @@ window.KRISEIS = {
   "nouveaux": [
     "guerre-ukraine",
     "hybride",
-    "elections"
+    "elections",
+    "resilience",
+    "dissuasion"
   ],
   "spots": [
     {
@@ -505,9 +487,9 @@ window.KRISEIS = {
       "title_en": "Elections in Europe",
       "status": "actif",
       "since": "2026-12-20",
-      "updated": "2026-12-22",
-      "change": "L'Espagne n'a pas encore de gouvernement après les législatives du 29 novembre : les nouvelles Cortes se réunissent le 23 décembre. Le 21, le PP et Vox s'accordent, selon des sources des deux partis, sur le contrôle des bureaux des deux chambres ; le 22, Santiago Abascal garantit les voix de Vox à l'investiture d'Alberto Núñez Feijóo, sans accord de programme à ce stade. En Estonie, à trois mois des législatives du 7 mars, Kristen Michal renonce le 14 décembre à briguer un nouveau mandat de Premier ministre. En Grèce, Kyriakos Mitsotakis annonce le 15 décembre des élections au printemps 2027.",
-      "change_en": "Spain still has no government after the general election of 29 November: the new Cortes meet on 23 December. On 21 December, the PP and Vox agree, according to sources in both parties, on control of the two chambers' bureaus; on 22 December, Santiago Abascal guarantees Vox's votes for Alberto Núñez Feijóo's investiture, with no programme agreement at this stage. In Estonia, three months before the general election of 7 March, Kristen Michal says on 14 December he will not seek a new term as prime minister. In Greece, Kyriakos Mitsotakis announces on 15 December an election in spring 2027.",
+      "updated": "2026-12-23",
+      "change": "En Espagne, les nouvelles Cortes sont constituées le 23 décembre : Cayetana Álvarez de Toledo (PP) est élue présidente du Congrès avec 186 voix et Vox obtient la première vice-présidence. Alberto Núñez Feijóo prévoit son investiture la semaine du 11 janvier ; Vox garantit ses voix, sans accord de programme à ce stade. En Estonie, à trois mois des législatives du 7 mars, Kristen Michal renonce le 14 décembre à briguer un nouveau mandat de Premier ministre. En Grèce, Kyriakos Mitsotakis annonce le 15 décembre des élections au printemps 2027.",
+      "change_en": "In Spain, the new Cortes are constituted on 23 December: Cayetana Álvarez de Toledo (PP) is elected President of Congress with 186 votes and Vox gets the first vice-presidency. Alberto Núñez Feijóo expects his investiture in the week of 11 January; Vox guarantees its votes, with no programme agreement at this stage. In Estonia, three months before the general election of 7 March, Kristen Michal says on 14 December he will not seek a new term as prime minister. In Greece, Kyriakos Mitsotakis announces on 15 December an election in spring 2027.",
       "watch": [
         "Investiture d'Alberto Núñez Feijóo en Espagne : consultations du roi (date à déterminer, possibles la semaine du 28 décembre selon Europa Press) et accord de programme avec Vox",
         "Nouvelle prolongation, ou non, de la loi martiale en Ukraine avant le 29 janvier",
@@ -522,14 +504,14 @@ window.KRISEIS = {
       ],
       "echeances": [
         {
-          "d": "2027-01-15",
-          "d2": "2027-01-20",
+          "d": "2027-01-11",
+          "d2": "2027-01-17",
           "k": "ann",
-          "t": "Espagne : débat d'investiture d'Alberto Núñez Feijóo souhaité par le président du Sénat, Pedro Rollán (« calendrier ambitieux »)",
-          "t_en": "Spain: investiture debate for Alberto Núñez Feijóo hoped for by Senate President Pedro Rollán (\"an ambitious timing\")",
-          "src": "Infobae (d'après Europa Press)",
-          "src_en": "Infobae (via Europa Press)",
-          "url": "https://www.infobae.com/espana/2026/12/04/el-presidente-del-senado-pone-fecha-en-el-calendario-para-la-investidura-de-feijoo-confio-que-entre-el-15-20-de-enero-es-un-timing-ambicioso/",
+          "t": "Espagne : investiture d'Alberto Núñez Feijóo, prévue par lui-même la semaine du 11 janvier ; jour non fixé",
+          "t_en": "Spain: Alberto Núñez Feijóo's investiture, which he expects in the week of 11 January; day not set",
+          "src": "Infobae (d'après EFE)",
+          "src_en": "Infobae (via EFE)",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/23/feijoo-preve-que-su-investidura-sea-la-semana-del-11-de-enero/",
           "rel": "press"
         },
         {
@@ -583,6 +565,33 @@ window.KRISEIS = {
         }
       ],
       "events": [
+        {
+          "date": "2026-12-23",
+          "text": "Espagne : les nouvelles Cortes sont constituées. Cayetana Álvarez de Toledo (PP) est élue présidente du Congrès des députés avec 186 voix, contre 157 pour la socialiste Francina Armengol ; Pepa Millán (Vox) devient première vice-présidente. Alberto Núñez Feijóo dit à ses députés prévoir son investiture la semaine du 11 janvier ; la Maison du roi n'a pas encore fixé la date des consultations.",
+          "text_en": "Spain: the new Cortes are constituted. Cayetana Álvarez de Toledo (PP) is elected President of the Congress of Deputies with 186 votes, against 157 for Socialist Francina Armengol; Pepa Millán (Vox) becomes first vice-president. Alberto Núñez Feijóo tells his deputies he expects his investiture in the week of 11 January; the Royal Household has not yet set a date for the consultations.",
+          "src": "Moncloa.com",
+          "url": "https://www.moncloa.com/2026/12/23/presidenta-congreso-alvarez-toledo-3492622",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "Moncloa.com",
+              "rel": "press",
+              "url": "https://www.moncloa.com/2026/12/23/presidenta-congreso-alvarez-toledo-3492622"
+            },
+            {
+              "src": "Infobae (d'après EFE)",
+              "src_en": "Infobae (via EFE)",
+              "rel": "press",
+              "url": "https://www.infobae.com/espana/agencias/2026/12/23/feijoo-preve-que-su-investidura-sea-la-semana-del-11-de-enero/"
+            }
+          ],
+          "ll": [
+            -3.7,
+            40.42
+          ],
+          "lieu": "Madrid",
+          "lieu_en": "Madrid"
+        },
         {
           "date": "2026-12-22",
           "text": "Espagne : le Parti populaire désigne Cayetana Álvarez de Toledo pour présider le Congrès des députés et reconduit Pedro Rollán à la tête du Sénat, à la veille de la constitution des chambres. Le chef de Vox, Santiago Abascal, déclare que « l'investiture est faite » et que ses voix serviront au départ de Pedro Sánchez, mais n'exclut pas d'arriver aux consultations du roi sans accord de programme et ne dit pas si Vox entrera au gouvernement.",
@@ -727,8 +736,8 @@ window.KRISEIS = {
       "status": "actif",
       "since": "2026-12-16",
       "updated": "2026-12-23",
-      "change": "À la veille de la première trêve des fêtes, des missiles balistiques russes tuent deux personnes à Kyiv et des frappes en tuent sept à Zaporijjia, le 22 décembre au soir, selon les autorités ukrainiennes. Dans la nuit du 22 au 23, une bombe aérienne tue une femme dans la région de Dnipropetrovsk et Odessa est attaquée, selon les autorités locales ; Moscou affirme avoir abattu 852 drones ukrainiens, chiffre non vérifié. Le 21, l'émissaire américain Jared Kushner conditionne d'éventuelles garanties de sécurité américaines à un cadre convenu entre l'Europe et la Russie. Le 22 décembre, Volodymyr Zelensky annonce une première frappe réussie avec un missile balistique ukrainien, le FP-7, sans vérification indépendante. Dans la nuit du 21 au 22 décembre, la Russie lance 154 drones contre l'Ukraine, dont 114 neutralisés, selon l'armée de l'air ukrainienne ; une personne est tuée dans la région de Dnipropetrovsk, selon les autorités régionales. Le 21 décembre, les autorités locales font état de six morts en 24 heures dans la région de Zaporijjia, où Volodymyr Zelensky signale une forte hausse des frappes. Le même jour, le Kremlin s'en tient à trois trêves distinctes pendant les fêtes et dit ignorer la proposition ukrainienne de cessez-le-feu continu. Le 20 décembre, l'Ukraine attaque de nouveau le pont de Kertch (plus de 200 drones et missiles selon l'administration installée par Moscou, trafic suspendu). La veille, des F-16 roumains abattent un drone entré dans l'espace aérien roumain au-dessus de la mer Noire. Le 18 décembre, des drones frappent trois navires de commerce dans les eaux territoriales roumaines près de Sulina ; le président roumain accuse la Russie, qui dément. Le même jour, Volodymyr Zelensky dit attendre de nouveaux pourparlers à Abou Dhabi après le Nouvel An et propose un cessez-le-feu continu du 24 décembre au 8 janvier. Le 17 décembre, le Kremlin a étendu à la mer Noire les trêves annoncées par Moscou, sous condition que l'Ukraine n'y frappe pas.",
-      "change_en": "On the eve of the first holiday truce, Russian ballistic missiles kill two people in Kyiv and strikes kill seven in Zaporizhzhia on the evening of 22 December, according to Ukrainian authorities. Overnight from 22 to 23 December, an aerial bomb kills a woman in the Dnipropetrovsk region and Odesa is attacked, according to local authorities; Moscow claims to have shot down 852 Ukrainian drones, an unverified figure. On 21 December, US envoy Jared Kushner makes any US security guarantees conditional on a framework agreed between Europe and Russia. On 22 December, Volodymyr Zelensky announces a first successful strike with a Ukrainian ballistic missile, the FP-7, with no independent verification. Overnight from 21 to 22 December, Russia launches 154 drones at Ukraine, 114 of them neutralised, according to the Ukrainian Air Force; one person is killed in the Dnipropetrovsk region, according to regional authorities. On 21 December, local authorities report six dead in 24 hours in the Zaporizhzhia region, where Volodymyr Zelensky reports a sharp rise in strikes. The same day, the Kremlin sticks to three separate truces over the holidays and says it is unaware of Ukraine's proposal for a continuous ceasefire. On 20 December, Ukraine again attacks the Kerch bridge (more than 200 drones and missiles according to the Moscow-installed administration, traffic suspended). The day before, Romanian F-16s shoot down a drone that had entered Romanian airspace over the Black Sea. On 18 December, drones strike three merchant ships in Romanian territorial waters near Sulina; Romania's president blames Russia, which denies it. The same day, Volodymyr Zelensky says he expects new talks in Abu Dhabi after the New Year and proposes a continuous ceasefire from 24 December to 8 January. On 17 December, the Kremlin extended the truces announced by Moscow to the Black Sea, on condition that Ukraine does not strike there.",
+      "change": "Dans les heures qui précèdent la première trêve des fêtes, prévue le 23 décembre à 22 h 01 (heure de Bruxelles), des attaques russes font au moins 19 morts en Ukraine selon Reuters, dont sept à Kyiv ; Zaporijjia, Odessa et la région de Dnipropetrovsk sont aussi touchées. Le Kremlin dit qu'il respectera la trêve si l'Ukraine la respecte aussi ; Moscou affirme avoir abattu 852 drones ukrainiens, chiffre non vérifié. Le 21, l'émissaire américain Jared Kushner conditionne d'éventuelles garanties de sécurité américaines à un cadre convenu entre l'Europe et la Russie. Le 22 décembre, Volodymyr Zelensky annonce une première frappe réussie avec un missile balistique ukrainien, le FP-7, sans vérification indépendante. Dans la nuit du 21 au 22 décembre, la Russie lance 154 drones contre l'Ukraine, dont 114 neutralisés, selon l'armée de l'air ukrainienne ; une personne est tuée dans la région de Dnipropetrovsk, selon les autorités régionales. Le 21 décembre, les autorités locales font état de six morts en 24 heures dans la région de Zaporijjia, où Volodymyr Zelensky signale une forte hausse des frappes. Le même jour, le Kremlin s'en tient à trois trêves distinctes pendant les fêtes et dit ignorer la proposition ukrainienne de cessez-le-feu continu. Le 20 décembre, l'Ukraine attaque de nouveau le pont de Kertch (plus de 200 drones et missiles selon l'administration installée par Moscou, trafic suspendu). La veille, des F-16 roumains abattent un drone entré dans l'espace aérien roumain au-dessus de la mer Noire. Le 18 décembre, des drones frappent trois navires de commerce dans les eaux territoriales roumaines près de Sulina ; le président roumain accuse la Russie, qui dément. Le même jour, Volodymyr Zelensky dit attendre de nouveaux pourparlers à Abou Dhabi après le Nouvel An et propose un cessez-le-feu continu du 24 décembre au 8 janvier. Le 17 décembre, le Kremlin a étendu à la mer Noire les trêves annoncées par Moscou, sous condition que l'Ukraine n'y frappe pas.",
+      "change_en": "In the hours before the first holiday truce, due on 23 December at 22:01 (Brussels time), Russian attacks leave at least 19 dead in Ukraine according to Reuters, including seven in Kyiv; Zaporizhzhia, Odesa and the Dnipropetrovsk region are also hit. The Kremlin says it will observe the truce if Ukraine does too; Moscow claims to have shot down 852 Ukrainian drones, an unverified figure. On 21 December, US envoy Jared Kushner makes any US security guarantees conditional on a framework agreed between Europe and Russia. On 22 December, Volodymyr Zelensky announces a first successful strike with a Ukrainian ballistic missile, the FP-7, with no independent verification. Overnight from 21 to 22 December, Russia launches 154 drones at Ukraine, 114 of them neutralised, according to the Ukrainian Air Force; one person is killed in the Dnipropetrovsk region, according to regional authorities. On 21 December, local authorities report six dead in 24 hours in the Zaporizhzhia region, where Volodymyr Zelensky reports a sharp rise in strikes. The same day, the Kremlin sticks to three separate truces over the holidays and says it is unaware of Ukraine's proposal for a continuous ceasefire. On 20 December, Ukraine again attacks the Kerch bridge (more than 200 drones and missiles according to the Moscow-installed administration, traffic suspended). The day before, Romanian F-16s shoot down a drone that had entered Romanian airspace over the Black Sea. On 18 December, drones strike three merchant ships in Romanian territorial waters near Sulina; Romania's president blames Russia, which denies it. The same day, Volodymyr Zelensky says he expects new talks in Abu Dhabi after the New Year and proposes a continuous ceasefire from 24 December to 8 January. On 17 December, the Kremlin extended the truces announced by Moscow to the Black Sea, on condition that Ukraine does not strike there.",
       "watch": [
         "Kaliningrad : redéploiement effectif ou non de troupes russes (projet d'armée de plus de 40 000 hommes selon Kiev)",
         "Étapes suivantes de l'échange de prisonniers (environ 700 personnes de plus avant la fin de l'année, selon Kyiv)",
@@ -748,6 +757,120 @@ window.KRISEIS = {
         "Black Sea: further drone strikes near the Romanian coast and entry into service, expected in January, of counter-drone equipment sent by NATO allies"
       ],
       "events": [
+        {
+          "date": "2026-12-23",
+          "text": "Kyiv : dans la journée, un missile russe frappe une route du district de Podil et tue cinq personnes, selon l'administration militaire de la ville ; 14 voitures brûlent. Ce bilan s'ajoute aux deux morts de la nuit. À l'échelle du pays, Reuters compte au moins 19 morts dans les attaques de la nuit et de la journée (bilan provisoire).",
+          "text_en": "Kyiv: during the day, a Russian missile hits a road in the Podil district and kills five people, according to the city's military administration; 14 cars burn. This comes on top of the two overnight deaths. Nationwide, Reuters counts at least 19 dead in the overnight and daytime attacks (provisional toll).",
+          "src": "AP (Yahoo)",
+          "url": "https://www.yahoo.com/news/world/articles/10-killed-ukraine-hours-christmas-121310802.html",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "AP (Yahoo)",
+              "rel": "press",
+              "url": "https://www.yahoo.com/news/world/articles/10-killed-ukraine-hours-christmas-121310802.html"
+            },
+            {
+              "src": "Reuters (AOL)",
+              "rel": "press",
+              "url": "https://www.aol.com/articles/russia-launches-heavy-missile-attack-090558000.html"
+            },
+            {
+              "src": "BUG",
+              "rel": "press",
+              "url": "https://bug.org.ua/news/u-kyyevi-vnaslidok-raketnoyi-ataky-zagynuly-pyatero-lyudej-gorily-14-avtomobiliv-1078990/"
+            }
+          ],
+          "ll": [
+            30.5,
+            50.47
+          ],
+          "lieu": "Kyiv (Podil)",
+          "lieu_en": "Kyiv (Podil)"
+        },
+        {
+          "date": "2026-12-23",
+          "text": "Zaporijjia : les attaques russes de la matinée tuent quatre personnes, une femme de 34 ans et ses filles de 11 et 13 ans dans un quartier d'habitation, et un homme de 61 ans dans une station-service visée par un drone, selon le chef de l'administration régionale, Mykhaïlo Semikine. Dans la journée, un drone frappe un immeuble du district de Khortytsia et blesse neuf personnes, dont un enfant.",
+          "text_en": "Zaporizhzhia: Russian attacks in the morning kill four people, a 34-year-old woman and her daughters aged 11 and 13 in a residential area, and a 61-year-old man at a petrol station targeted by a drone, according to the head of the regional administration, Mykhailo Semikin. During the day, a drone hits an apartment block in the Khortytsia district and injures nine people, including a child.",
+          "src": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/23/790394_rosiya_terorizuie_zaporizhzhya.html",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "LB.ua",
+              "rel": "press",
+              "url": "https://lb.ua/society/2026/12/23/790394_rosiya_terorizuie_zaporizhzhya.html"
+            },
+            {
+              "src": "Slovo i Dilo",
+              "rel": "press",
+              "url": "https://www.slovoidilo.ua/2026/12/23/novyna/bezpeka/zaporizhzhi-zrosla-kilkist-postrazhdalyx-cherez-ataku-rf-bahatopoverxivku"
+            }
+          ],
+          "ll": [
+            35.14,
+            47.84
+          ],
+          "lieu": "Zaporijjia",
+          "lieu_en": "Zaporizhzhia"
+        },
+        {
+          "date": "2026-12-23",
+          "text": "L'armée de l'air ukrainienne annonce que, du 22 décembre à 18 heures au 23 à 14 heures, la Russie a lancé 243 drones, 36 missiles de croisière Kh-101 et quatre missiles Kh-69, ainsi que des missiles balistiques dont elle ne donne pas le nombre. Elle dit avoir neutralisé 201 drones, 33 Kh-101 et les quatre Kh-69 (bilan provisoire). La région de Kyiv était la cible principale. Selon Volodymyr Zelensky, 36 missiles balistiques ont été tirés dans la nuit.",
+          "text_en": "The Ukrainian Air Force announces that, from 18:00 on 22 December to 14:00 on the 23rd, Russia launched 243 drones, 36 Kh-101 cruise missiles and four Kh-69 missiles, as well as ballistic missiles whose number it does not give. It says it neutralised 201 drones, 33 Kh-101s and all four Kh-69s (provisional figures). The Kyiv region was the main target. According to Volodymyr Zelensky, 36 ballistic missiles were fired overnight.",
+          "src": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/23/790494_sili_ppo_zbili_33_rosiyski.html",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "LB.ua",
+              "rel": "press",
+              "url": "https://lb.ua/society/2026/12/23/790494_sili_ppo_zbili_33_rosiyski.html"
+            },
+            {
+              "src": "Fakty ICTV",
+              "rel": "press",
+              "url": "https://fakty.com.ua/ua/ukraine/20261223-rf-vypustyla-po-ukrayini-ponad-40-raket-i-243-drony-osnovnoyu-tsillyu-stala-kyyivshhyna/"
+            },
+            {
+              "src": "Reuters (AOL)",
+              "rel": "press",
+              "url": "https://www.aol.com/articles/russia-launches-heavy-missile-attack-090558000.html"
+            }
+          ],
+          "ll": [
+            30.52,
+            50.45
+          ],
+          "lieu": "Région de Kyiv",
+          "lieu_en": "Kyiv region"
+        },
+        {
+          "date": "2026-12-23",
+          "text": "Trêve : le porte-parole du Kremlin, Dmitri Peskov, déclare que la Russie respectera la première trêve de 48 heures si l'Ukraine la respecte aussi, et qu'elle répondra « à grande échelle et sans délai » à toute violation. La trêve doit commencer le 23 décembre à 22 h 01 et s'achever le 25 à la même heure (heure de Bruxelles).",
+          "text_en": "Truce: Kremlin spokesman Dmitry Peskov says Russia will observe the first 48-hour truce if Ukraine does too, and will respond \"on a large scale and without delay\" to any violation. The truce is due to start on 23 December at 22:01 and end on the 25th at the same time (Brussels time).",
+          "src": "Reuters (AOL)",
+          "url": "https://www.aol.com/articles/kremlin-says-russia-stick-holiday-113956000.html",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "Reuters (AOL)",
+              "rel": "press",
+              "url": "https://www.aol.com/articles/kremlin-says-russia-stick-holiday-113956000.html"
+            },
+            {
+              "src": "Türkiye Today",
+              "rel": "press",
+              "url": "https://www.turkiyetoday.com/world/kremlin-vows-immediate-large-scale-response-to-any-christmas-truce-breach-3235126"
+            }
+          ],
+          "ll": [
+            37.62,
+            55.75
+          ],
+          "lieu": "Moscou",
+          "lieu_en": "Moscow"
+        },
         {
           "date": "2026-12-23",
           "text": "Russie : le ministère de la Défense affirme avoir abattu 852 drones ukrainiens dans la nuit du 22 au 23 décembre, au-dessus de la région de Moscou, de 17 autres régions et de la Crimée occupée. Le maire de Moscou, Sergueï Sobianine, fait état de 50 drones abattus à l'approche de la capitale depuis minuit. Chiffres non vérifiés de façon indépendante.",
@@ -779,8 +902,8 @@ window.KRISEIS = {
         },
         {
           "date": "2026-12-23",
-          "text": "Dnipropetrovsk : dans la nuit du 22 au 23 décembre, une bombe aérienne russe tue une femme de 58 ans dans la communauté de Tomakivka (district de Nikopol) et une autre attaque blesse un homme de 79 ans dans celle de Sursko-Lytovske (district de Dnipro), selon le chef de l'administration régionale, Oleksandr Hanja.",
-          "text_en": "Dnipropetrovsk: overnight from 22 to 23 December, a Russian aerial bomb kills a 58-year-old woman in the Tomakivka community (Nikopol district) and another attack injures a 79-year-old man in the Sursko-Lytovske community (Dnipro district), according to the head of the regional administration, Oleksandr Hanzha.",
+          "text": "Dnipropetrovsk : dans la nuit du 22 au 23 décembre, une bombe aérienne russe tue une femme de 58 ans dans la communauté de Tomakivka (district de Nikopol) et une autre attaque blesse un homme de 79 ans dans celle de Sursko-Lytovske (district de Dnipro), selon le chef de l'administration régionale, Oleksandr Hanja. Il fait ensuite état de deux autres morts, dans une voiture près de Synelnykove, rapporte Reuters.",
+          "text_en": "Dnipropetrovsk: overnight from 22 to 23 December, a Russian aerial bomb kills a 58-year-old woman in the Tomakivka community (Nikopol district) and another attack injures a 79-year-old man in the Sursko-Lytovske community (Dnipro district), according to the head of the regional administration, Oleksandr Hanzha. He later reports two more deaths, in a car near Synelnykove, according to Reuters.",
           "src": "Dzerkalo Tyjnia (ZN.ua)",
           "url": "https://zn.ua/ukr/war/okupanti-atakuvali-dnipropetrovshchinu-je-zahibla-j-poranenij-poshkodzheno-budinki-ta-avto.html",
           "rel": "press",
@@ -794,6 +917,11 @@ window.KRISEIS = {
               "src": "Kamenskoe.city",
               "rel": "press",
               "url": "https://kamenskoe.city/news/view/na-dnipropetrovshhini-zaginula-zhinka-e-postrazhdalij-naslidki-nichnih-atak"
+            },
+            {
+              "src": "Reuters (AOL)",
+              "rel": "press",
+              "url": "https://www.aol.com/articles/russia-launches-heavy-missile-attack-090558000.html"
             }
           ],
           "ll": [
@@ -831,8 +959,8 @@ window.KRISEIS = {
         },
         {
           "date": "2026-12-22",
-          "text": "Kyiv : des missiles balistiques russes frappent la capitale dans la soirée. Bilan provisoire du service ukrainien des situations d'urgence le 23 au matin : deux morts et 18 blessés. Des immeubles, un établissement d'enseignement et des infrastructures sont touchés ; l'électricité, le chauffage et l'eau sont perturbés, notamment sur la rive gauche, selon le maire, Vitali Klitschko.",
-          "text_en": "Kyiv: Russian ballistic missiles strike the capital in the evening. Provisional toll from Ukraine's State Emergency Service on the morning of the 23rd: two dead and 18 injured. Residential buildings, an educational institution and infrastructure are hit; electricity, heating and water are disrupted, notably on the left bank, according to Mayor Vitali Klitschko.",
+          "text": "Kyiv : des missiles balistiques russes frappent la capitale dans la soirée. Bilan provisoire du service ukrainien des situations d'urgence le 23 au matin : deux morts et 18 blessés, portés à 20 blessés par la police nationale. Des immeubles, un établissement d'enseignement et des infrastructures sont touchés ; l'électricité, le chauffage et l'eau sont perturbés, notamment sur la rive gauche, selon le maire, Vitali Klitschko.",
+          "text_en": "Kyiv: Russian ballistic missiles strike the capital in the evening. Provisional toll from Ukraine's State Emergency Service on the morning of the 23rd: two dead and 18 injured, raised to 20 injured by the National Police. Residential buildings, an educational institution and infrastructure are hit; electricity, heating and water are disrupted, notably on the left bank, according to Mayor Vitali Klitschko.",
           "src": "Ukrainski Novyny",
           "url": "https://ukranews.com/ua/news/1195648-rf-atakuvala-kyiv-balistykoiu-zahynuly-dvoie-liudei",
           "rel": "press",
@@ -846,6 +974,11 @@ window.KRISEIS = {
               "src": "Al Jazeera (AFP, Reuters)",
               "rel": "press",
               "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire"
+            },
+            {
+              "src": "AP (Yahoo)",
+              "rel": "press",
+              "url": "https://www.yahoo.com/news/world/articles/10-killed-ukraine-hours-christmas-121310802.html"
             }
           ],
           "ll": [
@@ -3238,13 +3371,42 @@ window.KRISEIS = {
       "title": "Dissuasion nucléaire européenne",
       "status": "actif",
       "since": "2025-12-10",
-      "updated": "2026-12-17",
-      "change": "Le 17 décembre, Vladimir Poutine affirme qu'un premier régiment de missiles Sarmat est en service de combat et ordonne de préparer l'accueil de troupes supplémentaires près de la Finlande et de la Suède. Le 16 décembre, la France et la Belgique adoptent un cadre de coopération bilatérale sur la dissuasion avancée, après les Pays-Bas (2 décembre) et le Danemark (3 décembre). Le 13, Vladimir Poutine affirme que le missile intercontinental Sarmat est en service opérationnel depuis deux mois, sans confirmation indépendante. Le 10 décembre, l'OTAN affichait son soutien à la dissuasion française à l'île Longue.",
+      "updated": "2026-12-23",
+      "change": "Le 18 décembre, Moscou dit suivre de près le développement des programmes balistique et nucléaire français et évoque un risque d'affrontement direct avec l'OTAN. Le 17 décembre, Vladimir Poutine affirme qu'un premier régiment de missiles Sarmat est en service de combat et ordonne de préparer l'accueil de troupes supplémentaires près de la Finlande et de la Suède. Le 16 décembre, la France et la Belgique adoptent un cadre de coopération bilatérale sur la dissuasion avancée, après les Pays-Bas (2 décembre) et le Danemark (3 décembre). Le 13, Vladimir Poutine affirme que le missile intercontinental Sarmat est en service opérationnel depuis deux mois, sans confirmation indépendante. Le 10 décembre, l'OTAN affichait son soutien à la dissuasion française à l'île Longue.",
       "watch": [
         "Nouvelles adhésions et nouveaux groupes de pilotage bilatéraux",
         "Exercices conjoints avec les forces stratégiques françaises"
       ],
       "events": [
+        {
+          "date": "2026-12-18",
+          "text": "La porte-parole du ministère russe des Affaires étrangères, Maria Zakharova, affirme que Moscou suit « de la manière la plus attentive » le développement accéléré des programmes balistique et nucléaire français et prendra au besoin des mesures supplémentaires. Selon elle, les actions de Paris, dont les livraisons d'armes à l'Ukraine, risquent de mener à un affrontement militaire direct entre la Russie et l'OTAN. Position russe.",
+          "text_en": "Russian Foreign Ministry spokeswoman Maria Zakharova says Moscow is following \"in the closest possible way\" the accelerated development of France's missile and nuclear programmes and will take additional measures if needed. According to her, Paris's actions, including arms deliveries to Ukraine, risk leading to a direct military clash between Russia and NATO. Russian position.",
+          "src": "Interfax (média russe)",
+          "src_en": "Interfax (Russian outlet)",
+          "url": "https://www.interfax.ru/world/1137473",
+          "rel": "claim",
+          "srcs": [
+            {
+              "src": "Interfax (média russe)",
+              "src_en": "Interfax (Russian outlet)",
+              "rel": "press",
+              "url": "https://www.interfax.ru/world/1137473"
+            },
+            {
+              "src": "EADaily (média russe)",
+              "src_en": "EADaily (Russian outlet)",
+              "rel": "press",
+              "url": "https://eadaily.com/ru/news/2026/12/18/zaharova-pro-ugrozy-iz-francii-znaem-a-pro-britaniyu-i-govorit-nechego"
+            }
+          ],
+          "ll": [
+            37.62,
+            55.75
+          ],
+          "lieu": "Moscou",
+          "lieu_en": "Moscow"
+        },
         {
           "date": "2026-12-17",
           "text": "Devant le collège du ministère russe de la Défense, à Moscou, Vladimir Poutine affirme qu'un premier régiment de missiles intercontinentaux Sarmat est en service de combat et ordonne de préparer des infrastructures pour des troupes supplémentaires près des nouveaux membres de l'OTAN (Finlande et Suède). Le ministre Andreï Belooussov annonce deux sous-marins nucléaires Boreï-A de plus d'ici à 2030. Affirmations russes, sans vérification indépendante.",
@@ -3405,7 +3567,7 @@ window.KRISEIS = {
         }
       ],
       "title_en": "European nuclear deterrence",
-      "change_en": "On 17 December, Vladimir Putin claims a first regiment of Sarmat missiles is on combat duty and orders preparations to host additional troops near Finland and Sweden. On 16 December, France and Belgium adopt a framework for bilateral cooperation on forward deterrence, after the Netherlands (2 December) and Denmark (3 December). On 13 December, Vladimir Putin claims the Sarmat intercontinental missile has been on combat duty for two months, without independent confirmation. On 10 December, NATO showed its support for French deterrence at Île Longue.",
+      "change_en": "On 18 December, Moscow says it is closely following the development of France's missile and nuclear programmes and raises the risk of a direct clash with NATO. On 17 December, Vladimir Putin claims a first regiment of Sarmat missiles is on combat duty and orders preparations to host additional troops near Finland and Sweden. On 16 December, France and Belgium adopt a framework for bilateral cooperation on forward deterrence, after the Netherlands (2 December) and Denmark (3 December). On 13 December, Vladimir Putin claims the Sarmat intercontinental missile has been on combat duty for two months, without independent confirmation. On 10 December, NATO showed its support for French deterrence at Île Longue.",
       "watch_en": [
         "New members and new bilateral steering groups",
         "Joint exercises with French strategic forces"
@@ -3458,8 +3620,8 @@ window.KRISEIS = {
       "title": "Résilience des nations face à un conflit majeur",
       "status": "actif",
       "since": "2025-11-17",
-      "updated": "2026-12-15",
-      "change": "Le Parlement adopte définitivement la loi « résilience » (NIS 2, REC, DORA) : plus de 18 000 entités publiques et privées de 18 secteurs critiques sont concernées, et de nombreuses modalités sont renvoyées à des décrets.",
+      "updated": "2026-12-23",
+      "change": "Le 22 décembre, le Parlement lituanien interdit aux citoyens russes et bélarusses d'acheter des biens immobiliers près de sites stratégiques. En France, le Parlement a adopté définitivement le 15 décembre la loi « résilience » (NIS 2, REC, DORA) : plus de 18 000 entités publiques et privées de 18 secteurs critiques sont concernées, et de nombreuses modalités sont renvoyées à des décrets.",
       "watch": [
         "Promulgation de la loi « résilience » (sous quinze jours, sauf saisine du Conseil constitutionnel) et publication des décrets d'application",
         "Réponse du Gouvernement aux 46 recommandations du Sénat",
@@ -3467,6 +3629,32 @@ window.KRISEIS = {
         "Futur Plan de défense et de sécurité nationale (PDSN)"
       ],
       "events": [
+        {
+          "date": "2026-12-22",
+          "text": "Lituanie : le Parlement interdit aux citoyens russes et bélarusses, même titulaires d'un permis de séjour permanent, et aux entreprises qu'ils possèdent ou contrôlent, d'acheter des biens immobiliers près de sites stratégiques, notamment militaires (88 voix pour, 4 abstentions, aucune contre). Les propriétaires actuels et les héritiers sont exemptés. Le texte doit entrer en vigueur le 1er janvier 2027, après signature du président.",
+          "text_en": "Lithuania: Parliament bars Russian and Belarusian citizens, even those with permanent residence permits, and companies they own or control, from buying property near strategic sites, including military ones (88 votes in favour, 4 abstentions, none against). Current owners and heirs are exempt. The law is due to take effect on 1 January 2027, once signed by the president.",
+          "src": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/93717",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "Kyiv Post",
+              "rel": "press",
+              "url": "https://www.kyivpost.com/post/93717"
+            },
+            {
+              "src": "The Brussels Times",
+              "rel": "press",
+              "url": "https://www.brusselstimes.com/belgium/2461500/lithuania-bans-belarusians-and-russians-from-buying-property-near-strategic-sites"
+            }
+          ],
+          "ll": [
+            25.28,
+            54.69
+          ],
+          "lieu": "Vilnius",
+          "lieu_en": "Vilnius"
+        },
         {
           "date": "2026-12-15",
           "text": "Adoption définitive par le Parlement du projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité : après l'Assemblée nationale le 14 décembre, le Sénat adopte le texte de la commission mixte paritaire le 15 décembre. Plus de 18 000 entités publiques et privées de 18 secteurs critiques (énergie, santé, transports…) sont concernées ; de nombreuses dispositions de NIS 2 sont renvoyées à des décrets.",
@@ -3523,7 +3711,7 @@ window.KRISEIS = {
         }
       ],
       "title_en": "Nations' resilience in the face of a major conflict",
-      "change_en": "Parliament gives final approval to the \"resilience\" law (NIS 2, CER, DORA): more than 18,000 public and private entities in 18 critical sectors are covered, and many details are left to decrees.",
+      "change_en": "On 22 December, Lithuania's Parliament bars Russian and Belarusian citizens from buying property near strategic sites. In France, Parliament gave final approval on 15 December to the \"resilience\" law (NIS 2, CER, DORA): more than 18,000 public and private entities in 18 critical sectors are covered, and many details are left to decrees.",
       "watch_en": [
         "Enactment of the \"resilience\" law (within fifteen days, unless referred to the Constitutional Council) and publication of the implementing decrees",
         "Government response to the Senate's 46 recommendations",
@@ -3739,8 +3927,8 @@ window.KRISEIS = {
       "status": "actif",
       "since": "2026-12-11",
       "updated": "2026-12-22",
-      "change": "Le 22 décembre, le bilan des explosions de Barič, en Serbie, passe à 20 morts ; une équipe d'Eurojust est arrivée la veille pour appuyer l'enquête. Moscou rejette toute implication et la Commission européenne se dit « profondément préoccupée ». Le 21, le parquet polonais annonce l'inculpation de quatre Polonais pour des sabotages commandités, selon Varsovie, par le GRU à Gdańsk et à Riga. Le 19 décembre, selon le New York Times, le renseignement américain attribue au GRU les explosions meurtrières du 12 décembre à l'usine d'explosifs Prva Iskra de Barič ; Belgrade n'a pas annoncé de cause et n'exclut pas un sabotage. Le 17 décembre, le renseignement finlandais (Supo) avertit que des services russes tentent de détourner les comptes Signal d'agents de l'État et de cadres de la défense par hameçonnage. Le même jour, le service roumain de renseignement (SRI) et le ministère de la Défense déclarent avoir empêché ces derniers mois plusieurs tentatives de sabotage « coordonnées depuis la Fédération de Russie » contre des sites militaires, industriels et énergétiques, et une cyberattaque perturbe le groupe pétrolier polonais Orlen dans trois pays ; Varsovie la juge « sérieuse » mais ne l'a pas attribuée officiellement. Le 21, le gouvernement polonais adresse 19 recommandations de cybersécurité aux entreprises publiques.",
-      "change_en": "On 22 December, the death toll from the Barič explosions in Serbia rises to 20; a Eurojust team arrived the previous day to support the investigation. Moscow rejects any involvement and the European Commission says it is \"deeply concerned\". On 21 December, Polish prosecutors announce charges against four Poles over sabotage in Gdańsk and Riga ordered, according to Warsaw, by the GRU. On 19 December, according to the New York Times, US intelligence attributes to the GRU the deadly 12 December explosions at the Prva Iskra explosives plant in Barič; Belgrade has not announced a cause and does not rule out sabotage. On 17 December, Finnish intelligence (Supo) warns that Russian services are trying to hijack the Signal accounts of government employees and defence managers through phishing. The same day, Romania's intelligence service (SRI) and defence ministry say they prevented in recent months several sabotage attempts \"coordinated from the Russian Federation\" against military, industrial and energy sites, and a cyberattack disrupts Polish oil group Orlen in three countries; Warsaw calls it \"serious\" but has not officially attributed it. On 21 December, the Polish government sends 19 cybersecurity recommendations to state-owned companies.",
+      "change": "Le 22 décembre, le New York Times rapporte, selon des responsables occidentaux, que des drones armés auraient provoqué les explosions de Barič, en Serbie, sur ordre de Moscou (éléments préliminaires, non vérifiés). Le même jour, le bilan passe à 20 morts ; une équipe d'Eurojust est arrivée la veille pour appuyer l'enquête. Moscou rejette toute implication et la Commission européenne se dit « profondément préoccupée ». Le 21, le parquet polonais annonce l'inculpation de quatre Polonais pour des sabotages commandités, selon Varsovie, par le GRU à Gdańsk et à Riga. Le 19 décembre, selon le New York Times, le renseignement américain attribue au GRU les explosions meurtrières du 12 décembre à l'usine d'explosifs Prva Iskra de Barič ; Belgrade n'a pas annoncé de cause et n'exclut pas un sabotage. Le 17 décembre, le renseignement finlandais (Supo) avertit que des services russes tentent de détourner les comptes Signal d'agents de l'État et de cadres de la défense par hameçonnage. Le même jour, le service roumain de renseignement (SRI) et le ministère de la Défense déclarent avoir empêché ces derniers mois plusieurs tentatives de sabotage « coordonnées depuis la Fédération de Russie » contre des sites militaires, industriels et énergétiques, et une cyberattaque perturbe le groupe pétrolier polonais Orlen dans trois pays ; Varsovie la juge « sérieuse » mais ne l'a pas attribuée officiellement. Le 21, le gouvernement polonais adresse 19 recommandations de cybersécurité aux entreprises publiques.",
+      "change_en": "On 22 December, the New York Times reports, citing Western officials, that armed drones apparently caused the explosions in Barič, Serbia, on Moscow's orders (preliminary, unverified evidence). The same day, the death toll rises to 20; a Eurojust team arrived the previous day to support the investigation. Moscow rejects any involvement and the European Commission says it is \"deeply concerned\". On 21 December, Polish prosecutors announce charges against four Poles over sabotage in Gdańsk and Riga ordered, according to Warsaw, by the GRU. On 19 December, according to the New York Times, US intelligence attributes to the GRU the deadly 12 December explosions at the Prva Iskra explosives plant in Barič; Belgrade has not announced a cause and does not rule out sabotage. On 17 December, Finnish intelligence (Supo) warns that Russian services are trying to hijack the Signal accounts of government employees and defence managers through phishing. The same day, Romania's intelligence service (SRI) and defence ministry say they prevented in recent months several sabotage attempts \"coordinated from the Russian Federation\" against military, industrial and energy sites, and a cyberattack disrupts Polish oil group Orlen in three countries; Warsaw calls it \"serious\" but has not officially attributed it. On 21 December, the Polish government sends 19 cybersecurity recommendations to state-owned companies.",
       "watch": [
         "Serbie : conclusions de l'enquête sur les explosions de Barič (12 décembre) et position officielle de Belgrade sur la piste du GRU",
         "Enquête polonaise sur la cyberattaque contre Orlen (17 décembre) : attribution officielle ou non",
@@ -3809,6 +3997,32 @@ window.KRISEIS = {
         ]
       },
       "events": [
+        {
+          "date": "2026-12-22",
+          "text": "Serbie : selon le New York Times, qui cite des responsables occidentaux, des drones armés auraient visé, sur ordre de la Russie, les entrepôts de TNT de l'usine Prva Iskra de Barič. Ces éléments sont présentés comme préliminaires ; l'identité des opérateurs des drones est inconnue. RFE/RL n'a pas pu vérifier la piste des drones. Le Kremlin dément ; les autorités serbes ne se sont pas prononcées sur un rôle russe.",
+          "text_en": "Serbia: according to the New York Times, citing Western officials, armed drones apparently targeted, on Russia's orders, the TNT warehouses of the Prva Iskra plant in Barič. The evidence is described as preliminary; who operated the drones is unknown. RFE/RL could not verify the drone lead. The Kremlin denies it; Serbian authorities have not commented on a Russian role.",
+          "src": "European Western Balkans",
+          "url": "https://europeanwesternbalkans.com/2026/12/23/new-york-times-russia-apparently-ordered-a-drone-attack-on-baric/",
+          "rel": "claim",
+          "srcs": [
+            {
+              "src": "European Western Balkans",
+              "rel": "press",
+              "url": "https://europeanwesternbalkans.com/2026/12/23/new-york-times-russia-apparently-ordered-a-drone-attack-on-baric/"
+            },
+            {
+              "src": "RFE/RL",
+              "rel": "press",
+              "url": "https://www.rferl.org/a/33926004.html"
+            }
+          ],
+          "ll": [
+            20.26,
+            44.65
+          ],
+          "lieu": "Barič (Serbie)",
+          "lieu_en": "Barič (Serbia)"
+        },
         {
           "date": "2026-12-22",
           "text": "Serbie : le bilan des explosions de Barič passe à 20 morts, annonce le ministre de l'Intérieur, Ivica Dačić. L'équipe d'Eurojust est arrivée le 21 décembre ; selon le ministre, l'enquête reste serbe et les experts étrangers, consultatifs, n'ont pas accès aux informations classifiées. Aucune cause n'est annoncée.",
