@@ -114,6 +114,11 @@
     #dossier-list .change{grid-column:2;grid-row:1/3;margin-top:0;padding-left:16px}
     #dossier-list .meta{grid-column:1;grid-row:2}
   }
+  .puces{margin:0;padding-left:16px}
+  .puces li{margin:0 0 5px}
+  .puces li:last-child{margin-bottom:0}
+  .puces li::marker{color:var(--cyan)}
+  .puces b{color:#fff;font-weight:600}
   .back{background:none;border:0;color:var(--cyan);cursor:pointer;padding:0;font:13px var(--mono);letter-spacing:.08em;text-transform:uppercase;margin-bottom:14px}
   .cols{display:grid;grid-template-columns:2fr 1fr;gap:28px}
   @media (max-width:760px){.cols{grid-template-columns:1fr}}
@@ -337,7 +342,7 @@
     <div class="cols">
       <div>
         <h2 data-i18n="h_change">Ce qui a changé</h2>
-        <p id="d-change"></p>
+        <div id="d-change"></div>
         <div class="prosp" id="d-ech" hidden></div>
         <h2 data-i18n="h_history">Historique</h2>
         <ol class="timeline" id="d-timeline"></ol>
@@ -484,7 +489,7 @@
 <noscript><p class="wrap" style="color:#ffb627">Ce site a besoin de JavaScript pour afficher les dossiers. / This site needs JavaScript to display the files.</p></noscript>
 
 
-<script src="data.js?v=20261223e"></script>
+<script src="data.js?v=20261223f"></script>
 <script src="carte-fond.js?v=20261210a"></script>
 <script>
 const DATA = window.KRISEIS;
@@ -535,6 +540,9 @@ try { const s = localStorage.getItem("kriseis-lang"); LANG = s || (/^fr\b/i.test
 const q = new URLSearchParams(location.search).get("lang"); if (q==="fr"||q==="en") LANG = q;
 const t = k => (I18N[LANG][k] ?? I18N.fr[k] ?? k);
 const L = (o, f) => (LANG==="en" && o[f+"_en"] != null) ? o[f+"_en"] : o[f];
+// « Ce qui a changé » : liste de puces « Sujet : fait » (sujet mis en valeur) ; un simple texte reste un paragraphe.
+const puces = c => Array.isArray(c)
+  ? `<ul class="puces">${c.map(x=>`<li>${esc(x).replace(/^[^:]+?(?=\u00a0?: )/,"<b>$&</b>")}</li>`).join("")}</ul>` : esc(c);
 const fmt = d => {
   const s = new Date(d+"T12:00:00").toLocaleDateString(LANG==="en"?"en-GB":"fr-FR",{day:"numeric",month:"long",year:"numeric"});
   return LANG==="fr" ? s.replace(/^1 /,"1er ") : s;
@@ -586,7 +594,7 @@ function renderTexts(){
       <h3>${icon(d.id)}${esc(L(d,"title"))}</h3>
       <div class="meta"><span class="tag ${STATUS[d.status][1]}">${t(STATUS[d.status][0])}</span>
       ${d.events.length} ${t("entries")} · <span style="white-space:nowrap">${t("upd")} ${fmt(d.updated)}</span></div>
-      <div class="change">${esc(L(d,"change"))}</div>
+      <div class="change">${puces(L(d,"change"))}</div>
     </button>`).join("");
   renderFrise();
   const all = DATA.dossiers.flatMap(d=>d.events.map(e=>({...e, dossier:L(d,"title")}))).sort(byDate);
@@ -764,7 +772,7 @@ function show(view){
 function fillDossier(d){
   $("d-title").innerHTML = icon(d.id) + esc(typo(L(d,"title")));
   $("d-meta").innerHTML = `<span class="tag ${STATUS[d.status][1]}">${t(STATUS[d.status][0])}</span> ${t("since")} ${fmt(d.since)} · ${t("upd")} ${fmt(d.updated)}`;
-  $("d-change").textContent = typo(L(d,"change"));
+  $("d-change").innerHTML = puces(L(d,"change"));
   $("d-timeline").innerHTML = [...d.events].sort(byDate).map(e=>`<li><div class="date">${fmt(e.date)}</div><div>${esc(L(e,"text"))}</div><div class="src">${srcHtml(e)}</div></li>`).join("");
   const w = L(d,"watch");
   $("d-watch").innerHTML = w.length ? w.map(x=>`<li>${esc(x)}</li>`).join("") : `<li>${t("none")}</li>`;
