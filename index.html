@@ -29,6 +29,9 @@
 <link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+<!-- Site installable sur l'écran d'accueil (téléphone, tablette, ordinateur) -->
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="apple-mobile-web-app-title" content="Kriseis">
 <!-- Données structurées (schema.org) : aident Google à reconnaître Kriseis, son logo et ses comptes -->
 <script type="application/ld+json">
 {
@@ -88,6 +91,7 @@
   .brand span{color:var(--muted);font-size:13px;letter-spacing:.14em;margin-left:10px;white-space:nowrap}
   @media (max-width:480px){.brand{font-size:22px}}
   .updated{font-family:var(--mono);font-size:12px;color:var(--ochre);letter-spacing:.08em;text-transform:uppercase}
+  .copie{margin:0;padding:8px 18px;text-align:center;font-size:15px;color:var(--ochre);border-bottom:1px solid rgba(255,182,39,.4)}
   nav{display:flex;gap:4px;flex-wrap:wrap;padding-bottom:8px}
   nav button{background:none;border:0;border-bottom:2px solid transparent;padding:8px 10px;font:13px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);cursor:pointer}
   nav button:hover{color:var(--ink)}
@@ -313,6 +317,7 @@
     </nav>
   </div>
 </header>
+<p class="copie" id="copie" role="status" hidden></p>
 
 <main class="wrap">
   <section id="v-dossiers">
@@ -431,6 +436,7 @@
       <p><strong>Comment c'est fait.</strong> Les textes sont préparés avec l'aide d'un assistant d'intelligence artificielle (Claude, d'Anthropic). Chaque fait est vérifié auprès de sa source avant publication et porte un repère de fiabilité. L'éditeur relit chaque mise à jour et assume la responsabilité de ce qui est publié. Voir aussi la <a href="#methode" data-go="methode">méthode</a>.</p>
       <p><strong>Pour qui.</strong> Pour celles et ceux qui veulent suivre ces dossiers sans tout lire : citoyens, étudiants, journalistes, décideurs.</p>
       <p><strong>Interventions.</strong> Kriseis peut intervenir sur les sujets qu'il suit, pour une conférence, une table ronde ou un cours. Quelques thèmes : les sanctions de l'UE contre la Russie, ce qu'elles visent et leurs limites ; la guerre en Ukraine, lire les chiffres (pertes, aides) et leurs sources ; la défense européenne, budgets, industrie et dépendances ; les menaces hybrides, cyber, désinformation et sabotages ; les élections en Europe en 2027 et leurs enjeux de sécurité ; l'élargissement de l'UE, Ukraine, Moldavie et Balkans occidentaux. Demandes à <a href="mailto:contact@kriseis.eu">contact@kriseis.eu</a>.</p>
+      <p><strong>Kriseis sur l'écran d'accueil.</strong> Le site s'installe comme une appli, gratuitement et sans magasin d'applications. Sur iPhone ou iPad, dans Safari : bouton Partager, puis « Sur l'écran d'accueil ». Sur Android, dans Chrome : menu ⋮, puis « Ajouter à l'écran d'accueil » ou « Installer ».</p>
       <p><strong>Contact.</strong> <a href="mailto:contact@kriseis.eu">contact@kriseis.eu</a>. Toute correction apparaît dans l'historique du dossier concerné.</p>
     </div>
     <div class="prose" data-lang="en">
@@ -441,6 +447,7 @@
       <p><strong>How it is made.</strong> Texts are prepared with the help of an AI assistant (Claude, by Anthropic). Every fact is checked against its source before publication and carries a reliability label. The publisher reviews each update and is responsible for what is published. See also the <a href="#methode" data-go="methode">method</a>.</p>
       <p><strong>For whom.</strong> For anyone who wants to follow these files without reading everything: citizens, students, journalists, decision-makers.</p>
       <p><strong>Talks.</strong> Kriseis can speak on the subjects it tracks, for a talk, a panel or a class. Some topics: EU sanctions on Russia, what they target and their limits; the war in Ukraine, reading the figures (losses, aid) and their sources; European defence, budgets, industry and dependencies; hybrid threats, cyber, disinformation and sabotage; elections in Europe in 2027 and what they mean for security; EU enlargement, Ukraine, Moldova and the Western Balkans. Requests to <a href="mailto:contact@kriseis.eu">contact@kriseis.eu</a>.</p>
+      <p><strong>Kriseis on your home screen.</strong> The site installs like an app, free of charge and without an app store. On iPhone or iPad, in Safari: Share button, then "Add to Home Screen". On Android, in Chrome: ⋮ menu, then "Add to Home screen" or "Install".</p>
       <p><strong>Contact.</strong> <a href="mailto:contact@kriseis.eu">contact@kriseis.eu</a>. Any correction appears in the history of the file concerned.</p>
     </div>
   </section>
@@ -451,7 +458,7 @@
       <p><strong>Éditeur.</strong> Ce site est édité à titre non professionnel par une personne physique qui a choisi de conserver l'anonymat, conformément à l'article 1-1, II, de la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l'économie numérique. Ses éléments d'identification ont été communiqués à l'hébergeur.</p>
       <p><strong>Hébergeur.</strong> GitHub, Inc. (service GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
       <p><strong>Contact et droit de réponse.</strong> <a href="mailto:contact@kriseis.eu">contact@kriseis.eu</a>. Conformément à la loi, une demande de droit de réponse peut aussi être adressée à l'hébergeur, qui la transmet à l'éditeur.</p>
-      <p><strong>Données personnelles.</strong> Le site ne dépose aucun cookie et ne collecte aucune donnée personnelle. Seul le choix de langue est mémorisé dans votre navigateur, sans être transmis. L'hébergeur peut enregistrer des données techniques de connexion ; voir la <a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">déclaration de confidentialité de GitHub</a>.</p>
+      <p><strong>Données personnelles.</strong> Le site ne dépose aucun cookie et ne collecte aucune donnée personnelle. Seul le choix de langue est mémorisé dans votre navigateur, sans être transmis. Si vous installez le site sur votre écran d'accueil, une copie de ses pages est aussi gardée sur votre appareil, pour la lecture hors connexion. L'hébergeur peut enregistrer des données techniques de connexion ; voir la <a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">déclaration de confidentialité de GitHub</a>.</p>
       <p><strong>Contenus.</strong> Les textes du site sont rédigés par Kriseis, avec l'aide d'un outil d'intelligence artificielle (voir <a href="#apropos" data-go="apropos">À propos</a>). Chaque fait renvoie à sa source ; les documents cités restent la propriété de leurs auteurs.</p>
     </div>
     <div class="prose" data-lang="en">
@@ -459,7 +466,7 @@
       <p><strong>Publisher.</strong> This site is published on a non-professional basis by a natural person who has chosen to remain anonymous, in accordance with Article 1-1, II, of French Law No. 2004-575 of 21 June 2004 on confidence in the digital economy. Their identification details have been provided to the host.</p>
       <p><strong>Host.</strong> GitHub, Inc. (GitHub Pages service), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, United States.</p>
       <p><strong>Contact and right of reply.</strong> <a href="mailto:contact@kriseis.eu">contact@kriseis.eu</a>. As provided by law, a right-of-reply request may also be sent to the host, which forwards it to the publisher.</p>
-      <p><strong>Personal data.</strong> The site sets no cookies and collects no personal data. Only your language choice is stored in your browser, and it is never transmitted. The host may record technical connection data; see <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub's privacy statement</a>.</p>
+      <p><strong>Personal data.</strong> The site sets no cookies and collects no personal data. Only your language choice is stored in your browser, and it is never transmitted. If you install the site on your home screen, a copy of its pages is also kept on your device for offline reading. The host may record technical connection data; see <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub's privacy statement</a>.</p>
       <p><strong>Content.</strong> The texts on this site are written by Kriseis, with the help of an AI tool (see <a href="#apropos" data-go="apropos">About</a>). Each fact links to its source; the documents cited remain the property of their authors.</p>
     </div>
   </section>
@@ -513,7 +520,7 @@ const I18N = {
       lead_chrono:"Tous les faits, tous dossiers confondus, du plus récent au plus ancien.", th_date:"Date", th_dossier:"Dossier", th_fait:"Fait", th_source:"Source",
       lead_sources:"Les sources utilisées, par ordre de fiabilité. La source officielle est toujours privilégiée ; une allégation reste signalée comme telle.", th_type:"Type", th_entrees:"Faits", th_dans:"Utilisée dans",
       legal:"Mentions légales", lead_acces:"Le site est en accès libre. La prospective est réservée aux abonnés et envoyée par e-mail.",
-      updated:"Mis à jour le ", entries:"faits", upd:"mis à jour le", since:"suivi depuis le", none:"Aucun point ouvert.", nofacts:"",
+      copie:"Hors connexion : copie du site, données du {d}.", updated:"Mis à jour le ", entries:"faits", upd:"mis à jour le", since:"suivi depuis le", none:"Aucun point ouvert.", nofacts:"",
       st_actif:"Suivi actif", st_veille:"En veille", st_clos:"Clos", r_off:"Officiel", r_analyse:"Analyse", r_press:"Presse", r_claim:"Allégation",
       m_legend:"LÉGENDE", m_panel:"DOSSIERS // CLIQUER POUR AFFICHER", m_dev:"DÉVELOPPEMENTS →", m_dev_card:"Développements →", m_hud:"THÉÂTRE : EUROPE // SOURCES OUVERTES",
       m_credit:"KRISEIS // FAITS SOURCÉS AU {d} // FOND NATURAL EARTH", m_err:"La carte n'a pas pu être chargée.", m_aria:"Carte thématique des dossiers européens", m_leg_card:"Légende",
@@ -529,7 +536,7 @@ const I18N = {
       lead_chrono:"All facts, across all files, from most recent to oldest.", th_date:"Date", th_dossier:"File", th_fait:"Fact", th_source:"Source",
       lead_sources:"The sources used, by order of reliability. Official sources always come first; a claim is always flagged as such.", th_type:"Type", th_entrees:"Facts", th_dans:"Used in",
       legal:"Legal notice", lead_acces:"The website is free to access. Foresight is reserved for subscribers and sent by email.",
-      updated:"Updated ", entries:"facts", upd:"updated", since:"tracked since", none:"No open points.", nofacts:"",
+      copie:"Offline: saved copy of the site, data as of {d}.", updated:"Updated ", entries:"facts", upd:"updated", since:"tracked since", none:"No open points.", nofacts:"",
       st_actif:"Active", st_veille:"Monitoring", st_clos:"Closed", r_off:"Official", r_analyse:"Analysis", r_press:"Press", r_claim:"Claim",
       m_legend:"LEGEND", m_panel:"FILES // CLICK TO DISPLAY", m_dev:"DEVELOPMENTS →", m_dev_card:"Developments →", m_hud:"THEATRE: EUROPE // OPEN SOURCES",
       m_credit:"KRISEIS // FACTS SOURCED AS OF {d} // NATURAL EARTH BASE MAP", m_err:"The map could not be loaded.", m_aria:"Thematic map of European files", m_leg_card:"Legend",
@@ -585,6 +592,7 @@ function renderTexts(){
   $("lang").textContent = t("lang_btn"); $("lang").setAttribute("aria-label", t("lang_aria"));
   $("map").setAttribute("aria-label", t("m_aria"));
   $("updated").textContent = t("updated") + fmt(DATA.updated);
+  $("copie").textContent = t("copie").replace("{d}", fmt(DATA.updated)); $("copie").hidden = !window.KRISEIS_COPIE;
   renderDoctrine();
   $("voeux").hidden = new Date() >= new Date(2027,0,7); // vœux masqués à partir du 7 janvier 2027 (heure locale du visiteur)
   renderChiffres();
@@ -889,6 +897,28 @@ function route(){
 }
 window.addEventListener("hashchange", route);
 route();
+
+// ================= Appli installée =================
+// Rien de ceci ne s'active dans un onglet ordinaire du navigateur.
+if (matchMedia("(display-mode: standalone)").matches || navigator.standalone === true) {
+  // Copie de secours pour la lecture hors connexion (voir sw.js)
+  if ("serviceWorker" in navigator) navigator.serviceWorker.register("/sw.js").catch(()=>{});
+  // Une appli installée reste ouverte longtemps et n'a pas de bouton « Actualiser » :
+  // au retour à l'écran ou du réseau, recharger la page si une version plus récente est en ligne (?v= de data.js).
+  const version = s => (s.match(/data\.js\?v=([\w.-]+)/)||[])[1];
+  const actuelle = version(document.querySelector('script[src^="data.js"]').getAttribute("src"));
+  const verifier = async () => {
+    if (document.visibilityState !== "visible") return;
+    try {
+      const r = await fetch("/", {cache:"no-cache"});
+      if (!r.ok || r.headers.get("X-Kriseis-Copie")) return;
+      const v = version(await r.text());
+      if (window.KRISEIS_COPIE || (v && v !== actuelle)) location.reload();
+    } catch(e) {}
+  };
+  document.addEventListener("visibilitychange", verifier);
+  window.addEventListener("online", verifier);
+}
 </script>
 </body>
 </html>
