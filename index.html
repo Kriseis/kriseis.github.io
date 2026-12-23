@@ -118,6 +118,13 @@
     #dossier-list .change{grid-column:2;grid-row:1/3;margin-top:0;padding-left:16px}
     #dossier-list .meta{grid-column:1;grid-row:2}
   }
+  /* Autres dossiers : une ligne par dossier, avec sa nouveauté la plus récente en entier */
+  .autres{border-top:1px solid var(--cyan-d);margin-bottom:26px}
+  .autre{display:grid;grid-template-columns:1fr;gap:2px 22px;width:100%;background:none;border:0;border-bottom:1px solid rgba(63,208,230,.14);padding:10px 4px;text-align:left;font:inherit;color:inherit;cursor:pointer}
+  .autre:hover{background:rgba(63,208,230,.05)}
+  .autre h3{color:#fff;font:600 16.5px/1.35 var(--sans);text-transform:none;letter-spacing:0;margin:0}
+  .autre p{margin:0;font-size:15px;color:#c3d2db}
+  @media (min-width:648px){.autre{grid-template-columns:minmax(210px,3fr) 8fr}.autre p{grid-column:2;grid-row:1/3}}
   .puces{margin:0;padding-left:16px}
   .puces li{margin:0 0 5px}
   .puces li:last-child{margin-bottom:0}
@@ -351,9 +358,12 @@
     <div class="ess" id="ess" hidden></div>
     <div class="frise-h"><h2 style="margin-top:0" data-i18n="h_frise">Prochaines échéances</h2><p id="frise-p">Les 30 prochains jours</p></div>
     <div class="frise" id="frise"></div>
-    <h1 data-i18n="h_situation">Situation Europe</h1>
+    <h1 data-i18n="h_situation">Dossiers prioritaires</h1>
     <p class="lead" data-i18n="lead_home">Les dossiers qui engagent les Européens, suivis dans la durée : ce qui a changé, l'historique daté et les sources. Les plus récents d'abord.</p>
     <div class="grid" id="dossier-list"></div>
+    <h2 data-i18n="h_autres">Autres dossiers suivis</h2>
+    <p class="lead" data-i18n="lead_autres"></p>
+    <div class="autres" id="autres-list"></div>
 
     <!-- Carte sous les dossiers (décision du 10/12/2026) -->
     <h2 data-i18n="h_map">Carte des dossiers</h2>
@@ -523,7 +533,7 @@
 <noscript><p class="wrap" style="color:#ffb627">Ce site a besoin de JavaScript pour afficher les dossiers. / This site needs JavaScript to display the files.</p></noscript>
 
 
-<script src="data.js?v=20261223h"></script>
+<script src="data.js?v=20261223i"></script>
 <script src="carte-fond.js?v=20261210a"></script>
 <script>
 const DATA = window.KRISEIS;
@@ -537,7 +547,7 @@ const byDate = (a,b) => b.date.localeCompare(a.date);
 // ================= Langue =================
 const I18N = {
   fr:{tagline:"// veille européenne", nav_dossiers:"Dossiers suivis", nav_chrono:"Chronologie", nav_sources:"Sources", nav_doctrine:"Doctrine", h_track:"Suivi en temps réel", lead_doctrine:"Les textes de référence des États, des institutions et des centres de recherche, pour travailler les sujets de fond. Une fiche par texte : ce qu'il faut retenir et le lien vers l'original.", d_read:"Lire le texte original →", d_linked:"Dossiers liés", nav_methode:"Méthode", nav_apropos:"À propos", nav_acces:"Accès",
-      h_situation:"Situation Europe", lead_home:"Les dossiers qui engagent les Européens, suivis dans la durée : ce qui a changé, l'historique daté et les sources. Les plus récents d'abord.",
+      h_situation:"Dossiers prioritaires", lead_home:"Les trois dossiers suivis en priorité : sanctions contre la Russie, sortie des énergies russes, menaces hybrides. Pour chacun : ce qui a changé, l'historique daté et les sources.", h_autres:"Autres dossiers suivis", lead_autres:"La nouveauté la plus récente de chaque dossier. Cliquez pour lire la suite.",
       h_map:"Carte des dossiers", lead_map:"Carte mise à jour chaque jour. Chaque dossier a son point, placé sur un lieu qui le symbolise (celui des menaces hybrides suit le dernier incident) ; quelques lieux à suivre ont leur propre point. Points clignotants : nouveautés de la dernière mise à jour. Cliquez pour ouvrir le dossier.", m_none:"Aucun dossier à afficher.",
       mnote:"Fond Natural Earth (domaine public). Frontières selon le droit international : Crimée rattachée à l'Ukraine.", h_dossiers:"Dossiers suivis",
       back:"← Tous les dossiers", h_change:"Ce qui a changé", h_history:"Historique", h_ech:"Échéances", h_onmap:"Sur la carte", onmap_p:"Pays concernés, repères et encadrés datés.", onmap_btn:"Voir sur la carte →",
@@ -554,7 +564,7 @@ const I18N = {
       m_credit:"KRISEIS // FAITS SOURCÉS AU {d} // FOND NATURAL EARTH", m_err:"La carte n'a pas pu être chargée.", m_aria:"Carte thématique des dossiers européens", m_leg_card:"Légende",
       lang_btn:"EN", lang_aria:"Switch to English", title:"Kriseis — veille européenne : suivi et prospective"},
   en:{tagline:"// European watch", nav_dossiers:"Tracked files", nav_chrono:"Timeline", nav_sources:"Sources", nav_doctrine:"Doctrine", h_track:"Live tracking", lead_doctrine:"Reference texts from states, institutions and research centres, for in-depth work. One sheet per text: key points and a link to the original.", d_read:"Read the original →", d_linked:"Related files", nav_methode:"Method", nav_apropos:"About", nav_acces:"Access",
-      h_situation:"Europe situation", lead_home:"The files that matter to Europeans, tracked over time: what has changed, dated history and sources. Most recent first.",
+      h_situation:"Priority files", lead_home:"The three files tracked first: sanctions on Russia, the exit from Russian energy, hybrid threats. For each: what has changed, dated history and sources.", h_autres:"Other tracked files", lead_autres:"The latest development in each file. Click to read more.",
       h_map:"Map of the files", lead_map:"Map updated daily. Each file has its own point, placed on a location that stands for it (the hybrid threats point follows the latest incident); a few places to watch have their own point. Blinking points: new in the latest update. Click to open the file.", m_none:"No file to display.",
       mnote:"Natural Earth base map (public domain). Borders according to international law: Crimea shown as part of Ukraine.", h_dossiers:"Tracked files",
       back:"← All files", h_change:"What has changed", h_history:"History", h_ech:"Upcoming dates", h_onmap:"On the map", onmap_p:"Countries concerned, markers and dated boxes.", onmap_btn:"View on the map →",
@@ -660,6 +670,8 @@ const ICONS = {
   "groenland":'<path d="M2 14h20"/><path d="M5 14l3.5-7 3 4 2-2.5L19 14"/><path d="M7 14l2 5h6l2-5" stroke-dasharray="2 2"/>'
 };
 const icon = id => ICONS[id] ? `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true">${ICONS[id]}</svg>` : "";
+// Dossiers mis en avant sur l'accueil, dans cet ordre ; les autres sont listés dessous, les plus récents d'abord
+const PRIORITES = ["sanctions","energie-russe","hybride"];
 function renderTexts(){
   document.documentElement.lang = LANG;
   document.title = t("title");
@@ -673,12 +685,19 @@ function renderTexts(){
   renderChiffres();
   renderEssentiel();
   const lastFact = d => d.events.reduce((m,e)=>e.date>m?e.date:m,"");
-  $("dossier-list").innerHTML = [...DATA.dossiers].sort((a,b)=>lastFact(b).localeCompare(lastFact(a))).map(d=>`
+  const recents = [...DATA.dossiers].sort((a,b)=>lastFact(b).localeCompare(lastFact(a)));
+  $("dossier-list").innerHTML = PRIORITES.map(id=>DATA.dossiers.find(d=>d.id===id)).filter(Boolean).map(d=>`
     <button class="card" data-dossier="${d.id}">
       <h3>${icon(d.id)}${esc(L(d,"title"))}</h3>
       <div class="meta"><span class="tag ${STATUS[d.status][1]}">${t(STATUS[d.status][0])}</span>
       ${d.events.length} ${t("entries")} · <span style="white-space:nowrap">${t("upd")} ${fmt(d.updated)}</span></div>
       <div class="change">${puces(L(d,"change"))}</div>
+    </button>`).join("");
+  $("autres-list").innerHTML = recents.filter(d=>!PRIORITES.includes(d.id)).map(d=>`
+    <button class="autre" data-dossier="${d.id}">
+      <h3>${icon(d.id)}${esc(L(d,"title"))}</h3>
+      <div class="meta">${d.events.length} ${t("entries")} · <span style="white-space:nowrap">${t("upd")} ${fmt(d.updated)}</span></div>
+      <p>${esc([].concat(L(d,"change"))[0])}</p>
     </button>`).join("");
   renderFrise();
   const all = DATA.dossiers.flatMap(d=>d.events.map(e=>({...e, dossier:L(d,"title")}))).sort(byDate);
@@ -928,7 +947,7 @@ function renderChiffres(){
     return `<li${tip?` title="${tip}"`:""}><span class="v">${esc(v)}</span>${esc(L(x,"t"))}${s}</li>`;
   }).join("")+`</ul>`+(C.note?`<p class="note">${esc(L(C,"note"))}</p>`:"");
 }
-// L'essentiel : les points élémentaires du jour, en puces (nombre libre), chacun avec sa source
+// L'essentiel : les points élémentaires du jour, en puces (trois au plus, dont un officiel), chacun avec sa source
 function renderEssentiel(){
   const E = DATA.essentiel, box = $("ess");
   const items = (E && E.items) || [];
