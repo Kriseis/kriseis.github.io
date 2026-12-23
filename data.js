@@ -8,7 +8,7 @@
 // Bilingue : chaque texte français a son équivalent anglais dans un champ suffixé _en (title_en, change_en, watch_en, text_en, name_en, t_en) ; dans la légende : [style, "texte FR", "texte EN"]. Toute nouvelle entrée doit fournir les deux langues ; à défaut, le site affiche le français.
 // spots : repères ponctuels sur la carte (lieu à suivre), rattachés à un dossier : label/label_en (libellé), lieu/lieu_en (infobulle), ll [lon, lat], nouveau (clignote). À retirer quand le sujet retombe.
 // change / change_en : « Ce qui a changé », en puces courtes (demande de JP, 23/12/2026) : liste de textes « Sujet (JJ/MM) : fait », les plus récents d'abord, 2 à 7 puces ; garder l'attribution et les réserves (« non vérifié », « selon… »). Remplacer les puces dépassées au lieu d'en ajouter : le détail reste dans events. Un simple texte s'affiche encore en paragraphe.
-// essentiel : encadré « L'essentiel » en tête de l'accueil = les points élémentaires du jour, en puces, sans hashtag. RÈGLE (JP, 23/12/2026) : TROIS points au plus, dont au moins un de source officielle (rel "off"), de préférence sur les dossiers prioritaires (sanctions, energie-russe, hybride). Sans fait officiel du jour, prendre une échéance ou une décision officielle proche, datée clairement ; ne rien inventer, ne pas couper un texte pour tenir dans un format. t = le fait, dit précisément (sa conséquence vérifiable au besoin, jamais d'opinion) ; src/url/rel = source. Mis à jour à chaque revue et dans la journée quand JP fournit de nouvelles infos. Les échéances de ces dossiers datées du jour ou du lendemain ne sont pas répétées dans « Prochaines échéances ».
+// essentiel : encadré « L'essentiel » en tête de l'accueil = les points élémentaires du jour, en puces, nombre libre, sans hashtag. RÈGLE (JP, 23/12/2026) : au moins un point de source officielle (rel "off") chaque jour ; sans fait officiel du jour, prendre une décision ou une échéance officielle proche, datée clairement ; ne rien inventer. t = le fait, dit précisément (sa conséquence vérifiable au besoin, jamais d'opinion) ; src/url/rel = source. Mis à jour à chaque revue et dans la journée quand JP fournit de nouvelles infos. Les échéances de ces dossiers datées du jour ou du lendemain ne sont pas répétées dans « Prochaines échéances ».
 // dossiers[].echeances (facultatif, dossier Élections, 20/12/2026) : tableau « Échéances » de la page du dossier = ces lignes + les échéances de l'agenda rattachées au dossier ; mêmes champs que l'agenda (d, d2, k, t/t_en, src, url, rel) ; dtxt/dtxt_en remplace la date affichée (fenêtre, saison), d ne sert alors qu'au tri ; d null = à déterminer. Les dates passées disparaissent d'elles-mêmes.
 // chiffres : bandeau « Chiffres clés » au-dessus de L'essentiel (validé par JP le 19/12/2026) : v = valeur, t = libellé court, tip = infobulle, src/url/date = source datée. calc "jours" = compteur automatique depuis le 24/02/2022 (jour 1). Les autres chiffres sont vérifiés CHAQUE JOUR par la revue quotidienne auprès de leur source primaire (dernière vérification complète : 23/12/2026) ; date = date réelle de la donnée, jamais la date de vérification. Pertes militaires : décomptes nominatifs (minimums), estimations en note.
 // events[].cit (facultatif, demande de JP, 23/12/2026) : citation exacte affichée sous le fait. t = texte MOT POUR MOT dans la langue d'origine, sans guillemets ; lang = "fr", "en"… ; fr / en = traduction par Kriseis dans l'autre langue du site (signalée comme telle à l'écran ; inutile si t est déjà dans cette langue) ; who/who_en = auteur et fonction ; date = date des propos si elle diffère de celle du fait ; src/src_en + url = page où la citation se lit, si ce n'est pas la source du fait. Jamais de citation tirée d'un résumé ou retraduite : la lire dans le texte d'origine et la confirmer sur une seconde page ; au moindre doute, ne pas la mettre. Coupe signalée par […].
@@ -30,6 +30,40 @@ window.KRISEIS = {
     "date": "2026-12-23",
     "items": [
       {
+        "t": "Ukraine : des attaques russes font au moins 19 morts entre le 22 décembre au soir et le 23 après-midi, selon Reuters, à quelques heures de la trêve ; à Kyiv, deux personnes sont tuées dans la nuit et cinq dans la journée (bilans provisoires).",
+        "t_en": "Ukraine: Russian attacks leave at least 19 dead between the evening of 22 December and the afternoon of the 23rd, according to Reuters, hours before the truce; in Kyiv, two people are killed overnight and five during the day (provisional tolls).",
+        "srcs": [
+          {
+            "src": "Reuters (AOL)",
+            "rel": "press",
+            "url": "https://www.aol.com/articles/russia-launches-heavy-missile-attack-090558000.html"
+          },
+          {
+            "src": "AP (Yahoo)",
+            "rel": "press",
+            "url": "https://www.yahoo.com/news/world/articles/10-killed-ukraine-hours-christmas-121310802.html"
+          }
+        ],
+        "dossier": "guerre-ukraine"
+      },
+      {
+        "t": "Trêve : le Kremlin déclare le 23 décembre qu'il respectera la première trêve des fêtes si l'Ukraine la respecte aussi ; elle est prévue pour 48 heures, du 23 décembre à 22 h 01 au 25 à la même heure (heure de Bruxelles).",
+        "t_en": "Truce: the Kremlin says on 23 December it will observe the first holiday truce if Ukraine does too; it is due to last 48 hours, from 23 December at 22:01 to the 25th at the same time (Brussels time).",
+        "srcs": [
+          {
+            "src": "Reuters (AOL)",
+            "rel": "press",
+            "url": "https://www.aol.com/articles/kremlin-says-russia-stick-holiday-113956000.html"
+          },
+          {
+            "src": "Türkiye Today",
+            "rel": "press",
+            "url": "https://www.turkiyetoday.com/world/kremlin-vows-immediate-large-scale-response-to-any-christmas-truce-breach-3235126"
+          }
+        ],
+        "dossier": "guerre-ukraine"
+      },
+      {
         "t": "Énergies russes : l'interdiction d'importer du GNL russe sous contrat à long terme s'applique dans l'UE à partir du 1er janvier 2027 ; ces achats restent légaux d'ici là, rappelle une porte-parole de la Commission.",
         "t_en": "Russian energy: the ban on importing Russian LNG under long-term contracts applies in the EU from 1 January 2027; such purchases remain legal until then, a Commission spokesperson recalls.",
         "srcs": [
@@ -46,6 +80,25 @@ window.KRISEIS = {
           }
         ],
         "dossier": "energie-russe"
+      },
+      {
+        "t": "Garanties de sécurité : l'émissaire américain Jared Kushner conditionne une éventuelle garantie américaine à l'Ukraine à un « cadre » convenu entre l'Europe et la Russie ; des responsables européens de la défense rejettent ce lien le 22 décembre.",
+        "t_en": "Security guarantees: US envoy Jared Kushner makes any US guarantee for Ukraine conditional on a \"framework\" agreed between Europe and Russia; European defence officials reject the linkage on 22 December.",
+        "srcs": [
+          {
+            "src": "IntelliNews (d'après Politico)",
+            "src_en": "IntelliNews (citing Politico)",
+            "rel": "press",
+            "url": "https://www.intellinews.com/kushner-tells-europe-to-agree-security-deal-with-russia-before-us-guarantees-ukraine/"
+          },
+          {
+            "src": "Ukrainska Pravda / Yahoo (d'après Politico)",
+            "src_en": "Ukrainska Pravda / Yahoo (citing Politico)",
+            "rel": "press",
+            "url": "https://www.yahoo.com/news/world/articles/european-officials-strongly-critical-kushner-192100267.html"
+          }
+        ],
+        "dossier": "guerre-ukraine"
       },
       {
         "t": "Serbie : selon le New York Times, des drones armés auraient provoqué, sur ordre du GRU russe, les explosions du 12 décembre à Barič (20 morts) ; ces éléments sont préliminaires, Moscou dément et Belgrade n'a pas annoncé de cause.",
@@ -65,21 +118,22 @@ window.KRISEIS = {
         "dossier": "hybride"
       },
       {
-        "t": "Trêve : le Kremlin déclare le 23 décembre qu'il respectera la première trêve des fêtes si l'Ukraine la respecte aussi ; elle est prévue pour 48 heures, du 23 décembre à 22 h 01 au 25 à la même heure (heure de Bruxelles).",
-        "t_en": "Truce: the Kremlin says on 23 December it will observe the first holiday truce if Ukraine does too; it is due to last 48 hours, from 23 December at 22:01 to the 25th at the same time (Brussels time).",
+        "t": "Espagne : Cayetana Álvarez de Toledo (PP) est élue le 23 décembre présidente du Congrès avec 186 voix, dont celles de Vox ; Alberto Núñez Feijóo prévoit son investiture la semaine du 11 janvier (date non officielle).",
+        "t_en": "Spain: on 23 December, Cayetana Álvarez de Toledo (PP) is elected President of Congress with 186 votes, including Vox's; Alberto Núñez Feijóo expects his investiture in the week of 11 January (not an official date).",
         "srcs": [
           {
-            "src": "Reuters (AOL)",
+            "src": "Moncloa.com",
             "rel": "press",
-            "url": "https://www.aol.com/articles/kremlin-says-russia-stick-holiday-113956000.html"
+            "url": "https://www.moncloa.com/2026/12/23/presidenta-congreso-alvarez-toledo-3492622"
           },
           {
-            "src": "Türkiye Today",
+            "src": "Infobae (d'après EFE)",
+            "src_en": "Infobae (via EFE)",
             "rel": "press",
-            "url": "https://www.turkiyetoday.com/world/kremlin-vows-immediate-large-scale-response-to-any-christmas-truce-breach-3235126"
+            "url": "https://www.infobae.com/espana/agencias/2026/12/23/feijoo-preve-que-su-investidura-sea-la-semana-del-11-de-enero/"
           }
         ],
-        "dossier": "guerre-ukraine"
+        "dossier": "elections"
       }
     ]
   },
