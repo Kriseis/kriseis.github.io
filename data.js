@@ -27,8 +27,8 @@ window.KRISEIS = {
     "date": "2026-12-23",
     "items": [
       {
-        "t": "Ukraine : le 22 décembre au soir, des missiles balistiques russes font deux morts et 18 blessés à Kyiv, et des frappes au moins six morts et neuf blessés à Zaporijjia, selon les secours ukrainiens (bilans provisoires).",
-        "t_en": "Ukraine: on the evening of 22 December, Russian ballistic missiles leave two dead and 18 injured in Kyiv, and strikes at least six dead and nine injured in Zaporizhzhia, according to Ukrainian rescuers (provisional tolls).",
+        "t": "Ukraine : le 22 décembre au soir, des missiles balistiques russes font deux morts et 18 blessés à Kyiv, et des frappes sept morts et neuf blessés à Zaporijjia, selon les autorités ukrainiennes (bilans provisoires).",
+        "t_en": "Ukraine: on the evening of 22 December, Russian ballistic missiles leave two dead and 18 injured in Kyiv, and strikes seven dead and nine injured in Zaporizhzhia, according to Ukrainian authorities (provisional tolls).",
         "srcs": [
           {
             "src": "Ukrainski Novyny",
@@ -39,6 +39,11 @@ window.KRISEIS = {
             "src": "Al Jazeera (AFP, Reuters)",
             "rel": "press",
             "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire"
+          },
+          {
+            "src": "ArmyInform",
+            "rel": "press",
+            "url": "https://armyinform.com.ua/2026/12/23/kilkist-zagyblyh-vnaslidok-rosijskyh-udariv-po-zaporizhzhyu-zrosla-do-7/"
           }
         ],
         "dossier": "guerre-ukraine"
@@ -722,8 +727,8 @@ window.KRISEIS = {
       "status": "actif",
       "since": "2026-12-16",
       "updated": "2026-12-23",
-      "change": "À la veille de la première trêve des fêtes, des missiles balistiques russes tuent deux personnes à Kyiv et des frappes en tuent au moins six à Zaporijjia, le 22 décembre au soir, selon les secours ukrainiens. Dans la nuit, Moscou affirme avoir abattu 852 drones ukrainiens, chiffre non vérifié. Le 21, l'émissaire américain Jared Kushner conditionne d'éventuelles garanties de sécurité américaines à un cadre convenu entre l'Europe et la Russie. Le 22 décembre, Volodymyr Zelensky annonce une première frappe réussie avec un missile balistique ukrainien, le FP-7, sans vérification indépendante. Dans la nuit du 21 au 22 décembre, la Russie lance 154 drones contre l'Ukraine, dont 114 neutralisés, selon l'armée de l'air ukrainienne ; une personne est tuée dans la région de Dnipropetrovsk, selon les autorités régionales. Le 21 décembre, les autorités locales font état de six morts en 24 heures dans la région de Zaporijjia, où Volodymyr Zelensky signale une forte hausse des frappes. Le même jour, le Kremlin s'en tient à trois trêves distinctes pendant les fêtes et dit ignorer la proposition ukrainienne de cessez-le-feu continu. Le 20 décembre, l'Ukraine attaque de nouveau le pont de Kertch (plus de 200 drones et missiles selon l'administration installée par Moscou, trafic suspendu). La veille, des F-16 roumains abattent un drone entré dans l'espace aérien roumain au-dessus de la mer Noire. Le 18 décembre, des drones frappent trois navires de commerce dans les eaux territoriales roumaines près de Sulina ; le président roumain accuse la Russie, qui dément. Le même jour, Volodymyr Zelensky dit attendre de nouveaux pourparlers à Abou Dhabi après le Nouvel An et propose un cessez-le-feu continu du 24 décembre au 8 janvier. Le 17 décembre, le Kremlin a étendu à la mer Noire les trêves annoncées par Moscou, sous condition que l'Ukraine n'y frappe pas.",
-      "change_en": "On the eve of the first holiday truce, Russian ballistic missiles kill two people in Kyiv and strikes kill at least six in Zaporizhzhia on the evening of 22 December, according to Ukrainian rescuers. Overnight, Moscow claims to have shot down 852 Ukrainian drones, an unverified figure. On 21 December, US envoy Jared Kushner makes any US security guarantees conditional on a framework agreed between Europe and Russia. On 22 December, Volodymyr Zelensky announces a first successful strike with a Ukrainian ballistic missile, the FP-7, with no independent verification. Overnight from 21 to 22 December, Russia launches 154 drones at Ukraine, 114 of them neutralised, according to the Ukrainian Air Force; one person is killed in the Dnipropetrovsk region, according to regional authorities. On 21 December, local authorities report six dead in 24 hours in the Zaporizhzhia region, where Volodymyr Zelensky reports a sharp rise in strikes. The same day, the Kremlin sticks to three separate truces over the holidays and says it is unaware of Ukraine's proposal for a continuous ceasefire. On 20 December, Ukraine again attacks the Kerch bridge (more than 200 drones and missiles according to the Moscow-installed administration, traffic suspended). The day before, Romanian F-16s shoot down a drone that had entered Romanian airspace over the Black Sea. On 18 December, drones strike three merchant ships in Romanian territorial waters near Sulina; Romania's president blames Russia, which denies it. The same day, Volodymyr Zelensky says he expects new talks in Abu Dhabi after the New Year and proposes a continuous ceasefire from 24 December to 8 January. On 17 December, the Kremlin extended the truces announced by Moscow to the Black Sea, on condition that Ukraine does not strike there.",
+      "change": "À la veille de la première trêve des fêtes, des missiles balistiques russes tuent deux personnes à Kyiv et des frappes en tuent sept à Zaporijjia, le 22 décembre au soir, selon les autorités ukrainiennes. Dans la nuit du 22 au 23, une bombe aérienne tue une femme dans la région de Dnipropetrovsk et Odessa est attaquée, selon les autorités locales ; Moscou affirme avoir abattu 852 drones ukrainiens, chiffre non vérifié. Le 21, l'émissaire américain Jared Kushner conditionne d'éventuelles garanties de sécurité américaines à un cadre convenu entre l'Europe et la Russie. Le 22 décembre, Volodymyr Zelensky annonce une première frappe réussie avec un missile balistique ukrainien, le FP-7, sans vérification indépendante. Dans la nuit du 21 au 22 décembre, la Russie lance 154 drones contre l'Ukraine, dont 114 neutralisés, selon l'armée de l'air ukrainienne ; une personne est tuée dans la région de Dnipropetrovsk, selon les autorités régionales. Le 21 décembre, les autorités locales font état de six morts en 24 heures dans la région de Zaporijjia, où Volodymyr Zelensky signale une forte hausse des frappes. Le même jour, le Kremlin s'en tient à trois trêves distinctes pendant les fêtes et dit ignorer la proposition ukrainienne de cessez-le-feu continu. Le 20 décembre, l'Ukraine attaque de nouveau le pont de Kertch (plus de 200 drones et missiles selon l'administration installée par Moscou, trafic suspendu). La veille, des F-16 roumains abattent un drone entré dans l'espace aérien roumain au-dessus de la mer Noire. Le 18 décembre, des drones frappent trois navires de commerce dans les eaux territoriales roumaines près de Sulina ; le président roumain accuse la Russie, qui dément. Le même jour, Volodymyr Zelensky dit attendre de nouveaux pourparlers à Abou Dhabi après le Nouvel An et propose un cessez-le-feu continu du 24 décembre au 8 janvier. Le 17 décembre, le Kremlin a étendu à la mer Noire les trêves annoncées par Moscou, sous condition que l'Ukraine n'y frappe pas.",
+      "change_en": "On the eve of the first holiday truce, Russian ballistic missiles kill two people in Kyiv and strikes kill seven in Zaporizhzhia on the evening of 22 December, according to Ukrainian authorities. Overnight from 22 to 23 December, an aerial bomb kills a woman in the Dnipropetrovsk region and Odesa is attacked, according to local authorities; Moscow claims to have shot down 852 Ukrainian drones, an unverified figure. On 21 December, US envoy Jared Kushner makes any US security guarantees conditional on a framework agreed between Europe and Russia. On 22 December, Volodymyr Zelensky announces a first successful strike with a Ukrainian ballistic missile, the FP-7, with no independent verification. Overnight from 21 to 22 December, Russia launches 154 drones at Ukraine, 114 of them neutralised, according to the Ukrainian Air Force; one person is killed in the Dnipropetrovsk region, according to regional authorities. On 21 December, local authorities report six dead in 24 hours in the Zaporizhzhia region, where Volodymyr Zelensky reports a sharp rise in strikes. The same day, the Kremlin sticks to three separate truces over the holidays and says it is unaware of Ukraine's proposal for a continuous ceasefire. On 20 December, Ukraine again attacks the Kerch bridge (more than 200 drones and missiles according to the Moscow-installed administration, traffic suspended). The day before, Romanian F-16s shoot down a drone that had entered Romanian airspace over the Black Sea. On 18 December, drones strike three merchant ships in Romanian territorial waters near Sulina; Romania's president blames Russia, which denies it. The same day, Volodymyr Zelensky says he expects new talks in Abu Dhabi after the New Year and proposes a continuous ceasefire from 24 December to 8 January. On 17 December, the Kremlin extended the truces announced by Moscow to the Black Sea, on condition that Ukraine does not strike there.",
       "watch": [
         "Kaliningrad : redéploiement effectif ou non de troupes russes (projet d'armée de plus de 40 000 hommes selon Kiev)",
         "Étapes suivantes de l'échange de prisonniers (environ 700 personnes de plus avant la fin de l'année, selon Kyiv)",
@@ -773,6 +778,58 @@ window.KRISEIS = {
           "lieu_en": "Moscow"
         },
         {
+          "date": "2026-12-23",
+          "text": "Dnipropetrovsk : dans la nuit du 22 au 23 décembre, une bombe aérienne russe tue une femme de 58 ans dans la communauté de Tomakivka (district de Nikopol) et une autre attaque blesse un homme de 79 ans dans celle de Sursko-Lytovske (district de Dnipro), selon le chef de l'administration régionale, Oleksandr Hanja.",
+          "text_en": "Dnipropetrovsk: overnight from 22 to 23 December, a Russian aerial bomb kills a 58-year-old woman in the Tomakivka community (Nikopol district) and another attack injures a 79-year-old man in the Sursko-Lytovske community (Dnipro district), according to the head of the regional administration, Oleksandr Hanzha.",
+          "src": "Dzerkalo Tyjnia (ZN.ua)",
+          "url": "https://zn.ua/ukr/war/okupanti-atakuvali-dnipropetrovshchinu-je-zahibla-j-poranenij-poshkodzheno-budinki-ta-avto.html",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "Dzerkalo Tyjnia (ZN.ua)",
+              "rel": "press",
+              "url": "https://zn.ua/ukr/war/okupanti-atakuvali-dnipropetrovshchinu-je-zahibla-j-poranenij-poshkodzheno-budinki-ta-avto.html"
+            },
+            {
+              "src": "Kamenskoe.city",
+              "rel": "press",
+              "url": "https://kamenskoe.city/news/view/na-dnipropetrovshhini-zaginula-zhinka-e-postrazhdalij-naslidki-nichnih-atak"
+            }
+          ],
+          "ll": [
+            34.74,
+            47.81
+          ],
+          "lieu": "Tomakivka (région de Dnipropetrovsk)",
+          "lieu_en": "Tomakivka (Dnipropetrovsk region)"
+        },
+        {
+          "date": "2026-12-23",
+          "text": "Odessa : la Russie attaque la ville après minuit, puis de nouveau dans la matinée. Des infrastructures et un bâtiment annexe sont endommagés, les fenêtres d'une maison soufflées ; aucun blessé n'est signalé, selon le chef de l'administration militaire de la ville, Serhiy Lysak.",
+          "text_en": "Odesa: Russia attacks the city after midnight, then again in the morning. Infrastructure and an outbuilding are damaged and a house's windows blown out; no injuries are reported, according to the head of the city's military administration, Serhii Lysak.",
+          "src": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/23/790364_rosiya_vid_nochi_obstrilyuvala.html",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "LB.ua",
+              "rel": "press",
+              "url": "https://lb.ua/society/2026/12/23/790364_rosiya_vid_nochi_obstrilyuvala.html"
+            },
+            {
+              "src": "Glavcom",
+              "rel": "press",
+              "url": "https://glavcom.ua/country/incidents/balistichna-ataka-na-kijiv-udari-po-odesi-ta-zaporizhzhju-holovne-za-nich-23-hrudnja-1164149.html"
+            }
+          ],
+          "ll": [
+            30.72,
+            46.48
+          ],
+          "lieu": "Odessa",
+          "lieu_en": "Odesa"
+        },
+        {
           "date": "2026-12-22",
           "text": "Kyiv : des missiles balistiques russes frappent la capitale dans la soirée. Bilan provisoire du service ukrainien des situations d'urgence le 23 au matin : deux morts et 18 blessés. Des immeubles, un établissement d'enseignement et des infrastructures sont touchés ; l'électricité, le chauffage et l'eau sont perturbés, notamment sur la rive gauche, selon le maire, Vitali Klitschko.",
           "text_en": "Kyiv: Russian ballistic missiles strike the capital in the evening. Provisional toll from Ukraine's State Emergency Service on the morning of the 23rd: two dead and 18 injured. Residential buildings, an educational institution and infrastructure are hit; electricity, heating and water are disrupted, notably on the left bank, according to Mayor Vitali Klitschko.",
@@ -800,8 +857,8 @@ window.KRISEIS = {
         },
         {
           "date": "2026-12-22",
-          "text": "Zaporijjia : des frappes russes de près de trois heures, dans la soirée, tuent au moins six personnes et en blessent neuf, dont un enfant, selon les secours ukrainiens. Deux immeubles d'habitation et un bâtiment de la Croix-Rouge sont endommagés. Volodymyr Zelensky accuse la Russie de vouloir « couper Zaporijjia en deux ».",
-          "text_en": "Zaporizhzhia: Russian strikes lasting nearly three hours in the evening kill at least six people and injure nine, including a child, according to Ukrainian rescuers. Two residential buildings and a Red Cross building are damaged. Volodymyr Zelensky says Russia \"wants to split Zaporizhzhia in two\".",
+          "text": "Zaporijjia : des frappes russes de près de trois heures, dans la soirée, tuent sept personnes et en blessent neuf, dont un enfant, selon le bilan provisoire du ministère ukrainien de l'Intérieur le 23 au matin. Deux immeubles d'habitation et un bâtiment de la Croix-Rouge sont endommagés. Volodymyr Zelensky accuse la Russie de vouloir « couper Zaporijjia en deux ».",
+          "text_en": "Zaporizhzhia: Russian strikes lasting nearly three hours in the evening kill seven people and injure nine, including a child, according to the provisional toll from Ukraine's Interior Ministry on the morning of the 23rd. Two residential buildings and a Red Cross building are damaged. Volodymyr Zelensky says Russia \"wants to split Zaporizhzhia in two\".",
           "src": "Al Jazeera (AFP, Reuters)",
           "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire",
           "rel": "press",
@@ -810,6 +867,11 @@ window.KRISEIS = {
               "src": "Al Jazeera (AFP, Reuters)",
               "rel": "press",
               "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire"
+            },
+            {
+              "src": "ArmyInform",
+              "rel": "press",
+              "url": "https://armyinform.com.ua/2026/12/23/kilkist-zagyblyh-vnaslidok-rosijskyh-udariv-po-zaporizhzhyu-zrosla-do-7/"
             }
           ],
           "ll": [
