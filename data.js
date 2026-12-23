@@ -10,6 +10,7 @@
 // essentiel : encadré « L'essentiel » en tête de l'accueil = les points élémentaires du jour, en puces, nombre libre, sans hashtag. t = le fait, dit précisément (sa conséquence vérifiable au besoin, jamais d'opinion) ; src/url/rel = source. Mis à jour à chaque revue et dans la journée quand JP fournit de nouvelles infos. Les échéances de ces dossiers datées du jour ou du lendemain ne sont pas répétées dans « Prochaines échéances ».
 // dossiers[].echeances (facultatif, dossier Élections, 20/12/2026) : tableau « Échéances » de la page du dossier = ces lignes + les échéances de l'agenda rattachées au dossier ; mêmes champs que l'agenda (d, d2, k, t/t_en, src, url, rel) ; dtxt/dtxt_en remplace la date affichée (fenêtre, saison), d ne sert alors qu'au tri ; d null = à déterminer. Les dates passées disparaissent d'elles-mêmes.
 // chiffres : bandeau « Chiffres clés » au-dessus de L'essentiel (validé par JP le 19/12/2026) : v = valeur, t = libellé court, tip = infobulle, src/url/date = source datée. calc "jours" = compteur automatique depuis le 24/02/2022 (jour 1). Les autres chiffres sont vérifiés CHAQUE JOUR par la revue quotidienne auprès de leur source primaire (dernière vérification complète : 23/12/2026) ; date = date réelle de la donnée, jamais la date de vérification. Pertes militaires : décomptes nominatifs (minimums), estimations en note.
+// events[].cit (facultatif, demande de JP, 23/12/2026) : citation exacte affichée sous le fait. t = texte MOT POUR MOT dans la langue d'origine, sans guillemets ; lang = "fr", "en"… ; fr / en = traduction par Kriseis dans l'autre langue du site (signalée comme telle à l'écran ; inutile si t est déjà dans cette langue) ; who/who_en = auteur et fonction ; date = date des propos si elle diffère de celle du fait ; src/src_en + url = page où la citation se lit, si ce n'est pas la source du fait. Jamais de citation tirée d'un résumé ou retraduite : la lire dans le texte d'origine et la confirmer sur une seconde page ; au moindre doute, ne pas la mettre. Coupe signalée par […].
 window.KRISEIS = {
   "updated": "2026-12-23",
   "chiffres": {
@@ -1722,7 +1723,14 @@ window.KRISEIS = {
             50.85
           ],
           "lieu": "Bruxelles",
-          "lieu_en": "Brussels"
+          "lieu_en": "Brussels",
+          "cit": {
+            "t": "And we are now discussing additional support for 2027 and beyond. We expect to take a decision on that at our European Council meeting in January.",
+            "lang": "en",
+            "fr": "Et nous discutons maintenant d'un soutien supplémentaire pour 2027 et au-delà. Nous prévoyons de prendre une décision à ce sujet lors de notre réunion du Conseil européen de janvier.",
+            "who": "António Costa, président du Conseil européen",
+            "who_en": "António Costa, President of the European Council"
+          }
         },
         {
           "date": "2026-12-11",
@@ -2433,7 +2441,14 @@ window.KRISEIS = {
           "src": "Commission européenne, DG DEFIS",
           "url": "https://defence-industry-space.ec.europa.eu/poland-receives-first-eu66-billion-payment-under-safe-2026-05-29_en",
           "rel": "off",
-          "text_en": "Poland is the first state to receive a payment: €6.6 billion in pre-financing, out of a total allocation of €43.7 billion."
+          "text_en": "Poland is the first state to receive a payment: €6.6 billion in pre-financing, out of a total allocation of €43.7 billion.",
+          "cit": {
+            "t": "Today’s €6.6 billion pre-financing for Poland under SAFE is a concrete step forward for our common security.",
+            "lang": "en",
+            "fr": "Le préfinancement de 6,6 milliards d'euros versé aujourd'hui à la Pologne au titre de SAFE est une avancée concrète pour notre sécurité commune.",
+            "who": "Andrius Kubilius, commissaire européen à la Défense et à l'Espace",
+            "who_en": "Andrius Kubilius, European Commissioner for Defence and Space"
+          }
         },
         {
           "date": "2026-02-17",
@@ -2714,7 +2729,14 @@ window.KRISEIS = {
           "src": "SEAE",
           "url": "https://www.eeas.europa.eu/delegations/ukraine/statement-president-von-der-leyen-22nd-package-sanctions-against-russia_en",
           "rel": "off",
-          "text_en": "The Commission presents the 22nd package: transaction ban extended to some 60 Russian banks and removal from SWIFT, crypto-assets, ban on teams and athletes under the Russian flag, visa ban for Russian ex-combatants, energy services (including electricity), over 70 shadow fleet vessels."
+          "text_en": "The Commission presents the 22nd package: transaction ban extended to some 60 Russian banks and removal from SWIFT, crypto-assets, ban on teams and athletes under the Russian flag, visa ban for Russian ex-combatants, energy services (including electricity), over 70 shadow fleet vessels.",
+          "cit": {
+            "t": "Our position is clear: we are giving Ukraine the strength to secure peace – and Russia every reason to choose it.",
+            "lang": "en",
+            "fr": "Notre position est claire : nous donnons à l'Ukraine la force d'obtenir la paix, et à la Russie toutes les raisons de la choisir.",
+            "who": "Ursula von der Leyen, présidente de la Commission européenne",
+            "who_en": "Ursula von der Leyen, President of the European Commission"
+          }
         },
         {
           "date": "2026-11-16",
@@ -2767,8 +2789,8 @@ window.KRISEIS = {
         },
         {
           "date": "2026-12-17",
-          "text": "Le Conseil de l'UE adopte formellement le 22e paquet : 82 personnes et 81 entités inscrites (plus de 4 800 au total), interdiction de transactions pour 64 institutions financières supplémentaires, 74 navires de la flotte fantôme de plus (plus de 735), premier recours à l'outil anti-contournement visant les cryptoactifs (plateformes au Kirghizistan), refus de visa aux combattants russes. La durée des sanctions économiques passe de 12 à 36 mois ; elles sont prolongées jusqu'à fin décembre 2029, selon Eunews et LB.ua. « La pression économique de l'Europe se poursuivra aussi longtemps que nécessaire », déclare Kaja Kallas.",
-          "text_en": "The EU Council formally adopts the 22nd package: 82 individuals and 81 entities listed (over 4,800 in total), transaction bans on 64 more financial institutions, 74 more shadow-fleet vessels (over 735), first use of the anti-circumvention tool targeting crypto-assets (platforms in Kyrgyzstan), visa refusals for Russian combatants. The duration of economic sanctions goes from 12 to 36 months; they are extended until the end of December 2029, according to Eunews and LB.ua. \"Europe's economic pressure will continue for as long as necessary,\" says Kaja Kallas.",
+          "text": "Le Conseil de l'UE adopte formellement le 22e paquet : 82 personnes et 81 entités inscrites (plus de 4 800 au total), interdiction de transactions pour 64 institutions financières supplémentaires, 74 navires de la flotte fantôme de plus (plus de 735), premier recours à l'outil anti-contournement visant les cryptoactifs (plateformes au Kirghizistan), refus de visa aux combattants russes. La durée des sanctions économiques passe de 12 à 36 mois ; elles sont prolongées jusqu'à fin décembre 2029, selon Eunews et LB.ua.",
+          "text_en": "The EU Council formally adopts the 22nd package: 82 individuals and 81 entities listed (over 4,800 in total), transaction bans on 64 more financial institutions, 74 more shadow-fleet vessels (over 735), first use of the anti-circumvention tool targeting crypto-assets (platforms in Kyrgyzstan), visa refusals for Russian combatants. The duration of economic sanctions goes from 12 to 36 months; they are extended until the end of December 2029, according to Eunews and LB.ua.",
           "src": "Commission européenne (DG FISMA)",
           "src_en": "European Commission (DG FISMA)",
           "rel": "off",
@@ -2778,7 +2800,17 @@ window.KRISEIS = {
             50.85
           ],
           "lieu": "Bruxelles",
-          "lieu_en": "Brussels"
+          "lieu_en": "Brussels",
+          "cit": {
+            "t": "Europe's economic pressure will continue as long as needed.",
+            "lang": "en",
+            "fr": "La pression économique de l'Europe se poursuivra aussi longtemps que nécessaire.",
+            "who": "Kaja Kallas, haute représentante de l'UE pour les affaires étrangères",
+            "who_en": "Kaja Kallas, EU High Representative for Foreign Affairs",
+            "src": "Conseil de l'UE",
+            "src_en": "Council of the EU",
+            "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/"
+          }
         }
       ],
       "title_en": "EU sanctions against Russia",
@@ -3625,7 +3657,14 @@ window.KRISEIS = {
           "src": "Élysée",
           "url": "https://www.elysee.fr/emmanuel-macron/2026/03/02/declaration-conjointe-du-president-macron-et-du-chancelier-merz",
           "rel": "off",
-          "text_en": "Île Longue speech: the President of the Republic presents \"forward deterrence\" with a European dimension. Franco-German declaration creating a nuclear steering group."
+          "text_en": "Île Longue speech: the President of the Republic presents \"forward deterrence\" with a European dimension. Franco-German declaration creating a nuclear steering group.",
+          "cit": {
+            "t": "Cette coopération franco-allemande viendra compléter, et non remplacer, la dissuasion nucléaire de l'OTAN […]",
+            "lang": "fr",
+            "en": "This Franco-German cooperation will complement, not replace, NATO's nuclear deterrence […]",
+            "who": "Déclaration conjointe d'Emmanuel Macron et de Friedrich Merz",
+            "who_en": "Joint declaration by Emmanuel Macron and Friedrich Merz"
+          }
         },
         {
           "date": "2025-12-10",
@@ -4282,7 +4321,14 @@ window.KRISEIS = {
           "text_en": "The UK government attributes to Russia's FSB Centre 16 a cyberattack carried out in June 2026 against a target in the UK energy sector (\"almost certainly\", according to London; limited impact, no threat to supply) and sanctions the unit. London and Warsaw attribute the December 2025 operation against Poland's power grid to the same unit. The Kremlin denies it.",
           "src": "Gouvernement britannique",
           "url": "https://www.gov.uk/government/news/uk-sanctions-russian-spies-behind-cyber-attack-on-britain",
-          "rel": "off"
+          "rel": "off",
+          "cit": {
+            "t": "We will not tolerate state-backed attacks on our critical infrastructure or on our allies.",
+            "lang": "en",
+            "fr": "Nous ne tolérerons pas d'attaques soutenues par un État contre nos infrastructures critiques ou contre nos alliés.",
+            "who": "Andy Burnham, Premier ministre britannique",
+            "who_en": "Andy Burnham, UK Prime Minister"
+          }
         },
         {
           "date": "2026-12-14",

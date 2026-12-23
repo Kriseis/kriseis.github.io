@@ -131,6 +131,26 @@
   .timeline li::before{content:"";position:absolute;left:-5px;top:8px;width:9px;height:9px;border-radius:50%;background:var(--bg);border:2px solid var(--cyan)}
   .timeline .date{font:13px var(--mono);color:var(--ochre)}
   .src{font-size:13px;color:var(--muted)}
+  /* ---- Citations exactes, recherche et filtre « officiel uniquement » (demande de JP, 23/12/2026) ---- */
+  .cit{margin:8px 0 6px;padding:1px 0 1px 12px;border-left:2px solid var(--cyan-d);font-size:16px;line-height:1.5}
+  .cit p{margin:0;font-style:italic;color:#fff}
+  .cit .orig{font-size:14.5px;color:#a9bcc7}
+  .cit footer{border:0;padding:2px 0 0;font:13px/1.5 var(--sans);letter-spacing:0;color:var(--muted)}
+  .filtres{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 8px}
+  .filtres input{flex:1 1 260px;max-width:460px;min-width:0;background:var(--panel);border:1px solid rgba(63,208,230,.55);border-radius:0;color:var(--ink);font:17px var(--sans);padding:8px 12px;-webkit-appearance:none;appearance:none}
+  .filtres input::placeholder{color:var(--muted);opacity:1}
+  .filtre{background:none;border:1px solid rgba(62,224,143,.5);color:var(--green);font:15px var(--sans);padding:8px 12px;cursor:pointer;white-space:nowrap}
+  .filtre[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#04150c}
+  .filtres input:focus-visible,.filtre:focus-visible,.loupe:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+  .compte{margin:0 0 12px;font-size:15px;color:var(--muted)}
+  .compte a{white-space:normal}
+  .h-hist{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 14px;margin:30px 0 14px}
+  .h-hist h2{margin:0}
+  .h-hist .filtre{font-size:14px;padding:4px 10px}
+  .loupe{align-self:center;background:none;border:1px solid var(--cyan-d);color:var(--cyan);padding:3px 7px;cursor:pointer;line-height:0}
+  .loupe:hover{border-color:var(--cyan)}
+  .loupe svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+  mark{background:rgba(255,182,39,.28);color:inherit;padding:0 1px}
   .rel{font:11px var(--mono);letter-spacing:.06em;text-transform:uppercase;padding:0 5px;margin-left:4px;white-space:nowrap;border:1px solid}
   .r-off{color:var(--green);border-color:rgba(62,224,143,.4)}
   .r-press{color:var(--cyan);border-color:var(--cyan-d)}
@@ -262,6 +282,8 @@
   .social a{color:var(--cyan);text-decoration:none;border:1px solid rgba(63,208,230,.55);padding:5px 11px}
   .social a:hover,.social a:focus-visible{background:rgba(63,208,230,.14);border-color:var(--cyan)}
   @media (max-width:720px){.social{gap:6px;font-size:13px}.social a{padding:4px 8px}}
+  /* Téléphone : la date passe sous les boutons, sur une seule ligne */
+  @media (max-width:640px){.topright{flex-wrap:wrap;gap:6px 12px;width:100%;align-items:center}.topright .updated{order:1;width:100%}.topright .loupe{margin-left:auto}}
   .lang{background:none;border:1px solid var(--cyan-d);color:var(--cyan);font:12px var(--mono);letter-spacing:.1em;padding:3px 9px;cursor:pointer}
   .lang:hover{border-color:var(--cyan)}
   /* ---- Chiffres clés (validé par JP le 19/12/2026) : bandeau discret au-dessus de « L'essentiel » ---- */
@@ -304,7 +326,7 @@
   <div class="wrap">
     <div class="top">
       <a class="brand" href="/" data-go="dossiers"><svg viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="#3fd0e6" stroke-linecap="square"><circle cx="32" cy="32" r="21" stroke-width="3"/><path d="M32 5v8M32 51v8M5 32h8M51 32h8" stroke-width="3"/><path d="M25 21v22M26.5 32L38 21M26.5 32L38 43" stroke-width="3.6"/></g><circle cx="27.5" cy="32" r="3.2" fill="#ff4b3e"/></svg>KRISEIS<span data-i18n="tagline">// veille européenne</span></a>
-      <span class="topright"><span class="social" aria-label="Réseaux sociaux"><a href="https://x.com/KRISEISEU" rel="me noopener" target="_blank" title="Kriseis sur X">X</a><a href="https://bsky.app/profile/kriseis.bsky.social" rel="me noopener" target="_blank" title="Kriseis sur Bluesky">Bluesky</a><a href="https://www.linkedin.com/company/147115908" rel="me noopener" target="_blank" title="Kriseis sur LinkedIn">LinkedIn</a></span><span class="updated" id="updated"></span><button class="lang" id="lang" aria-label="Switch to English">EN</button></span>
+      <span class="topright"><span class="social" aria-label="Réseaux sociaux"><a href="https://x.com/KRISEISEU" rel="me noopener" target="_blank" title="Kriseis sur X">X</a><a href="https://bsky.app/profile/kriseis.bsky.social" rel="me noopener" target="_blank" title="Kriseis sur Bluesky">Bluesky</a><a href="https://www.linkedin.com/company/147115908" rel="me noopener" target="_blank" title="Kriseis sur LinkedIn">LinkedIn</a></span><span class="updated" id="updated"></span><button class="loupe" id="loupe" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></button><button class="lang" id="lang" aria-label="Switch to English">EN</button></span>
     </div>
     <nav aria-label="Navigation">
       <button data-go="dossiers" data-i18n="nav_dossiers">Dossiers suivis</button>
@@ -349,7 +371,7 @@
         <h2 data-i18n="h_change">Ce qui a changé</h2>
         <div id="d-change"></div>
         <div class="prosp" id="d-ech" hidden></div>
-        <h2 data-i18n="h_history">Historique</h2>
+        <div class="h-hist"><h2 data-i18n="h_history">Historique</h2><button class="filtre" id="d-off" type="button" aria-pressed="false"></button></div>
         <ol class="timeline" id="d-timeline"></ol>
       </div>
       <aside>
@@ -393,6 +415,9 @@
   <section id="v-chrono" hidden>
     <h1 data-i18n="nav_chrono">Chronologie</h1>
     <p class="lead" data-i18n="lead_chrono">Tous les faits, tous dossiers confondus, du plus récent au plus ancien.</p>
+    <div class="filtres" role="search"><input id="q" type="search" autocomplete="off" spellcheck="false"><button class="filtre" id="c-off" type="button" aria-pressed="false"></button></div>
+    <p class="compte" id="c-compte" role="status"></p>
+    <p class="compte" id="c-doctrine" hidden></p>
     <div class="scroll"><table class="stack"><thead><tr><th data-i18n="th_date">Date</th><th data-i18n="th_dossier">Dossier</th><th data-i18n="th_fait">Fait</th><th data-i18n="th_source">Source</th></tr></thead><tbody id="chrono-body"></tbody></table></div>
   </section>
 
@@ -412,14 +437,16 @@
     <h1 data-i18n="nav_methode">Méthode</h1>
     <div class="prose" data-lang="fr">
       <p><strong>Des dossiers suivis dans la durée.</strong> Kriseis ne commente pas l'actualité au fil de l'eau : il suit des dossiers précis qui engagent les Européens, et en garde la mémoire. Chaque dossier indique ce qui a changé, son historique daté et les échéances à venir.</p>
-      <p><strong>La source d'abord.</strong> Chaque fait est rattaché à une source consultable. Les textes et déclarations des institutions sont privilégiés ; la presse et les centres de recherche complètent. Chaque source porte un repère de fiabilité : officiel, analyse, presse ou allégation.</p>
+      <p><strong>La source d'abord.</strong> Chaque fait est rattaché à une source consultable. Les textes et déclarations des institutions sont privilégiés ; la presse et les centres de recherche complètent. Chaque source porte un repère de fiabilité : officiel, analyse, presse ou allégation. Dans la chronologie et dans chaque dossier, le bouton « Officiel uniquement » ne garde que les faits dont la source affichée est officielle.</p>
+      <p><strong>Les citations sont exactes.</strong> Une citation reprend mot pour mot le texte d'origine, avec son auteur, sa date et sa source. Si elle est traduite, la traduction est signalée et l'original reste affiché.</p>
       <p><strong>Des faits, pas d'opinion.</strong> Les faits rapportés décrivent ce qui a été dit, décidé ou fait, à une date donnée. Toute analyse est clairement séparée des faits.</p>
       <p><strong>Les erreurs sont corrigées et signalées.</strong> Toute correction apparaît dans l'historique du dossier concerné.</p>
       <p><strong>La prospective.</strong> Chaque dossier pose une question fermée, assortie d'une date limite. Les échéances portent une étiquette : <em>officielle</em> (date fixée par une institution), <em>annoncée</em> (date rapportée par une source, non fixée officiellement), <em>indicative</em> ou <em>à déterminer</em>. Les scénarios décrivent les issues possibles, sans les pondérer : une probabilité n'est donnée que si une méthode explicite et publiée la justifie. À la date limite, l'issue est vérifiée et publiée dans le dossier, avec sa source.</p>
     </div>
     <div class="prose" data-lang="en">
       <p><strong>Files tracked over time.</strong> Kriseis does not comment on the news as it happens: it follows specific files that matter to Europeans and keeps their memory. Each file shows what has changed, its dated history and upcoming deadlines.</p>
-      <p><strong>Sources first.</strong> Every fact is linked to a source you can consult. Texts and statements from institutions come first; the press and think tanks complete them. Each source carries a reliability label: official, analysis, press or claim.</p>
+      <p><strong>Sources first.</strong> Every fact is linked to a source you can consult. Texts and statements from institutions come first; the press and think tanks complete them. Each source carries a reliability label: official, analysis, press or claim. In the timeline and in each file, the "Official only" button keeps only facts whose displayed source is official.</p>
+      <p><strong>Quotations are exact.</strong> A quotation reproduces the original text word for word, with its author, date and source. If it is translated, the translation is flagged and the original stays on display.</p>
       <p><strong>Facts, not opinions.</strong> The facts reported describe what was said, decided or done on a given date. Any analysis is clearly separated from the facts.</p>
       <p><strong>Errors are corrected and flagged.</strong> Any correction appears in the history of the file concerned.</p>
       <p><strong>Foresight.</strong> Each file asks a closed question with a deadline. Upcoming dates carry a label: <em>official</em> (set by an institution), <em>announced</em> (reported by a source, not officially set), <em>indicative</em> or <em>to be determined</em>. Scenarios describe possible outcomes without weighting them: a probability is only given when an explicit, published method supports it. At the deadline, the outcome is checked and published in the file, with its source.</p>
@@ -496,7 +523,7 @@
 <noscript><p class="wrap" style="color:#ffb627">Ce site a besoin de JavaScript pour afficher les dossiers. / This site needs JavaScript to display the files.</p></noscript>
 
 
-<script src="data.js?v=20261223f"></script>
+<script src="data.js?v=20261223h"></script>
 <script src="carte-fond.js?v=20261210a"></script>
 <script>
 const DATA = window.KRISEIS;
@@ -517,6 +544,7 @@ const I18N = {
       h_ess:"L'essentiel", ess_src:"Source :", ess_more:"Le détail, les sources et l'historique sont dans chaque dossier ci-dessous.", h_frise:"Prochaines échéances", frise_p:"Les 30 prochains jours", ech_note:"~ : date annoncée ou approximative. Cliquer pour ouvrir le dossier.", today:"aujourd'hui", h_watch:"Points à surveiller", h_prosp:"Prospective", p_q:"Question suivie", p_dates:"Échéances", p_scen:"Scénarios", p_bilan:"Résultat",
       p_open:"Issue vérifiée et publiée ici après le {d}.", p_yes:"Oui", p_no:"Non", p_tbd:"à déterminer", p_about:"vers le ",
       k_off:"officielle", k_ann:"annoncée", k_ind:"indicative", k_tbd:"à déterminer", h_rel:"Repères de fiabilité",
+      s_btn:"Rechercher", s_ph:"Rechercher : pays, nom, sujet, source", s_off:"Officiel uniquement", s_n:"{n} faits sur {t}", s_n1:"{n} fait sur {t}", s_all:"{t} faits", s_zero:"Aucun fait trouvé.", s_doc:"Dans Doctrine :", s_doff:"Aucun fait de ce dossier n'a de source officielle.", c_trad:"traduit par Kriseis", c_orig:"Texte original :",
       lead_chrono:"Tous les faits, tous dossiers confondus, du plus récent au plus ancien.", th_date:"Date", th_dossier:"Dossier", th_fait:"Fait", th_source:"Source",
       lead_sources:"Les sources utilisées, par ordre de fiabilité. La source officielle est toujours privilégiée ; une allégation reste signalée comme telle.", th_type:"Type", th_entrees:"Faits", th_dans:"Utilisée dans",
       legal:"Mentions légales", lead_acces:"Le site est en accès libre. La prospective est réservée aux abonnés et envoyée par e-mail.",
@@ -533,6 +561,7 @@ const I18N = {
       h_ess:"At a glance", ess_src:"Source:", ess_more:"Details, sources and history are in each file below.", h_frise:"Coming up", frise_p:"The next 30 days", ech_note:"~: announced or approximate date. Click to open the file.", today:"today", h_watch:"Points to watch", h_prosp:"Foresight", p_q:"Tracked question", p_dates:"Upcoming dates", p_scen:"Scenarios", p_bilan:"Outcome",
       p_open:"Outcome checked and published here after {d}.", p_yes:"Yes", p_no:"No", p_tbd:"to be determined", p_about:"around ",
       k_off:"official", k_ann:"announced", k_ind:"indicative", k_tbd:"to be determined", h_rel:"Reliability labels",
+      s_btn:"Search", s_ph:"Search: country, name, topic, source", s_off:"Official only", s_n:"{n} facts out of {t}", s_n1:"{n} fact out of {t}", s_all:"{t} facts", s_zero:"No fact found.", s_doc:"In Doctrine:", s_doff:"No fact in this file has an official source.", c_trad:"translated by Kriseis", c_orig:"Original text:",
       lead_chrono:"All facts, across all files, from most recent to oldest.", th_date:"Date", th_dossier:"File", th_fait:"Fact", th_source:"Source",
       lead_sources:"The sources used, by order of reliability. Official sources always come first; a claim is always flagged as such.", th_type:"Type", th_entrees:"Facts", th_dans:"Used in",
       legal:"Legal notice", lead_acces:"The website is free to access. Foresight is reserved for subscribers and sent by email.",
@@ -558,12 +587,58 @@ const REL = {off:["r_off","r-off",0], analyse:["r_analyse","r-analyse",1], press
 const STATUS = {actif:["st_actif","st-actif"], veille:["st_veille","st-veille"], clos:["st_clos",""]};
 const srcHtml = e => `<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.src)}</a> <span class="rel ${REL[e.rel][1]}">${t(REL[e.rel][0])}</span>`;
 
+// Citation exacte d'un fait (e.cit, voir data.js). Traduite si besoin ; l'original reste alors affiché dessous.
+const guill = (s,lang) => lang==="fr" ? `«\u00a0${s}\u00a0»` : `“${s}”`;
+function citHtml(e, m=esc){
+  const c = e.cit; if (!c) return "";
+  const tr = c.lang!==LANG && c[LANG], who = L(c,"who");
+  return `<blockquote class="cit">`+
+    (tr ? `<p>${m(guill(tr,LANG))}</p><p class="orig"><span class="src">${t("c_orig")}</span> <span lang="${c.lang}">${m(guill(c.t,c.lang))}</span></p>`
+        : `<p lang="${c.lang}">${m(guill(c.t,c.lang))}</p>`)+
+    `<footer>${m(who)}, ${fmt(c.date||e.date)}${tr?` · ${t("c_trad")}`:""}${c.url?` · <a href="${esc(c.url)}" target="_blank" rel="noopener">${m(L(c,"src"))}</a>`:""}</footer></blockquote>`;
+}
+
+// ================= Recherche et filtre « officiel uniquement » =================
+// Sans accents ni majuscules ; chaque mot tapé doit commencer un mot du fait (« UE » ne trouve pas « que »).
+const plat = s => String(s).toLowerCase().replace(/œ/g,"oe").replace(/æ/g,"ae").replace(/[’ʼ]/g,"'").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/\s/g," ");
+const mots = s => plat(s).split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+const debutMot = (h, w, i=0) => { while ((i=h.indexOf(w,i))>=0){ if (!i || !/[\p{L}\p{N}]/u.test(h[i-1])) return i; i++; } return -1; };
+const contient = (textes, ws) => { const h = plat(textes.filter(Boolean).join(" | ")); return ws.every(w=>debutMot(h,w)>=0); };
+// Surligne les mots trouvés ; les positions sont reportées du texte aplati vers le texte affiché.
+function surligne(s, ws){
+  s = typo(s); if (!ws.length) return esc(s);
+  let h = ""; const pos = [], on = [];
+  [...s].reduce((i,c)=>{ for (const x of plat(c)){ h += x; pos.push(i); } return i+c.length; }, 0);
+  ws.forEach(w=>{ for (let i=debutMot(h,w); i>=0; i=debutMot(h,w,i+1)) for (let k=i;k<i+w.length;k++) on[pos[k]] = true; });
+  let r = "", buf = "", cur = false, i = 0;
+  const vide = () => { if (buf) r += cur ? `<mark>${esc(buf)}</mark>` : esc(buf); buf = ""; };
+  for (const c of s){ if (!!on[i]!==cur){ vide(); cur = !cur; } buf += c; i += c.length; }
+  vide(); return r;
+}
+const F = {off:false, doff:false}; // filtre de la chronologie, filtre du dossier ouvert
+const compte = (n,tot) => t(n===tot?"s_all":n<2?"s_n1":"s_n").replace("{n}",n).replace("{t}",tot);
+function renderChrono(){
+  const ws = mots($("q").value), m = s => surligne(s, ws);
+  const court = LANG==="en"?SHORT_EN:SHORT, rel = e => t(REL[e.rel][0]);
+  const all = DATA.dossiers.flatMap(d=>d.events.map(e=>({...e, id:d.id, dossier:L(d,"title")}))).sort(byDate);
+  const ev = all.filter(e=>(!F.off || e.rel==="off") && (!ws.length || contient(
+    [L(e,"text"), e.dossier, court[e.id], e.src, L(e,"lieu"), rel(e), fmt(e.date), fmtS(e.date), ...(e.cit ? [e.cit.t, e.cit[LANG], L(e.cit,"who"), L(e.cit,"src")] : [])], ws)));
+  $("c-off").setAttribute("aria-pressed", F.off);
+  $("c-compte").textContent = ev.length ? compte(ev.length, all.length) : t("s_zero");
+  $("chrono-body").innerHTML = ev.map(e=>`<tr><td style="white-space:nowrap">${fmt(e.date)}</td><td><a href="#${e.id}">${m(e.dossier)}</a></td><td>${m(L(e,"text"))}${citHtml(e,m)}</td><td>${srcHtml(e)}</td></tr>`).join("");
+  const docs = ws.length ? DATA.doctrine.map((x,i)=>({x,i})).filter(({x})=>(!F.off || x.rel==="off") && contient([L(x,"title"), L(x,"author"), ...L(x,"keys")], ws)) : [];
+  $("c-doctrine").hidden = !docs.length;
+  $("c-doctrine").innerHTML = `${typo(t("s_doc"))} ` + docs.map(({x,i})=>`<a href="#doctrine" data-fiche="${i}">${m(L(x,"title"))}</a>`).join(" · ");
+}
+function ouvrirRecherche(){ show("chrono"); history.replaceState(null,"","#chrono"); $("q").focus(); }
+
 function renderDoctrine(){
   const box = $("doctrine-list"); if(!box || !DATA.doctrine) return;
   box.innerHTML = [...DATA.doctrine].sort((a,b)=>b.date.localeCompare(a.date)).map(x=>{
+    const n = DATA.doctrine.indexOf(x);
     const keys = (LANG==="en" && x.keys_en) ? x.keys_en : x.keys;
     const linked = (x.dossiers||[]).map(id=>{ const d=DATA.dossiers.find(dd=>dd.id===id); return d?`<a href="#${id}">${esc((LANG==="en"?SHORT_EN:SHORT)[id]||L(d,"title"))}</a>`:""; }).filter(Boolean).join(", ");
-    return `<article class="dfiche"><p class="meta">${x.date_txt?esc(L(x,"date_txt")):fmt(x.date)} · ${esc(L(x,"author"))} <span class="rel ${REL[x.rel][1]}">${t(REL[x.rel][0])}</span></p>`+
+    return `<article class="dfiche" id="fiche-${n}"><p class="meta">${x.date_txt?esc(L(x,"date_txt")):fmt(x.date)} · ${esc(L(x,"author"))} <span class="rel ${REL[x.rel][1]}">${t(REL[x.rel][0])}</span></p>`+
       `<h3>${esc(typo(L(x,"title")))}</h3><ul>${keys.map(k=>`<li>${esc(typo(k))}</li>`).join("")}</ul>`+
       `<p class="dlinks"><a href="${x.url}" target="_blank" rel="noopener">${t("d_read")}</a>${x.via?` <span class="muted">(${esc(L(x,"via"))})</span>`:""}${linked?` · ${t("d_linked")} : ${linked}`:""}</p></article>`;
   }).join("");
@@ -607,7 +682,10 @@ function renderTexts(){
     </button>`).join("");
   renderFrise();
   const all = DATA.dossiers.flatMap(d=>d.events.map(e=>({...e, dossier:L(d,"title")}))).sort(byDate);
-  $("chrono-body").innerHTML = all.map(e=>`<tr><td style="white-space:nowrap">${fmt(e.date)}</td><td>${esc(e.dossier)}</td><td>${esc(L(e,"text"))}</td><td>${srcHtml(e)}</td></tr>`).join("");
+  $("q").placeholder = t("s_ph"); $("q").setAttribute("aria-label", t("s_btn"));
+  $("loupe").title = t("s_btn"); $("loupe").setAttribute("aria-label", t("s_btn"));
+  $("c-off").textContent = $("d-off").textContent = t("s_off");
+  renderChrono();
   const srcMap = {};
   all.forEach(e=>{ const s = (srcMap[e.src] ||= {rel:e.rel, n:0, in:new Set()}); s.n++; s.in.add(e.dossier); });
   $("sources-body").innerHTML = Object.entries(srcMap)
@@ -778,11 +856,17 @@ function show(view){
   window.scrollTo(0,0);
   if (view==="dossiers") { renderMap(); renderFrise(); }
 }
+function fillHisto(d){
+  const ev = [...d.events].sort(byDate).filter(e=>!F.doff || e.rel==="off");
+  $("d-off").setAttribute("aria-pressed", F.doff);
+  $("d-timeline").innerHTML = ev.map(e=>`<li><div class="date">${fmt(e.date)}</div><div>${esc(L(e,"text"))}</div>${citHtml(e)}<div class="src">${srcHtml(e)}</div></li>`).join("")
+    || `<li>${t("s_doff")}</li>`;
+}
 function fillDossier(d){
   $("d-title").innerHTML = icon(d.id) + esc(typo(L(d,"title")));
   $("d-meta").innerHTML = `<span class="tag ${STATUS[d.status][1]}">${t(STATUS[d.status][0])}</span> ${t("since")} ${fmt(d.since)} · ${t("upd")} ${fmt(d.updated)}`;
   $("d-change").innerHTML = puces(L(d,"change"));
-  $("d-timeline").innerHTML = [...d.events].sort(byDate).map(e=>`<li><div class="date">${fmt(e.date)}</div><div>${esc(L(e,"text"))}</div><div class="src">${srcHtml(e)}</div></li>`).join("");
+  fillHisto(d);
   const w = L(d,"watch");
   $("d-watch").innerHTML = w.length ? w.map(x=>`<li>${esc(x)}</li>`).join("") : `<li>${t("none")}</li>`;
   $("d-mapbox").hidden = true;
@@ -875,6 +959,7 @@ function fillProsp(p){
 }
 function openDossier(id){
   const d = DATA.dossiers.find(x=>x.id===id); if(!d) return;
+  if (id!==currentDossier) F.doff = false; // le filtre ne suit pas d'un dossier à l'autre
   currentDossier = id;
   fillDossier(d);
   show("dossier");
@@ -886,7 +971,12 @@ $("lang").addEventListener("click",()=>{
   renderTexts(); renderMap();
   if (currentView==="dossier" && currentDossier) fillDossier(DATA.dossiers.find(x=>x.id===currentDossier));
 });
+$("loupe").addEventListener("click", ouvrirRecherche);
+$("q").addEventListener("input", renderChrono);
+$("c-off").addEventListener("click", ()=>{ F.off = !F.off; renderChrono(); });
+$("d-off").addEventListener("click", ()=>{ F.doff = !F.doff; fillHisto(DATA.dossiers.find(x=>x.id===currentDossier)); });
 document.addEventListener("click", e=>{
+  const f = e.target.closest("[data-fiche]"); if(f){ e.preventDefault(); show("doctrine"); history.replaceState(null,"","#doctrine"); $("fiche-"+f.dataset.fiche).scrollIntoView(); return; }
   const g = e.target.closest("[data-go]"); if(g){ e.preventDefault(); show(g.dataset.go); history.replaceState(null,"",g.dataset.go==="dossiers"?location.pathname+location.search:"#"+g.dataset.go); return; }
   const c = e.target.closest("[data-dossier]"); if(c){ openDossier(c.dataset.dossier); }
 });
