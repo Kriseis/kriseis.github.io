@@ -10,7 +10,7 @@
 // dossiers[].echeances (facultatif, dossier Élections, 20/12/2026) : tableau « Échéances » de la page du dossier = ces lignes + les échéances de l'agenda rattachées au dossier ; mêmes champs que l'agenda (d, d2, k, t/t_en, src, url, rel) ; dtxt/dtxt_en remplace la date affichée (fenêtre, saison), d ne sert alors qu'au tri ; d null = à déterminer. Les dates passées disparaissent d'elles-mêmes.
 // chiffres : bandeau « Chiffres clés » au-dessus de L'essentiel (validé par JP le 19/12/2026) : v = valeur, t = libellé court, tip = infobulle, src/url/date = source datée. calc "jours" = compteur automatique depuis le 24/02/2022 (jour 1). Les autres chiffres sont vérifiés CHAQUE JOUR par la revue quotidienne auprès de leur source primaire (dernière vérification complète : 23/12/2026) ; date = date réelle de la donnée, jamais la date de vérification. Pertes militaires : décomptes nominatifs (minimums), estimations en note.
 window.KRISEIS = {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "chiffres": {
     "note": "Tués identifiés : noms recensés un par un, donc des minimums. Estimations des renseignements occidentaux pour la Russie : plus de 600 000 tués (MI6, 05/12/2026), environ 700 000 (OTAN, 07/12/2026).",
     "note_en": "Identified dead: names counted one by one, hence minimums. Western intelligence estimates for Russia: over 600,000 killed (MI6, 05/12/2026), about 700,000 (NATO, 07/12/2026).",
@@ -24,8 +24,71 @@ window.KRISEIS = {
     ]
   },
   "essentiel": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "items": [
+      {
+        "t": "Ukraine : le 22 décembre au soir, des missiles balistiques russes font deux morts et 18 blessés à Kyiv, et des frappes au moins six morts et neuf blessés à Zaporijjia, selon les secours ukrainiens (bilans provisoires).",
+        "t_en": "Ukraine: on the evening of 22 December, Russian ballistic missiles leave two dead and 18 injured in Kyiv, and strikes at least six dead and nine injured in Zaporizhzhia, according to Ukrainian rescuers (provisional tolls).",
+        "srcs": [
+          {
+            "src": "Ukrainski Novyny",
+            "rel": "press",
+            "url": "https://ukranews.com/ua/news/1195648-rf-atakuvala-kyiv-balistykoiu-zahynuly-dvoie-liudei"
+          },
+          {
+            "src": "Al Jazeera (AFP, Reuters)",
+            "rel": "press",
+            "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire"
+          }
+        ],
+        "dossier": "guerre-ukraine"
+      },
+      {
+        "t": "Trêve : la première des trois trêves des fêtes doit débuter le 24 décembre à 0 h 01, heure de Moscou (le 23 à 22 h 01, heure de Bruxelles) et durer 48 heures ; les deux camps se sont engagés à la respecter.",
+        "t_en": "Truce: the first of three holiday truces is due to start on 24 December at 00:01 Moscow time (22:01 on the 23rd, Brussels time) and last 48 hours; both sides have pledged to observe it.",
+        "src": "Al Jazeera (AFP, Reuters)",
+        "rel": "press",
+        "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire",
+        "dossier": "guerre-ukraine"
+      },
+      {
+        "t": "Russie : le ministère de la Défense affirme avoir abattu 852 drones ukrainiens dans la nuit du 22 au 23 décembre ; le maire de Moscou en compte 50 à l'approche de la capitale (chiffres non vérifiés de façon indépendante).",
+        "t_en": "Russia: the Defence Ministry claims to have shot down 852 Ukrainian drones overnight from 22 to 23 December; Moscow's mayor counts 50 approaching the capital (figures not independently verified).",
+        "srcs": [
+          {
+            "src": "Interfax (média russe)",
+            "src_en": "Interfax (Russian outlet)",
+            "rel": "claim",
+            "url": "https://www.interfax.ru/russia/1138355"
+          },
+          {
+            "src": "Vzgliad / Rambler (média russe)",
+            "src_en": "Vzglyad / Rambler (Russian outlet)",
+            "rel": "claim",
+            "url": "https://news.rambler.ru/moscow_city/57651546-chislo-sbityh-na-podlete-k-moskve-dronov-vsu-dostiglo-50/"
+          }
+        ],
+        "dossier": "guerre-ukraine"
+      },
+      {
+        "t": "Garanties de sécurité : l'émissaire américain Jared Kushner conditionne une éventuelle garantie américaine à l'Ukraine à un « cadre » convenu entre l'Europe et la Russie ; des responsables européens de la défense rejettent ce lien le 22 décembre.",
+        "t_en": "Security guarantees: US envoy Jared Kushner makes any US guarantee for Ukraine conditional on a \"framework\" agreed between Europe and Russia; European defence officials reject the linkage on 22 December.",
+        "srcs": [
+          {
+            "src": "IntelliNews (d'après Politico)",
+            "src_en": "IntelliNews (citing Politico)",
+            "rel": "press",
+            "url": "https://www.intellinews.com/kushner-tells-europe-to-agree-security-deal-with-russia-before-us-guarantees-ukraine/"
+          },
+          {
+            "src": "Ukrainska Pravda / Yahoo (d'après Politico)",
+            "src_en": "Ukrainska Pravda / Yahoo (citing Politico)",
+            "rel": "press",
+            "url": "https://www.yahoo.com/news/world/articles/european-officials-strongly-critical-kushner-192100267.html"
+          }
+        ],
+        "dossier": "guerre-ukraine"
+      },
       {
         "t": "Missile : Volodymyr Zelensky annonce le 22 décembre « la première frappe à cent pour cent réussie » d'un missile balistique ukrainien, le FP-7, contre une cible militaire russe non précisée (affirmation non vérifiée de façon indépendante).",
         "t_en": "Missile: on 22 December, Volodymyr Zelensky announces \"the first 100% effective strike\" by a Ukrainian ballistic missile, the FP-7, against an unspecified Russian military target (claim not independently verified).",
@@ -43,75 +106,54 @@ window.KRISEIS = {
         "dossier": "ukraine-financement"
       },
       {
-        "t": "Ukraine : le 21 décembre, les autorités locales font état de six morts et 17 blessés en 24 heures dans la région de Zaporijjia ; selon Volodymyr Zelensky, les frappes contre la ville ont été multipliées.",
-        "t_en": "Ukraine: on 21 December, local authorities report six dead and 17 injured in 24 hours in the Zaporizhzhia region; according to Volodymyr Zelensky, strikes on the city have increased severalfold.",
-        "srcs": [
-          {
-            "src": "Kyiv Independent",
-            "rel": "press",
-            "url": "https://kyivindependent.com/russian-attacks-kill-6-injure-26-across-ukraine-over-past-day-as-moscow-continues-devastating-strikes-on-zaporizhzhia/"
-          },
-          {
-            "src": "Arab News (AFP)",
-            "rel": "press",
-            "url": "https://www.arabnews.com/world/russian-attacks-on-zaporizhzhia-up-severalfold-zelensky-says-3017340"
-          }
-        ],
-        "dossier": "guerre-ukraine"
-      },
-      {
-        "t": "Trêves des fêtes : Moscou s'en tient à trois périodes distinctes, dont la première doit débuter le 24 décembre ; le Kremlin dit le 21 ne pas avoir connaissance de la proposition ukrainienne d'un cessez-le-feu continu jusqu'au 8 janvier.",
-        "t_en": "Holiday truces: Moscow sticks to three separate periods, the first due to start on 24 December; the Kremlin says on 21 December it is unaware of Ukraine's proposal for a continuous ceasefire until 8 January.",
-        "src": "TASS (agence d'État russe)",
-        "src_en": "TASS (Russian state agency)",
+        "t": "Serbie : le bilan des explosions du 12 décembre à Barič passe à 20 morts ; une équipe d'Eurojust est sur place depuis le 21. Selon le New York Times, le renseignement américain soupçonne le GRU russe ; Moscou dément, Belgrade n'a pas annoncé de cause.",
+        "t_en": "Serbia: the death toll from the 12 December explosions in Barič rises to 20; a Eurojust team has been there since the 21st. According to the New York Times, US intelligence suspects Russia's GRU; Moscow denies it, and Belgrade has not announced a cause.",
+        "src": "Euronews",
         "rel": "press",
-        "url": "https://tass.com/politics/2238855",
-        "dossier": "guerre-ukraine"
-      },
-      {
-        "t": "Crimée : après les attaques ukrainiennes des 18 et 20 décembre, les trains de grande ligne restent suspendus sur le pont de Kertch le 22 ; des trains de banlieue y circulent de nouveau depuis la veille, selon les autorités installées par Moscou.",
-        "t_en": "Crimea: after the Ukrainian attacks of 18 and 20 December, long-distance trains remain suspended on the Kerch bridge on 22 December; suburban trains have been running again since the previous day, according to the Moscow-installed authorities.",
-        "srcs": [
-          {
-            "src": "ForPost (média de Sébastopol)",
-            "src_en": "ForPost (Sevastopol outlet)",
-            "rel": "press",
-            "url": "https://sevastopol.su/news/mintrans-zapustil-cherez-krymskiy-most-dopolnitelnye-prigorodnye-poezda"
-          },
-          {
-            "src": "ABC News (AFP)",
-            "rel": "press",
-            "url": "https://www.abc.net.au/news/2026-12-21/ukraine-hits-crimea-bridge-again/107522344"
-          }
-        ],
-        "dossier": "guerre-ukraine"
-      },
-      {
-        "t": "Serbie : une équipe d'Eurojust est attendue pour appuyer l'enquête sur les explosions du 12 décembre à Barič (au moins 16 morts). Selon le New York Times, le renseignement américain soupçonne le GRU russe ; Moscou dément, Belgrade n'a pas annoncé de cause.",
-        "t_en": "Serbia: a Eurojust team is due to support the investigation into the 12 December explosions in Barič (at least 16 dead). According to the New York Times, US intelligence suspects Russia's GRU; Moscow denies it, and Belgrade has not announced a cause.",
-        "src": "Al Jazeera",
-        "rel": "press",
-        "url": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe",
+        "url": "https://www.euronews.com/2026/12/22/death-toll-from-serbian-explosives-factory-blasts-climbs-to-20-interior-minister-says",
         "dossier": "hybride"
       },
       {
-        "t": "Espagne : le PP et Vox s'accordent le 21 décembre, selon des sources des deux partis, sur la direction des deux chambres, constituées le 23 décembre ; l'investiture d'Alberto Núñez Feijóo reste à négocier.",
-        "t_en": "Spain: on 21 December, the PP and Vox agree, according to sources in both parties, on the leadership of the two chambers, to be constituted on 23 December; Alberto Núñez Feijóo's investiture is still to be negotiated.",
-        "src": "elDiario.es",
-        "rel": "press",
-        "url": "https://www.eldiario.es/politica/pp-presidira-congreso-senado-llegar-primer-acuerdo-vox_1_13751086.html",
+        "t": "Pologne : quatre Polonais sont inculpés de sabotage, annonce le parquet le 21 décembre ; selon Varsovie, le GRU russe avait commandité l'incendie, déjoué, d'un entrepôt de Gdańsk servant à l'armée ukrainienne.",
+        "t_en": "Poland: four Poles are charged with sabotage, prosecutors announce on 21 December; according to Warsaw, Russia's GRU ordered the foiled arson of a Gdańsk warehouse used for the Ukrainian army.",
+        "srcs": [
+          {
+            "src": "24Kurier (PAP)",
+            "rel": "press",
+            "url": "https://24kurier.pl/aktualnosci/kraj/czterej-polacy-zatrzymani-za-sabotaz-uslyszeli-zarzuty/"
+          },
+          {
+            "src": "Notes from Poland",
+            "rel": "press",
+            "url": "https://notesfrompoland.com/2026/12/21/poland-says-it-has-foiled-planned-russian-arson-attack-on-ukrainian-supply-store/"
+          }
+        ],
+        "dossier": "hybride"
+      },
+      {
+        "t": "Espagne : les nouvelles Cortes se constituent le 23 décembre ; le PP a choisi Cayetana Álvarez de Toledo pour présider le Congrès. Vox garantit ses voix à l'investiture d'Alberto Núñez Feijóo, sans accord de programme à ce stade.",
+        "t_en": "Spain: the new Cortes are constituted on 23 December; the PP has chosen Cayetana Álvarez de Toledo to preside over Congress. Vox guarantees its votes for Alberto Núñez Feijóo's investiture, with no programme agreement at this stage.",
+        "srcs": [
+          {
+            "src": "elDiario.es",
+            "rel": "press",
+            "url": "https://www.eldiario.es/politica/feijoo-elige-cayetana-alvarez-toledo-presidenta-congreso_1_13753468.html"
+          },
+          {
+            "src": "Infobae (d'après Europa Press)",
+            "src_en": "Infobae (via Europa Press)",
+            "rel": "press",
+            "url": "https://www.infobae.com/espana/agencias/2026/12/22/abascal-da-por-hecha-la-investidura-de-feijoo-y-cree-pp-y-vox-podrian-llegar-a-las-consultas-con-el-rey-sin-acuerdo/"
+          }
+        ],
         "dossier": "elections"
       }
     ]
   },
   "nouveaux": [
-    "ukraine-financement",
     "guerre-ukraine",
     "hybride",
-    "elections",
-    "groenland",
-    "dissuasion",
-    "energie-russe"
+    "elections"
   ],
   "spots": [
     {
@@ -458,17 +500,17 @@ window.KRISEIS = {
       "title_en": "Elections in Europe",
       "status": "actif",
       "since": "2026-12-20",
-      "updated": "2026-12-21",
-      "change": "L'Espagne n'a pas encore de gouvernement après les législatives du 29 novembre : les nouvelles Cortes se réunissent le 23 décembre. Le 21, le PP et Vox s'accordent, selon des sources des deux partis, sur le contrôle des bureaux des deux chambres, mais pas encore sur l'investiture. En Estonie, à trois mois des législatives du 7 mars, Kristen Michal renonce le 14 décembre à briguer un nouveau mandat de Premier ministre. En Grèce, Kyriakos Mitsotakis annonce le 15 décembre des élections au printemps 2027.",
-      "change_en": "Spain still has no government after the general election of 29 November: the new Cortes meet on 23 December. On 21 December, the PP and Vox agree, according to sources in both parties, on control of the two chambers' bureaus, but not yet on the investiture. In Estonia, three months before the general election of 7 March, Kristen Michal says on 14 December he will not seek a new term as prime minister. In Greece, Kyriakos Mitsotakis announces on 15 December an election in spring 2027.",
+      "updated": "2026-12-22",
+      "change": "L'Espagne n'a pas encore de gouvernement après les législatives du 29 novembre : les nouvelles Cortes se réunissent le 23 décembre. Le 21, le PP et Vox s'accordent, selon des sources des deux partis, sur le contrôle des bureaux des deux chambres ; le 22, Santiago Abascal garantit les voix de Vox à l'investiture d'Alberto Núñez Feijóo, sans accord de programme à ce stade. En Estonie, à trois mois des législatives du 7 mars, Kristen Michal renonce le 14 décembre à briguer un nouveau mandat de Premier ministre. En Grèce, Kyriakos Mitsotakis annonce le 15 décembre des élections au printemps 2027.",
+      "change_en": "Spain still has no government after the general election of 29 November: the new Cortes meet on 23 December. On 21 December, the PP and Vox agree, according to sources in both parties, on control of the two chambers' bureaus; on 22 December, Santiago Abascal guarantees Vox's votes for Alberto Núñez Feijóo's investiture, with no programme agreement at this stage. In Estonia, three months before the general election of 7 March, Kristen Michal says on 14 December he will not seek a new term as prime minister. In Greece, Kyriakos Mitsotakis announces on 15 December an election in spring 2027.",
       "watch": [
-        "Investiture d'Alberto Núñez Feijóo en Espagne : accord de programme avec Vox, visé par le PP d'ici au 30 décembre selon elDiario.es",
+        "Investiture d'Alberto Núñez Feijóo en Espagne : consultations du roi (date à déterminer, possibles la semaine du 28 décembre selon Europa Press) et accord de programme avec Vox",
         "Nouvelle prolongation, ou non, de la loi martiale en Ukraine avant le 29 janvier",
         "Date exacte des législatives grecques, polonaises et italiennes",
         "Ingérences étrangères signalées pendant les campagnes (voir le dossier Menaces hybrides)"
       ],
       "watch_en": [
-        "Investiture of Alberto Núñez Feijóo in Spain: programme agreement with Vox, targeted by the PP by 30 December according to elDiario.es",
+        "Investiture of Alberto Núñez Feijóo in Spain: the King's consultations (date to be determined, possibly the week of 28 December according to Europa Press) and programme agreement with Vox",
         "Whether martial law in Ukraine is extended again before 29 January",
         "Exact dates of the Greek, Polish and Italian general elections",
         "Foreign interference reported during the campaigns (see the Hybrid threats file)"
@@ -536,6 +578,33 @@ window.KRISEIS = {
         }
       ],
       "events": [
+        {
+          "date": "2026-12-22",
+          "text": "Espagne : le Parti populaire désigne Cayetana Álvarez de Toledo pour présider le Congrès des députés et reconduit Pedro Rollán à la tête du Sénat, à la veille de la constitution des chambres. Le chef de Vox, Santiago Abascal, déclare que « l'investiture est faite » et que ses voix serviront au départ de Pedro Sánchez, mais n'exclut pas d'arriver aux consultations du roi sans accord de programme et ne dit pas si Vox entrera au gouvernement.",
+          "text_en": "Spain: the People's Party picks Cayetana Álvarez de Toledo to preside over the Congress of Deputies and keeps Pedro Rollán at the head of the Senate, on the eve of the chambers' constitution. Vox leader Santiago Abascal says \"the investiture is done\" and that his votes will serve to remove Pedro Sánchez, but does not rule out reaching the King's consultations without a programme agreement and does not say whether Vox will join the government.",
+          "src": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/feijoo-elige-cayetana-alvarez-toledo-presidenta-congreso_1_13753468.html",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "elDiario.es",
+              "rel": "press",
+              "url": "https://www.eldiario.es/politica/feijoo-elige-cayetana-alvarez-toledo-presidenta-congreso_1_13753468.html"
+            },
+            {
+              "src": "Infobae (d'après Europa Press)",
+              "src_en": "Infobae (via Europa Press)",
+              "rel": "press",
+              "url": "https://www.infobae.com/espana/agencias/2026/12/22/abascal-da-por-hecha-la-investidura-de-feijoo-y-cree-pp-y-vox-podrian-llegar-a-las-consultas-con-el-rey-sin-acuerdo/"
+            }
+          ],
+          "ll": [
+            -3.7,
+            40.42
+          ],
+          "lieu": "Madrid",
+          "lieu_en": "Madrid"
+        },
         {
           "date": "2026-12-21",
           "text": "Espagne : selon des sources des deux partis, le Parti populaire et Vox concluent un premier accord sur les bureaux des deux chambres, constitués le 23 décembre : le PP présiderait le Congrès des députés et le Sénat, Vox obtiendrait une vice-présidence et un secrétariat au bureau du Congrès. L'accord ne porte pas sur l'investiture d'Alberto Núñez Feijóo ni sur l'entrée de Vox au gouvernement, encore en négociation.",
@@ -652,13 +721,14 @@ window.KRISEIS = {
       "title_en": "War in Ukraine",
       "status": "actif",
       "since": "2026-12-16",
-      "updated": "2026-12-22",
-      "change": "Le 22 décembre, Volodymyr Zelensky annonce une première frappe réussie avec un missile balistique ukrainien, le FP-7, sans vérification indépendante. Dans la nuit du 21 au 22 décembre, la Russie lance 154 drones contre l'Ukraine, dont 114 neutralisés, selon l'armée de l'air ukrainienne ; une personne est tuée dans la région de Dnipropetrovsk, selon les autorités régionales. Le 21 décembre, les autorités locales font état de six morts en 24 heures dans la région de Zaporijjia, où Volodymyr Zelensky signale une forte hausse des frappes. Le même jour, le Kremlin s'en tient à trois trêves distinctes pendant les fêtes et dit ignorer la proposition ukrainienne de cessez-le-feu continu. Le 20 décembre, l'Ukraine attaque de nouveau le pont de Kertch (plus de 200 drones et missiles selon l'administration installée par Moscou, trafic suspendu). La veille, des F-16 roumains abattent un drone entré dans l'espace aérien roumain au-dessus de la mer Noire. Le 18 décembre, des drones frappent trois navires de commerce dans les eaux territoriales roumaines près de Sulina ; le président roumain accuse la Russie, qui dément. Le même jour, Volodymyr Zelensky dit attendre de nouveaux pourparlers à Abou Dhabi après le Nouvel An et propose un cessez-le-feu continu du 24 décembre au 8 janvier. Le 17 décembre, le Kremlin a étendu à la mer Noire les trêves annoncées par Moscou, sous condition que l'Ukraine n'y frappe pas.",
-      "change_en": "On 22 December, Volodymyr Zelensky announces a first successful strike with a Ukrainian ballistic missile, the FP-7, with no independent verification. Overnight from 21 to 22 December, Russia launches 154 drones at Ukraine, 114 of them neutralised, according to the Ukrainian Air Force; one person is killed in the Dnipropetrovsk region, according to regional authorities. On 21 December, local authorities report six dead in 24 hours in the Zaporizhzhia region, where Volodymyr Zelensky reports a sharp rise in strikes. The same day, the Kremlin sticks to three separate truces over the holidays and says it is unaware of Ukraine's proposal for a continuous ceasefire. On 20 December, Ukraine again attacks the Kerch bridge (more than 200 drones and missiles according to the Moscow-installed administration, traffic suspended). The day before, Romanian F-16s shoot down a drone that had entered Romanian airspace over the Black Sea. On 18 December, drones strike three merchant ships in Romanian territorial waters near Sulina; Romania's president blames Russia, which denies it. The same day, Volodymyr Zelensky says he expects new talks in Abu Dhabi after the New Year and proposes a continuous ceasefire from 24 December to 8 January. On 17 December, the Kremlin extended the truces announced by Moscow to the Black Sea, on condition that Ukraine does not strike there.",
+      "updated": "2026-12-23",
+      "change": "À la veille de la première trêve des fêtes, des missiles balistiques russes tuent deux personnes à Kyiv et des frappes en tuent au moins six à Zaporijjia, le 22 décembre au soir, selon les secours ukrainiens. Dans la nuit, Moscou affirme avoir abattu 852 drones ukrainiens, chiffre non vérifié. Le 21, l'émissaire américain Jared Kushner conditionne d'éventuelles garanties de sécurité américaines à un cadre convenu entre l'Europe et la Russie. Le 22 décembre, Volodymyr Zelensky annonce une première frappe réussie avec un missile balistique ukrainien, le FP-7, sans vérification indépendante. Dans la nuit du 21 au 22 décembre, la Russie lance 154 drones contre l'Ukraine, dont 114 neutralisés, selon l'armée de l'air ukrainienne ; une personne est tuée dans la région de Dnipropetrovsk, selon les autorités régionales. Le 21 décembre, les autorités locales font état de six morts en 24 heures dans la région de Zaporijjia, où Volodymyr Zelensky signale une forte hausse des frappes. Le même jour, le Kremlin s'en tient à trois trêves distinctes pendant les fêtes et dit ignorer la proposition ukrainienne de cessez-le-feu continu. Le 20 décembre, l'Ukraine attaque de nouveau le pont de Kertch (plus de 200 drones et missiles selon l'administration installée par Moscou, trafic suspendu). La veille, des F-16 roumains abattent un drone entré dans l'espace aérien roumain au-dessus de la mer Noire. Le 18 décembre, des drones frappent trois navires de commerce dans les eaux territoriales roumaines près de Sulina ; le président roumain accuse la Russie, qui dément. Le même jour, Volodymyr Zelensky dit attendre de nouveaux pourparlers à Abou Dhabi après le Nouvel An et propose un cessez-le-feu continu du 24 décembre au 8 janvier. Le 17 décembre, le Kremlin a étendu à la mer Noire les trêves annoncées par Moscou, sous condition que l'Ukraine n'y frappe pas.",
+      "change_en": "On the eve of the first holiday truce, Russian ballistic missiles kill two people in Kyiv and strikes kill at least six in Zaporizhzhia on the evening of 22 December, according to Ukrainian rescuers. Overnight, Moscow claims to have shot down 852 Ukrainian drones, an unverified figure. On 21 December, US envoy Jared Kushner makes any US security guarantees conditional on a framework agreed between Europe and Russia. On 22 December, Volodymyr Zelensky announces a first successful strike with a Ukrainian ballistic missile, the FP-7, with no independent verification. Overnight from 21 to 22 December, Russia launches 154 drones at Ukraine, 114 of them neutralised, according to the Ukrainian Air Force; one person is killed in the Dnipropetrovsk region, according to regional authorities. On 21 December, local authorities report six dead in 24 hours in the Zaporizhzhia region, where Volodymyr Zelensky reports a sharp rise in strikes. The same day, the Kremlin sticks to three separate truces over the holidays and says it is unaware of Ukraine's proposal for a continuous ceasefire. On 20 December, Ukraine again attacks the Kerch bridge (more than 200 drones and missiles according to the Moscow-installed administration, traffic suspended). The day before, Romanian F-16s shoot down a drone that had entered Romanian airspace over the Black Sea. On 18 December, drones strike three merchant ships in Romanian territorial waters near Sulina; Romania's president blames Russia, which denies it. The same day, Volodymyr Zelensky says he expects new talks in Abu Dhabi after the New Year and proposes a continuous ceasefire from 24 December to 8 January. On 17 December, the Kremlin extended the truces announced by Moscow to the Black Sea, on condition that Ukraine does not strike there.",
       "watch": [
         "Kaliningrad : redéploiement effectif ou non de troupes russes (projet d'armée de plus de 40 000 hommes selon Kiev)",
         "Étapes suivantes de l'échange de prisonniers (environ 700 personnes de plus avant la fin de l'année, selon Kyiv)",
         "Respect des trêves annoncées par Moscou (24-25 décembre, 31 décembre-2 janvier, 6-8 janvier), y compris en mer Noire selon le Kremlin",
+        "Garanties de sécurité américaines : suites de la condition posée par Jared Kushner (cadre entre l'Europe et la Russie)",
         "Premier tir de l'intercepteur Freyja (fin 2026 ou début 2027, selon l'Élysée)",
         "Nouveau cycle de pourparlers tripartites à Abou Dhabi (après le Nouvel An, selon Kyiv ; date à déterminer)",
         "Mer Noire : nouvelles frappes de drones près des côtes roumaines et mise en service, attendue en janvier, des équipements antidrones envoyés par des alliés de l'OTAN"
@@ -667,11 +737,132 @@ window.KRISEIS = {
         "Kaliningrad: whether Russian troops are actually redeployed (planned army of over 40,000 according to Kyiv)",
         "Next stages of the prisoner exchange (about 700 more people before the end of the year, according to Kyiv)",
         "Compliance with the truces announced by Moscow (24-25 December, 31 December-2 January, 6-8 January), including in the Black Sea according to the Kremlin",
+        "US security guarantees: follow-up to the condition set by Jared Kushner (framework between Europe and Russia)",
         "First firing of the Freyja interceptor (late 2026 or early 2027, according to the Élysée)",
         "New round of trilateral talks in Abu Dhabi (after the New Year, according to Kyiv; date to be determined)",
         "Black Sea: further drone strikes near the Romanian coast and entry into service, expected in January, of counter-drone equipment sent by NATO allies"
       ],
       "events": [
+        {
+          "date": "2026-12-23",
+          "text": "Russie : le ministère de la Défense affirme avoir abattu 852 drones ukrainiens dans la nuit du 22 au 23 décembre, au-dessus de la région de Moscou, de 17 autres régions et de la Crimée occupée. Le maire de Moscou, Sergueï Sobianine, fait état de 50 drones abattus à l'approche de la capitale depuis minuit. Chiffres non vérifiés de façon indépendante.",
+          "text_en": "Russia: the Defence Ministry claims to have shot down 852 Ukrainian drones overnight from 22 to 23 December, over the Moscow region, 17 other regions and occupied Crimea. Moscow mayor Sergei Sobyanin reports 50 drones shot down on approach to the capital since midnight. Figures not independently verified.",
+          "src": "Interfax (média russe)",
+          "src_en": "Interfax (Russian outlet)",
+          "url": "https://www.interfax.ru/russia/1138355",
+          "rel": "claim",
+          "srcs": [
+            {
+              "src": "Interfax (média russe)",
+              "src_en": "Interfax (Russian outlet)",
+              "rel": "press",
+              "url": "https://www.interfax.ru/russia/1138355"
+            },
+            {
+              "src": "Vzgliad / Rambler (média russe)",
+              "src_en": "Vzglyad / Rambler (Russian outlet)",
+              "rel": "press",
+              "url": "https://news.rambler.ru/moscow_city/57651546-chislo-sbityh-na-podlete-k-moskve-dronov-vsu-dostiglo-50/"
+            }
+          ],
+          "ll": [
+            37.62,
+            55.75
+          ],
+          "lieu": "Moscou",
+          "lieu_en": "Moscow"
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Kyiv : des missiles balistiques russes frappent la capitale dans la soirée. Bilan provisoire du service ukrainien des situations d'urgence le 23 au matin : deux morts et 18 blessés. Des immeubles, un établissement d'enseignement et des infrastructures sont touchés ; l'électricité, le chauffage et l'eau sont perturbés, notamment sur la rive gauche, selon le maire, Vitali Klitschko.",
+          "text_en": "Kyiv: Russian ballistic missiles strike the capital in the evening. Provisional toll from Ukraine's State Emergency Service on the morning of the 23rd: two dead and 18 injured. Residential buildings, an educational institution and infrastructure are hit; electricity, heating and water are disrupted, notably on the left bank, according to Mayor Vitali Klitschko.",
+          "src": "Ukrainski Novyny",
+          "url": "https://ukranews.com/ua/news/1195648-rf-atakuvala-kyiv-balistykoiu-zahynuly-dvoie-liudei",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "Ukrainski Novyny",
+              "rel": "press",
+              "url": "https://ukranews.com/ua/news/1195648-rf-atakuvala-kyiv-balistykoiu-zahynuly-dvoie-liudei"
+            },
+            {
+              "src": "Al Jazeera (AFP, Reuters)",
+              "rel": "press",
+              "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire"
+            }
+          ],
+          "ll": [
+            30.52,
+            50.45
+          ],
+          "lieu": "Kyiv",
+          "lieu_en": "Kyiv"
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Zaporijjia : des frappes russes de près de trois heures, dans la soirée, tuent au moins six personnes et en blessent neuf, dont un enfant, selon les secours ukrainiens. Deux immeubles d'habitation et un bâtiment de la Croix-Rouge sont endommagés. Volodymyr Zelensky accuse la Russie de vouloir « couper Zaporijjia en deux ».",
+          "text_en": "Zaporizhzhia: Russian strikes lasting nearly three hours in the evening kill at least six people and injure nine, including a child, according to Ukrainian rescuers. Two residential buildings and a Red Cross building are damaged. Volodymyr Zelensky says Russia \"wants to split Zaporizhzhia in two\".",
+          "src": "Al Jazeera (AFP, Reuters)",
+          "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "Al Jazeera (AFP, Reuters)",
+              "rel": "press",
+              "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire"
+            }
+          ],
+          "ll": [
+            35.14,
+            47.84
+          ],
+          "lieu": "Zaporijjia",
+          "lieu_en": "Zaporizhzhia"
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Volodymyr Zelensky annonce s'être entretenu par téléphone avec Donald Trump. Il dit préparer le cessez-le-feu des fêtes, compter sur le retour prochain de 700 Ukrainiens de plus et attendre bientôt des intercepteurs de défense aérienne, sans préciser de quantité ni de date.",
+          "text_en": "Volodymyr Zelensky announces he has spoken with Donald Trump by phone. He says Ukraine is preparing for the holiday ceasefire, is counting on another 700 Ukrainians returning in the near future and expects air defence interceptors soon, without giving quantities or a date.",
+          "src": "Mediaite",
+          "url": "https://www.mediaite.com/media/news/zelensky-reveals-holiday-greetings-phone-call-with-trump-amid-shaky-relationship/",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "Mediaite",
+              "rel": "press",
+              "url": "https://www.mediaite.com/media/news/zelensky-reveals-holiday-greetings-phone-call-with-trump-amid-shaky-relationship/"
+            },
+            {
+              "src": "Xinhua (agence d'État chinoise)",
+              "src_en": "Xinhua (Chinese state agency)",
+              "rel": "press",
+              "url": "https://english.news.cn/20261223/3942c31f363b499a8ea474974544ed9e/c.html"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-21",
+          "text": "Garanties de sécurité : dans une déclaration écrite à Politico, l'émissaire américain Jared Kushner indique que les États-Unis n'envisageront une garantie d'après-guerre à l'Ukraine qu'une fois connu un « cadre » convenu entre l'Europe et la Russie pour prévenir de futurs conflits. Le 22, des responsables européens de la défense cités anonymement rejettent ce lien ; Kyiv rappelle que la Coalition des volontaires exclut tout accord de sécurité élargi tant que la guerre se poursuit.",
+          "text_en": "Security guarantees: in a written statement to Politico, US envoy Jared Kushner says the United States will consider a post-war guarantee for Ukraine only once a \"framework\" agreed between Europe and Russia to prevent future conflicts is known. On 22 December, European defence officials quoted anonymously reject the linkage; Kyiv points out that the Coalition of the Willing rules out any wider security deal while the war continues.",
+          "src": "IntelliNews (d'après Politico)",
+          "src_en": "IntelliNews (citing Politico)",
+          "url": "https://www.intellinews.com/kushner-tells-europe-to-agree-security-deal-with-russia-before-us-guarantees-ukraine/",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "IntelliNews (d'après Politico)",
+              "src_en": "IntelliNews (citing Politico)",
+              "rel": "press",
+              "url": "https://www.intellinews.com/kushner-tells-europe-to-agree-security-deal-with-russia-before-us-guarantees-ukraine/"
+            },
+            {
+              "src": "Ukrainska Pravda / Yahoo (d'après Politico)",
+              "src_en": "Ukrainska Pravda / Yahoo (citing Politico)",
+              "rel": "press",
+              "url": "https://www.yahoo.com/news/world/articles/european-officials-strongly-critical-kushner-192100267.html"
+            }
+          ]
+        },
         {
           "date": "2026-12-22",
           "text": "Volodymyr Zelensky annonce, vidéo à l'appui, « la première frappe à cent pour cent réussie avec notre propre missile balistique » : un FP-7 du fabricant ukrainien Fire Point, contre une cible militaire russe qu'il ne précise pas. En octobre, il avait annoncé un premier emploi au combat du FP-7 sans dire si une cible avait été touchée. Affirmation non vérifiée de façon indépendante.",
@@ -3485,9 +3676,9 @@ window.KRISEIS = {
       "title_en": "Hybrid threats against Europe",
       "status": "actif",
       "since": "2026-12-11",
-      "updated": "2026-12-21",
-      "change": "Le 21 décembre, une équipe d'Eurojust est attendue en Serbie pour appuyer l'enquête sur les explosions de Barič ; Moscou rejette toute implication et la Commission européenne se dit « profondément préoccupée ». Le 19 décembre, selon le New York Times, le renseignement américain attribue au GRU les explosions meurtrières du 12 décembre à l'usine d'explosifs Prva Iskra de Barič, en Serbie (au moins 16 morts) ; Belgrade n'a pas annoncé de cause et n'exclut pas un sabotage. Le 17 décembre, le renseignement finlandais (Supo) avertit que des services russes tentent de détourner les comptes Signal d'agents de l'État et de cadres de la défense par hameçonnage. Le même jour, le service roumain de renseignement (SRI) et le ministère de la Défense déclarent avoir empêché ces derniers mois plusieurs tentatives de sabotage « coordonnées depuis la Fédération de Russie » contre des sites militaires, industriels et énergétiques, et une cyberattaque perturbe le groupe pétrolier polonais Orlen dans trois pays ; Varsovie la juge « sérieuse » mais ne l'a pas attribuée officiellement. Le 21, le gouvernement polonais adresse 19 recommandations de cybersécurité aux entreprises publiques.",
-      "change_en": "On 21 December, a Eurojust team is due in Serbia to support the investigation into the Barič explosions; Moscow rejects any involvement and the European Commission says it is \"deeply concerned\". On 19 December, according to the New York Times, US intelligence attributes to the GRU the deadly 12 December explosions at the Prva Iskra explosives plant in Barič, Serbia (at least 16 dead); Belgrade has not announced a cause and does not rule out sabotage. On 17 December, Finnish intelligence (Supo) warns that Russian services are trying to hijack the Signal accounts of government employees and defence managers through phishing. The same day, Romania's intelligence service (SRI) and defence ministry say they prevented in recent months several sabotage attempts \"coordinated from the Russian Federation\" against military, industrial and energy sites, and a cyberattack disrupts Polish oil group Orlen in three countries; Warsaw calls it \"serious\" but has not officially attributed it. On 21 December, the Polish government sends 19 cybersecurity recommendations to state-owned companies.",
+      "updated": "2026-12-22",
+      "change": "Le 22 décembre, le bilan des explosions de Barič, en Serbie, passe à 20 morts ; une équipe d'Eurojust est arrivée la veille pour appuyer l'enquête. Moscou rejette toute implication et la Commission européenne se dit « profondément préoccupée ». Le 21, le parquet polonais annonce l'inculpation de quatre Polonais pour des sabotages commandités, selon Varsovie, par le GRU à Gdańsk et à Riga. Le 19 décembre, selon le New York Times, le renseignement américain attribue au GRU les explosions meurtrières du 12 décembre à l'usine d'explosifs Prva Iskra de Barič ; Belgrade n'a pas annoncé de cause et n'exclut pas un sabotage. Le 17 décembre, le renseignement finlandais (Supo) avertit que des services russes tentent de détourner les comptes Signal d'agents de l'État et de cadres de la défense par hameçonnage. Le même jour, le service roumain de renseignement (SRI) et le ministère de la Défense déclarent avoir empêché ces derniers mois plusieurs tentatives de sabotage « coordonnées depuis la Fédération de Russie » contre des sites militaires, industriels et énergétiques, et une cyberattaque perturbe le groupe pétrolier polonais Orlen dans trois pays ; Varsovie la juge « sérieuse » mais ne l'a pas attribuée officiellement. Le 21, le gouvernement polonais adresse 19 recommandations de cybersécurité aux entreprises publiques.",
+      "change_en": "On 22 December, the death toll from the Barič explosions in Serbia rises to 20; a Eurojust team arrived the previous day to support the investigation. Moscow rejects any involvement and the European Commission says it is \"deeply concerned\". On 21 December, Polish prosecutors announce charges against four Poles over sabotage in Gdańsk and Riga ordered, according to Warsaw, by the GRU. On 19 December, according to the New York Times, US intelligence attributes to the GRU the deadly 12 December explosions at the Prva Iskra explosives plant in Barič; Belgrade has not announced a cause and does not rule out sabotage. On 17 December, Finnish intelligence (Supo) warns that Russian services are trying to hijack the Signal accounts of government employees and defence managers through phishing. The same day, Romania's intelligence service (SRI) and defence ministry say they prevented in recent months several sabotage attempts \"coordinated from the Russian Federation\" against military, industrial and energy sites, and a cyberattack disrupts Polish oil group Orlen in three countries; Warsaw calls it \"serious\" but has not officially attributed it. On 21 December, the Polish government sends 19 cybersecurity recommendations to state-owned companies.",
       "watch": [
         "Serbie : conclusions de l'enquête sur les explosions de Barič (12 décembre) et position officielle de Belgrade sur la piste du GRU",
         "Enquête polonaise sur la cyberattaque contre Orlen (17 décembre) : attribution officielle ou non",
@@ -3556,6 +3747,58 @@ window.KRISEIS = {
         ]
       },
       "events": [
+        {
+          "date": "2026-12-22",
+          "text": "Serbie : le bilan des explosions de Barič passe à 20 morts, annonce le ministre de l'Intérieur, Ivica Dačić. L'équipe d'Eurojust est arrivée le 21 décembre ; selon le ministre, l'enquête reste serbe et les experts étrangers, consultatifs, n'ont pas accès aux informations classifiées. Aucune cause n'est annoncée.",
+          "text_en": "Serbia: the death toll from the Barič explosions rises to 20, Interior Minister Ivica Dačić announces. The Eurojust team arrived on 21 December; according to the minister, the investigation remains Serbian and foreign experts, in an advisory role, have no access to classified information. No cause has been announced.",
+          "src": "Euronews",
+          "url": "https://www.euronews.com/2026/12/22/death-toll-from-serbian-explosives-factory-blasts-climbs-to-20-interior-minister-says",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "Euronews",
+              "rel": "press",
+              "url": "https://www.euronews.com/2026/12/22/death-toll-from-serbian-explosives-factory-blasts-climbs-to-20-interior-minister-says"
+            },
+            {
+              "src": "Mondo",
+              "rel": "press",
+              "url": "https://mondo.rs/Info/Crna-hronika/a2329928/dacic-broj-zrtava-eksplozije-u-baricu-porastao-na-20.html"
+            }
+          ],
+          "ll": [
+            20.26,
+            44.65
+          ],
+          "lieu": "Barič (Serbie)",
+          "lieu_en": "Barič (Serbia)"
+        },
+        {
+          "date": "2026-12-21",
+          "text": "Pologne : le parquet national annonce l'inculpation pour sabotage et espionnage de quatre Polonais arrêtés le 19 novembre. Selon l'agence de sécurité intérieure (ABW), le GRU russe avait commandité, via un intermédiaire italien arrêté par les services lettons, l'incendie d'un entrepôt de Gdańsk stockant des pneus pour l'armée ukrainienne, déjoué ; deux des suspects sont aussi accusés de l'incendie, le 19 juillet à Riga, d'un bâtiment utilisé par une association d'aide aux Ukrainiens. Ils n'ont pas été jugés.",
+          "text_en": "Poland: the National Prosecutor's Office announces sabotage and espionage charges against four Poles detained on 19 November. According to the Internal Security Agency (ABW), Russia's GRU ordered, through an Italian intermediary arrested by Latvia's security service, an arson attack on a Gdańsk warehouse storing tyres for the Ukrainian army, which was foiled; two of the suspects are also accused of the 19 July fire in Riga at a building used by a charity helping Ukrainians. They have not been tried.",
+          "src": "24Kurier (PAP)",
+          "url": "https://24kurier.pl/aktualnosci/kraj/czterej-polacy-zatrzymani-za-sabotaz-uslyszeli-zarzuty/",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "24Kurier (PAP)",
+              "rel": "press",
+              "url": "https://24kurier.pl/aktualnosci/kraj/czterej-polacy-zatrzymani-za-sabotaz-uslyszeli-zarzuty/"
+            },
+            {
+              "src": "Notes from Poland",
+              "rel": "press",
+              "url": "https://notesfrompoland.com/2026/12/21/poland-says-it-has-foiled-planned-russian-arson-attack-on-ukrainian-supply-store/"
+            }
+          ],
+          "ll": [
+            18.65,
+            54.35
+          ],
+          "lieu": "Gdańsk",
+          "lieu_en": "Gdańsk"
+        },
         {
           "date": "2026-12-21",
           "text": "Serbie : une équipe d'Eurojust est attendue pour appuyer l'enquête sur les explosions de Barič, après la demande d'aide internationale de Belgrade. La Commission européenne se dit « profondément préoccupée » par les informations sur un rôle du GRU et renvoie à l'enquête serbe. L'ambassadeur de Russie, Alexandre Botsan-Khartchenko, parle de « mensonge absolu ».",
