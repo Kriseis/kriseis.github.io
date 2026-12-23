@@ -107,14 +107,12 @@
   .card:hover{border-color:var(--cyan)}
   .card h3{color:#fff;font:600 18px/1.3 var(--sans);text-transform:none;letter-spacing:0}
   .change{margin-top:10px;font-size:15.5px;color:#dfeaf0;border-left:2px solid var(--cyan);padding-left:10px}
-  .card .more{display:none}
-  /* Dès que les dossiers s'affichent en colonnes (tablette, ordinateur) : encarts de même hauteur, texte limité à 6 lignes ; le texte complet reste dans le dossier */
+  /* Dès la tablette : un dossier par ligne, titre à gauche, texte entier à droite (aucun encart à moitié vide) */
   @media (min-width:648px){
-    #dossier-list{grid-auto-rows:1fr}
-    #dossier-list .card{display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch}
-    #dossier-list .card h3{min-height:2.6em}
-    #dossier-list .change{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:6;line-clamp:6;overflow:hidden}
-    #dossier-list .card .more{display:block;margin-top:auto;padding-top:10px;font-size:14px;color:var(--cyan)}
+    #dossier-list{grid-template-columns:1fr}
+    #dossier-list .card{display:grid;grid-template-columns:minmax(210px,3fr) 8fr;grid-template-rows:auto 1fr;column-gap:22px;align-content:start}
+    #dossier-list .change{grid-column:2;grid-row:1/3;margin-top:0;padding-left:16px}
+    #dossier-list .meta{grid-column:1;grid-row:2}
   }
   .back{background:none;border:0;color:var(--cyan);cursor:pointer;padding:0;font:13px var(--mono);letter-spacing:.08em;text-transform:uppercase;margin-bottom:14px}
   .cols{display:grid;grid-template-columns:2fr 1fr;gap:28px}
@@ -510,7 +508,7 @@ const I18N = {
       lead_chrono:"Tous les faits, tous dossiers confondus, du plus récent au plus ancien.", th_date:"Date", th_dossier:"Dossier", th_fait:"Fait", th_source:"Source",
       lead_sources:"Les sources utilisées, par ordre de fiabilité. La source officielle est toujours privilégiée ; une allégation reste signalée comme telle.", th_type:"Type", th_entrees:"Faits", th_dans:"Utilisée dans",
       legal:"Mentions légales", lead_acces:"Le site est en accès libre. La prospective est réservée aux abonnés et envoyée par e-mail.",
-      updated:"Mis à jour le ", entries:"faits", read_file:"Lire le dossier →", upd:"mis à jour le", since:"suivi depuis le", none:"Aucun point ouvert.", nofacts:"",
+      updated:"Mis à jour le ", entries:"faits", upd:"mis à jour le", since:"suivi depuis le", none:"Aucun point ouvert.", nofacts:"",
       st_actif:"Suivi actif", st_veille:"En veille", st_clos:"Clos", r_off:"Officiel", r_analyse:"Analyse", r_press:"Presse", r_claim:"Allégation",
       m_legend:"LÉGENDE", m_panel:"DOSSIERS // CLIQUER POUR AFFICHER", m_dev:"DÉVELOPPEMENTS →", m_dev_card:"Développements →", m_hud:"THÉÂTRE : EUROPE // SOURCES OUVERTES",
       m_credit:"KRISEIS // FAITS SOURCÉS AU {d} // FOND NATURAL EARTH", m_err:"La carte n'a pas pu être chargée.", m_aria:"Carte thématique des dossiers européens", m_leg_card:"Légende",
@@ -526,7 +524,7 @@ const I18N = {
       lead_chrono:"All facts, across all files, from most recent to oldest.", th_date:"Date", th_dossier:"File", th_fait:"Fact", th_source:"Source",
       lead_sources:"The sources used, by order of reliability. Official sources always come first; a claim is always flagged as such.", th_type:"Type", th_entrees:"Facts", th_dans:"Used in",
       legal:"Legal notice", lead_acces:"The website is free to access. Foresight is reserved for subscribers and sent by email.",
-      updated:"Updated ", entries:"facts", read_file:"Read the file →", upd:"updated", since:"tracked since", none:"No open points.", nofacts:"",
+      updated:"Updated ", entries:"facts", upd:"updated", since:"tracked since", none:"No open points.", nofacts:"",
       st_actif:"Active", st_veille:"Monitoring", st_clos:"Closed", r_off:"Official", r_analyse:"Analysis", r_press:"Press", r_claim:"Claim",
       m_legend:"LEGEND", m_panel:"FILES // CLICK TO DISPLAY", m_dev:"DEVELOPMENTS →", m_dev_card:"Developments →", m_hud:"THEATRE: EUROPE // OPEN SOURCES",
       m_credit:"KRISEIS // FACTS SOURCED AS OF {d} // NATURAL EARTH BASE MAP", m_err:"The map could not be loaded.", m_aria:"Thematic map of European files", m_leg_card:"Legend",
@@ -589,7 +587,6 @@ function renderTexts(){
       <div class="meta"><span class="tag ${STATUS[d.status][1]}">${t(STATUS[d.status][0])}</span>
       ${d.events.length} ${t("entries")} · <span style="white-space:nowrap">${t("upd")} ${fmt(d.updated)}</span></div>
       <div class="change">${esc(L(d,"change"))}</div>
-      <span class="more">${t("read_file")}</span>
     </button>`).join("");
   renderFrise();
   const all = DATA.dossiers.flatMap(d=>d.events.map(e=>({...e, dossier:L(d,"title")}))).sort(byDate);
