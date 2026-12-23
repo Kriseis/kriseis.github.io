@@ -1,4 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://kriseis.eu/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://kriseis.eu/dossiers/elections/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://kriseis.eu/dossiers/guerre-ukraine/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://kriseis.eu/dossiers/ukraine-financement/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://kriseis.eu/dossiers/elargissement/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://kriseis.eu/dossiers/safe/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://kriseis.eu/dossiers/sanctions/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://kriseis.eu/dossiers/energie-russe/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://kriseis.eu/dossiers/dissuasion/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://kriseis.eu/dossiers/resilience/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://kriseis.eu/dossiers/groenland/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://kriseis.eu/dossiers/hybride/</loc><lastmod>2026-12-22</lastmod></url>
 </urlset>

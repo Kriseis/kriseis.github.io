@@ -485,7 +485,7 @@
       <p><strong>Éditeur.</strong> Ce site est édité à titre non professionnel par une personne physique qui a choisi de conserver l'anonymat, conformément à l'article 1-1, II, de la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l'économie numérique. Ses éléments d'identification ont été communiqués à l'hébergeur.</p>
       <p><strong>Hébergeur.</strong> GitHub, Inc. (service GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
       <p><strong>Contact et droit de réponse.</strong> <a href="mailto:contact@kriseis.eu">contact@kriseis.eu</a>. Conformément à la loi, une demande de droit de réponse peut aussi être adressée à l'hébergeur, qui la transmet à l'éditeur.</p>
-      <p><strong>Données personnelles.</strong> Le site ne dépose aucun cookie et ne collecte aucune donnée personnelle. Seul le choix de langue est mémorisé dans votre navigateur, sans être transmis. Si vous installez le site sur votre écran d'accueil, une copie de ses pages est aussi gardée sur votre appareil, pour la lecture hors connexion. L'hébergeur peut enregistrer des données techniques de connexion ; voir la <a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">déclaration de confidentialité de GitHub</a>.</p>
+      <p><strong>Données personnelles.</strong> Le site ne dépose aucun cookie et ne collecte aucune donnée personnelle. Pour mesurer son audience, il utilise <a href="https://www.goatcounter.com/" target="_blank" rel="noopener">GoatCounter</a>, un compteur de visites sans cookie qui ne conserve ni adresse IP ni identifiant : seuls des totaux anonymes sont gardés (pages vues, site de provenance, navigateur, pays, langue, largeur d’écran). Seul le choix de langue est mémorisé dans votre navigateur, sans être transmis. Si vous installez le site sur votre écran d'accueil, une copie de ses pages est aussi gardée sur votre appareil, pour la lecture hors connexion. L'hébergeur peut enregistrer des données techniques de connexion ; voir la <a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">déclaration de confidentialité de GitHub</a>.</p>
       <p><strong>Contenus.</strong> Les textes du site sont rédigés par Kriseis, avec l'aide d'un outil d'intelligence artificielle (voir <a href="#apropos" data-go="apropos">À propos</a>). Chaque fait renvoie à sa source ; les documents cités restent la propriété de leurs auteurs.</p>
     </div>
     <div class="prose" data-lang="en">
@@ -493,7 +493,7 @@
       <p><strong>Publisher.</strong> This site is published on a non-professional basis by a natural person who has chosen to remain anonymous, in accordance with Article 1-1, II, of French Law No. 2004-575 of 21 June 2004 on confidence in the digital economy. Their identification details have been provided to the host.</p>
       <p><strong>Host.</strong> GitHub, Inc. (GitHub Pages service), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, United States.</p>
       <p><strong>Contact and right of reply.</strong> <a href="mailto:contact@kriseis.eu">contact@kriseis.eu</a>. As provided by law, a right-of-reply request may also be sent to the host, which forwards it to the publisher.</p>
-      <p><strong>Personal data.</strong> The site sets no cookies and collects no personal data. Only your language choice is stored in your browser, and it is never transmitted. If you install the site on your home screen, a copy of its pages is also kept on your device for offline reading. The host may record technical connection data; see <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub's privacy statement</a>.</p>
+      <p><strong>Personal data.</strong> The site sets no cookies and collects no personal data. To measure its audience, it uses <a href="https://www.goatcounter.com/" target="_blank" rel="noopener">GoatCounter</a>, a cookie-free visit counter that keeps no IP address or identifier: only anonymous totals are kept (pages viewed, referring site, browser, country, language, screen width). Only your language choice is stored in your browser, and it is never transmitted. If you install the site on your home screen, a copy of its pages is also kept on your device for offline reading. The host may record technical connection data; see <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub's privacy statement</a>.</p>
       <p><strong>Content.</strong> The texts on this site are written by Kriseis, with the help of an AI tool (see <a href="#apropos" data-go="apropos">About</a>). Each fact links to its source; the documents cited remain the property of their authors.</p>
     </div>
   </section>
@@ -864,7 +864,7 @@ function fillHisto(d){
 }
 function fillDossier(d){
   $("d-title").innerHTML = icon(d.id) + esc(typo(L(d,"title")));
-  $("d-meta").innerHTML = `<span class="tag ${STATUS[d.status][1]}">${t(STATUS[d.status][0])}</span> ${t("since")} ${fmt(d.since)} · ${t("upd")} ${fmt(d.updated)}`;
+  $("d-meta").innerHTML = `<span class="tag ${STATUS[d.status][1]}">${t(STATUS[d.status][0])}</span> ${t("since")} ${fmt(d.since)} · ${t("upd")} ${fmt(d.updated)} · <a href="/dossiers/${esc(d.id)}/">${LANG==="fr"?"Page du dossier (à partager)":"Dossier page (to share)"}</a>`;
   $("d-change").innerHTML = puces(L(d,"change"));
   fillHisto(d);
   const w = L(d,"watch");
@@ -961,6 +961,7 @@ function openDossier(id){
   const d = DATA.dossiers.find(x=>x.id===id); if(!d) return;
   if (id!==currentDossier) F.doff = false; // le filtre ne suit pas d'un dossier à l'autre
   currentDossier = id;
+  if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({path: "/#"+id, title: d.title}); // ouverture d'un dossier (compteur de visites)
   fillDossier(d);
   show("dossier");
   history.replaceState(null,"","#"+id);
@@ -1010,5 +1011,7 @@ if (matchMedia("(display-mode: standalone)").matches || navigator.standalone ===
   window.addEventListener("online", verifier);
 }
 </script>
+<!-- Compteur de visites GoatCounter : sans cookie, sans donnée personnelle (voir mentions légales). -->
+<script data-goatcounter="https://kriseis.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
