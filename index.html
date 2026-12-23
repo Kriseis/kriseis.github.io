@@ -107,6 +107,13 @@
   .card:hover{border-color:var(--cyan)}
   .card h3{color:#fff;font:600 18px/1.3 var(--sans);text-transform:none;letter-spacing:0}
   .change{margin-top:10px;font-size:15.5px;color:#dfeaf0;border-left:2px solid var(--cyan);padding-left:10px}
+  /* Dès la tablette : un dossier par ligne, titre à gauche, texte entier à droite (aucun encart à moitié vide) */
+  @media (min-width:648px){
+    #dossier-list{grid-template-columns:1fr}
+    #dossier-list .card{display:grid;grid-template-columns:minmax(210px,3fr) 8fr;grid-template-rows:auto 1fr;column-gap:22px;align-content:start}
+    #dossier-list .change{grid-column:2;grid-row:1/3;margin-top:0;padding-left:16px}
+    #dossier-list .meta{grid-column:1;grid-row:2}
+  }
   .back{background:none;border:0;color:var(--cyan);cursor:pointer;padding:0;font:13px var(--mono);letter-spacing:.08em;text-transform:uppercase;margin-bottom:14px}
   .cols{display:grid;grid-template-columns:2fr 1fr;gap:28px}
   @media (max-width:760px){.cols{grid-template-columns:1fr}}
