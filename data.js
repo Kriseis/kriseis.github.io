@@ -3690,7 +3690,12 @@ window.KRISEIS = {
         "q": "La France conclura-t-elle d'ici au 31 mars 2027 un nouveau cadre bilatéral de « dissuasion avancée » avec un État européen, après les Pays-Bas et le Danemark ?",
         "q_en": "Will France conclude a new bilateral \"forward deterrence\" framework with a European state by 31 March 2027, after the Netherlands and Denmark?",
         "deadline": "2027-03-31",
-        "result": null,
+        "result": {
+          "answer": "oui",
+          "date": "2026-12-16",
+          "note": "La France et la Belgique sont convenues le 16 décembre 2026 d'un cadre de coopération bilatérale sur la dissuasion avancée (déclaration conjointe, Élysée).",
+          "note_en": "On 16 December 2026, France and Belgium agreed on a framework for bilateral cooperation on forward deterrence (joint statement, Élysée)."
+        },
         "dates": [
           {
             "d": null,
