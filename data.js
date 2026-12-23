@@ -4308,21 +4308,21 @@ window.KRISEIS = {
       "rel": "analyse",
       "author": "IISS (Ruben Stewart)",
       "author_en": "IISS (Ruben Stewart)",
-      "title": "Testing Estonia's Defence: Preparedness and Forward Defence in a 2029 Scenario",
-      "title_en": "Testing Estonia's Defence: Preparedness and Forward Defence in a 2029 Scenario",
+      "title": "Testing Preparedness and Forward Defence in Europe: a 2029 Scenario",
+      "title_en": "Testing Preparedness and Forward Defence in Europe: a 2029 Scenario",
       "keys": [
-        "Jeu de guerre sur table simulant les 72 premières heures d'une invasion russe de l'Estonie en juillet 2029, un an après un cessez-le-feu en Ukraine.",
-        "L'Estonie et l'OTAN contiennent l'offensive initiale autour de Narva, mais au prix de lourdes pertes : la brigade britannique termine à environ 40 % de sa capacité de combat.",
-        "Défendre chaque mètre du territoire serait difficile, même avec la structure de forces de l'OTAN prévue pour 2029."
+        "Exercice sur table d'une journée (septembre 2026) : 72 heures d'attaque russe contre l'Estonie en juillet 2029, un an après un cessez-le-feu en Ukraine. Hypothèse clé : l'Estonie dispose d'environ six mois d'alerte pour se préparer.",
+        "Résultat : la Russie franchit la Narva et occupe environ 135 km², sans prendre de grande ville ni percer vers Tallinn. Les pertes sont lourdes des deux côtés : la 4e brigade britannique tombe à environ 40 % de son efficacité au combat.",
+        "Dilemme de l'OTAN : défendre « chaque mètre » étire une ligne mince, et les réserves ne bougent qu'une fois l'effort principal russe identifié, donc après la prise d'une tête de pont, sous la menace des drones et des frappes.",
+        "Limites reconnues par l'auteur : un seul scénario, trois jours, aucun test d'une alerte plus courte ; les résultats sont des jugements d'experts, pas des prévisions."
       ],
       "keys_en": [
-        "Tabletop wargame simulating the first 72 hours of a Russian invasion of Estonia in July 2029, a year after a ceasefire in Ukraine.",
-        "Estonia and NATO contain the initial offensive around Narva, but at heavy cost: the British brigade ends at about 40% of its combat effectiveness.",
-        "Defending every metre of territory would be difficult, even with NATO's planned 2029 force structure."
+        "One-day table-top exercise (September 2026): 72 hours of a Russian attack on Estonia in July 2029, a year after a ceasefire in Ukraine. Key assumption: Estonia has around six months of warning to prepare.",
+        "Outcome: Russia crosses the Narva River and occupies approximately 135 km², without taking any major town or breaking through towards Tallinn. Losses are heavy on both sides: the 4th UK Brigade falls to approximately 40% of its combat effectiveness.",
+        "NATO's dilemma: defending \"every metre\" stretches a thin line, and reserves can only move once the Russian main effort is clear, so after a foothold has been gained, and under the threat of drones and strikes.",
+        "Limits acknowledged by the author: a single scenario, three days, no test of a shorter warning period; the results are expert judgements, not forecasts."
       ],
-      "url": "https://ukdefencejournal.org.uk/british-brigade-blocks-russian-push-in-estonia/",
-      "via": "compte rendu du UK Defence Journal",
-      "via_en": "report by UK Defence Journal",
+      "url": "https://www.iiss.org/globalassets/media-library---content--migration/files/research-papers/2026/12/testing-preparedness-and-forward-defence-in-europe-a-2029-scenario/iiss_testing-preparedness-and-forward-defence-in-europe-a-2029-scenario_02122026.pdf",
       "dossiers": []
     },
     {
