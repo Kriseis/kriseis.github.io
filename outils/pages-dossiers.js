@@ -25,7 +25,8 @@ const source = x => x.url
 
 function page(d) {
   const url = `${SITE}/dossiers/${d.id}/`;
-  const desc = coupe(d.change, 155);
+  const chg = Array.isArray(d.change) ? d.change : (d.change ? [d.change] : []);
+  const desc = coupe(chg.join(" "), 155);
   const today = K.updated;
   const evts = (d.events || []).slice().sort((a,b) => (b.date||"").localeCompare(a.date||""));
   const ech = [...(d.echeances || []), ...(K.agenda || []).filter(a => a.dossier === d.id)]
@@ -87,7 +88,7 @@ h1{font-size:24px;margin:6px 0;color:#fff}h2{font-size:15px;margin:30px 0 10px;c
 .meta{font-size:14px;color:#93a9b6}
 .tag{display:inline-block;font:11px var(--mono);letter-spacing:.08em;text-transform:uppercase;padding:1px 7px;border:1px solid var(--cyan-d);color:var(--muted)}
 .st-actif{color:var(--green);border-color:rgba(62,224,143,.4)}.st-veille{color:var(--ochre);border-color:rgba(255,182,39,.4)}
-.change{font-size:17px;border-left:2px solid var(--cyan);padding-left:12px}
+.change{font-size:17px;border-left:2px solid var(--cyan);padding-left:30px;margin-left:0}.change li{margin-bottom:6px}
 ul.watch li{margin-bottom:6px}
 .timeline{list-style:none;margin:0;padding:0;border-left:1px solid var(--cyan-d)}
 .timeline li{position:relative;padding:0 0 18px 18px}
@@ -106,7 +107,7 @@ footer{border-top:1px solid var(--cyan-d);padding:18px 0 30px;font-size:14px;col
   <p class="meta"><a href="/">Tous les dossiers</a> · <span class="tag st-${esc(d.status)}">${esc(STATUT[d.status] || d.status)}</span> · Suivi depuis le ${dateFr(d.since)} · Mis à jour le ${dateFr(d.updated)}</p>
   <h1>${esc(d.title)}</h1>
   <h2>Ce qui a changé</h2>
-  <p class="change">${esc(d.change)}</p>
+  <ul class="change">${chg.map(c => `<li>${esc(c)}</li>`).join("")}</ul>
 ${(d.watch && d.watch.length) ? `  <h2>Points à surveiller</h2>
   <ul class="watch">${d.watch.map(w => `<li>${esc(w)}</li>`).join("")}</ul>
 ` : ""}${ech.length ? `  <h2>Prochaines échéances</h2>
@@ -120,7 +121,7 @@ ${(d.watch && d.watch.length) ? `  <h2>Points à surveiller</h2>
   <a class="btn" href="/#${esc(d.id)}">Voir le dossier sur la carte</a>
 </main>
 <footer><div class="wrap">KRISEIS · <a href="/#apropos">À propos</a> · <a href="/#methode">Méthode</a> · <a href="/#legal">Mentions légales</a> · <a href="https://x.com/KRISEISEU" rel="me noopener" target="_blank">X</a> · <a href="https://bsky.app/profile/kriseis.bsky.social" rel="me noopener" target="_blank">Bluesky</a> · <a href="https://www.linkedin.com/company/147115908" rel="me noopener" target="_blank">LinkedIn</a></div></footer>
-<!--COMPTEUR-->
+<script data-goatcounter="https://kriseis.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
 `;
