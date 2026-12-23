@@ -533,7 +533,7 @@
 <noscript><p class="wrap" style="color:#ffb627">Ce site a besoin de JavaScript pour afficher les dossiers. / This site needs JavaScript to display the files.</p></noscript>
 
 
-<script src="data.js?v=20261223h"></script>
+<script src="data.js?v=20261223i"></script>
 <script src="carte-fond.js?v=20261210a"></script>
 <script>
 const DATA = window.KRISEIS;
@@ -947,7 +947,7 @@ function renderChiffres(){
     return `<li${tip?` title="${tip}"`:""}><span class="v">${esc(v)}</span>${esc(L(x,"t"))}${s}</li>`;
   }).join("")+`</ul>`+(C.note?`<p class="note">${esc(L(C,"note"))}</p>`:"");
 }
-// L'essentiel : les points élémentaires du jour, en puces (nombre libre), chacun avec sa source
+// L'essentiel : les points élémentaires du jour, en puces (trois au plus, dont un officiel), chacun avec sa source
 function renderEssentiel(){
   const E = DATA.essentiel, box = $("ess");
   const items = (E && E.items) || [];

@@ -8,7 +8,7 @@
 // Bilingue : chaque texte français a son équivalent anglais dans un champ suffixé _en (title_en, change_en, watch_en, text_en, name_en, t_en) ; dans la légende : [style, "texte FR", "texte EN"]. Toute nouvelle entrée doit fournir les deux langues ; à défaut, le site affiche le français.
 // spots : repères ponctuels sur la carte (lieu à suivre), rattachés à un dossier : label/label_en (libellé), lieu/lieu_en (infobulle), ll [lon, lat], nouveau (clignote). À retirer quand le sujet retombe.
 // change / change_en : « Ce qui a changé », en puces courtes (demande de JP, 23/12/2026) : liste de textes « Sujet (JJ/MM) : fait », les plus récents d'abord, 2 à 7 puces ; garder l'attribution et les réserves (« non vérifié », « selon… »). Remplacer les puces dépassées au lieu d'en ajouter : le détail reste dans events. Un simple texte s'affiche encore en paragraphe.
-// essentiel : encadré « L'essentiel » en tête de l'accueil = les points élémentaires du jour, en puces, nombre libre, sans hashtag. t = le fait, dit précisément (sa conséquence vérifiable au besoin, jamais d'opinion) ; src/url/rel = source. Mis à jour à chaque revue et dans la journée quand JP fournit de nouvelles infos. Les échéances de ces dossiers datées du jour ou du lendemain ne sont pas répétées dans « Prochaines échéances ».
+// essentiel : encadré « L'essentiel » en tête de l'accueil = les points élémentaires du jour, en puces, sans hashtag. RÈGLE (JP, 23/12/2026) : TROIS points au plus, dont au moins un de source officielle (rel "off"), de préférence sur les dossiers prioritaires (sanctions, energie-russe, hybride). Sans fait officiel du jour, prendre une échéance ou une décision officielle proche, datée clairement ; ne rien inventer, ne pas couper un texte pour tenir dans un format. t = le fait, dit précisément (sa conséquence vérifiable au besoin, jamais d'opinion) ; src/url/rel = source. Mis à jour à chaque revue et dans la journée quand JP fournit de nouvelles infos. Les échéances de ces dossiers datées du jour ou du lendemain ne sont pas répétées dans « Prochaines échéances ».
 // dossiers[].echeances (facultatif, dossier Élections, 20/12/2026) : tableau « Échéances » de la page du dossier = ces lignes + les échéances de l'agenda rattachées au dossier ; mêmes champs que l'agenda (d, d2, k, t/t_en, src, url, rel) ; dtxt/dtxt_en remplace la date affichée (fenêtre, saison), d ne sert alors qu'au tri ; d null = à déterminer. Les dates passées disparaissent d'elles-mêmes.
 // chiffres : bandeau « Chiffres clés » au-dessus de L'essentiel (validé par JP le 19/12/2026) : v = valeur, t = libellé court, tip = infobulle, src/url/date = source datée. calc "jours" = compteur automatique depuis le 24/02/2022 (jour 1). Les autres chiffres sont vérifiés CHAQUE JOUR par la revue quotidienne auprès de leur source primaire (dernière vérification complète : 23/12/2026) ; date = date réelle de la donnée, jamais la date de vérification. Pertes militaires : décomptes nominatifs (minimums), estimations en note.
 // events[].cit (facultatif, demande de JP, 23/12/2026) : citation exacte affichée sous le fait. t = texte MOT POUR MOT dans la langue d'origine, sans guillemets ; lang = "fr", "en"… ; fr / en = traduction par Kriseis dans l'autre langue du site (signalée comme telle à l'écran ; inutile si t est déjà dans cette langue) ; who/who_en = auteur et fonction ; date = date des propos si elle diffère de celle du fait ; src/src_en + url = page où la citation se lit, si ce n'est pas la source du fait. Jamais de citation tirée d'un résumé ou retraduite : la lire dans le texte d'origine et la confirmer sur une seconde page ; au moindre doute, ne pas la mettre. Coupe signalée par […].
@@ -30,76 +30,22 @@ window.KRISEIS = {
     "date": "2026-12-23",
     "items": [
       {
-        "t": "Ukraine : des attaques russes font au moins 19 morts entre le 22 décembre au soir et le 23 après-midi, selon Reuters, à quelques heures de la trêve ; à Kyiv, deux personnes sont tuées dans la nuit et cinq dans la journée (bilans provisoires).",
-        "t_en": "Ukraine: Russian attacks leave at least 19 dead between the evening of 22 December and the afternoon of the 23rd, according to Reuters, hours before the truce; in Kyiv, two people are killed overnight and five during the day (provisional tolls).",
+        "t": "Énergies russes : l'interdiction d'importer du GNL russe sous contrat à long terme s'applique dans l'UE à partir du 1er janvier 2027 ; ces achats restent légaux d'ici là, rappelle une porte-parole de la Commission.",
+        "t_en": "Russian energy: the ban on importing Russian LNG under long-term contracts applies in the EU from 1 January 2027; such purchases remain legal until then, a Commission spokesperson recalls.",
         "srcs": [
           {
-            "src": "Reuters (AOL)",
-            "rel": "press",
-            "url": "https://www.aol.com/articles/russia-launches-heavy-missile-attack-090558000.html"
+            "src": "Parlement européen, OEIL",
+            "src_en": "European Parliament, OEIL",
+            "rel": "off",
+            "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-document-summary/pdf?id=1885505"
           },
           {
-            "src": "AP (Yahoo)",
+            "src": "IntelliNews",
             "rel": "press",
-            "url": "https://www.yahoo.com/news/world/articles/10-killed-ukraine-hours-christmas-121310802.html"
+            "url": "https://www.intellinews.com/eu-says-buying-russian-lng-ahead-of-jan-1-long-term-ban-is-legal-as-imports-jump-84/"
           }
         ],
-        "dossier": "guerre-ukraine"
-      },
-      {
-        "t": "Trêve : le Kremlin déclare le 23 décembre qu'il respectera la première trêve des fêtes si l'Ukraine la respecte aussi ; elle est prévue pour 48 heures, du 23 décembre à 22 h 01 au 25 à la même heure (heure de Bruxelles).",
-        "t_en": "Truce: the Kremlin says on 23 December it will observe the first holiday truce if Ukraine does too; it is due to last 48 hours, from 23 December at 22:01 to the 25th at the same time (Brussels time).",
-        "srcs": [
-          {
-            "src": "Reuters (AOL)",
-            "rel": "press",
-            "url": "https://www.aol.com/articles/kremlin-says-russia-stick-holiday-113956000.html"
-          },
-          {
-            "src": "Türkiye Today",
-            "rel": "press",
-            "url": "https://www.turkiyetoday.com/world/kremlin-vows-immediate-large-scale-response-to-any-christmas-truce-breach-3235126"
-          }
-        ],
-        "dossier": "guerre-ukraine"
-      },
-      {
-        "t": "Russie : le ministère de la Défense affirme avoir abattu 852 drones ukrainiens dans la nuit du 22 au 23 décembre ; le maire de Moscou en compte 50 à l'approche de la capitale (chiffres non vérifiés de façon indépendante).",
-        "t_en": "Russia: the Defence Ministry claims to have shot down 852 Ukrainian drones overnight from 22 to 23 December; Moscow's mayor counts 50 approaching the capital (figures not independently verified).",
-        "srcs": [
-          {
-            "src": "Interfax (média russe)",
-            "src_en": "Interfax (Russian outlet)",
-            "rel": "claim",
-            "url": "https://www.interfax.ru/russia/1138355"
-          },
-          {
-            "src": "Vzgliad / Rambler (média russe)",
-            "src_en": "Vzglyad / Rambler (Russian outlet)",
-            "rel": "claim",
-            "url": "https://news.rambler.ru/moscow_city/57651546-chislo-sbityh-na-podlete-k-moskve-dronov-vsu-dostiglo-50/"
-          }
-        ],
-        "dossier": "guerre-ukraine"
-      },
-      {
-        "t": "Garanties de sécurité : l'émissaire américain Jared Kushner conditionne une éventuelle garantie américaine à l'Ukraine à un « cadre » convenu entre l'Europe et la Russie ; des responsables européens de la défense rejettent ce lien le 22 décembre.",
-        "t_en": "Security guarantees: US envoy Jared Kushner makes any US guarantee for Ukraine conditional on a \"framework\" agreed between Europe and Russia; European defence officials reject the linkage on 22 December.",
-        "srcs": [
-          {
-            "src": "IntelliNews (d'après Politico)",
-            "src_en": "IntelliNews (citing Politico)",
-            "rel": "press",
-            "url": "https://www.intellinews.com/kushner-tells-europe-to-agree-security-deal-with-russia-before-us-guarantees-ukraine/"
-          },
-          {
-            "src": "Ukrainska Pravda / Yahoo (d'après Politico)",
-            "src_en": "Ukrainska Pravda / Yahoo (citing Politico)",
-            "rel": "press",
-            "url": "https://www.yahoo.com/news/world/articles/european-officials-strongly-critical-kushner-192100267.html"
-          }
-        ],
-        "dossier": "guerre-ukraine"
+        "dossier": "energie-russe"
       },
       {
         "t": "Serbie : selon le New York Times, des drones armés auraient provoqué, sur ordre du GRU russe, les explosions du 12 décembre à Barič (20 morts) ; ces éléments sont préliminaires, Moscou dément et Belgrade n'a pas annoncé de cause.",
@@ -119,22 +65,21 @@ window.KRISEIS = {
         "dossier": "hybride"
       },
       {
-        "t": "Espagne : Cayetana Álvarez de Toledo (PP) est élue le 23 décembre présidente du Congrès avec 186 voix, dont celles de Vox ; Alberto Núñez Feijóo prévoit son investiture la semaine du 11 janvier (date non officielle).",
-        "t_en": "Spain: on 23 December, Cayetana Álvarez de Toledo (PP) is elected President of Congress with 186 votes, including Vox's; Alberto Núñez Feijóo expects his investiture in the week of 11 January (not an official date).",
+        "t": "Trêve : le Kremlin déclare le 23 décembre qu'il respectera la première trêve des fêtes si l'Ukraine la respecte aussi ; elle est prévue pour 48 heures, du 23 décembre à 22 h 01 au 25 à la même heure (heure de Bruxelles).",
+        "t_en": "Truce: the Kremlin says on 23 December it will observe the first holiday truce if Ukraine does too; it is due to last 48 hours, from 23 December at 22:01 to the 25th at the same time (Brussels time).",
         "srcs": [
           {
-            "src": "Moncloa.com",
+            "src": "Reuters (AOL)",
             "rel": "press",
-            "url": "https://www.moncloa.com/2026/12/23/presidenta-congreso-alvarez-toledo-3492622"
+            "url": "https://www.aol.com/articles/kremlin-says-russia-stick-holiday-113956000.html"
           },
           {
-            "src": "Infobae (d'après EFE)",
-            "src_en": "Infobae (via EFE)",
+            "src": "Türkiye Today",
             "rel": "press",
-            "url": "https://www.infobae.com/espana/agencias/2026/12/23/feijoo-preve-que-su-investidura-sea-la-semana-del-11-de-enero/"
+            "url": "https://www.turkiyetoday.com/world/kremlin-vows-immediate-large-scale-response-to-any-christmas-truce-breach-3235126"
           }
         ],
-        "dossier": "elections"
+        "dossier": "guerre-ukraine"
       }
     ]
   },
@@ -433,9 +378,10 @@ window.KRISEIS = {
     },
     {
       "d": "2027-09-30",
+      "d2": "2027-11-01",
       "k": "off",
-      "t": "Interdiction du gaz russe par gazoduc sous contrat à long terme",
-      "t_en": "Ban on Russian pipeline gas under long-term contracts",
+      "t": "Interdiction du gaz russe par gazoduc sous contrat à long terme (30 septembre si le remplissage des stocks de gaz est en bonne voie, 1er novembre au plus tard)",
+      "t_en": "Ban on Russian pipeline gas under long-term contracts (30 September if gas storage filling is on track, 1 November at the latest)",
       "dossier": "energie-russe",
       "src": "Parlement européen, OEIL",
       "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-document-summary/pdf?id=1885505",
@@ -3000,8 +2946,8 @@ window.KRISEIS = {
               {
                 "from": "2025-12-02",
                 "d": "30/09/2027",
-                "t": "Gaz russe par gazoduc sous contrat à long terme.",
-                "t_en": "Russian pipeline gas under long-term contracts."
+                "t": "Gaz russe par gazoduc sous contrat à long terme (au plus tard le 01/11/2027, selon le remplissage des stocks).",
+                "t_en": "Russian pipeline gas under long-term contracts (01/11/2027 at the latest, depending on storage levels)."
               }
             ],
             "title_en": "2027 deadlines"
@@ -3031,7 +2977,7 @@ window.KRISEIS = {
       ],
       "watch": [
         "1er janvier 2027 : interdiction du GNL russe sous contrat à long terme",
-        "30 septembre 2027 : interdiction du gaz russe par gazoduc sous contrat à long terme",
+        "30 septembre 2027 : interdiction du gaz russe par gazoduc sous contrat à long terme si le remplissage des stocks est en bonne voie ; 1er novembre 2027 au plus tard",
         "Proposition législative sur le pétrole russe, reportée (date à déterminer)",
         "Recours de la Hongrie et de la Slovaquie devant la Cour de justice",
         "Second rapport de l'ACER, attendu le 1er juillet 2027"
@@ -3157,7 +3103,7 @@ window.KRISEIS = {
       ],
       "watch_en": [
         "1 January 2027: ban on Russian LNG under long-term contracts",
-        "30 September 2027: ban on Russian pipeline gas under long-term contracts",
+        "30 September 2027: ban on Russian pipeline gas under long-term contracts if storage filling is on track; 1 November 2027 at the latest",
         "Legislative proposal on Russian oil, postponed (date to be determined)",
         "Hungary's and Slovakia's actions before the Court of Justice",
         "Second ACER report, due 1 July 2027"
@@ -3188,9 +3134,10 @@ window.KRISEIS = {
           },
           {
             "d": "2027-09-30",
+            "d2": "2027-11-01",
             "k": "off",
-            "t": "Interdiction du gaz russe par gazoduc sous contrat à long terme.",
-            "t_en": "Ban on Russian pipeline gas under long-term contracts.",
+            "t": "Interdiction du gaz russe par gazoduc sous contrat à long terme : 30 septembre si le remplissage des stocks de gaz est en bonne voie, 1er novembre au plus tard.",
+            "t_en": "Ban on Russian pipeline gas under long-term contracts: 30 September if gas storage filling is on track, 1 November at the latest.",
             "src": "Parlement européen, OEIL",
             "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-document-summary/pdf?id=1885505",
             "rel": "off"
