@@ -13,7 +13,7 @@
 // chiffres : bandeau « Chiffres clés » au-dessus de L'essentiel (validé par JP le 19/12/2026) : v = valeur, t = libellé court, tip = infobulle, src/url/date = source datée. calc "jours" = compteur automatique depuis le 24/02/2022 (jour 1). Les autres chiffres sont vérifiés CHAQUE JOUR par la revue quotidienne auprès de leur source primaire (dernière vérification complète : 24/12/2026) ; date = date réelle de la donnée, jamais la date de vérification. Pertes militaires : décomptes nominatifs (minimums), estimations en note.
 // events[].cit (facultatif, demande de JP, 23/12/2026) : citation exacte affichée sous le fait. t = texte MOT POUR MOT dans la langue d'origine, sans guillemets ; lang = "fr", "en"… ; fr / en = traduction par Kriseis dans l'autre langue du site (signalée comme telle à l'écran ; inutile si t est déjà dans cette langue) ; who/who_en = auteur et fonction ; date = date des propos si elle diffère de celle du fait ; src/src_en + url = page où la citation se lit, si ce n'est pas la source du fait. Jamais de citation tirée d'un résumé ou retraduite : la lire dans le texte d'origine et la confirmer sur une seconde page ; au moindre doute, ne pas la mettre. Coupe signalée par […].
 window.KRISEIS = {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "chiffres": {
     "note": "Tués identifiés : noms recensés un par un, donc des minimums. Estimations des renseignements occidentaux pour la Russie : plus de 600 000 tués (MI6, 05/12/2026), environ 700 000 (OTAN, 07/12/2026).",
     "note_en": "Identified dead: names counted one by one, hence minimums. Western intelligence estimates for Russia: over 600,000 killed (MI6, 05/12/2026), about 700,000 (NATO, 07/12/2026).",
@@ -27,45 +27,82 @@ window.KRISEIS = {
     ]
   },
   "essentiel": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "items": [
       {
-        "t": "Ukraine : des attaques russes font au moins 19 morts entre le 22 décembre au soir et le 23 après-midi, selon Reuters, à quelques heures de la trêve ; à Kyiv, deux personnes sont tuées dans la nuit et cinq dans la journée (bilans provisoires).",
-        "t_en": "Ukraine: Russian attacks leave at least 19 dead between the evening of 22 December and the afternoon of the 23rd, according to Reuters, hours before the truce; in Kyiv, two people are killed overnight and five during the day (provisional tolls).",
+        "t": "Trêve : le premier cessez-le-feu de 48 heures entre la Russie et l'Ukraine est en vigueur depuis le 23 décembre à 22 h 01, jusqu'au 25 à la même heure (heure de Bruxelles) ; chaque camp promet de répondre à toute violation.",
+        "t_en": "Truce: the first 48-hour ceasefire between Russia and Ukraine has been in force since 23 December at 22:01, until the 25th at the same time (Brussels time); each side vows to respond to any violation.",
         "srcs": [
           {
-            "src": "Reuters (AOL)",
+            "src": "Free Malaysia Today (AFP)",
             "rel": "press",
-            "url": "https://www.aol.com/articles/russia-launches-heavy-missile-attack-090558000.html"
+            "url": "https://www.freemalaysiatoday.com/category/world/2026/12/24/ukraine-truce-starts-after-day-of-massive-russian-attacks-2"
           },
           {
-            "src": "AP (Yahoo)",
+            "src": "Interfax (média russe)",
+            "src_en": "Interfax (Russian media)",
             "rel": "press",
-            "url": "https://www.yahoo.com/news/world/articles/10-killed-ukraine-hours-christmas-121310802.html"
+            "url": "https://www.interfax.ru/russia/1138590"
           }
         ],
         "dossier": "guerre-ukraine"
       },
       {
-        "t": "Trêve : le Kremlin déclare le 23 décembre qu'il respectera la première trêve des fêtes si l'Ukraine la respecte aussi ; elle est prévue pour 48 heures, du 23 décembre à 22 h 01 au 25 à la même heure (heure de Bruxelles).",
-        "t_en": "Truce: the Kremlin says on 23 December it will observe the first holiday truce if Ukraine does too; it is due to last 48 hours, from 23 December at 22:01 to the 25th at the same time (Brussels time).",
+        "t": "Ukraine : à Kyiv, le bilan des attaques russes des 22 et 23 décembre passe à 10 morts et plus de 40 blessés, selon la police ; un drone a aussi frappé les bureaux principaux du CICR.",
+        "t_en": "Ukraine: in Kyiv, the toll of the Russian attacks of 22 and 23 December rises to 10 dead and more than 40 injured, according to police; a drone also hit the ICRC's main offices.",
         "srcs": [
           {
-            "src": "Reuters (AOL)",
+            "src": "Slovo i Dilo",
             "rel": "press",
-            "url": "https://www.aol.com/articles/kremlin-says-russia-stick-holiday-113956000.html"
+            "url": "https://www.slovoidilo.ua/2026/12/24/novyna/bezpeka/kyyevi-znovu-zrosla-kilkist-zhertv-ta-postrazhdalyx-unaslidok-masovanoyi-ataky-rf"
           },
           {
-            "src": "Türkiye Today",
+            "src": "CICR",
+            "src_en": "ICRC",
             "rel": "press",
-            "url": "https://www.turkiyetoday.com/world/kremlin-vows-immediate-large-scale-response-to-any-christmas-truce-breach-3235126"
+            "url": "https://www.icrc.org/en/news-release/ukraine-icrc-offices-kyiv-damaged-drone-one-staff-member-injured"
           }
         ],
         "dossier": "guerre-ukraine"
       },
       {
-        "t": "Énergies russes : l'interdiction d'importer du GNL russe sous contrat à long terme s'applique dans l'UE à partir du 1er janvier 2027 ; ces achats restent légaux d'ici là, rappelle une porte-parole de la Commission.",
-        "t_en": "Russian energy: the ban on importing Russian LNG under long-term contracts applies in the EU from 1 January 2027; such purchases remain legal until then, a Commission spokesperson recalls.",
+        "t": "Finlande : un chasseur abat le 23 décembre un drone ou un missile entré depuis la Russie ; son origine n'est pas établie et l'hypothèse d'un engin ukrainien est étudiée.",
+        "t_en": "Finland: on 23 December a fighter shoots down a drone or missile that entered from Russia; its origin is not established and a Ukrainian device is one hypothesis.",
+        "srcs": [
+          {
+            "src": "Yle",
+            "rel": "press",
+            "url": "https://yle.fi/a/74-20263933"
+          },
+          {
+            "src": "Helsinki Times",
+            "rel": "press",
+            "url": "https://www.helsinkitimes.com/finland/finland-news/domestic/29636-finland-investigates-drone-or-missile-shot-down-after-crossing-russian-border.html"
+          }
+        ],
+        "dossier": "hybride"
+      },
+      {
+        "t": "Allemagne : deux Lettons sont en détention provisoire pour un projet d'incendie contre une entreprise du sud du pays de Bade, annoncent le 22 décembre le parquet général de Stuttgart et la police criminelle ; les commanditaires ne sont pas identifiés.",
+        "t_en": "Germany: two Latvians are in pre-trial detention over a planned arson attack on a company in southern Baden, the Stuttgart public prosecutor general and criminal police announce on 22 December; those who ordered it are not identified.",
+        "srcs": [
+          {
+            "src": "Parquet général de Stuttgart et LKA du Bade-Wurtemberg",
+            "src_en": "Stuttgart Public Prosecutor General and Baden-Württemberg LKA",
+            "rel": "off",
+            "url": "https://www.presseportal.de/blaulicht/pm/110980/6415195"
+          },
+          {
+            "src": "Tagesspiegel (dpa, AFP)",
+            "rel": "press",
+            "url": "https://www.tagesspiegel.de/gesellschaft/panorama/dpa-afp-ziel-offenbar-drohnenunternehmen-zwei-manner-wegen-verdachts-eines-geplanten-brandanschlags-festgenommen-16443774.html"
+          }
+        ],
+        "dossier": "hybride"
+      },
+      {
+        "t": "Énergies russes : l'UE interdit le GNL russe sous contrat à long terme à partir du 1er janvier 2027 ; selon le Financial Times, Washington prévoit de vendre 45 milliards de dollars de GNL à l'Europe en 13 ans.",
+        "t_en": "Russian energy: the EU bans Russian LNG under long-term contracts from 1 January 2027; according to the Financial Times, Washington plans to sell $45 billion of LNG to Europe over 13 years.",
         "srcs": [
           {
             "src": "Parlement européen, OEIL",
@@ -74,63 +111,44 @@ window.KRISEIS = {
             "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-document-summary/pdf?id=1885505"
           },
           {
-            "src": "IntelliNews",
+            "src": "Reuters (Devdiscourse), d'après le FT",
+            "src_en": "Reuters (Devdiscourse), citing the FT",
             "rel": "press",
-            "url": "https://www.intellinews.com/eu-says-buying-russian-lng-ahead-of-jan-1-long-term-ban-is-legal-as-imports-jump-84/"
+            "url": "https://www.devdiscourse.com/article/international/4025454-us-plans-45-billion-in-lng-sales-to-europe-over-next-13-years-ft-reports"
           }
         ],
         "dossier": "energie-russe"
       },
       {
-        "t": "Garanties de sécurité : l'émissaire américain Jared Kushner conditionne une éventuelle garantie américaine à l'Ukraine à un « cadre » convenu entre l'Europe et la Russie ; des responsables européens de la défense rejettent ce lien le 22 décembre.",
-        "t_en": "Security guarantees: US envoy Jared Kushner makes any US guarantee for Ukraine conditional on a \"framework\" agreed between Europe and Russia; European defence officials reject the linkage on 22 December.",
+        "t": "Serbie : élection présidentielle anticipée le 27 décembre ; Dejan Šoškić, proposé par la Liste étudiante, est chargé de former le gouvernement.",
+        "t_en": "Serbia: early presidential election on 27 December; Dejan Šoškić, proposed by the Student List, is named prime minister-designate.",
         "srcs": [
           {
-            "src": "IntelliNews (d'après Politico)",
-            "src_en": "IntelliNews (citing Politico)",
+            "src": "AP (WSLS)",
             "rel": "press",
-            "url": "https://www.intellinews.com/kushner-tells-europe-to-agree-security-deal-with-russia-before-us-guarantees-ukraine/"
+            "url": "https://www.wsls.com/business/2026/12/23/serbias-student-movement-nominates-former-central-bank-governor-soskic-for-prime-minister/"
           },
           {
-            "src": "Ukrainska Pravda / Yahoo (d'après Politico)",
-            "src_en": "Ukrainska Pravda / Yahoo (citing Politico)",
+            "src": "RTS",
             "rel": "press",
-            "url": "https://www.yahoo.com/news/world/articles/european-officials-strongly-critical-kushner-192100267.html"
+            "url": "https://www.rts.rs/vesti/predsednicki-izbori-2026/6102042/rik-proglasio-kandidaturu-zorane-mihajlovic-na-predsednickim-izborima.html"
           }
         ],
-        "dossier": "guerre-ukraine"
+        "dossier": "elections"
       },
       {
-        "t": "Serbie : selon le New York Times, des drones armés auraient provoqué, sur ordre du GRU russe, les explosions du 12 décembre à Barič (20 morts) ; ces éléments sont préliminaires, Moscou dément et Belgrade n'a pas annoncé de cause.",
-        "t_en": "Serbia: according to the New York Times, armed drones apparently caused, on the orders of Russia's GRU, the 12 December explosions in Barič (20 dead); the evidence is preliminary, Moscow denies it and Belgrade has not announced a cause.",
+        "t": "Espagne : le roi Felipe VI consulte les partis les 28 et 29 décembre en vue de l'investiture du prochain chef du gouvernement.",
+        "t_en": "Spain: King Felipe VI consults the parties on 28 and 29 December ahead of the investiture of the next head of government.",
         "srcs": [
           {
-            "src": "European Western Balkans",
-            "rel": "claim",
-            "url": "https://europeanwesternbalkans.com/2026/12/23/new-york-times-russia-apparently-ordered-a-drone-attack-on-baric/"
+            "src": "ESdiario",
+            "rel": "press",
+            "url": "https://www.esdiario.com/nacional/261223/206479/rey-activa-cuenta-atras-investidura-feijoo-hay-fecha-ronda-consultas.html"
           },
           {
-            "src": "RFE/RL",
-            "rel": "claim",
-            "url": "https://www.rferl.org/a/33926004.html"
-          }
-        ],
-        "dossier": "hybride"
-      },
-      {
-        "t": "Espagne : Cayetana Álvarez de Toledo (PP) est élue le 23 décembre présidente du Congrès avec 186 voix, dont celles de Vox ; Alberto Núñez Feijóo prévoit son investiture la semaine du 11 janvier (date non officielle).",
-        "t_en": "Spain: on 23 December, Cayetana Álvarez de Toledo (PP) is elected President of Congress with 186 votes, including Vox's; Alberto Núñez Feijóo expects his investiture in the week of 11 January (not an official date).",
-        "srcs": [
-          {
-            "src": "Moncloa.com",
+            "src": "Navarra Información",
             "rel": "press",
-            "url": "https://www.moncloa.com/2026/12/23/presidenta-congreso-alvarez-toledo-3492622"
-          },
-          {
-            "src": "Infobae (d'après EFE)",
-            "src_en": "Infobae (via EFE)",
-            "rel": "press",
-            "url": "https://www.infobae.com/espana/agencias/2026/12/23/feijoo-preve-que-su-investidura-sea-la-semana-del-11-de-enero/"
+            "url": "https://www.navarrainformacion.es/2026/12/23/el-rey-abrira-el-lunes-la-ronda-de-consultas-para-la-investidura-del-presidente-del-gobierno/"
           }
         ],
         "dossier": "elections"
@@ -141,8 +159,7 @@ window.KRISEIS = {
     "guerre-ukraine",
     "hybride",
     "elections",
-    "resilience",
-    "dissuasion"
+    "energie-russe"
   ],
   "spots": [
     {
@@ -281,6 +298,31 @@ window.KRISEIS = {
       "s": "Trêve de Noël",
       "s_en": "Christmas truce",
       "d2": "2026-12-25"
+    },
+    {
+      "d": "2026-12-27",
+      "k": "off",
+      "t": "Serbie : élection présidentielle anticipée (quatre candidats ; second tour si aucun n'obtient la majorité)",
+      "t_en": "Serbia: early presidential election (four candidates; run-off if none wins a majority)",
+      "dossier": "elections",
+      "src": "RTS",
+      "url": "https://www.rts.rs/vesti/predsednicki-izbori-2026/6102042/rik-proglasio-kandidaturu-zorane-mihajlovic-na-predsednickim-izborima.html",
+      "rel": "press",
+      "s": "Présidentielle serbe",
+      "s_en": "Serbian president"
+    },
+    {
+      "d": "2026-12-28",
+      "d2": "2026-12-29",
+      "k": "off",
+      "t": "Espagne : consultations du roi Felipe VI avec les partis en vue de l'investiture",
+      "t_en": "Spain: King Felipe VI's consultations with the parties ahead of the investiture",
+      "dossier": "elections",
+      "src": "ESdiario",
+      "url": "https://www.esdiario.com/nacional/261223/206479/rey-activa-cuenta-atras-investidura-feijoo-hay-fecha-ronda-consultas.html",
+      "rel": "press",
+      "s": "Consultations du roi",
+      "s_en": "King's consultations"
     },
     {
       "d": "2026-12-31",
@@ -479,6 +521,18 @@ window.KRISEIS = {
       "rel": "off",
       "s": "Conférence de Tallinn",
       "s_en": "Tallinn conference"
+    },
+    {
+      "d": "2027-03-19",
+      "k": "off",
+      "t": "Entrée en application de l'interdiction de services aux pétroliers et méthaniers assurés (P&I) en Russie, même non inscrits sur la liste (22e paquet)",
+      "t_en": "Ban on services to oil and LNG tankers with Russian P&I insurance starts to apply, even if unlisted (22nd package)",
+      "dossier": "sanctions",
+      "src": "West P&I",
+      "url": "https://www.westpandi.com/news-and-resources/news/december-2026/sanctions-eu-adopts-22nd-russia-sanctions-package/",
+      "rel": "press",
+      "s": "Pétroliers assurés en Russie",
+      "s_en": "Russian-insured tankers"
     }
   ],
   "dossiers": [
@@ -492,25 +546,31 @@ window.KRISEIS = {
       "since": "2026-12-20",
       "updated": "2026-12-23",
       "change": [
+        "Espagne (23/12) : les consultations du roi avec les partis sont fixées aux 28 et 29 décembre.",
+        "Serbie (23/12) : Dejan Šoškić, proposé par la Liste étudiante, est chargé de former le gouvernement ; élection présidentielle anticipée le 27 décembre.",
         "Espagne (23/12) : Cayetana Álvarez de Toledo (PP) est élue présidente du Congrès avec 186 voix ; Vox obtient la première vice-présidence.",
         "Investiture en Espagne : Alberto Núñez Feijóo la prévoit la semaine du 11 janvier ; Vox garantit ses voix, sans accord de programme à ce stade.",
         "Grèce (15/12) : Kyriakos Mitsotakis annonce des élections au printemps 2027.",
         "Estonie (14/12) : Kristen Michal renonce à un nouveau mandat de Premier ministre ; législatives le 7 mars."
       ],
       "change_en": [
+        "Spain (23/12): the King's consultations with the parties are set for 28 and 29 December.",
+        "Serbia (23/12): Dejan Šoškić, proposed by the Student List, is named prime minister-designate; early presidential election on 27 December.",
         "Spain (23/12): Cayetana Álvarez de Toledo (PP) is elected President of Congress with 186 votes; Vox gets the first vice-presidency.",
         "Investiture in Spain: Alberto Núñez Feijóo expects it in the week of 11 January; Vox guarantees its votes, with no programme agreement at this stage.",
         "Greece (15/12): Kyriakos Mitsotakis announces an election in spring 2027.",
         "Estonia (14/12): Kristen Michal will not seek a new term as prime minister; general election on 7 March."
       ],
       "watch": [
-        "Investiture d'Alberto Núñez Feijóo en Espagne : consultations du roi (date à déterminer, possibles la semaine du 28 décembre selon Europa Press) et accord de programme avec Vox",
+        "Serbie : résultat de la présidentielle du 27 décembre (second tour si aucun candidat n'obtient la majorité) et vote du Parlement sur le gouvernement, attendu en janvier",
+        "Investiture d'Alberto Núñez Feijóo en Espagne : consultations du roi les 28 et 29 décembre, puis accord de programme avec Vox",
         "Nouvelle prolongation, ou non, de la loi martiale en Ukraine avant le 29 janvier",
         "Date exacte des législatives grecques, polonaises et italiennes",
         "Ingérences étrangères signalées pendant les campagnes (voir le dossier Menaces hybrides)"
       ],
       "watch_en": [
-        "Investiture of Alberto Núñez Feijóo in Spain: the King's consultations (date to be determined, possibly the week of 28 December according to Europa Press) and programme agreement with Vox",
+        "Serbia: result of the 27 December presidential election (run-off if no candidate wins a majority) and Parliament's vote on the government, expected in January",
+        "Investiture of Alberto Núñez Feijóo in Spain: the King's consultations on 28 and 29 December, then a programme agreement with Vox",
         "Whether martial law in Ukraine is extended again before 29 January",
         "Exact dates of the Greek, Polish and Italian general elections",
         "Foreign interference reported during the campaigns (see the Hybrid threats file)"
@@ -578,6 +638,58 @@ window.KRISEIS = {
         }
       ],
       "events": [
+        {
+          "date": "2026-12-23",
+          "text": "Espagne : la Maison du roi fixe aux 28 et 29 décembre les consultations de Felipe VI avec les partis en vue de l'investiture. Santiago Abascal (Vox), Francina Armengol (PSOE) et Alberto Núñez Feijóo (PP) seront reçus le 29.",
+          "text_en": "Spain: the Royal Household sets King Felipe VI's consultations with the parties ahead of the investiture for 28 and 29 December. Santiago Abascal (Vox), Francina Armengol (PSOE) and Alberto Núñez Feijóo (PP) will be received on the 29th.",
+          "src": "ESdiario",
+          "url": "https://www.esdiario.com/nacional/261223/206479/rey-activa-cuenta-atras-investidura-feijoo-hay-fecha-ronda-consultas.html",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "ESdiario",
+              "rel": "press",
+              "url": "https://www.esdiario.com/nacional/261223/206479/rey-activa-cuenta-atras-investidura-feijoo-hay-fecha-ronda-consultas.html"
+            },
+            {
+              "src": "Navarra Información",
+              "rel": "press",
+              "url": "https://www.navarrainformacion.es/2026/12/23/el-rey-abrira-el-lunes-la-ronda-de-consultas-para-la-investidura-del-presidente-del-gobierno/"
+            }
+          ],
+          "ll": [
+            -3.7,
+            40.42
+          ],
+          "lieu": "Madrid",
+          "lieu_en": "Madrid"
+        },
+        {
+          "date": "2026-12-23",
+          "text": "Serbie : Dejan Šoškić, ancien gouverneur de la banque centrale, est chargé de former le gouvernement par le président par intérim, Aleksandar Čupić, sur proposition de la Liste étudiante, qui a obtenu 140 sièges sur 250 aux législatives du 25 octobre. Le vote du Parlement est attendu en janvier. L'élection présidentielle anticipée a lieu le 27 décembre, après la démission d'Aleksandar Vučić.",
+          "text_en": "Serbia: Dejan Šoškić, a former central bank governor, is named prime minister-designate by acting president Aleksandar Čupić, on the proposal of the Student List, which won 140 of 250 seats in the 25 October parliamentary election. Parliament's vote is expected in January. The early presidential election takes place on 27 December, following Aleksandar Vučić's resignation.",
+          "src": "AP (WSLS)",
+          "url": "https://www.wsls.com/business/2026/12/23/serbias-student-movement-nominates-former-central-bank-governor-soskic-for-prime-minister/",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "AP (WSLS)",
+              "rel": "press",
+              "url": "https://www.wsls.com/business/2026/12/23/serbias-student-movement-nominates-former-central-bank-governor-soskic-for-prime-minister/"
+            },
+            {
+              "src": "RFE/RL",
+              "rel": "press",
+              "url": "https://www.rferl.org/a/serbia-baric-explosion-russia-student-list/33926468.html"
+            }
+          ],
+          "ll": [
+            20.46,
+            44.82
+          ],
+          "lieu": "Belgrade",
+          "lieu_en": "Belgrade"
+        },
         {
           "date": "2026-12-23",
           "text": "Espagne : les nouvelles Cortes sont constituées. Cayetana Álvarez de Toledo (PP) est élue présidente du Congrès des députés avec 186 voix, contre 157 pour la socialiste Francina Armengol ; Pepa Millán (Vox) devient première vice-présidente. Alberto Núñez Feijóo dit à ses députés prévoir son investiture la semaine du 11 janvier ; la Maison du roi n'a pas encore fixé la date des consultations.",
@@ -750,21 +862,21 @@ window.KRISEIS = {
       "since": "2026-12-16",
       "updated": "2026-12-23",
       "change": [
-        "Attaques russes (23/12) : au moins 19 morts en Ukraine, dont sept à Kyiv, selon Reuters (bilan provisoire).",
-        "Trêve (23/12) : le Kremlin dit qu'il respectera la première trêve, prévue à 22 h 01 (heure de Bruxelles), si l'Ukraine la respecte aussi.",
-        "Drones (23/12) : Moscou affirme avoir abattu 852 drones ukrainiens, chiffre non vérifié.",
+        "Trêve (23/12) : le premier cessez-le-feu de 48 heures est en vigueur depuis 22 h 01 (heure de Bruxelles) ; chaque camp promet de répondre à toute violation.",
+        "Kyiv (23/12) : le bilan des attaques russes précédant la trêve passe à 10 morts et plus de 40 blessés, selon la police.",
+        "Croix-Rouge (23/12) : un drone frappe les bureaux principaux du CICR à Kyiv ; une personne est légèrement blessée.",
+        "Prolongation (23/12) : Kyiv dit avoir proposé en privé un cessez-le-feu au-delà du 8 janvier ; Volodymyr Zelensky doute de l'accord de Moscou.",
         "Missile FP-7 (22/12) : Volodymyr Zelensky annonce une première frappe réussie avec ce missile balistique ukrainien, sans vérification indépendante.",
         "Garanties de sécurité (21/12) : l'émissaire américain Jared Kushner les conditionne à un cadre convenu entre l'Europe et la Russie.",
-        "Cessez-le-feu continu : Kyiv le propose du 24 décembre au 8 janvier (18/12) ; le Kremlin dit ne pas en avoir connaissance et s'en tient à trois trêves distinctes (21/12).",
         "Mer Noire (18/12) : des drones frappent trois navires de commerce dans les eaux roumaines ; le président roumain accuse la Russie, qui dément."
       ],
       "change_en": [
-        "Russian attacks (23/12): at least 19 dead in Ukraine, including seven in Kyiv, according to Reuters (provisional toll).",
-        "Truce (23/12): the Kremlin says it will observe the first truce, due at 22:01 (Brussels time), if Ukraine does too.",
-        "Drones (23/12): Moscow claims to have shot down 852 Ukrainian drones, an unverified figure.",
+        "Truce (23/12): the first 48-hour ceasefire has been in force since 22:01 (Brussels time); each side vows to respond to any violation.",
+        "Kyiv (23/12): the toll of the Russian attacks before the truce rises to 10 dead and more than 40 injured, according to police.",
+        "Red Cross (23/12): a drone hits the ICRC's main offices in Kyiv; one person is lightly injured.",
+        "Extension (23/12): Kyiv says it has privately proposed a ceasefire beyond 8 January; Volodymyr Zelensky doubts Moscow will agree.",
         "FP-7 missile (22/12): Volodymyr Zelensky announces a first successful strike with this Ukrainian ballistic missile, with no independent verification.",
         "Security guarantees (21/12): US envoy Jared Kushner makes them conditional on a framework agreed between Europe and Russia.",
-        "Continuous ceasefire: Kyiv proposes one from 24 December to 8 January (18/12); the Kremlin says it is unaware of it and sticks to three separate truces (21/12).",
         "Black Sea (18/12): drones strike three merchant ships in Romanian waters; Romania's president blames Russia, which denies it."
       ],
       "watch": [
@@ -786,6 +898,95 @@ window.KRISEIS = {
         "Black Sea: further drone strikes near the Romanian coast and entry into service, expected in January, of counter-drone equipment sent by NATO allies"
       ],
       "events": [
+        {
+          "date": "2026-12-23",
+          "text": "Trêve : le premier cessez-le-feu de 48 heures entre en vigueur à 22 h 01 (heure de Bruxelles), jusqu'au 25 décembre à la même heure. Le ministère russe de la Défense annonce l'arrêt des tirs d'artillerie et des frappes de missiles, de l'aviation et de drones, et promet une « réponse adéquate » à toute violation ; l'état-major ukrainien s'était engagé à respecter la trêve. Donald Trump dit attendre des deux camps qu'ils « honorent pleinement leurs engagements ».",
+          "text_en": "Truce: the first 48-hour ceasefire takes effect at 22:01 (Brussels time), until 25 December at the same time. Russia's Defence Ministry announces a halt to artillery fire and to missile, air and drone strikes, and promises an \"adequate response\" to any violation; Ukraine's General Staff had pledged to observe the truce. Donald Trump says he expects both sides to \"fully honor their commitments\".",
+          "src": "Free Malaysia Today (AFP)",
+          "url": "https://www.freemalaysiatoday.com/category/world/2026/12/24/ukraine-truce-starts-after-day-of-massive-russian-attacks-2",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "Free Malaysia Today (AFP)",
+              "rel": "press",
+              "url": "https://www.freemalaysiatoday.com/category/world/2026/12/24/ukraine-truce-starts-after-day-of-massive-russian-attacks-2"
+            },
+            {
+              "src": "Interfax (média russe)",
+              "src_en": "Interfax (Russian media)",
+              "rel": "press",
+              "url": "https://www.interfax.ru/russia/1138590"
+            },
+            {
+              "src": "The Independent (Yahoo)",
+              "rel": "press",
+              "url": "https://uk.news.yahoo.com/ukraine-russia-war-latest-christmas-043210869.html"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-23",
+          "text": "Kyiv : le bilan des attaques russes des 22 et 23 décembre passe à 10 morts et plus de 40 blessés, selon Oleksiy Bilochytsky, responsable de la police de patrouille (annonce publiée dans la nuit du 23 au 24).",
+          "text_en": "Kyiv: the toll of the Russian attacks of 22 and 23 December rises to 10 dead and more than 40 injured, according to patrol police official Oleksiy Biloshytskyi (announced overnight from 23 to 24 December).",
+          "src": "Slovo i Dilo",
+          "url": "https://www.slovoidilo.ua/2026/12/24/novyna/bezpeka/kyyevi-znovu-zrosla-kilkist-zhertv-ta-postrazhdalyx-unaslidok-masovanoyi-ataky-rf",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "Slovo i Dilo",
+              "rel": "press",
+              "url": "https://www.slovoidilo.ua/2026/12/24/novyna/bezpeka/kyyevi-znovu-zrosla-kilkist-zhertv-ta-postrazhdalyx-unaslidok-masovanoyi-ataky-rf"
+            },
+            {
+              "src": "My.ua (d'après UNN)",
+              "src_en": "My.ua (via UNN)",
+              "rel": "press",
+              "url": "https://my.ua/uk/news/cluster/2026-12-23-kilkist-zagiblikh-unaslidok-ataki-na-kiyiv-zrosla-do-10"
+            }
+          ],
+          "ll": [
+            30.52,
+            50.45
+          ],
+          "lieu": "Kyiv",
+          "lieu_en": "Kyiv"
+        },
+        {
+          "date": "2026-12-23",
+          "text": "Kyiv : un drone frappe les bureaux principaux du Comité international de la Croix-Rouge et blesse légèrement une personne ; le CICR condamne l'attaque et précise que le bâtiment était clairement signalé et sa position notifiée. Le Canada convoque l'ambassadeur de Russie après une frappe de drone qui a endommagé, le 22 décembre, un immeuble logeant des diplomates canadiens ; aucun n'est blessé.",
+          "text_en": "Kyiv: a drone hits the main offices of the International Committee of the Red Cross, lightly injuring one person; the ICRC condemns the strike and says the building was clearly marked and its location notified. Canada summons Russia's ambassador after a drone strike on 22 December damaged a building housing Canadian diplomats; none was hurt.",
+          "src": "CICR",
+          "src_en": "ICRC",
+          "url": "https://www.icrc.org/en/news-release/ukraine-icrc-offices-kyiv-damaged-drone-one-staff-member-injured",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "CICR",
+              "src_en": "ICRC",
+              "rel": "press",
+              "url": "https://www.icrc.org/en/news-release/ukraine-icrc-offices-kyiv-damaged-drone-one-staff-member-injured"
+            },
+            {
+              "src": "Euronews",
+              "rel": "press",
+              "url": "https://www.euronews.com/2026/12/23/canada-summons-russian-ambassador-after-kyiv-strike-damages-diplomatic-building"
+            }
+          ],
+          "ll": [
+            30.52,
+            50.45
+          ],
+          "lieu": "Kyiv",
+          "lieu_en": "Kyiv"
+        },
+        {
+          "date": "2026-12-23",
+          "text": "Dans un entretien à Axios, Volodymyr Zelensky dit avoir averti Donald Trump, le 22 décembre, de l'imminence d'une attaque russe massive, et indique que Kyiv a proposé en privé de prolonger le cessez-le-feu au-delà du 8 janvier. Il doute que Vladimir Poutine accepte.",
+          "text_en": "In an interview with Axios, Volodymyr Zelensky says he warned Donald Trump on 22 December that a massive Russian attack was imminent, and that Kyiv has privately proposed extending the ceasefire beyond 8 January. He doubts Vladimir Putin will agree.",
+          "src": "Axios",
+          "url": "https://www.axios.com/2026/12/23/zelensky-warned-trump-russian-attack-ceasefire",
+          "rel": "press"
+        },
         {
           "date": "2026-12-23",
           "text": "Kyiv : dans la journée, un missile russe frappe une route du district de Podil et tue cinq personnes, selon l'administration militaire de la ville ; 14 voitures brûlent. Ce bilan s'ajoute aux deux morts de la nuit. À l'échelle du pays, Reuters compte au moins 19 morts dans les attaques de la nuit et de la journée (bilan provisoire).",
@@ -3022,8 +3223,9 @@ window.KRISEIS = {
       "title": "Sortie des énergies russes",
       "status": "actif",
       "since": "2025-12-02",
-      "updated": "2026-12-17",
+      "updated": "2026-12-24",
       "change": [
+        "GNL américain (24/12) : Washington prévoit d'en vendre pour 45 milliards de dollars à l'Europe en 13 ans, selon le Financial Times ; annonce officielle attendue.",
         "GNL : l'interdiction des contrats à long terme s'applique le 1er janvier 2027 ; ces achats restent légaux d'ici là, rappelle la Commission (17/12).",
         "Importations : + 84 % de GNL russe dans l'UE en novembre sur un mois, selon le CREA.",
         "Pétrole (16/12) : le commissaire Dan Jørgensen maintient l'objectif de sortie d'ici à la fin de 2027 ; la proposition législative n'a pas de date.",
@@ -3037,6 +3239,15 @@ window.KRISEIS = {
         "Second rapport de l'ACER, attendu le 1er juillet 2027"
       ],
       "events": [
+        {
+          "date": "2026-12-24",
+          "text": "Les États-Unis prévoient de vendre 45 milliards de dollars de GNL à l'Europe en 13 ans, rapporte le Financial Times, qui cite l'ambassadeur américain en Belgique, Bill White. Il doit présenter ces projets dans les prochains jours, ainsi que l'ambition de Washington de remplacer le groupe russe Novatek, à l'approche de l'interdiction européenne du 1er janvier. Annonce non encore officialisée.",
+          "text_en": "The United States plans to sell $45 billion of LNG to Europe over 13 years, the Financial Times reports, citing the US ambassador to Belgium, Bill White. He is due to present the plans in the coming days, along with Washington's bid to replace Russia's Novatek, as the EU ban of 1 January approaches. Not yet officially announced.",
+          "src": "Reuters (Devdiscourse), d'après le FT",
+          "src_en": "Reuters (Devdiscourse), citing the FT",
+          "url": "https://www.devdiscourse.com/article/international/4025454-us-plans-45-billion-in-lng-sales-to-europe-over-next-13-years-ft-reports",
+          "rel": "press"
+        },
         {
           "date": "2026-12-16",
           "text": "Devant le Parlement européen, le commissaire à l'Énergie, Dan Jørgensen, affirme que l'UE est « déterminée à éliminer tout le pétrole russe » de son système énergétique d'ici à la fin de 2027. Il s'engage à présenter la proposition législative « dès que possible », sans donner de date. La part de la Russie dans les importations de pétrole de l'UE est passée de 26 % en 2021 à 2 % en 2025.",
@@ -3150,6 +3361,7 @@ window.KRISEIS = {
       ],
       "title_en": "Phasing out Russian energy",
       "change_en": [
+        "US LNG (24/12): Washington plans to sell $45 billion of it to Europe over 13 years, according to the Financial Times; official announcement pending.",
         "LNG: the ban on long-term contracts applies from 1 January 2027; such purchases remain legal until then, the Commission recalls (17/12).",
         "Imports: Russian LNG into the EU up 84% month on month in November, according to CREA.",
         "Oil (16/12): Commissioner Dan Jørgensen restates the goal of a phase-out by the end of 2027; the legislative proposal has no date.",
@@ -4061,24 +4273,28 @@ window.KRISEIS = {
       "title_en": "Hybrid threats against Europe",
       "status": "actif",
       "since": "2026-12-11",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "change": [
+        "Finlande (23/12) : un chasseur abat un drone ou un missile entré depuis la Russie ; origine non établie, l'hypothèse d'un engin ukrainien est étudiée.",
+        "Allemagne (22/12) : deux Lettons sont en détention provisoire pour un projet d'incendie contre une entreprise liée aux drones ; commanditaires non identifiés.",
         "Explosions de Barič, Serbie (22/12) : selon le New York Times, qui cite des responsables occidentaux, des drones armés les auraient provoquées sur ordre de Moscou, qui dément ; éléments préliminaires, non vérifiés.",
         "Enquête serbe (22/12) : le bilan passe à 20 morts ; Belgrade n'a pas annoncé de cause et n'exclut pas un sabotage.",
         "Pologne (21/12) : quatre Polonais inculpés pour des sabotages à Gdańsk et à Riga, commandités par le GRU selon Varsovie.",
-        "Finlande (17/12) : des services russes tentent de détourner les comptes Signal d'agents de l'État et de cadres de la défense, avertit le renseignement (Supo).",
         "Roumanie (17/12) : les autorités disent avoir empêché plusieurs tentatives de sabotage « coordonnées depuis la Fédération de Russie ».",
         "Orlen (17/12) : une cyberattaque perturbe le groupe pétrolier polonais dans trois pays ; aucune attribution officielle."
       ],
       "change_en": [
+        "Finland (23/12): a fighter shoots down a drone or missile that entered from Russia; origin not established, a Ukrainian device is one hypothesis.",
+        "Germany (22/12): two Latvians are in pre-trial detention over a planned arson attack on a drone-related company; those who ordered it are not identified.",
         "Barič explosions, Serbia (22/12): according to the New York Times, citing Western officials, armed drones apparently caused them on the orders of Moscow, which denies it; preliminary, unverified evidence.",
         "Serbian investigation (22/12): the death toll rises to 20; Belgrade has not announced a cause and does not rule out sabotage.",
         "Poland (21/12): four Poles charged over sabotage in Gdańsk and Riga, ordered by the GRU according to Warsaw.",
-        "Finland (17/12): Russian services are trying to hijack the Signal accounts of government employees and defence managers, warns Finnish intelligence (Supo).",
         "Romania (17/12): the authorities say they prevented several sabotage attempts \"coordinated from the Russian Federation\".",
         "Orlen (17/12): a cyberattack disrupts the Polish oil group in three countries; no official attribution."
       ],
       "watch": [
+        "Finlande : type et origine de l'engin abattu le 23 décembre à Pyhäjärvi (analyse des débris en cours)",
+        "Allemagne : commanditaires du projet d'incendie déjoué dans le sud du pays de Bade",
         "Serbie : conclusions de l'enquête sur les explosions de Barič (12 décembre) et position officielle de Belgrade sur la piste du GRU",
         "Enquête polonaise sur la cyberattaque contre Orlen (17 décembre) : attribution officielle ou non",
         "Suites judiciaires de l'affaire danoise (deux personnes inculpées de tentative de meurtre et d'aide à un service de renseignement étranger)",
@@ -4086,6 +4302,8 @@ window.KRISEIS = {
         "Attributions officielles des incidents en cours (drones, câbles sous-marins, sabotages)"
       ],
       "watch_en": [
+        "Finland: type and origin of the object shot down on 23 December in Pyhäjärvi (debris analysis under way)",
+        "Germany: who ordered the foiled arson attack in southern Baden",
         "Serbia: findings of the investigation into the Barič explosions (12 December) and Belgrade's official position on the GRU lead",
         "Polish investigation into the cyberattack on Orlen (17 December): official attribution or not",
         "Judicial follow-up to the Danish case (two people charged with attempted murder and assisting a foreign intelligence service)",
@@ -4146,6 +4364,60 @@ window.KRISEIS = {
         ]
       },
       "events": [
+        {
+          "date": "2026-12-23",
+          "text": "Finlande : un chasseur F/A-18 abat à 11 h 53 (heure locale), au-dessus de Pyhäjärvi, un drone ou un missile entré depuis la Russie à 11 h 18. Son type et son origine ne sont pas établis. Selon une source officielle citée par Helsingin Sanomat, les autorités partent de l'hypothèse d'un engin ukrainien ; le ministre de la Défense, Antti Häkkänen, n'écarte aucune piste. Les gardes-frontières enquêtent sur une violation du territoire.",
+          "text_en": "Finland: at 11:53 (local time), an F/A-18 fighter shoots down over Pyhäjärvi a drone or missile that had entered from Russia at 11:18. Its type and origin are not established. According to an official source quoted by Helsingin Sanomat, the authorities' starting assumption is that it was Ukrainian; Defence Minister Antti Häkkänen rules nothing out. The Border Guard is investigating a territorial violation.",
+          "src": "Yle",
+          "url": "https://yle.fi/a/74-20263933",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "Yle",
+              "rel": "press",
+              "url": "https://yle.fi/a/74-20263933"
+            },
+            {
+              "src": "Helsinki Times",
+              "rel": "press",
+              "url": "https://www.helsinkitimes.com/finland/finland-news/domestic/29636-finland-investigates-drone-or-missile-shot-down-after-crossing-russian-border.html"
+            }
+          ],
+          "ll": [
+            25.97,
+            63.68
+          ],
+          "lieu": "Pyhäjärvi (Finlande)",
+          "lieu_en": "Pyhäjärvi (Finland)"
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Allemagne : le parquet général de Stuttgart et la police criminelle du Bade-Wurtemberg annoncent avoir empêché un incendie criminel contre une entreprise du sud du pays de Bade. Deux Lettons de 26 et 34 ans, arrêtés le 20 décembre, sont en détention provisoire pour préparation d'un acte terroriste. Selon le ministère régional de l'Intérieur, l'entreprise produit des composants de drones utilisés en Ukraine. Les commanditaires ne sont pas identifiés ; la police n'exclut pas la Russie.",
+          "text_en": "Germany: the Stuttgart public prosecutor general and Baden-Württemberg's criminal police say they prevented an arson attack on a company in southern Baden. Two Latvians aged 26 and 34, arrested on 20 December, are in pre-trial detention for preparing a terrorist offence. According to the state interior ministry, the company makes drone components used in Ukraine. Those who ordered it have not been identified; police do not rule out Russia.",
+          "src": "Parquet général de Stuttgart et LKA du Bade-Wurtemberg",
+          "src_en": "Stuttgart Public Prosecutor General and Baden-Württemberg LKA",
+          "url": "https://www.presseportal.de/blaulicht/pm/110980/6415195",
+          "rel": "off",
+          "srcs": [
+            {
+              "src": "Parquet général de Stuttgart et LKA du Bade-Wurtemberg",
+              "src_en": "Stuttgart Public Prosecutor General and Baden-Württemberg LKA",
+              "rel": "off",
+              "url": "https://www.presseportal.de/blaulicht/pm/110980/6415195"
+            },
+            {
+              "src": "Tagesspiegel (dpa, AFP)",
+              "rel": "press",
+              "url": "https://www.tagesspiegel.de/gesellschaft/panorama/dpa-afp-ziel-offenbar-drohnenunternehmen-zwei-manner-wegen-verdachts-eines-geplanten-brandanschlags-festgenommen-16443774.html"
+            }
+          ],
+          "ll": [
+            7.85,
+            47.99
+          ],
+          "lieu": "Breisgau-Hochschwarzwald (Allemagne)",
+          "lieu_en": "Breisgau-Hochschwarzwald (Germany)"
+        },
         {
           "date": "2026-12-22",
           "text": "Serbie : selon le New York Times, qui cite des responsables occidentaux, des drones armés auraient visé, sur ordre de la Russie, les entrepôts de TNT de l'usine Prva Iskra de Barič. Ces éléments sont présentés comme préliminaires ; l'identité des opérateurs des drones est inconnue. RFE/RL n'a pas pu vérifier la piste des drones. Le Kremlin dément ; les autorités serbes ne se sont pas prononcées sur un rôle russe.",
