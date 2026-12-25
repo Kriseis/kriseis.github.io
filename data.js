@@ -13,7 +13,7 @@
 // chiffres : bandeau « Chiffres clés » au-dessus de L'essentiel (validé par JP le 19/12/2026) : v = valeur, t = libellé court, tip = infobulle, src/url/date = source datée. calc "jours" = compteur automatique depuis le 24/02/2022 (jour 1). Les autres chiffres sont vérifiés CHAQUE JOUR par la revue quotidienne auprès de leur source primaire (dernière vérification complète : 25/12/2026) ; date = date réelle de la donnée, jamais la date de vérification. Pertes militaires : décomptes nominatifs (minimums), estimations en note.
 // events[].cit (facultatif, demande de JP, 23/12/2026) : citation exacte affichée sous le fait. t = texte MOT POUR MOT dans la langue d'origine, sans guillemets ; lang = "fr", "en"… ; fr / en = traduction par Kriseis dans l'autre langue du site (signalée comme telle à l'écran ; inutile si t est déjà dans cette langue) ; who/who_en = auteur et fonction ; date = date des propos si elle diffère de celle du fait ; src/src_en + url = page où la citation se lit, si ce n'est pas la source du fait. Jamais de citation tirée d'un résumé ou retraduite : la lire dans le texte d'origine et la confirmer sur une seconde page ; au moindre doute, ne pas la mettre. Coupe signalée par […].
 window.KRISEIS = {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "chiffres": {
     "note": "Tués identifiés : noms recensés un par un, donc des minimums. Estimations des renseignements occidentaux pour la Russie : plus de 600 000 tués (MI6, 05/12/2026), environ 700 000 (OTAN, 07/12/2026).",
     "note_en": "Identified dead: names counted one by one, hence minimums. Western intelligence estimates for Russia: over 600,000 killed (MI6, 05/12/2026), about 700,000 (NATO, 07/12/2026).",
@@ -27,75 +27,109 @@ window.KRISEIS = {
     ]
   },
   "essentiel": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "items": [
       {
-        "t": "Trêve : le premier cessez-le-feu de 48 heures entre la Russie et l'Ukraine est en vigueur depuis le 23 décembre à 22 h 01, jusqu'au 25 à la même heure (heure de Bruxelles) ; chaque camp promet de répondre à toute violation.",
-        "t_en": "Truce: the first 48-hour ceasefire between Russia and Ukraine has been in force since 23 December at 22:01, until the 25th at the same time (Brussels time); each side vows to respond to any violation.",
+        "t": "Trêve : le premier cessez-le-feu de 48 heures entre la Russie et l'Ukraine s'achève ce 25 décembre à 22 h 01 (heure de Bruxelles) ; les deux camps le disent globalement respecté le 24 et s'accusent de violations, avec des morts et des blessés selon Kyiv.",
+        "t_en": "Truce: the first 48-hour ceasefire between Russia and Ukraine ends today, 25 December, at 22:01 (Brussels time); both sides say it largely held on the 24th and accuse each other of violations, with dead and wounded according to Kyiv.",
         "srcs": [
           {
-            "src": "Free Malaysia Today (AFP)",
+            "src": "Ouest-France (AFP)",
             "rel": "press",
-            "url": "https://www.freemalaysiatoday.com/category/world/2026/12/24/ukraine-truce-starts-after-day-of-massive-russian-attacks-2"
+            "url": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-le-cessez-le-feu-de-noel-plutot-respecte-zelensky-souhaite-prolonger-cette-treve-le-point-sur-la-nuit-2f3db12a-0005-11f2-83ca-55352d6cd7ec"
+          },
+          {
+            "src": "CBS News (AP)",
+            "rel": "press",
+            "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+          }
+        ],
+        "dossier": "guerre-ukraine"
+      },
+      {
+        "t": "Prolongation : les dirigeants du Conseil européen, de la Commission et de cinq pays, dont la France, demandent un cessez-le-feu continu jusqu'au 8 janvier ; le Kremlin répond que seules trois trêves de 48 heures ont été convenues.",
+        "t_en": "Extension: the leaders of the European Council, the Commission and five countries, including France, call for a continuous ceasefire until 8 January; the Kremlin replies that only three 48-hour truces have been agreed.",
+        "srcs": [
+          {
+            "src": "Conseil européen",
+            "src_en": "European Council",
+            "rel": "off",
+            "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/24/statement-by-the-leaders-of-the-european-council-the-european-commission-france-germany-italy-poland-and-the-united-kingdom/"
           },
           {
             "src": "Interfax (média russe)",
             "src_en": "Interfax (Russian media)",
             "rel": "press",
-            "url": "https://www.interfax.ru/russia/1138590"
+            "url": "https://www.interfax.ru/russia/1138688"
           }
         ],
         "dossier": "guerre-ukraine"
       },
       {
-        "t": "Ukraine : à Kyiv, le bilan des attaques russes des 22 et 23 décembre passe à 10 morts et plus de 40 blessés, selon la police ; un drone a aussi frappé les bureaux principaux du CICR.",
-        "t_en": "Ukraine: in Kyiv, the toll of the Russian attacks of 22 and 23 December rises to 10 dead and more than 40 injured, according to police; a drone also hit the ICRC's main offices.",
+        "t": "Ukraine : une frappe russe prive Kramatorsk d'électricité et de gaz le 24 décembre, au premier jour de la trêve, selon le maire.",
+        "t_en": "Ukraine: a Russian strike leaves Kramatorsk without electricity and gas on 24 December, the first day of the truce, according to the mayor.",
         "srcs": [
           {
-            "src": "Slovo i Dilo",
+            "src": "LB.ua",
             "rel": "press",
-            "url": "https://www.slovoidilo.ua/2026/12/24/novyna/bezpeka/kyyevi-znovu-zrosla-kilkist-zhertv-ta-postrazhdalyx-unaslidok-masovanoyi-ataky-rf"
+            "url": "https://lb.ua/society/2026/12/24/790690_rosiyani_vdarili_kritichniy.html"
           },
           {
-            "src": "CICR",
-            "src_en": "ICRC",
+            "src": "Censor.NET",
             "rel": "press",
-            "url": "https://www.icrc.org/en/news-release/ukraine-icrc-offices-kyiv-damaged-drone-one-staff-member-injured"
+            "url": "https://censor.net/ua/news/4040348/pershyi-den-peremyria-kramatorsk-povnistiu-znestrumleno-pislia-udaru-po-krytychnii-infrastrukturi"
           }
         ],
         "dossier": "guerre-ukraine"
       },
       {
-        "t": "Finlande : un chasseur abat le 23 décembre un drone ou un missile entré depuis la Russie ; son origine n'est pas établie et l'hypothèse d'un engin ukrainien est étudiée.",
-        "t_en": "Finland: on 23 December a fighter shoots down a drone or missile that entered from Russia; its origin is not established and a Ukrainian device is one hypothesis.",
+        "t": "F-16 : la Belgique transfère à l'Ukraine la propriété de dix avions de combat ; six sont en état de vol, quatre serviront de pièces de rechange.",
+        "t_en": "F-16s: Belgium transfers ownership of ten fighter jets to Ukraine; six are airworthy, four will be used for spare parts.",
+        "srcs": [
+          {
+            "src": "The Brussels Times",
+            "rel": "press",
+            "url": "https://www.brusselstimes.com/brussels-2/2463096/belgium-hands-ukraine-ownership-of-ten-f-16s"
+          },
+          {
+            "src": "Kyiv Post",
+            "rel": "press",
+            "url": "https://www.kyivpost.com/post/93874"
+          }
+        ],
+        "dossier": "guerre-ukraine"
+      },
+      {
+        "t": "France : la loi « résilience » sur les infrastructures critiques et la cybersécurité (NIS 2) est publiée au Journal officiel du 24 décembre ; plus de 18 000 entités sont concernées, de nombreuses modalités restent à fixer par décret.",
+        "t_en": "France: the \"resilience\" law on critical infrastructure and cybersecurity (NIS 2) is published in the Official Journal of 24 December; more than 18,000 entities are covered, many details are left to decrees.",
+        "srcs": [
+          {
+            "src": "Weka",
+            "rel": "press",
+            "url": "https://www.weka.fr/actualite/securite/breve_juridique/cybersecurite-nis-2-publication-de-la-loi-resilience-les-collectivites-directement-concernees-232610/"
+          },
+          {
+            "src": "Banque des Territoires (Localtis)",
+            "rel": "press",
+            "url": "https://www.banquedesterritoires.fr/cybersecurite-le-parlement-enfin-adopte-le-projet-de-loi"
+          }
+        ],
+        "dossier": "resilience"
+      },
+      {
+        "t": "Finlande : l'engin abattu le 23 décembre, un drone ou un missile entré depuis la Russie, est retrouvé près de Pyhäjärvi ; les débris sont en cours d'analyse et son origine n'est pas établie.",
+        "t_en": "Finland: the object shot down on 23 December, a drone or missile that entered from Russia, is found near Pyhäjärvi; the debris is being analysed and its origin is not established.",
         "srcs": [
           {
             "src": "Yle",
             "rel": "press",
-            "url": "https://yle.fi/a/74-20263933"
+            "url": "https://yle.fi/a/74-20263965"
           },
           {
-            "src": "Helsinki Times",
+            "src": "Yle (en finnois)",
+            "src_en": "Yle (in Finnish)",
             "rel": "press",
-            "url": "https://www.helsinkitimes.com/finland/finland-news/domestic/29636-finland-investigates-drone-or-missile-shot-down-after-crossing-russian-border.html"
-          }
-        ],
-        "dossier": "hybride"
-      },
-      {
-        "t": "Allemagne : deux Lettons sont en détention provisoire pour un projet d'incendie contre une entreprise du sud du pays de Bade, annoncent le 22 décembre le parquet général de Stuttgart et la police criminelle ; les commanditaires ne sont pas identifiés.",
-        "t_en": "Germany: two Latvians are in pre-trial detention over a planned arson attack on a company in southern Baden, the Stuttgart public prosecutor general and criminal police announce on 22 December; those who ordered it are not identified.",
-        "srcs": [
-          {
-            "src": "Parquet général de Stuttgart et LKA du Bade-Wurtemberg",
-            "src_en": "Stuttgart Public Prosecutor General and Baden-Württemberg LKA",
-            "rel": "off",
-            "url": "https://www.presseportal.de/blaulicht/pm/110980/6415195"
-          },
-          {
-            "src": "Tagesspiegel (dpa, AFP)",
-            "rel": "press",
-            "url": "https://www.tagesspiegel.de/gesellschaft/panorama/dpa-afp-ziel-offenbar-drohnenunternehmen-zwei-manner-wegen-verdachts-eines-geplanten-brandanschlags-festgenommen-16443774.html"
+            "url": "https://yle.fi/a/74-20263911"
           }
         ],
         "dossier": "hybride"
@@ -120,18 +154,18 @@ window.KRISEIS = {
         "dossier": "energie-russe"
       },
       {
-        "t": "Serbie : élection présidentielle anticipée le 27 décembre ; Dejan Šoškić, proposé par la Liste étudiante, est chargé de former le gouvernement.",
-        "t_en": "Serbia: early presidential election on 27 December; Dejan Šoškić, proposed by the Student List, is named prime minister-designate.",
+        "t": "Serbie : élection présidentielle anticipée le 27 décembre, avec trois candidats ; le silence électoral a commencé le 25 à 0 h.",
+        "t_en": "Serbia: early presidential election on 27 December, with three candidates; election silence began on the 25th at midnight.",
         "srcs": [
           {
-            "src": "AP (WSLS)",
+            "src": "Danas",
             "rel": "press",
-            "url": "https://www.wsls.com/business/2026/12/23/serbias-student-movement-nominates-former-central-bank-governor-soskic-for-prime-minister/"
+            "url": "https://www.danas.rs/vesti/politika/izborna-tisina-predsednicki-izbori/"
           },
           {
-            "src": "RTS",
+            "src": "KoSSev",
             "rel": "press",
-            "url": "https://www.rts.rs/vesti/predsednicki-izbori-2026/6102042/rik-proglasio-kandidaturu-zorane-mihajlovic-na-predsednickim-izborima.html"
+            "url": "https://kossev.info/rik-utvrdio-redosled-predsednickih-kandidata-karic-prvi-dacic-drugi-saicic-treci/"
           }
         ],
         "dossier": "elections"
@@ -159,7 +193,7 @@ window.KRISEIS = {
     "guerre-ukraine",
     "hybride",
     "elections",
-    "energie-russe"
+    "resilience"
   ],
   "spots": [
     {
@@ -302,11 +336,11 @@ window.KRISEIS = {
     {
       "d": "2026-12-27",
       "k": "off",
-      "t": "Serbie : élection présidentielle anticipée (quatre candidats ; second tour si aucun n'obtient la majorité)",
-      "t_en": "Serbia: early presidential election (four candidates; run-off if none wins a majority)",
+      "t": "Serbie : élection présidentielle anticipée (trois candidats ; second tour si aucun n'obtient la majorité)",
+      "t_en": "Serbia: early presidential election (three candidates; run-off if none wins a majority)",
       "dossier": "elections",
-      "src": "RTS",
-      "url": "https://www.rts.rs/vesti/predsednicki-izbori-2026/6102042/rik-proglasio-kandidaturu-zorane-mihajlovic-na-predsednickim-izborima.html",
+      "src": "Danas",
+      "url": "https://www.danas.rs/vesti/politika/izborna-tisina-predsednicki-izbori/",
       "rel": "press",
       "s": "Présidentielle serbe",
       "s_en": "Serbian president"
@@ -544,18 +578,18 @@ window.KRISEIS = {
       "title_en": "Elections in Europe",
       "status": "actif",
       "since": "2026-12-20",
-      "updated": "2026-12-23",
+      "updated": "2026-12-25",
       "change": [
+        "Serbie (25/12) : silence électoral avant la présidentielle anticipée du 27 décembre ; trois candidats en lice. Dejan Šoškić, proposé par la Liste étudiante, est chargé de former le gouvernement (23/12).",
         "Espagne (23/12) : les consultations du roi avec les partis sont fixées aux 28 et 29 décembre.",
-        "Serbie (23/12) : Dejan Šoškić, proposé par la Liste étudiante, est chargé de former le gouvernement ; élection présidentielle anticipée le 27 décembre.",
         "Espagne (23/12) : Cayetana Álvarez de Toledo (PP) est élue présidente du Congrès avec 186 voix ; Vox obtient la première vice-présidence.",
         "Investiture en Espagne : Alberto Núñez Feijóo la prévoit la semaine du 11 janvier ; Vox garantit ses voix, sans accord de programme à ce stade.",
         "Grèce (15/12) : Kyriakos Mitsotakis annonce des élections au printemps 2027.",
         "Estonie (14/12) : Kristen Michal renonce à un nouveau mandat de Premier ministre ; législatives le 7 mars."
       ],
       "change_en": [
+        "Serbia (25/12): election silence ahead of the early presidential election on 27 December; three candidates are running. Dejan Šoškić, proposed by the Student List, is named prime minister-designate (23/12).",
         "Spain (23/12): the King's consultations with the parties are set for 28 and 29 December.",
-        "Serbia (23/12): Dejan Šoškić, proposed by the Student List, is named prime minister-designate; early presidential election on 27 December.",
         "Spain (23/12): Cayetana Álvarez de Toledo (PP) is elected President of Congress with 186 votes; Vox gets the first vice-presidency.",
         "Investiture in Spain: Alberto Núñez Feijóo expects it in the week of 11 January; Vox guarantees its votes, with no programme agreement at this stage.",
         "Greece (15/12): Kyriakos Mitsotakis announces an election in spring 2027.",
@@ -638,6 +672,32 @@ window.KRISEIS = {
         }
       ],
       "events": [
+        {
+          "date": "2026-12-25",
+          "text": "Serbie : le silence électoral commence à 0 h, jusqu'à la fermeture des bureaux de vote le 27 décembre à 20 h. Trois candidats figurent sur le bulletin de l'élection présidentielle : Bogoljub Karić, Ivica Dačić et Radomir Saičić (« Les étudiants gagnent de nouveau ») ; Zorana Mihajlović s'est retirée. Un second tour oppose les deux premiers si aucun n'obtient plus de la moitié des voix.",
+          "text_en": "Serbia: election silence begins at midnight, until polls close on 27 December at 8 p.m. Three candidates are on the presidential ballot: Bogoljub Karić, Ivica Dačić and Radomir Saičić (\"Students Win Again\"); Zorana Mihajlović has withdrawn. A run-off between the top two is held if none wins more than half of the votes.",
+          "src": "Danas",
+          "url": "https://www.danas.rs/vesti/politika/izborna-tisina-predsednicki-izbori/",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "Danas",
+              "rel": "press",
+              "url": "https://www.danas.rs/vesti/politika/izborna-tisina-predsednicki-izbori/"
+            },
+            {
+              "src": "KoSSev",
+              "rel": "press",
+              "url": "https://kossev.info/rik-utvrdio-redosled-predsednickih-kandidata-karic-prvi-dacic-drugi-saicic-treci/"
+            }
+          ],
+          "ll": [
+            20.46,
+            44.82
+          ],
+          "lieu": "Belgrade",
+          "lieu_en": "Belgrade"
+        },
         {
           "date": "2026-12-23",
           "text": "Espagne : la Maison du roi fixe aux 28 et 29 décembre les consultations de Felipe VI avec les partis en vue de l'investiture. Santiago Abascal (Vox), Francina Armengol (PSOE) et Alberto Núñez Feijóo (PP) seront reçus le 29.",
@@ -862,20 +922,20 @@ window.KRISEIS = {
       "since": "2026-12-16",
       "updated": "2026-12-24",
       "change": [
-        "Trêve (24/12) : la première nuit se passe sans attaque dans la région de Dnipropetrovsk, selon l'administration régionale ; le cessez-le-feu de 48 heures court jusqu'au 25 à 22 h 01 (heure de Bruxelles).",
-        "Kyiv (23/12) : le bilan des attaques russes précédant la trêve passe à 10 morts et plus de 40 blessés, selon la police.",
-        "Croix-Rouge (23/12) : un drone frappe les bureaux principaux du CICR à Kyiv ; une personne est légèrement blessée.",
-        "Prolongation (23/12) : Kyiv dit avoir proposé en privé un cessez-le-feu au-delà du 8 janvier ; Volodymyr Zelensky doute de l'accord de Moscou.",
-        "Missile FP-7 (22/12) : Volodymyr Zelensky annonce une première frappe réussie avec ce missile balistique ukrainien, sans vérification indépendante.",
+        "Trêve (24/12) : aucune frappe de missiles ni attaque massive de drones russe signalée en début d'après-midi ; Kyiv recense plus de 100 violations russes, Moscou en impute 346 à l'Ukraine (décomptes non vérifiés). Fin prévue le 25 à 22 h 01 (heure de Bruxelles).",
+        "Kramatorsk (24/12) : une frappe russe prive la ville d'électricité et de gaz, selon le maire.",
+        "Prolongation (24/12) : sept dirigeants européens demandent un cessez-le-feu continu jusqu'au 8 janvier ; le Kremlin s'en tient aux trois trêves convenues.",
+        "F-16 (24/12) : la Belgique transfère à l'Ukraine la propriété de dix avions, dont six en état de vol.",
+        "Kyiv (23/12) : les attaques russes précédant la trêve font 10 morts et plus de 40 blessés, selon la police ; un drone frappe les bureaux du CICR.",
         "Garanties de sécurité (21/12) : l'émissaire américain Jared Kushner les conditionne à un cadre convenu entre l'Europe et la Russie.",
         "Mer Noire (18/12) : des drones frappent trois navires de commerce dans les eaux roumaines ; le président roumain accuse la Russie, qui dément."
       ],
       "change_en": [
-        "Truce (24/12): the first night passes without attacks in the Dnipropetrovsk region, according to the regional administration; the 48-hour ceasefire runs until the 25th at 22:01 (Brussels time).",
-        "Kyiv (23/12): the toll of the Russian attacks before the truce rises to 10 dead and more than 40 injured, according to police.",
-        "Red Cross (23/12): a drone hits the ICRC's main offices in Kyiv; one person is lightly injured.",
-        "Extension (23/12): Kyiv says it has privately proposed a ceasefire beyond 8 January; Volodymyr Zelensky doubts Moscow will agree.",
-        "FP-7 missile (22/12): Volodymyr Zelensky announces a first successful strike with this Ukrainian ballistic missile, with no independent verification.",
+        "Truce (24/12): no Russian missile strikes or mass drone attacks reported as of early afternoon; Kyiv records more than 100 Russian violations, Moscow attributes 346 to Ukraine (unverified counts). Due to end on the 25th at 22:01 (Brussels time).",
+        "Kramatorsk (24/12): a Russian strike leaves the city without electricity and gas, according to the mayor.",
+        "Extension (24/12): seven European leaders call for a continuous ceasefire until 8 January; the Kremlin sticks to the three agreed truces.",
+        "F-16s (24/12): Belgium transfers ownership of ten aircraft to Ukraine, six of them airworthy.",
+        "Kyiv (23/12): the Russian attacks before the truce leave 10 dead and more than 40 injured, according to police; a drone hits the ICRC's offices.",
         "Security guarantees (21/12): US envoy Jared Kushner makes them conditional on a framework agreed between Europe and Russia.",
         "Black Sea (18/12): drones strike three merchant ships in Romanian waters; Romania's president blames Russia, which denies it."
       ],
@@ -898,6 +958,112 @@ window.KRISEIS = {
         "Black Sea: further drone strikes near the Romanian coast and entry into service, expected in January, of counter-drone equipment sent by NATO allies"
       ],
       "events": [
+        {
+          "date": "2026-12-24",
+          "text": "Trêve : Moscou et Kyiv s'accusent mutuellement de violations, mais aucune frappe de missiles, bombe aérienne ni attaque massive de drones russe n'est signalée depuis le début de la journée, selon le point de l'état-major ukrainien publié dans l'après-midi. Celui-ci recense plus de 100 violations russes, surtout dans la région de Donetsk, avec des morts et des blessés dont le nombre n'est pas précisé ; le ministère russe de la Défense en impute 346 à l'Ukraine. Vladimir Poutine juge la trêve « globalement » respectée. Ces décomptes ne sont pas vérifiés de source indépendante.",
+          "text_en": "Truce: Moscow and Kyiv accuse each other of violations, but no Russian missile strikes, aerial bombs or mass drone attacks have been reported since the start of the day, according to the Ukrainian General Staff's afternoon update. It records more than 100 Russian violations, mostly in the Donetsk region, with an unspecified number of dead and wounded; Russia's Defence Ministry attributes 346 to Ukraine. Vladimir Putin says the truce is \"on the whole\" being observed. These counts are not independently verified.",
+          "src": "Interfax-Ukraine",
+          "url": "https://interfax.com.ua/news/general/1257591.html",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "Interfax-Ukraine",
+              "rel": "press",
+              "url": "https://interfax.com.ua/news/general/1257591.html"
+            },
+            {
+              "src": "CBS News (AP)",
+              "rel": "press",
+              "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+            },
+            {
+              "src": "Interfax (média russe)",
+              "src_en": "Interfax (Russian media)",
+              "rel": "press",
+              "url": "https://www.interfax.ru/russia/1138784"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Kramatorsk : une frappe russe sur une infrastructure critique, au premier jour de la trêve, prive toute la ville d'électricité et de gaz, annonce le maire, Oleksandr Hontcharenko ; l'eau était déjà coupée.",
+          "text_en": "Kramatorsk: a Russian strike on critical infrastructure on the first day of the truce leaves the whole city without electricity and gas, mayor Oleksandr Honcharenko announces; water was already cut off.",
+          "src": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/24/790690_rosiyani_vdarili_kritichniy.html",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "LB.ua",
+              "rel": "press",
+              "url": "https://lb.ua/society/2026/12/24/790690_rosiyani_vdarili_kritichniy.html"
+            },
+            {
+              "src": "Censor.NET",
+              "rel": "press",
+              "url": "https://censor.net/ua/news/4040348/pershyi-den-peremyria-kramatorsk-povnistiu-znestrumleno-pislia-udaru-po-krytychnii-infrastrukturi"
+            }
+          ],
+          "ll": [
+            37.56,
+            48.72
+          ],
+          "lieu": "Kramatorsk",
+          "lieu_en": "Kramatorsk"
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Prolongation : les dirigeants du Conseil européen, de la Commission, de la France, de l'Allemagne, de l'Italie, de la Pologne et du Royaume-Uni appellent à un cessez-le-feu complet et continu, sur terre, dans les airs et en mer, du 24 décembre au 8 janvier, et à un mécanisme de vérification. Le porte-parole du Kremlin, Dmitri Peskov, répond que seules trois trêves ont été convenues. Selon le négociateur ukrainien Davyd Arakhamia, le commandement américain en Europe assure le suivi de la trêve ; Moscou dit ne pas connaître ce mécanisme.",
+          "text_en": "Extension: the leaders of the European Council, the Commission, France, Germany, Italy, Poland and the United Kingdom call for a full and continuous ceasefire on land, in the air and at sea from 24 December to 8 January, and for a verification mechanism. Kremlin spokesman Dmitry Peskov replies that only three truces have been agreed. According to Ukrainian negotiator Davyd Arakhamia, US European Command is monitoring the truce; Moscow says it is not aware of this mechanism.",
+          "src": "Conseil européen",
+          "src_en": "European Council",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/24/statement-by-the-leaders-of-the-european-council-the-european-commission-france-germany-italy-poland-and-the-united-kingdom/",
+          "rel": "off",
+          "srcs": [
+            {
+              "src": "Conseil européen",
+              "src_en": "European Council",
+              "rel": "off",
+              "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/24/statement-by-the-leaders-of-the-european-council-the-european-commission-france-germany-italy-poland-and-the-united-kingdom/"
+            },
+            {
+              "src": "Gouvernement britannique",
+              "src_en": "UK Government",
+              "rel": "off",
+              "url": "https://www.gov.uk/government/news/joint-statement-on-the-holiday-ceasefires-in-ukraine-24-december-2026"
+            },
+            {
+              "src": "Interfax (média russe)",
+              "src_en": "Interfax (Russian media)",
+              "rel": "press",
+              "url": "https://www.interfax.ru/russia/1138688"
+            },
+            {
+              "src": "CBS News (AP)",
+              "rel": "press",
+              "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "text": "F-16 : la Belgique transfère officiellement à l'Ukraine la propriété de dix avions de combat, annonce le ministre de la Défense, Theo Francken. Six sont livrés en état de vol, quatre serviront de pièces de rechange. La date de livraison n'est pas précisée.",
+          "text_en": "F-16s: Belgium officially transfers ownership of ten fighter jets to Ukraine, Defence Minister Theo Francken announces. Six are to be handed over airworthy, four will be used for spare parts. No delivery date is given.",
+          "src": "The Brussels Times",
+          "url": "https://www.brusselstimes.com/brussels-2/2463096/belgium-hands-ukraine-ownership-of-ten-f-16s",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "The Brussels Times",
+              "rel": "press",
+              "url": "https://www.brusselstimes.com/brussels-2/2463096/belgium-hands-ukraine-ownership-of-ten-f-16s"
+            },
+            {
+              "src": "Kyiv Post",
+              "rel": "press",
+              "url": "https://www.kyivpost.com/post/93874"
+            }
+          ]
+        },
         {
           "date": "2026-12-24",
           "text": "Trêve : la nuit du 23 au 24 décembre se passe sans attaque russe dans la région de Dnipropetrovsk, annonce l'administration militaire régionale ; à Dnipro, aucune alerte aérienne n'a retenti. Dans la région de Kharkiv, des alertes liées à une menace de drones sont signalées le matin malgré la trêve, selon le média local Objectiv.",
@@ -4010,18 +4176,45 @@ window.KRISEIS = {
       "title": "Résilience des nations face à un conflit majeur",
       "status": "actif",
       "since": "2025-11-17",
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "change": [
-        "Lituanie (22/12) : le Parlement interdit aux citoyens russes et bélarusses d'acheter des biens immobiliers près de sites stratégiques.",
-        "France (15/12) : la loi « résilience » (NIS 2, REC, DORA) est adoptée définitivement ; plus de 18 000 entités de 18 secteurs critiques sont concernées, de nombreuses modalités restent à fixer par décret."
+        "France (24/12) : la loi « résilience » (NIS 2, REC, DORA) est publiée au Journal officiel ; plus de 18 000 entités de 18 secteurs critiques sont concernées, de nombreuses modalités restent à fixer par décret.",
+        "Lituanie (22/12) : le Parlement interdit aux citoyens russes et bélarusses d'acheter des biens immobiliers près de sites stratégiques."
       ],
       "watch": [
-        "Promulgation de la loi « résilience » (sous quinze jours, sauf saisine du Conseil constitutionnel) et publication des décrets d'application",
+        "Publication des décrets d'application de la loi « résilience » (loi n° 2026-1234 du 23 décembre 2026)",
         "Réponse du Gouvernement aux 46 recommandations du Sénat",
         "Publication éventuelle de la Stratégie nationale de résilience, aujourd'hui classifiée",
         "Futur Plan de défense et de sécurité nationale (PDSN)"
       ],
       "events": [
+        {
+          "date": "2026-12-24",
+          "text": "France : la loi n° 2026-1234 du 23 décembre 2026 relative à la résilience des infrastructures critiques et au renforcement de la cybersécurité est publiée au Journal officiel. Son titre II, consacré à la cybersécurité, classe de nombreuses collectivités territoriales parmi les entités « essentielles » ou « importantes ».",
+          "text_en": "France: Law No. 2026-1234 of 23 December 2026 on critical infrastructure resilience and cybersecurity is published in the Official Journal. Its Title II, on cybersecurity, classifies many local authorities as \"essential\" or \"important\" entities.",
+          "src": "Weka",
+          "url": "https://www.weka.fr/actualite/securite/breve_juridique/cybersecurite-nis-2-publication-de-la-loi-resilience-les-collectivites-directement-concernees-232610/",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "Weka",
+              "rel": "press",
+              "url": "https://www.weka.fr/actualite/securite/breve_juridique/cybersecurite-nis-2-publication-de-la-loi-resilience-les-collectivites-directement-concernees-232610/"
+            },
+            {
+              "src": "Sommaire du Journal officiel (Kohen Avocats)",
+              "src_en": "Official Journal contents (Kohen Avocats)",
+              "rel": "press",
+              "url": "https://kohenavocats.com/journal-officiel/24-decembre-2026/"
+            }
+          ],
+          "ll": [
+            2.35,
+            48.86
+          ],
+          "lieu": "Paris",
+          "lieu_en": "Paris"
+        },
         {
           "date": "2026-12-22",
           "text": "Lituanie : le Parlement interdit aux citoyens russes et bélarusses, même titulaires d'un permis de séjour permanent, et aux entreprises qu'ils possèdent ou contrôlent, d'acheter des biens immobiliers près de sites stratégiques, notamment militaires (88 voix pour, 4 abstentions, aucune contre). Les propriétaires actuels et les héritiers sont exemptés. Le texte doit entrer en vigueur le 1er janvier 2027, après signature du président.",
@@ -4105,11 +4298,11 @@ window.KRISEIS = {
       ],
       "title_en": "Nations' resilience in the face of a major conflict",
       "change_en": [
-        "Lithuania (22/12): Parliament bars Russian and Belarusian citizens from buying property near strategic sites.",
-        "France (15/12): the \"resilience\" law (NIS 2, CER, DORA) gets final approval; more than 18,000 entities in 18 critical sectors are covered, many details are left to decrees."
+        "France (24/12): the \"resilience\" law (NIS 2, CER, DORA) is published in the Official Journal; more than 18,000 entities in 18 critical sectors are covered, many details are left to decrees.",
+        "Lithuania (22/12): Parliament bars Russian and Belarusian citizens from buying property near strategic sites."
       ],
       "watch_en": [
-        "Enactment of the \"resilience\" law (within fifteen days, unless referred to the Constitutional Council) and publication of the implementing decrees",
+        "Publication of the implementing decrees for the \"resilience\" law (Law No. 2026-1234 of 23 December 2026)",
         "Government response to the Senate's 46 recommendations",
         "Possible publication of the National Resilience Strategy, currently classified",
         "Future National Defence and Security Plan (PDSN)"
@@ -4330,9 +4523,9 @@ window.KRISEIS = {
       "title_en": "Hybrid threats against Europe",
       "status": "actif",
       "since": "2026-12-11",
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "change": [
-        "Finlande (23/12) : un chasseur abat un drone ou un missile entré depuis la Russie ; origine non établie, l'hypothèse d'un engin ukrainien est étudiée.",
+        "Finlande (24/12) : l'engin abattu la veille, un drone ou un missile entré depuis la Russie, est retrouvé ; analyse des débris en cours, origine non établie.",
         "Allemagne (22/12) : deux Lettons sont en détention provisoire pour un projet d'incendie contre une entreprise liée aux drones ; commanditaires non identifiés.",
         "Explosions de Barič, Serbie (22/12) : selon le New York Times, qui cite des responsables occidentaux, des drones armés les auraient provoquées sur ordre de Moscou, qui dément ; éléments préliminaires, non vérifiés.",
         "Enquête serbe (22/12) : le bilan passe à 20 morts ; Belgrade n'a pas annoncé de cause et n'exclut pas un sabotage.",
@@ -4341,7 +4534,7 @@ window.KRISEIS = {
         "Orlen (17/12) : une cyberattaque perturbe le groupe pétrolier polonais dans trois pays ; aucune attribution officielle."
       ],
       "change_en": [
-        "Finland (23/12): a fighter shoots down a drone or missile that entered from Russia; origin not established, a Ukrainian device is one hypothesis.",
+        "Finland (24/12): the object shot down the day before, a drone or missile that entered from Russia, is found; debris being analysed, origin not established.",
         "Germany (22/12): two Latvians are in pre-trial detention over a planned arson attack on a drone-related company; those who ordered it are not identified.",
         "Barič explosions, Serbia (22/12): according to the New York Times, citing Western officials, armed drones apparently caused them on the orders of Moscow, which denies it; preliminary, unverified evidence.",
         "Serbian investigation (22/12): the death toll rises to 20; Belgrade has not announced a cause and does not rule out sabotage.",
@@ -4422,6 +4615,33 @@ window.KRISEIS = {
       },
       "events": [
         {
+          "date": "2026-12-24",
+          "text": "Finlande : l'engin abattu la veille est retrouvé à 3 h 43 (heure locale) près de Pyhäjärvi. Les gardes-frontières vont neutraliser, recueillir et analyser les débris pour établir s'il s'agit d'un drone ou d'un missile, et son origine ; aucune conclusion n'est annoncée.",
+          "text_en": "Finland: the object shot down the day before is found at 3:43 a.m. (local time) near Pyhäjärvi. The Border Guard will make safe, collect and analyse the debris to establish whether it is a drone or a missile, and its origin; no conclusion has been announced.",
+          "src": "Yle",
+          "url": "https://yle.fi/a/74-20263965",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "Yle",
+              "rel": "press",
+              "url": "https://yle.fi/a/74-20263965"
+            },
+            {
+              "src": "Yle (en finnois)",
+              "src_en": "Yle (in Finnish)",
+              "rel": "press",
+              "url": "https://yle.fi/a/74-20263911"
+            }
+          ],
+          "ll": [
+            25.97,
+            63.68
+          ],
+          "lieu": "Pyhäjärvi (Finlande)",
+          "lieu_en": "Pyhäjärvi (Finland)"
+        },
+        {
           "date": "2026-12-23",
           "text": "Finlande : un chasseur F/A-18 abat à 11 h 53 (heure locale), au-dessus de Pyhäjärvi, un drone ou un missile entré depuis la Russie à 11 h 18. Son type et son origine ne sont pas établis. Selon une source officielle citée par Helsingin Sanomat, les autorités partent de l'hypothèse d'un engin ukrainien ; le ministre de la Défense, Antti Häkkänen, n'écarte aucune piste. Les gardes-frontières enquêtent sur une violation du territoire.",
           "text_en": "Finland: at 11:53 (local time), an F/A-18 fighter shoots down over Pyhäjärvi a drone or missile that had entered from Russia at 11:18. Its type and origin are not established. According to an official source quoted by Helsingin Sanomat, the authorities' starting assumption is that it was Ukrainian; Defence Minister Antti Häkkänen rules nothing out. The Border Guard is investigating a territorial violation.",
@@ -4446,6 +4666,27 @@ window.KRISEIS = {
           ],
           "lieu": "Pyhäjärvi (Finlande)",
           "lieu_en": "Pyhäjärvi (Finland)"
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Golfe de Finlande : selon la chroniqueuse Elisabeth Braw (Foreign Policy), un marin a averti début décembre les autorités finlandaises qu'un pétrolier de la flotte fantôme russe prévoyait de traîner son ancre sur des câbles sous-marins. Le navire a été surveillé jusqu'à l'Atlantique, sans signe de sabotage. L'authenticité de l'alerte n'a pas pu être vérifiée et aucune confirmation officielle n'est citée.",
+          "text_en": "Gulf of Finland: according to columnist Elisabeth Braw (Foreign Policy), a seafarer warned Finnish authorities in early December that a Russian shadow fleet tanker planned to drag its anchor across undersea cables. The ship was monitored as far as the Atlantic, with no sign of sabotage. The tip could not be verified as genuine and no official confirmation is cited.",
+          "src": "Foreign Policy",
+          "url": "https://foreignpolicy.com/2026/12/22/baltic-sea-sabotage-russia-finland-shadow-fleet/",
+          "rel": "claim",
+          "srcs": [
+            {
+              "src": "Foreign Policy",
+              "rel": "claim",
+              "url": "https://foreignpolicy.com/2026/12/22/baltic-sea-sabotage-russia-finland-shadow-fleet/"
+            },
+            {
+              "src": "LB.ua, d'après Foreign Policy",
+              "src_en": "LB.ua, citing Foreign Policy",
+              "rel": "press",
+              "url": "https://en.lb.ua/news/2026/12/24/56062_finland_prevents_fresh_baltic.html"
+            }
+          ]
         },
         {
           "date": "2026-12-22",
