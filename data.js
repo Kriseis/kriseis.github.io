@@ -920,9 +920,9 @@ window.KRISEIS = {
       "title_en": "War in Ukraine",
       "status": "actif",
       "since": "2026-12-16",
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "change": [
-        "Trêve (24/12) : aucune frappe de missiles ni attaque massive de drones russe signalée en début d'après-midi ; Kyiv recense plus de 100 violations russes, Moscou en impute 346 à l'Ukraine (décomptes non vérifiés). Fin prévue le 25 à 22 h 01 (heure de Bruxelles).",
+        "Trêve (25/12) : nuit sans bombardement signalé à Dnipro, Kryvyï Rih, Nikopol et Kamianske ; alerte au drone à Kharkiv à 6 h 35. L'état-major ukrainien compte 101 affrontements sur la journée écoulée (décompte non vérifié). Fin prévue ce soir à 22 h 01 (heure de Bruxelles).",
         "Kramatorsk (24/12) : une frappe russe prive la ville d'électricité et de gaz, selon le maire.",
         "Prolongation (24/12) : sept dirigeants européens demandent un cessez-le-feu continu jusqu'au 8 janvier ; le Kremlin s'en tient aux trois trêves convenues.",
         "F-16 (24/12) : la Belgique transfère à l'Ukraine la propriété de dix avions, dont six en état de vol.",
@@ -931,7 +931,7 @@ window.KRISEIS = {
         "Mer Noire (18/12) : des drones frappent trois navires de commerce dans les eaux roumaines ; le président roumain accuse la Russie, qui dément."
       ],
       "change_en": [
-        "Truce (24/12): no Russian missile strikes or mass drone attacks reported as of early afternoon; Kyiv records more than 100 Russian violations, Moscow attributes 346 to Ukraine (unverified counts). Due to end on the 25th at 22:01 (Brussels time).",
+        "Truce (25/12): no shelling reported overnight in Dnipro, Kryvyi Rih, Nikopol and Kamianske; drone alert in Kharkiv at 06:35. Ukraine's General Staff counts 101 clashes over the past day (unverified count). Due to end this evening at 22:01 (Brussels time).",
         "Kramatorsk (24/12): a Russian strike leaves the city without electricity and gas, according to the mayor.",
         "Extension (24/12): seven European leaders call for a continuous ceasefire until 8 January; the Kremlin sticks to the three agreed truces.",
         "F-16s (24/12): Belgium transfers ownership of ten aircraft to Ukraine, six of them airworthy.",
@@ -958,6 +958,60 @@ window.KRISEIS = {
         "Black Sea: further drone strikes near the Romanian coast and entry into service, expected in January, of counter-drone equipment sent by NATO allies"
       ],
       "events": [
+        {
+          "date": "2026-12-25",
+          "text": "Trêve : la nuit du 24 au 25 décembre se passe sans alerte aérienne ni bombardement à Dnipro, selon la mairie ; les autorités de Kryvyï Rih, Nikopol et Kamianske signalent aussi une nuit calme. À Kharkiv, une alerte est déclenchée à 6 h 35 (heure de Bruxelles) en raison d'un drone d'attaque se dirigeant vers le quartier de Saltivka-Nord, selon le média local Objectiv.",
+          "text_en": "Truce: the night of 24 to 25 December passes without air raid alerts or shelling in Dnipro, according to the city council; authorities in Kryvyi Rih, Nikopol and Kamianske also report a calm night. In Kharkiv, an alert is triggered at 06:35 (Brussels time) over an attack drone heading for the Northern Saltivka district, according to local outlet Objectiv.",
+          "src": "Dnipro Operatyvny",
+          "url": "https://dnepr.express/ua/post/bez-trivog-ta-obstriliv-yak-minula-nich-na-25-grudnya-u-dnipri-ta-oblasti",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "Dnipro Operatyvny",
+              "rel": "press",
+              "url": "https://dnepr.express/ua/post/bez-trivog-ta-obstriliv-yak-minula-nich-na-25-grudnya-u-dnipri-ta-oblasti"
+            },
+            {
+              "src": "Nache Misto (Dnipro)",
+              "src_en": "Nashe Misto (Dnipro)",
+              "rel": "press",
+              "url": "https://nashemisto.dp.ua/2026/12/25/nich-u-dnipri-mynula-bez-obstriliv-sytuatsiia-u-misti-na-ranok-25-hrudnia/"
+            },
+            {
+              "src": "Objectiv (Kharkiv)",
+              "rel": "press",
+              "url": "https://www.objectiv.tv/uk/objectively/2026/12/25/rizdvyane-peremir-ya-u-stili-rf-vrantsi-na-harkiv-uzhe-letiv-bpla"
+            }
+          ],
+          "ll": [
+            35.05,
+            48.46
+          ],
+          "lieu": "Dnipro",
+          "lieu_en": "Dnipro"
+        },
+        {
+          "date": "2026-12-25",
+          "text": "Front : dans son point du matin, l'état-major ukrainien recense 101 affrontements au cours de la journée écoulée malgré la trêve, les secteurs de Kostiantynivka et de Pokrovsk étant les plus touchés (12 attaques chacun). Il impute aux forces russes 4 033 drones kamikazes et 665 bombardements. Ces décomptes ne sont pas vérifiés de source indépendante.",
+          "text_en": "Front line: in its morning update, Ukraine's General Staff records 101 clashes over the past day despite the truce, with the Kostiantynivka and Pokrovsk sectors the hardest hit (12 attacks each). It attributes 4,033 kamikaze drones and 665 shellings to Russian forces. These counts are not independently verified.",
+          "src": "ArmyInform (ministère ukrainien de la Défense)",
+          "src_en": "ArmyInform (Ukrainian Defence Ministry)",
+          "url": "https://armyinform.com.ua/2026/12/25/popry-zagalne-peremyrya-za-dobu-na-fronti-bulo-zafiksovano-101-boyezitknennya/",
+          "rel": "claim",
+          "srcs": [
+            {
+              "src": "ArmyInform (ministère ukrainien de la Défense)",
+              "src_en": "ArmyInform (Ukrainian Defence Ministry)",
+              "rel": "claim",
+              "url": "https://armyinform.com.ua/2026/12/25/popry-zagalne-peremyrya-za-dobu-na-fronti-bulo-zafiksovano-101-boyezitknennya/"
+            },
+            {
+              "src": "Censor.NET",
+              "rel": "press",
+              "url": "https://censor.net/ua/news/4040507/rf-prodovzhyla-boiovi-dii-pid-chas-peremyria-za-dobu-na-fronti-101-boiezitknennia"
+            }
+          ]
+        },
         {
           "date": "2026-12-24",
           "text": "Trêve : Moscou et Kyiv s'accusent mutuellement de violations, mais aucune frappe de missiles, bombe aérienne ni attaque massive de drones russe n'est signalée depuis le début de la journée, selon le point de l'état-major ukrainien publié dans l'après-midi. Celui-ci recense plus de 100 violations russes, surtout dans la région de Donetsk, avec des morts et des blessés dont le nombre n'est pas précisé ; le ministère russe de la Défense en impute 346 à l'Ukraine. Vladimir Poutine juge la trêve « globalement » respectée. Ces décomptes ne sont pas vérifiés de source indépendante.",
