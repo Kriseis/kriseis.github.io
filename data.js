@@ -860,9 +860,9 @@ window.KRISEIS = {
       "title_en": "War in Ukraine",
       "status": "actif",
       "since": "2026-12-16",
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "change": [
-        "Trêve (23/12) : le premier cessez-le-feu de 48 heures est en vigueur depuis 22 h 01 (heure de Bruxelles) ; chaque camp promet de répondre à toute violation.",
+        "Trêve (24/12) : la première nuit se passe sans attaque dans la région de Dnipropetrovsk, selon l'administration régionale ; le cessez-le-feu de 48 heures court jusqu'au 25 à 22 h 01 (heure de Bruxelles).",
         "Kyiv (23/12) : le bilan des attaques russes précédant la trêve passe à 10 morts et plus de 40 blessés, selon la police.",
         "Croix-Rouge (23/12) : un drone frappe les bureaux principaux du CICR à Kyiv ; une personne est légèrement blessée.",
         "Prolongation (23/12) : Kyiv dit avoir proposé en privé un cessez-le-feu au-delà du 8 janvier ; Volodymyr Zelensky doute de l'accord de Moscou.",
@@ -871,7 +871,7 @@ window.KRISEIS = {
         "Mer Noire (18/12) : des drones frappent trois navires de commerce dans les eaux roumaines ; le président roumain accuse la Russie, qui dément."
       ],
       "change_en": [
-        "Truce (23/12): the first 48-hour ceasefire has been in force since 22:01 (Brussels time); each side vows to respond to any violation.",
+        "Truce (24/12): the first night passes without attacks in the Dnipropetrovsk region, according to the regional administration; the 48-hour ceasefire runs until the 25th at 22:01 (Brussels time).",
         "Kyiv (23/12): the toll of the Russian attacks before the truce rises to 10 dead and more than 40 injured, according to police.",
         "Red Cross (23/12): a drone hits the ICRC's main offices in Kyiv; one person is lightly injured.",
         "Extension (23/12): Kyiv says it has privately proposed a ceasefire beyond 8 January; Volodymyr Zelensky doubts Moscow will agree.",
@@ -899,9 +899,66 @@ window.KRISEIS = {
       ],
       "events": [
         {
+          "date": "2026-12-24",
+          "text": "Trêve : la nuit du 23 au 24 décembre se passe sans attaque russe dans la région de Dnipropetrovsk, annonce l'administration militaire régionale ; à Dnipro, aucune alerte aérienne n'a retenti. Dans la région de Kharkiv, des alertes liées à une menace de drones sont signalées le matin malgré la trêve, selon le média local Objectiv.",
+          "text_en": "Truce: the night of 23 to 24 December passes without Russian attacks in the Dnipropetrovsk region, the regional military administration announces; in Dnipro, no air raid alert sounded. In the Kharkiv region, alerts over a drone threat are reported in the morning despite the truce, according to local outlet Objectiv.",
+          "src": "Mezha",
+          "url": "https://mezha.net/ua/news/mezha-c1f700467458a8396fab5985_nich_na_dnipropetrovshchini",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "Mezha",
+              "rel": "press",
+              "url": "https://mezha.net/ua/news/mezha-c1f700467458a8396fab5985_nich_na_dnipropetrovshchini"
+            },
+            {
+              "src": "Nache Misto (Dnipro)",
+              "src_en": "Nashe Misto (Dnipro)",
+              "rel": "press",
+              "url": "https://nashemisto.dp.ua/2026/12/24/u-dnipri-povitrianykh-tryvoh-protiahom-nochi-ne-bulo-sytuatsiia-u-misti-na-ranok-24-hrudnia/"
+            },
+            {
+              "src": "Objectiv (Kharkiv)",
+              "rel": "press",
+              "url": "https://www.objectiv.tv/uk/objectively/2026/12/24/novini-harkova-24-grudnya-2026-roku-golovne-za-den"
+            }
+          ],
+          "ll": [
+            35.05,
+            48.46
+          ],
+          "lieu": "Dnipro",
+          "lieu_en": "Dnipro"
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Trêve : à 0 h 33 (heure de Bruxelles), Donald Trump annonce sur Truth Social que le cessez-le-feu de Noël est en vigueur et dit attendre des deux camps qu'ils « honorent pleinement leurs engagements ». Il y voit la plus longue pause de fêtes depuis le début de la guerre ; The Daily Beast relève qu'il avait annoncé une trêve de trois jours en mai.",
+          "text_en": "Truce: at 00:33 (Brussels time), Donald Trump announces on Truth Social that the Christmas ceasefire is in effect and says he expects both sides to \"fully honor their commitments\". He calls it the longest holiday pause since the war began; The Daily Beast notes that he had announced a three-day ceasefire in May.",
+          "src": "Donald Trump (Truth Social)",
+          "url": "https://truthsocial.com/@realDonaldTrump/posts/117838237324657769",
+          "rel": "off",
+          "srcs": [
+            {
+              "src": "Donald Trump (Truth Social)",
+              "rel": "off",
+              "url": "https://truthsocial.com/@realDonaldTrump/posts/117838237324657769"
+            },
+            {
+              "src": "Business Standard (ANI)",
+              "rel": "press",
+              "url": "https://www.business-standard.com/world-news/trump-hails-russia-ukraine-christmas-truce-till-dec-26-as-longest-pause-126122400072_1.html"
+            },
+            {
+              "src": "The Daily Beast",
+              "rel": "press",
+              "url": "https://www.thedailybeast.com/donald-trumps-russia-ukraine-christmas-truce-boast-contradicted-by-his-own-words"
+            }
+          ]
+        },
+        {
           "date": "2026-12-23",
-          "text": "Trêve : le premier cessez-le-feu de 48 heures entre en vigueur à 22 h 01 (heure de Bruxelles), jusqu'au 25 décembre à la même heure. Le ministère russe de la Défense annonce l'arrêt des tirs d'artillerie et des frappes de missiles, de l'aviation et de drones, et promet une « réponse adéquate » à toute violation ; l'état-major ukrainien s'était engagé à respecter la trêve. Donald Trump dit attendre des deux camps qu'ils « honorent pleinement leurs engagements ».",
-          "text_en": "Truce: the first 48-hour ceasefire takes effect at 22:01 (Brussels time), until 25 December at the same time. Russia's Defence Ministry announces a halt to artillery fire and to missile, air and drone strikes, and promises an \"adequate response\" to any violation; Ukraine's General Staff had pledged to observe the truce. Donald Trump says he expects both sides to \"fully honor their commitments\".",
+          "text": "Trêve : le premier cessez-le-feu de 48 heures entre en vigueur à 22 h 01 (heure de Bruxelles), jusqu'au 25 décembre à la même heure. Le ministère russe de la Défense annonce l'arrêt des tirs d'artillerie et des frappes de missiles, de l'aviation et de drones, et promet une « réponse adéquate » à toute violation ; l'état-major ukrainien s'était engagé à respecter la trêve.",
+          "text_en": "Truce: the first 48-hour ceasefire takes effect at 22:01 (Brussels time), until 25 December at the same time. Russia's Defence Ministry announces a halt to artillery fire and to missile, air and drone strikes, and promises an \"adequate response\" to any violation; Ukraine's General Staff had pledged to observe the truce.",
           "src": "Free Malaysia Today (AFP)",
           "url": "https://www.freemalaysiatoday.com/category/world/2026/12/24/ukraine-truce-starts-after-day-of-massive-russian-attacks-2",
           "rel": "press",
