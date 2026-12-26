@@ -13,7 +13,7 @@
 // chiffres : bandeau « Chiffres clés » au-dessus de L'essentiel (validé par JP le 19/12/2026) : v = valeur, t = libellé court, tip = infobulle, src/url/date = source datée. calc "jours" = compteur automatique depuis le 24/02/2022 (jour 1). Les autres chiffres sont vérifiés CHAQUE JOUR par la revue quotidienne auprès de leur source primaire (dernière vérification complète : 26/12/2026) ; date = date réelle de la donnée, jamais la date de vérification. Pertes militaires : décomptes nominatifs (minimums), estimations en note.
 // events[].cit (facultatif, demande de JP, 23/12/2026) : citation exacte affichée sous le fait. t = texte MOT POUR MOT dans la langue d'origine, sans guillemets ; lang = "fr", "en"… ; fr / en = traduction par Kriseis dans l'autre langue du site (signalée comme telle à l'écran ; inutile si t est déjà dans cette langue) ; who/who_en = auteur et fonction ; date = date des propos si elle diffère de celle du fait ; src/src_en + url = page où la citation se lit, si ce n'est pas la source du fait. Jamais de citation tirée d'un résumé ou retraduite : la lire dans le texte d'origine et la confirmer sur une seconde page ; au moindre doute, ne pas la mettre. Coupe signalée par […].
 window.KRISEIS = {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "chiffres": {
     "note": "Tués identifiés : noms recensés un par un, donc des minimums. Estimations des renseignements occidentaux pour la Russie : plus de 600 000 tués (MI6, 05/12/2026), environ 700 000 (OTAN, 07/12/2026).",
     "note_en": "Identified dead: names counted one by one, hence minimums. Western intelligence estimates for Russia: over 600,000 killed (MI6, 05/12/2026), about 700,000 (NATO, 07/12/2026).",
@@ -27,112 +27,89 @@ window.KRISEIS = {
     ]
   },
   "essentiel": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "items": [
       {
-        "t": "Trêve : le premier cessez-le-feu de 48 heures entre la Russie et l'Ukraine s'achève ce 25 décembre à 22 h 01 (heure de Bruxelles) ; les deux camps le disent globalement respecté le 24 et s'accusent de violations, avec des morts et des blessés selon Kyiv.",
-        "t_en": "Truce: the first 48-hour ceasefire between Russia and Ukraine ends today, 25 December, at 22:01 (Brussels time); both sides say it largely held on the 24th and accuse each other of violations, with dead and wounded according to Kyiv.",
+        "t": "Kyiv : une heure après la fin de la trêve de 48 heures, des missiles balistiques russes frappent la capitale dans la nuit du 25 au 26 décembre ; 11 blessés et l'eau coupée dans une grande partie de la ville, selon les autorités.",
+        "t_en": "Kyiv: an hour after the end of the 48-hour truce, Russian ballistic missiles hit the capital on the night of 25 to 26 December; 11 injured and water cut off in much of the city, according to the authorities.",
         "srcs": [
           {
-            "src": "Ouest-France (AFP)",
+            "src": "The Daily Star (AFP)",
             "rel": "press",
-            "url": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-le-cessez-le-feu-de-noel-plutot-respecte-zelensky-souhaite-prolonger-cette-treve-le-point-sur-la-nuit-2f3db12a-0005-11f2-83ca-55352d6cd7ec"
-          },
-          {
-            "src": "CBS News (AP)",
-            "rel": "press",
-            "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
-          }
-        ],
-        "dossier": "guerre-ukraine"
-      },
-      {
-        "t": "Prolongation : les dirigeants du Conseil européen, de la Commission et de cinq pays, dont la France, demandent un cessez-le-feu continu jusqu'au 8 janvier ; le Kremlin répond que seules trois trêves de 48 heures ont été convenues.",
-        "t_en": "Extension: the leaders of the European Council, the Commission and five countries, including France, call for a continuous ceasefire until 8 January; the Kremlin replies that only three 48-hour truces have been agreed.",
-        "srcs": [
-          {
-            "src": "Conseil européen",
-            "src_en": "European Council",
-            "rel": "off",
-            "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/24/statement-by-the-leaders-of-the-european-council-the-european-commission-france-germany-italy-poland-and-the-united-kingdom/"
-          },
-          {
-            "src": "Interfax (média russe)",
-            "src_en": "Interfax (Russian media)",
-            "rel": "press",
-            "url": "https://www.interfax.ru/russia/1138688"
-          }
-        ],
-        "dossier": "guerre-ukraine"
-      },
-      {
-        "t": "Ukraine : une frappe russe prive Kramatorsk d'électricité et de gaz le 24 décembre, au premier jour de la trêve, selon le maire.",
-        "t_en": "Ukraine: a Russian strike leaves Kramatorsk without electricity and gas on 24 December, the first day of the truce, according to the mayor.",
-        "srcs": [
-          {
-            "src": "LB.ua",
-            "rel": "press",
-            "url": "https://lb.ua/society/2026/12/24/790690_rosiyani_vdarili_kritichniy.html"
+            "url": "https://www.thedailystar.net/news/world/news/russian-missiles-target-kyiv-after-christmas-truce-ends-4369771"
           },
           {
             "src": "Censor.NET",
             "rel": "press",
-            "url": "https://censor.net/ua/news/4040348/pershyi-den-peremyria-kramatorsk-povnistiu-znestrumleno-pislia-udaru-po-krytychnii-infrastrukturi"
+            "url": "https://censor.net/ua/news/4040667/rosiia-vdruhe-za-nich-atakuvala-kyiv-balistykoiu-poshkodzheno-zhytlovyi-budynok-11-postrazhdalykh"
           }
         ],
         "dossier": "guerre-ukraine"
       },
       {
-        "t": "F-16 : la Belgique transfère à l'Ukraine la propriété de dix avions de combat ; six sont en état de vol, quatre serviront de pièces de rechange.",
-        "t_en": "F-16s: Belgium transfers ownership of ten fighter jets to Ukraine; six are airworthy, four will be used for spare parts.",
+        "t": "Trêve : aucune frappe majeure à longue portée n'a été signalée pendant le cessez-le-feu, selon le commandement américain en Europe ; le Kremlin dit n'avoir reçu aucune proposition concrète de prolongation. Prochaine trêve prévue du 31 décembre au 2 janvier.",
+        "t_en": "Truce: no major long-range strikes were reported during the ceasefire, according to the US European Command; the Kremlin says it has received no concrete proposals for an extension. The next truce is planned from 31 December to 2 January.",
         "srcs": [
           {
-            "src": "The Brussels Times",
+            "src": "Arab News (Reuters)",
             "rel": "press",
-            "url": "https://www.brusselstimes.com/brussels-2/2463096/belgium-hands-ukraine-ownership-of-ten-f-16s"
+            "url": "https://www.arabnews.com/world/christmas-ceasefire-is-holding-us-european-command-says-3017777"
           },
           {
-            "src": "Kyiv Post",
+            "src": "PBS (AP)",
             "rel": "press",
-            "url": "https://www.kyivpost.com/post/93874"
+            "url": "https://www.pbs.org/newshour/world/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-violating-christmas-ceasefire"
           }
         ],
         "dossier": "guerre-ukraine"
       },
       {
-        "t": "France : la loi « résilience » sur les infrastructures critiques et la cybersécurité (NIS 2) est publiée au Journal officiel du 24 décembre ; plus de 18 000 entités sont concernées, de nombreuses modalités restent à fixer par décret.",
-        "t_en": "France: the \"resilience\" law on critical infrastructure and cybersecurity (NIS 2) is published in the Official Journal of 24 December; more than 18,000 entities are covered, many details are left to decrees.",
+        "t": "Finlande : l'engin abattu le 23 décembre est « très probablement » un missile de croisière russe Kh-101 chargé d'explosifs, annonce le président Alexander Stubb, qui ne voit à ce stade aucun indice d'un acte délibéré ; l'ambassadeur de Russie est convoqué.",
+        "t_en": "Finland: the object shot down on 23 December is \"highly likely\" a Russian Kh-101 cruise missile carrying explosives, President Alexander Stubb announces, seeing no sign so far of a deliberate act; Russia's ambassador is summoned.",
         "srcs": [
           {
-            "src": "Weka",
+            "src": "Yahoo (Reuters)",
             "rel": "press",
-            "url": "https://www.weka.fr/actualite/securite/breve_juridique/cybersecurite-nis-2-publication-de-la-loi-resilience-les-collectivites-directement-concernees-232610/"
+            "url": "https://www.yahoo.com/news/articles/finlands-president-says-object-shot-105840901.html"
           },
           {
-            "src": "Banque des Territoires (Localtis)",
+            "src": "CP24",
             "rel": "press",
-            "url": "https://www.banquedesterritoires.fr/cybersecurite-le-parlement-enfin-adopte-le-projet-de-loi"
-          }
-        ],
-        "dossier": "resilience"
-      },
-      {
-        "t": "Finlande : l'engin abattu le 23 décembre, un drone ou un missile entré depuis la Russie, est retrouvé près de Pyhäjärvi ; les débris sont en cours d'analyse et son origine n'est pas établie.",
-        "t_en": "Finland: the object shot down on 23 December, a drone or missile that entered from Russia, is found near Pyhäjärvi; the debris is being analysed and its origin is not established.",
-        "srcs": [
-          {
-            "src": "Yle",
-            "rel": "press",
-            "url": "https://yle.fi/a/74-20263965"
-          },
-          {
-            "src": "Yle (en finnois)",
-            "src_en": "Yle (in Finnish)",
-            "rel": "press",
-            "url": "https://yle.fi/a/74-20263911"
+            "url": "https://www.cp24.com/news/world/2026/12/25/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile/"
           }
         ],
         "dossier": "hybride"
+      },
+      {
+        "t": "Golfe de Finlande : un avion militaire russe est soupçonné d'avoir violé l'espace aérien finlandais au large de Porvoo dans la soirée du 25 décembre ; une enquête est ouverte.",
+        "t_en": "Gulf of Finland: a Russian military aircraft is suspected of having violated Finnish airspace off Porvoo on the evening of 25 December; an investigation is opened.",
+        "srcs": [
+          {
+            "src": "Kyiv Post",
+            "rel": "press",
+            "url": "https://www.kyivpost.com/post/93989"
+          },
+          {
+            "src": "Verkkouutiset (en finnois)",
+            "src_en": "Verkkouutiset (in Finnish)",
+            "rel": "press",
+            "url": "https://www.verkkouutiset.fi/a/venajan-sotilaskoneen-epaillaan-loukanneen-suomen-ilmatilaa/"
+          }
+        ],
+        "dossier": "hybride"
+      },
+      {
+        "t": "Aide à l'Ukraine : l'UE a versé près de 10 milliards d'euros le 22 décembre, dont 8,37 milliards pour la défense ; plus de 44,7 milliards ont été versés sur les 45 prévus en 2026.",
+        "t_en": "Aid to Ukraine: the EU disbursed nearly €10 billion on 22 December, of which €8.37 billion for defence; more than €44.7 billion of the €45 billion planned for 2026 has been paid.",
+        "srcs": [
+          {
+            "src": "Commission européenne, DG DEFIS",
+            "src_en": "European Commission, DG DEFIS",
+            "rel": "off",
+            "url": "https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur10-billion-ukraine-under-eur90-billion-ukraine-support-loan-2026-12-22_en"
+          }
+        ],
+        "dossier": "ukraine-financement"
       },
       {
         "t": "Énergies russes : l'UE interdit le GNL russe sous contrat à long terme à partir du 1er janvier 2027 ; selon le Financial Times, Washington prévoit de vendre 45 milliards de dollars de GNL à l'Europe en 13 ans.",
@@ -192,8 +169,7 @@ window.KRISEIS = {
   "nouveaux": [
     "guerre-ukraine",
     "hybride",
-    "elections",
-    "resilience"
+    "ukraine-financement"
   ],
   "spots": [
     {
@@ -920,20 +896,20 @@ window.KRISEIS = {
       "title_en": "War in Ukraine",
       "status": "actif",
       "since": "2026-12-16",
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "change": [
-        "Trêve (25/12) : nuit sans bombardement signalé à Dnipro, Kryvyï Rih, Nikopol et Kamianske ; alerte au drone à Kharkiv à 6 h 35. L'état-major ukrainien compte 101 affrontements sur la journée écoulée (décompte non vérifié). Fin prévue ce soir à 22 h 01 (heure de Bruxelles).",
+        "Kyiv (26/12) : une heure après la fin de la trêve, des missiles balistiques russes frappent la capitale ; 11 blessés et coupures d'eau, selon les autorités.",
+        "Trêve (25/12) : terminée à 22 h 01 (heure de Bruxelles), sans frappe majeure à longue portée signalée, selon le commandement américain en Europe ; violations sur le front, avec des morts selon Kyiv. Le Kremlin dit n'avoir reçu aucune proposition concrète de prolongation.",
         "Kramatorsk (24/12) : une frappe russe prive la ville d'électricité et de gaz, selon le maire.",
-        "Prolongation (24/12) : sept dirigeants européens demandent un cessez-le-feu continu jusqu'au 8 janvier ; le Kremlin s'en tient aux trois trêves convenues.",
         "F-16 (24/12) : la Belgique transfère à l'Ukraine la propriété de dix avions, dont six en état de vol.",
         "Kyiv (23/12) : les attaques russes précédant la trêve font 10 morts et plus de 40 blessés, selon la police ; un drone frappe les bureaux du CICR.",
         "Garanties de sécurité (21/12) : l'émissaire américain Jared Kushner les conditionne à un cadre convenu entre l'Europe et la Russie.",
         "Mer Noire (18/12) : des drones frappent trois navires de commerce dans les eaux roumaines ; le président roumain accuse la Russie, qui dément."
       ],
       "change_en": [
-        "Truce (25/12): no shelling reported overnight in Dnipro, Kryvyi Rih, Nikopol and Kamianske; drone alert in Kharkiv at 06:35. Ukraine's General Staff counts 101 clashes over the past day (unverified count). Due to end this evening at 22:01 (Brussels time).",
+        "Kyiv (26/12): an hour after the truce ends, Russian ballistic missiles hit the capital; 11 injured and water cuts, according to the authorities.",
+        "Truce (25/12): ended at 22:01 (Brussels time) with no major long-range strikes reported, according to the US European Command; violations along the front, with deaths according to Kyiv. The Kremlin says it has received no concrete proposals for an extension.",
         "Kramatorsk (24/12): a Russian strike leaves the city without electricity and gas, according to the mayor.",
-        "Extension (24/12): seven European leaders call for a continuous ceasefire until 8 January; the Kremlin sticks to the three agreed truces.",
         "F-16s (24/12): Belgium transfers ownership of ten aircraft to Ukraine, six of them airworthy.",
         "Kyiv (23/12): the Russian attacks before the truce leave 10 dead and more than 40 injured, according to police; a drone hits the ICRC's offices.",
         "Security guarantees (21/12): US envoy Jared Kushner makes them conditional on a framework agreed between Europe and Russia.",
@@ -942,7 +918,7 @@ window.KRISEIS = {
       "watch": [
         "Kaliningrad : redéploiement effectif ou non de troupes russes (projet d'armée de plus de 40 000 hommes selon Kiev)",
         "Étapes suivantes de l'échange de prisonniers (environ 700 personnes de plus avant la fin de l'année, selon Kyiv)",
-        "Respect des trêves annoncées par Moscou (24-25 décembre, 31 décembre-2 janvier, 6-8 janvier), y compris en mer Noire selon le Kremlin",
+        "Respect des deux prochaines trêves (31 décembre-2 janvier, 6-8 janvier), y compris en mer Noire selon le Kremlin",
         "Garanties de sécurité américaines : suites de la condition posée par Jared Kushner (cadre entre l'Europe et la Russie)",
         "Premier tir de l'intercepteur Freyja (fin 2026 ou début 2027, selon l'Élysée)",
         "Nouveau cycle de pourparlers tripartites à Abou Dhabi (après le Nouvel An, selon Kyiv ; date à déterminer)",
@@ -951,13 +927,71 @@ window.KRISEIS = {
       "watch_en": [
         "Kaliningrad: whether Russian troops are actually redeployed (planned army of over 40,000 according to Kyiv)",
         "Next stages of the prisoner exchange (about 700 more people before the end of the year, according to Kyiv)",
-        "Compliance with the truces announced by Moscow (24-25 December, 31 December-2 January, 6-8 January), including in the Black Sea according to the Kremlin",
+        "Compliance with the next two truces (31 December-2 January, 6-8 January), including in the Black Sea according to the Kremlin",
         "US security guarantees: follow-up to the condition set by Jared Kushner (framework between Europe and Russia)",
         "First firing of the Freyja interceptor (late 2026 or early 2027, according to the Élysée)",
         "New round of trilateral talks in Abu Dhabi (after the New Year, according to Kyiv; date to be determined)",
         "Black Sea: further drone strikes near the Romanian coast and entry into service, expected in January, of counter-drone equipment sent by NATO allies"
       ],
       "events": [
+        {
+          "date": "2026-12-26",
+          "text": "Kyiv : environ une heure après la fin de la première trêve, la Russie frappe la capitale avec des missiles balistiques, puis de nouveau vers 2 h 10 (heure de Kyiv). L'administration militaire compte 11 blessés ; un immeuble de cinq étages est endommagé dans le quartier de Desnianskyi. Selon le maire, Vitali Klitschko, une infrastructure est touchée et l'eau est coupée sur la rive gauche et une partie de la rive droite. Le ministère russe de la Défense dit avoir visé la centrale thermique TETs-4 « Darnytska » et touché un cargo se dirigeant vers Odessa avec, selon lui, du matériel militaire ; cette dernière affirmation n'est pas confirmée de source indépendante.",
+          "text_en": "Kyiv: about an hour after the end of the first truce, Russia hits the capital with ballistic missiles, then again at around 2:10 a.m. (Kyiv time). The military administration counts 11 injured; a five-storey building is damaged in the Desnianskyi district. According to the mayor, Vitali Klitschko, an infrastructure facility is hit and water is cut off on the left bank and part of the right bank. Russia's Defence Ministry says it targeted the TETs-4 \"Darnytska\" thermal power plant and hit a cargo ship heading for Odesa with what it calls military cargo; the latter claim is not independently confirmed.",
+          "src": "The Daily Star (AFP)",
+          "url": "https://www.thedailystar.net/news/world/news/russian-missiles-target-kyiv-after-christmas-truce-ends-4369771",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "The Daily Star (AFP)",
+              "rel": "press",
+              "url": "https://www.thedailystar.net/news/world/news/russian-missiles-target-kyiv-after-christmas-truce-ends-4369771"
+            },
+            {
+              "src": "Censor.NET",
+              "rel": "press",
+              "url": "https://censor.net/ua/news/4040667/rosiia-vdruhe-za-nich-atakuvala-kyiv-balistykoiu-poshkodzheno-zhytlovyi-budynok-11-postrazhdalykh"
+            },
+            {
+              "src": "Vedomosti (média russe)",
+              "src_en": "Vedomosti (Russian media)",
+              "rel": "press",
+              "url": "https://www.vedomosti.ru/politics/news/2026/12/26/1424175-zayavilo-udarah"
+            }
+          ],
+          "ll": [
+            30.52,
+            50.45
+          ],
+          "lieu": "Kyiv",
+          "lieu_en": "Kyiv"
+        },
+        {
+          "date": "2026-12-25",
+          "text": "Trêve : le commandement américain en Europe indique qu'aucune frappe majeure à longue portée n'a été signalée par les deux camps depuis le début du cessez-le-feu, qui s'achève à 22 h 01 (heure de Bruxelles). Sur le front, des violations sont signalées : la police ukrainienne fait état de deux morts et six blessés le 24 dans la région de Donetsk ; Moscou impute 3 556 violations à l'Ukraine sur l'ensemble de la trêve, décompte non vérifié. Le Kremlin dit n'avoir reçu aucune « proposition concrète » de prolongation.",
+          "text_en": "Truce: the US European Command says no major long-range strikes have been reported by either side since the ceasefire began; it ends at 22:01 (Brussels time). Violations are reported along the front: Ukrainian police report two dead and six wounded on the 24th in the Donetsk region; Moscow attributes 3,556 violations to Ukraine over the whole truce, an unverified count. The Kremlin says it has received no \"concrete proposals\" for an extension.",
+          "src": "Arab News (Reuters)",
+          "url": "https://www.arabnews.com/world/christmas-ceasefire-is-holding-us-european-command-says-3017777",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "Arab News (Reuters)",
+              "rel": "press",
+              "url": "https://www.arabnews.com/world/christmas-ceasefire-is-holding-us-european-command-says-3017777"
+            },
+            {
+              "src": "PBS (AP)",
+              "rel": "press",
+              "url": "https://www.pbs.org/newshour/world/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-violating-christmas-ceasefire"
+            },
+            {
+              "src": "Vedomosti (média russe)",
+              "src_en": "Vedomosti (Russian media)",
+              "rel": "press",
+              "url": "https://www.vedomosti.ru/politics/news/2026/12/26/1424175-zayavilo-udarah"
+            }
+          ]
+        },
         {
           "date": "2026-12-25",
           "text": "Trêve : la nuit du 24 au 25 décembre se passe sans alerte aérienne ni bombardement à Dnipro, selon la mairie ; les autorités de Kryvyï Rih, Nikopol et Kamianske signalent aussi une nuit calme. À Kharkiv, une alerte est déclenchée à 6 h 35 (heure de Bruxelles) en raison d'un drone d'attaque se dirigeant vers le quartier de Saltivka-Nord, selon le média local Objectiv.",
@@ -2159,6 +2193,7 @@ window.KRISEIS = {
       "since": "2025-12-12",
       "updated": "2026-12-22",
       "change": [
+        "Prêt de soutien (22/12) : l'UE verse près de 10 milliards d'euros, dont 8,37 milliards pour la défense ; plus de 44,7 milliards versés sur les 45 prévus en 2026.",
         "FMI (22/12) : environ 1,6 milliard de dollars approuvé pour l'Ukraine ; total décaissé d'environ 3,9 milliards.",
         "Facilité pour l'Ukraine (17/12) : l'UE verse 2,9 milliards d'euros, dont 2,2 milliards au titre du prêt de soutien.",
         "Soutien pour 2027 et au-delà (16/12) : décision attendue en janvier, selon António Costa."
@@ -2166,9 +2201,31 @@ window.KRISEIS = {
       "watch": [
         "Examen par le Conseil et le Parlement de la proposition de 45 Md€ pour 2027",
         "Réunion des dirigeants de la seconde moitié de janvier 2027 (date à communiquer)",
-        "Versement du solde 2026 du prêt, soumis à conditions"
+        "Reliquat de 256 M€ de 2026, lié à des réformes restant à achever par l'Ukraine"
       ],
       "events": [
+        {
+          "date": "2026-12-22",
+          "text": "La Commission verse près de 10 milliards d'euros au titre du prêt de soutien à l'Ukraine : 8,37 milliards pour la défense (drones, munitions, défense aérienne et antimissile), dixième et dernière tranche de ce volet pour 2026, et 1,45 milliard d'assistance macrofinancière, dernière tranche de l'année. Plus de 44,7 milliards sont ainsi versés sur les 45 prévus en 2026.",
+          "text_en": "The Commission disburses nearly €10 billion under the Ukraine Support Loan: €8.37 billion for defence (drones, ammunition, air and missile defence), the tenth and final instalment of this strand for 2026, and €1.45 billion in macro-financial assistance, the final instalment of the year. More than €44.7 billion of the €45 billion planned for 2026 has thus been paid.",
+          "src": "Commission européenne, DG DEFIS",
+          "src_en": "European Commission, DG DEFIS",
+          "url": "https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur10-billion-ukraine-under-eur90-billion-ukraine-support-loan-2026-12-22_en",
+          "rel": "off",
+          "srcs": [
+            {
+              "src": "Commission européenne, DG DEFIS",
+              "src_en": "European Commission, DG DEFIS",
+              "rel": "off",
+              "url": "https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur10-billion-ukraine-under-eur90-billion-ukraine-support-loan-2026-12-22_en"
+            },
+            {
+              "src": "European Pravda",
+              "rel": "press",
+              "url": "https://www.eurointegration.com.ua/eng/news/2026/12/22/7252665/"
+            }
+          ]
+        },
         {
           "date": "2026-12-22",
           "text": "Le conseil d'administration du FMI achève les deuxième et troisième revues du programme de prêt sur quatre ans et approuve environ 1,6 milliard de dollars pour l'Ukraine ; le total des décaissements atteint environ 3,9 milliards. Tous les critères quantitatifs de fin septembre sont respectés, quatre repères structurels sur six sont atteints. Le FMI prévoit un recul de l'économie ukrainienne de 0,8 % en 2026 et de 1 % en 2027.",
@@ -2318,6 +2375,7 @@ window.KRISEIS = {
       ],
       "title_en": "Ukraine funding and frozen Russian assets",
       "change_en": [
+        "Support Loan (22/12): the EU disburses nearly €10 billion, of which €8.37 billion for defence; more than €44.7 billion of the €45 billion planned for 2026 has been paid.",
         "IMF (22/12): about $1.6 billion approved for Ukraine; total disbursements of about $3.9 billion.",
         "Ukraine Facility (17/12): the EU disburses EUR 2.9 billion, of which EUR 2.2 billion under the Support Loan.",
         "Support for 2027 and beyond (16/12): decision expected in January, according to António Costa."
@@ -2325,7 +2383,7 @@ window.KRISEIS = {
       "watch_en": [
         "Council and Parliament review of the €45bn proposal for 2027",
         "Leaders' meeting in the second half of January 2027 (date to be announced)",
-        "Payment of the loan's remaining 2026 funds, subject to conditions"
+        "Remaining €256m for 2026, tied to reforms Ukraine has yet to complete"
       ],
       "prospective": {
         "q": "Les États membres s'accorderont-ils sur le soutien de 45 Md€ à l'Ukraine pour 2027 d'ici au 31 décembre 2026 ?",
@@ -4577,27 +4635,27 @@ window.KRISEIS = {
       "title_en": "Hybrid threats against Europe",
       "status": "actif",
       "since": "2026-12-11",
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "change": [
-        "Finlande (24/12) : l'engin abattu la veille, un drone ou un missile entré depuis la Russie, est retrouvé ; analyse des débris en cours, origine non établie.",
+        "Finlande (25/12) : l'engin abattu le 23 est « très probablement » un missile de croisière russe Kh-101, selon le président Stubb, sans indice d'un acte délibéré ; l'ambassadeur de Russie est convoqué.",
+        "Finlande (25/12) : un avion militaire russe est soupçonné d'avoir violé l'espace aérien au large de Porvoo ; enquête ouverte.",
         "Allemagne (22/12) : deux Lettons sont en détention provisoire pour un projet d'incendie contre une entreprise liée aux drones ; commanditaires non identifiés.",
         "Explosions de Barič, Serbie (22/12) : selon le New York Times, qui cite des responsables occidentaux, des drones armés les auraient provoquées sur ordre de Moscou, qui dément ; éléments préliminaires, non vérifiés.",
         "Enquête serbe (22/12) : le bilan passe à 20 morts ; Belgrade n'a pas annoncé de cause et n'exclut pas un sabotage.",
         "Pologne (21/12) : quatre Polonais inculpés pour des sabotages à Gdańsk et à Riga, commandités par le GRU selon Varsovie.",
-        "Roumanie (17/12) : les autorités disent avoir empêché plusieurs tentatives de sabotage « coordonnées depuis la Fédération de Russie ».",
-        "Orlen (17/12) : une cyberattaque perturbe le groupe pétrolier polonais dans trois pays ; aucune attribution officielle."
+        "Roumanie (17/12) : les autorités disent avoir empêché plusieurs tentatives de sabotage « coordonnées depuis la Fédération de Russie »."
       ],
       "change_en": [
-        "Finland (24/12): the object shot down the day before, a drone or missile that entered from Russia, is found; debris being analysed, origin not established.",
+        "Finland (25/12): the object shot down on the 23rd is \"highly likely\" a Russian Kh-101 cruise missile, according to President Stubb, with no sign of a deliberate act; Russia's ambassador is summoned.",
+        "Finland (25/12): a Russian military aircraft is suspected of violating airspace off Porvoo; investigation opened.",
         "Germany (22/12): two Latvians are in pre-trial detention over a planned arson attack on a drone-related company; those who ordered it are not identified.",
         "Barič explosions, Serbia (22/12): according to the New York Times, citing Western officials, armed drones apparently caused them on the orders of Moscow, which denies it; preliminary, unverified evidence.",
         "Serbian investigation (22/12): the death toll rises to 20; Belgrade has not announced a cause and does not rule out sabotage.",
         "Poland (21/12): four Poles charged over sabotage in Gdańsk and Riga, ordered by the GRU according to Warsaw.",
-        "Romania (17/12): the authorities say they prevented several sabotage attempts \"coordinated from the Russian Federation\".",
-        "Orlen (17/12): a cyberattack disrupts the Polish oil group in three countries; no official attribution."
+        "Romania (17/12): the authorities say they prevented several sabotage attempts \"coordinated from the Russian Federation\"."
       ],
       "watch": [
-        "Finlande : type et origine de l'engin abattu le 23 décembre à Pyhäjärvi (analyse des débris en cours)",
+        "Finlande : explications de Moscou sur le missile abattu le 23 décembre et conclusions des deux enquêtes (missile, avion au large de Porvoo)",
         "Allemagne : commanditaires du projet d'incendie déjoué dans le sud du pays de Bade",
         "Serbie : conclusions de l'enquête sur les explosions de Barič (12 décembre) et position officielle de Belgrade sur la piste du GRU",
         "Enquête polonaise sur la cyberattaque contre Orlen (17 décembre) : attribution officielle ou non",
@@ -4606,7 +4664,7 @@ window.KRISEIS = {
         "Attributions officielles des incidents en cours (drones, câbles sous-marins, sabotages)"
       ],
       "watch_en": [
-        "Finland: type and origin of the object shot down on 23 December in Pyhäjärvi (debris analysis under way)",
+        "Finland: Moscow's explanation of the missile shot down on 23 December and findings of the two investigations (missile, aircraft off Porvoo)",
         "Germany: who ordered the foiled arson attack in southern Baden",
         "Serbia: findings of the investigation into the Barič explosions (12 December) and Belgrade's official position on the GRU lead",
         "Polish investigation into the cyberattack on Orlen (17 December): official attribution or not",
@@ -4668,6 +4726,75 @@ window.KRISEIS = {
         ]
       },
       "events": [
+        {
+          "date": "2026-12-25",
+          "text": "Finlande : l'engin abattu le 23 décembre est « très probablement » un missile de croisière russe Kh-101 chargé d'explosifs, annonce le président Alexander Stubb. Rien n'indique à ce stade un acte délibéré contre la Finlande, selon lui ; l'enquête continue. L'ambassadeur de Russie est convoqué. Le missile est détruit sur place par explosion contrôlée vers 17 h (heure locale). Moscou ne donne pas d'explication dans l'immédiat. Le secrétaire général de l'OTAN, Mark Rutte, parle d'un nouvel « incident dangereux » lié à la guerre russe contre l'Ukraine.",
+          "text_en": "Finland: the object shot down on 23 December is \"highly likely\" a Russian Kh-101 cruise missile carrying explosives, President Alexander Stubb announces. Nothing so far points to a deliberate act against Finland, he says; the investigation continues. Russia's ambassador is summoned. The missile is destroyed on site in a controlled explosion at around 5 p.m. (local time). Moscow gives no immediate explanation. NATO Secretary General Mark Rutte calls it another \"dangerous incident\" stemming from Russia's war against Ukraine.",
+          "src": "Yahoo (Reuters)",
+          "url": "https://www.yahoo.com/news/articles/finlands-president-says-object-shot-105840901.html",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "Yahoo (Reuters)",
+              "rel": "press",
+              "url": "https://www.yahoo.com/news/articles/finlands-president-says-object-shot-105840901.html"
+            },
+            {
+              "src": "CP24",
+              "rel": "press",
+              "url": "https://www.cp24.com/news/world/2026/12/25/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile/"
+            },
+            {
+              "src": "Yle (en finnois)",
+              "src_en": "Yle (in Finnish)",
+              "rel": "press",
+              "url": "https://yle.fi/a/74-20263911/64-3-316568"
+            },
+            {
+              "src": "LaPresse",
+              "rel": "press",
+              "url": "https://uk.lapresse.it/world-en/2026/12/25/finland-rutte-nato-the-downing-of-the-russian-object-is-yet-another-dangerous-incident/"
+            }
+          ],
+          "ll": [
+            25.97,
+            63.68
+          ],
+          "lieu": "Pyhäjärvi (Finlande)",
+          "lieu_en": "Pyhäjärvi (Finland)"
+        },
+        {
+          "date": "2026-12-25",
+          "text": "Finlande : un avion militaire russe est soupçonné d'avoir violé l'espace aérien finlandais dans la soirée, au-dessus du golfe de Finlande, au large de Porvoo, annonce le ministre de la Défense, Antti Häkkänen. Une enquête est ouverte ; elle est confiée aux gardes-frontières.",
+          "text_en": "Finland: a Russian military aircraft is suspected of having violated Finnish airspace in the evening over the Gulf of Finland, off Porvoo, Defence Minister Antti Häkkänen announces. An investigation is opened, led by the Border Guard.",
+          "src": "Yahoo (Reuters)",
+          "url": "https://www.yahoo.com/news/articles/finlands-president-says-object-shot-105840901.html",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "Yahoo (Reuters)",
+              "rel": "press",
+              "url": "https://www.yahoo.com/news/articles/finlands-president-says-object-shot-105840901.html"
+            },
+            {
+              "src": "Kyiv Post",
+              "rel": "press",
+              "url": "https://www.kyivpost.com/post/93989"
+            },
+            {
+              "src": "Verkkouutiset (en finnois)",
+              "src_en": "Verkkouutiset (in Finnish)",
+              "rel": "press",
+              "url": "https://www.verkkouutiset.fi/a/venajan-sotilaskoneen-epaillaan-loukanneen-suomen-ilmatilaa/"
+            }
+          ],
+          "ll": [
+            25.66,
+            60.39
+          ],
+          "lieu": "Porvoo (Finlande)",
+          "lieu_en": "Porvoo (Finland)"
+        },
         {
           "date": "2026-12-24",
           "text": "Finlande : l'engin abattu la veille est retrouvé à 3 h 43 (heure locale) près de Pyhäjärvi. Les gardes-frontières vont neutraliser, recueillir et analyser les débris pour établir s'il s'agit d'un drone ou d'un missile, et son origine ; aucune conclusion n'est annoncée.",
