@@ -899,21 +899,21 @@ window.KRISEIS = {
       "updated": "2026-12-26",
       "change": [
         "Kyiv (26/12) : une heure après la fin de la trêve, des missiles balistiques russes frappent la capitale ; 11 blessés et coupures d'eau, selon les autorités.",
+        "Frappes de drones (26/12) : des entreprises et des logements sont endommagés à Vinnytsia, selon l'administration régionale ; Moscou affirme avoir abattu 87 drones ukrainiens dans la nuit, chiffre non vérifié.",
         "Trêve (25/12) : terminée à 22 h 01 (heure de Bruxelles), sans frappe majeure à longue portée signalée, selon le commandement américain en Europe ; violations sur le front, avec des morts selon Kyiv. Le Kremlin dit n'avoir reçu aucune proposition concrète de prolongation.",
         "Kramatorsk (24/12) : une frappe russe prive la ville d'électricité et de gaz, selon le maire.",
         "F-16 (24/12) : la Belgique transfère à l'Ukraine la propriété de dix avions, dont six en état de vol.",
         "Kyiv (23/12) : les attaques russes précédant la trêve font 10 morts et plus de 40 blessés, selon la police ; un drone frappe les bureaux du CICR.",
-        "Garanties de sécurité (21/12) : l'émissaire américain Jared Kushner les conditionne à un cadre convenu entre l'Europe et la Russie.",
-        "Mer Noire (18/12) : des drones frappent trois navires de commerce dans les eaux roumaines ; le président roumain accuse la Russie, qui dément."
+        "Garanties de sécurité (21/12) : l'émissaire américain Jared Kushner les conditionne à un cadre convenu entre l'Europe et la Russie."
       ],
       "change_en": [
         "Kyiv (26/12): an hour after the truce ends, Russian ballistic missiles hit the capital; 11 injured and water cuts, according to the authorities.",
+        "Drone strikes (26/12): businesses and homes are damaged in Vinnytsia, according to the regional administration; Moscow says it shot down 87 Ukrainian drones overnight, an unverified figure.",
         "Truce (25/12): ended at 22:01 (Brussels time) with no major long-range strikes reported, according to the US European Command; violations along the front, with deaths according to Kyiv. The Kremlin says it has received no concrete proposals for an extension.",
         "Kramatorsk (24/12): a Russian strike leaves the city without electricity and gas, according to the mayor.",
         "F-16s (24/12): Belgium transfers ownership of ten aircraft to Ukraine, six of them airworthy.",
         "Kyiv (23/12): the Russian attacks before the truce leave 10 dead and more than 40 injured, according to police; a drone hits the ICRC's offices.",
-        "Security guarantees (21/12): US envoy Jared Kushner makes them conditional on a framework agreed between Europe and Russia.",
-        "Black Sea (18/12): drones strike three merchant ships in Romanian waters; Romania's president blames Russia, which denies it."
+        "Security guarantees (21/12): US envoy Jared Kushner makes them conditional on a framework agreed between Europe and Russia."
       ],
       "watch": [
         "Kaliningrad : redéploiement effectif ou non de troupes russes (projet d'armée de plus de 40 000 hommes selon Kiev)",
@@ -965,6 +965,75 @@ window.KRISEIS = {
           ],
           "lieu": "Kyiv",
           "lieu_en": "Kyiv"
+        },
+        {
+          "date": "2026-12-26",
+          "text": "Vinnytsia : dans la nuit, après la fin de la trêve, des drones d'attaque russes endommagent plusieurs entreprises, des logements et au moins 15 voitures sur un parking, annonce la cheffe de l'administration militaire régionale, Natalia Zabolotna. Deux personnes âgées sont soignées sur place pour une réaction aiguë au stress ; aucun autre blessé n'est signalé, bilan provisoire. Dans la région de Dnipropetrovsk, une attaque de drone provoque après minuit un incendie dans une maison de la commune de Slavhorod.",
+          "text_en": "Vinnytsia: overnight, after the end of the truce, Russian attack drones damage several businesses, homes and at least 15 cars in a car park, the head of the regional military administration, Natalia Zabolotna, announces. Two elderly people are treated on site for acute stress reactions; no other injuries are reported, a provisional toll. In the Dnipropetrovsk region, a drone attack after midnight starts a fire in a house in the Slavhorod community.",
+          "src": "Censor.NET",
+          "url": "https://censor.net/ua/news/4040669/rosiia-atakuvala-vinnytsiu-dronamy-poshkodzheni-budynky-ta-infrastruktura",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "Censor.NET",
+              "rel": "press",
+              "url": "https://censor.net/ua/news/4040669/rosiia-atakuvala-vinnytsiu-dronamy-poshkodzheni-budynky-ta-infrastruktura"
+            },
+            {
+              "src": "Vinnytsia.info",
+              "rel": "press",
+              "url": "https://vinnitsa.info/article/rosiyskyy-udar-po-vinnytsi-poshkodzheni-budynky-pidpryyemstva-15-avto-ye-postrazhdali"
+            },
+            {
+              "src": "Dnipro Operatyvny",
+              "rel": "press",
+              "url": "https://dnepr.express/ru/post/bylo-gromko-v-dvuh-rajonah-kak-na-dnepropetrovshine-proshla-noch-na-26-dekabrya"
+            }
+          ],
+          "ll": [
+            28.47,
+            49.23
+          ],
+          "lieu": "Vinnytsia",
+          "lieu_en": "Vinnytsia"
+        },
+        {
+          "date": "2026-12-26",
+          "text": "Russie : le ministère de la Défense affirme avoir abattu 87 drones ukrainiens dans la nuit au-dessus de onze régions, dont la Crimée, annexée. Le gouverneur de la région de Rostov, Iouri Slioussar, en compte environ 50 dans la sienne ; aucune information sur des victimes ou des dégâts n'est disponible à ce stade. Ces chiffres ne sont pas vérifiés de source indépendante.",
+          "text_en": "Russia: the Defence Ministry says it shot down 87 Ukrainian drones overnight over eleven regions, including annexed Crimea. The governor of the Rostov region, Yury Slyusar, counts about 50 in his region; no information on casualties or damage is available at this stage. These figures are not independently verified.",
+          "src": "Vedomosti (média russe)",
+          "src_en": "Vedomosti (Russian media)",
+          "url": "https://www.vedomosti.ru/politics/news/2026/12/26/1424178-pvo-sbila",
+          "rel": "claim",
+          "srcs": [
+            {
+              "src": "Vedomosti (média russe)",
+              "src_en": "Vedomosti (Russian media)",
+              "rel": "claim",
+              "url": "https://www.vedomosti.ru/politics/news/2026/12/26/1424178-pvo-sbila"
+            },
+            {
+              "src": "MK Rostov (média russe)",
+              "src_en": "MK Rostov (Russian media)",
+              "rel": "claim",
+              "url": "https://rostov.mk.ru/incident/2026/12/26/na-donu-nochyu-26-dekabrya-otrazili-massirovannuyu-ataku-bpla.html"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-26",
+          "text": "Front : dans son point du matin, l'état-major ukrainien recense 74 affrontements au cours de la journée écoulée, contre 101 dans le point de la veille ; le secteur de Lyman est le plus touché (14 attaques). Il impute aux forces russes 4 223 drones kamikazes et 964 bombardements. Ces décomptes ne sont pas vérifiés de source indépendante.",
+          "text_en": "Front line: in its morning update, Ukraine's General Staff records 74 clashes over the past day, against 101 in the previous day's update; the Lyman sector is the hardest hit (14 attacks). It attributes 4,223 kamikaze drones and 964 shellings to Russian forces. These counts are not independently verified.",
+          "src": "LB.ua",
+          "url": "https://lb.ua/society/2026/12/26/791078_vorog_prodovzhuie_tisk.html",
+          "rel": "claim",
+          "srcs": [
+            {
+              "src": "LB.ua",
+              "rel": "claim",
+              "url": "https://lb.ua/society/2026/12/26/791078_vorog_prodovzhuie_tisk.html"
+            }
+          ]
         },
         {
           "date": "2026-12-25",
