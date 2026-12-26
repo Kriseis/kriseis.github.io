@@ -12,6 +12,7 @@
 // dossiers[].echeances (facultatif, dossier Élections, 20/12/2026) : tableau « Échéances » de la page du dossier = ces lignes + les échéances de l'agenda rattachées au dossier ; mêmes champs que l'agenda (d, d2, k, t/t_en, src, url, rel) ; dtxt/dtxt_en remplace la date affichée (fenêtre, saison), d ne sert alors qu'au tri ; d null = à déterminer. Les dates passées disparaissent d'elles-mêmes.
 // chiffres : bandeau « Chiffres clés » au-dessus de L'essentiel (validé par JP le 19/12/2026) : v = valeur, t = libellé court, tip = infobulle, src/url/date = source datée. calc "jours" = compteur automatique depuis le 24/02/2022 (jour 1). Les autres chiffres sont vérifiés CHAQUE JOUR par la revue quotidienne auprès de leur source primaire (dernière vérification complète : 26/12/2026) ; date = date réelle de la donnée, jamais la date de vérification. Pertes militaires : décomptes nominatifs (minimums), estimations en note.
 // events[].cit (facultatif, demande de JP, 23/12/2026) : citation exacte affichée sous le fait. t = texte MOT POUR MOT dans la langue d'origine, sans guillemets ; lang = "fr", "en"… ; fr / en = traduction par Kriseis dans l'autre langue du site (signalée comme telle à l'écran ; inutile si t est déjà dans cette langue) ; who/who_en = auteur et fonction ; date = date des propos si elle diffère de celle du fait ; src/src_en + url = page où la citation se lit, si ce n'est pas la source du fait. Jamais de citation tirée d'un résumé ou retraduite : la lire dans le texte d'origine et la confirmer sur une seconde page ; au moindre doute, ne pas la mettre. Coupe signalée par […].
+// rappels : onglet « Rappel des faits » (validé par JP le 26/12/2026), affiché dans l'ordre du tableau. Une fiche = une affirmation déjà très diffusée, de n'importe quel camp. id = ancre du lien direct (#rappel-<id>) ; title = l'affirmation, sans guillemets ; verdict = "faux", "trompeur", "inverifiable" ou "exact" ; text = le constat en une ou deux phrases ; verif = date de vérification ; cit = citation exacte (mêmes règles que events[].cit) ; plus (facultatif) = précisions b (début en gras) + t ; facts = faits datés, du plus ancien au plus récent (date, h = titre, t) ; exact = ce qui est exact ; inconnu = ce qu'on ne sait pas. srcs = sources (src/src_en, url, rel).
 window.KRISEIS = {
   "updated": "2026-12-26",
   "chiffres": {
@@ -5220,6 +5221,447 @@ window.KRISEIS = {
           "src": "Recorded Future",
           "url": "https://www.recordedfuture.com/blog/russia-new-generation-warfare",
           "rel": "analyse"
+        }
+      ]
+    }
+  ],
+  "rappels": [
+    {
+      "id": "debut-guerre",
+      "verif": "2026-12-26",
+      "dossier": "guerre-ukraine",
+      "verdict": "faux",
+      "title": "C'est l'Ukraine qui a commencé la guerre",
+      "title_en": "Ukraine started the war",
+      "text": "La Russie est intervenue par la force en Crimée en février 2014, avant l'opération de Kyiv dans le Donbass. Elle a ensuite lancé l'invasion du 24 février 2022.",
+      "text_en": "Russia intervened by force in Crimea in February 2014, before Kyiv's operation in the Donbas. It then launched the invasion of 24 February 2022.",
+      "cit": {
+        "t": "Это они развязали войну, а мы использовали силу и используем, чтобы ее остановить",
+        "lang": "ru",
+        "fr": "Ce sont eux qui ont déclenché la guerre ; nous, nous avons utilisé la force, et nous l'utilisons, pour l'arrêter",
+        "en": "It was they who unleashed the war, while we used force, and are using it, to stop it",
+        "who": "Vladimir Poutine, président de la Russie",
+        "who_en": "Vladimir Putin, President of Russia",
+        "date": "2023-02-21",
+        "src": "Rossiïskaïa Gazeta, journal du gouvernement russe (en russe)",
+        "src_en": "Rossiyskaya Gazeta, Russian government newspaper (in Russian)",
+        "url": "https://rg.ru/2023/02/22/my-sami.html"
+      },
+      "plus": [
+        {
+          "b": "Qui est visé.",
+          "b_en": "Who is meant.",
+          "t": "« Eux » désigne Kyiv et les Occidentaux, d'après le contexte du discours.",
+          "t_en": "“They” means Kyiv and the West, judging by the context of the speech."
+        },
+        {
+          "b": "Encore récemment.",
+          "b_en": "Again recently.",
+          "t": "Le 19 novembre 2026, à Shenzhen, Vladimir Poutine répète que la Russie n'a pas commencé la guerre.",
+          "t_en": "On 19 November 2026, in Shenzhen, Vladimir Putin repeated that Russia did not start the war.",
+          "srcs": [
+            {
+              "src": "Kyiv Post",
+              "src_en": "Kyiv Post",
+              "url": "https://www.kyivpost.com/post/90606",
+              "rel": "press"
+            }
+          ]
+        },
+        {
+          "b": "Au-delà de Moscou.",
+          "b_en": "Beyond Moscow.",
+          "t": "Le 18 février 2025, Donald Trump dit à propos de l'Ukraine : « Vous n'auriez jamais dû la commencer » (en anglais : “You should have never started it”, traduit par Kriseis).",
+          "t_en": "On 18 February 2025, Donald Trump said of Ukraine: “You should have never started it.”",
+          "srcs": [
+            {
+              "src": "NBC News",
+              "src_en": "NBC News",
+              "url": "https://www.nbcnews.com/news/rcna192710",
+              "rel": "press"
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "date": "2014-02-26",
+          "h": "Crimée : la Russie intervient la première",
+          "h_en": "Crimea: Russia intervenes first",
+          "t": "Le Bureau du procureur de la Cour pénale internationale situe le début du conflit armé entre l'Ukraine et la Russie « au plus tard » à cette date (évaluation préliminaire, pas un jugement). Le 17 avril 2014, Vladimir Poutine reconnaît que des militaires russes ont soutenu les forces d'autodéfense de Crimée.",
+          "t_en": "The Office of the Prosecutor of the International Criminal Court dates the start of the armed conflict between Ukraine and Russia to this day “at the latest” (a preliminary assessment, not a judgment). On 17 April 2014, Vladimir Putin acknowledged that Russian servicemen had backed Crimea's self-defence forces.",
+          "srcs": [
+            {
+              "src": "CPI, rapport 2017, § 88 (en anglais)",
+              "src_en": "ICC, 2017 report, para. 88",
+              "url": "https://www.icc-cpi.int/sites/default/files/itemsDocuments/2017-PE-rep/2017-otp-rep-PE-Ukraine_ENG.pdf",
+              "rel": "off"
+            },
+            {
+              "src": "The Moscow Times, 17/04/2014",
+              "src_en": "The Moscow Times, 17/04/2014",
+              "url": "https://www.themoscowtimes.com/2014/04/17/putin-says-russian-forces-were-deployed-to-crimea-a34107",
+              "rel": "press"
+            }
+          ]
+        },
+        {
+          "date": "2014-04-13",
+          "h": "Donbass : Kyiv annonce une opération militaire, après des prises de bâtiments",
+          "h_en": "Donbas: Kyiv announces a military operation, after buildings are seized",
+          "t": "L'ONU décrit des groupes armés organisés qui occupent des bâtiments publics dans l'est, puis l'opération « antiterroriste » annoncée par Kyiv le 13 avril. La Cour européenne des droits de l'homme juge que la Russie contrôlait effectivement les zones séparatistes à partir du 11 mai 2014.",
+          "t_en": "The UN describes organised armed groups occupying public buildings in the east, then the “counter-terrorist” operation announced by Kyiv on 13 April. The European Court of Human Rights found that Russia had effective control over separatist-held areas from 11 May 2014.",
+          "srcs": [
+            {
+              "src": "ONU, Haut-Commissariat aux droits de l'homme, 15/05/2014 (en anglais)",
+              "src_en": "UN Human Rights Office, 15/05/2014",
+              "url": "https://www.eu.dk/samling/20131/almdel/EUU/bilag/472/1374688.pdf",
+              "rel": "off"
+            },
+            {
+              "src": "CEDH, aperçu 2025",
+              "src_en": "ECHR, 2025 overview (in French)",
+              "url": "https://www.echr.coe.int/documents/d/echr/overview-2025-fra",
+              "rel": "off"
+            }
+          ]
+        },
+        {
+          "date": "2022-02-24",
+          "h": "Invasion à grande échelle : une décision annoncée par Moscou",
+          "h_en": "Full-scale invasion: a decision announced by Moscow",
+          "t": "Vladimir Poutine annonce avoir pris la décision de mener une « opération militaire spéciale ». La Russie invoque la légitime défense devant l'ONU. Le 2 mars, l'Assemblée générale déplore « l'agression commise par la Fédération de Russie contre l'Ukraine », par 141 voix contre 5 et 35 abstentions.",
+          "t_en": "Vladimir Putin announced that he had decided to conduct a “special military operation”. Russia invoked self-defence before the UN. On 2 March, the General Assembly deplored “the aggression by the Russian Federation against Ukraine”, by 141 votes to 5, with 35 abstentions.",
+          "srcs": [
+            {
+              "src": "Lettre de la Russie à l'ONU, S/2022/154 (en russe)",
+              "src_en": "Russia's letter to the UN, S/2022/154 (in Russian)",
+              "url": "https://digitallibrary.un.org/record/3959647/files/S_2022_154-RU.pdf",
+              "rel": "off"
+            },
+            {
+              "src": "ONU, résolution ES-11/1",
+              "src_en": "UN, resolution ES-11/1 (in French)",
+              "url": "https://digitallibrary.un.org/record/3965290/files/A_RES_ES-11_1-FR.pdf",
+              "rel": "off"
+            }
+          ]
+        },
+        {
+          "date": "2022-03-16",
+          "h": "Le « génocide » invoqué par Moscou : pas de preuve à ce stade, selon la Cour",
+          "h_en": "The “genocide” alleged by Moscow: no evidence at this stage, says the Court",
+          "t": "La Cour internationale de Justice indique qu'à ce stade de la procédure, elle « ne dispose pas d'éléments de preuve étayant l'allégation » russe d'un génocide en Ukraine. Elle ordonne à la Russie de suspendre ses opérations militaires, par 13 voix contre 2.",
+          "t_en": "The International Court of Justice states that, at this stage of the proceedings, it is “not in possession of evidence substantiating the allegation” by Russia of genocide in Ukraine. It orders Russia to suspend its military operations, by 13 votes to 2.",
+          "srcs": [
+            {
+              "src": "CIJ, ordonnance du 16/03/2022, § 59 et 86",
+              "src_en": "ICJ, order of 16/03/2022, paras 59 and 86",
+              "url": "https://api.icj-cij.org/sites/default/files/case-related/182/182-20220316-ord-01-00-bi.pdf",
+              "rel": "off"
+            }
+          ]
+        }
+      ],
+      "exact": {
+        "t": "La guerre n'a pas débuté en 2022. Dans le Donbass, l'ONU estime à 14 200 à 14 400 le nombre de tués entre avril 2014 et fin 2021, tous camps confondus, dont au moins 3 404 civils. En 2021, elle recense 25 civils tués.",
+        "t_en": "The war did not begin in 2022. In the Donbas, the UN puts the number of people killed between April 2014 and the end of 2021 at 14,200 to 14,400 on all sides, including at least 3,404 civilians. In 2021, it recorded 25 civilians killed.",
+        "srcs": [
+          {
+            "src": "ONU, bilan au 31/12/2021 (en anglais)",
+            "src_en": "UN, toll as of 31/12/2021",
+            "url": "https://ukraine.un.org/en/download/96187/168060",
+            "rel": "off"
+          }
+        ]
+      },
+      "inconnu": [
+        {
+          "t": "Qui a rompu le cessez-le-feu juste avant l'invasion : l'OSCE compte 2 158 violations dans la région de Donetsk entre les soirs du 18 et du 20 février 2022, sans désigner de responsable.",
+          "t_en": "Who broke the ceasefire just before the invasion: the OSCE recorded 2,158 violations in Donetsk region between the evenings of 18 and 20 February 2022, without naming who was responsible.",
+          "srcs": [
+            {
+              "src": "OSCE, 21/02/2022 (en anglais)",
+              "src_en": "OSCE, 21/02/2022",
+              "url": "https://www.osce.org/files/2022-02-20-21%20Daily%20Report_ENG.pdf",
+              "rel": "off"
+            }
+          ]
+        },
+        {
+          "t": "Ce que dira la justice sur le crime d'agression : le tribunal spécial prévu pour en juger ne fonctionne pas encore.",
+          "t_en": "What the courts will say on the crime of aggression: the special tribunal planned to try it is not operating yet.",
+          "srcs": [
+            {
+              "src": "Conseil de l'Europe, 22/09/2026 (en anglais)",
+              "src_en": "Council of Europe, 22/09/2026",
+              "url": "https://www.coe.int/en/web/special-tribunal-ukraine/frequently-asked-questions",
+              "rel": "off"
+            }
+          ]
+        },
+        {
+          "t": "La décision finale de la CIJ sur l'allégation de génocide : l'affaire est en cours.",
+          "t_en": "The ICJ's final decision on the genocide allegation: the case is pending.",
+          "srcs": [
+            {
+              "src": "CIJ, affaire 182",
+              "src_en": "ICJ, case 182",
+              "url": "https://icj-cij.org/case/182",
+              "rel": "off"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "missile-pologne",
+      "verif": "2026-12-26",
+      "dossier": "guerre-ukraine",
+      "verdict": "faux",
+      "title": "Le missile tombé en Pologne n'était pas ukrainien",
+      "title_en": "The missile that fell in Poland was not Ukrainian",
+      "text": "L'enquête polonaise conclut à un missile ukrainien, probablement tiré pour intercepter une attaque russe. L'expertise reste classifiée et Kyiv n'a pas confirmé.",
+      "text_en": "The Polish investigation concluded that the missile was Ukrainian, probably launched to intercept a Russian attack. The expert report remains classified and Kyiv has not confirmed it.",
+      "cit": {
+        "t": "я не сумніваюсь, що це була не наша ракета",
+        "lang": "uk",
+        "fr": "Je ne doute pas que ce n'était pas notre missile",
+        "en": "I have no doubt that it was not our missile",
+        "who": "Volodymyr Zelensky, président de l'Ukraine",
+        "who_en": "Volodymyr Zelenskyy, President of Ukraine",
+        "date": "2022-11-16",
+        "src": "Ukrinform (en ukrainien)",
+        "src_en": "Ukrinform (in Ukrainian)",
+        "url": "https://www.ukrinform.ua/rubric-ato/3616015-zelenskij-pro-vibuh-u-polsi-ne-sumnivaus-so-ce-bula-nasa-raketa.html"
+      },
+      "plus": [
+        {
+          "b": "Le contexte.",
+          "b_en": "The context.",
+          "t": "La veille, une explosion a tué deux personnes à Przewodów, un village polonais proche de la frontière ukrainienne.",
+          "t_en": "The day before, an explosion had killed two people in Przewodów, a Polish village near the Ukrainian border."
+        },
+        {
+          "b": "Nuancé dès le lendemain.",
+          "b_en": "Qualified the next day.",
+          "t": "Le 17 novembre 2022, il déclare ne pas savoir ce qui s'est passé : « Nous ne le savons pas avec certitude » (en anglais : “We don't know for sure”, traduit par Kriseis).",
+          "t_en": "On 17 November 2022, he said he did not know what had happened: “We don't know for sure.”",
+          "srcs": [
+            {
+              "src": "Présidence ukrainienne (en anglais)",
+              "src_en": "President of Ukraine",
+              "url": "https://www.president.gov.ua/en/news/ukrayinska-storona-doluchitsya-do-roboti-spilnoyi-mizhnarodn-79209",
+              "rel": "off"
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "date": "2022-11-16",
+          "h": "L'OTAN : probablement un missile de défense ukrainien",
+          "h_en": "NATO: probably a Ukrainian air defence missile",
+          "t": "Son secrétaire général, Jens Stoltenberg, juge l'incident « probablement causé par un missile de défense aérienne ukrainien » et ne voit aucun signe d'attaque délibérée. Il ajoute que ce n'est pas la faute de l'Ukraine et que la Russie porte la responsabilité ultime.",
+          "t_en": "Secretary General Jens Stoltenberg said the incident was “likely caused by a Ukrainian air defence missile” and saw no indication of a deliberate attack. He added that this was not Ukraine's fault and that Russia bore ultimate responsibility.",
+          "srcs": [
+            {
+              "src": "OTAN, conférence de presse du 16/11/2022 (en anglais)",
+              "src_en": "NATO press conference, 16/11/2022",
+              "url": "https://www.nato.int/en/news-and-events/events/transcripts/2022/11/16/press-conference",
+              "rel": "off"
+            }
+          ]
+        },
+        {
+          "date": "2023-09-28",
+          "h": "La Pologne : une expertise « sans équivoque »",
+          "h_en": "Poland: an “unequivocal” expert opinion",
+          "t": "Le ministre de la Justice, Zbigniew Ziobro, annonce que l'enquête des procureurs polonais aboutit à un avis sans équivoque : le missile était ukrainien. Il regrette l'absence de coopération de Kyiv.",
+          "t_en": "Justice Minister Zbigniew Ziobro announced that the Polish prosecutors' investigation had led to an unequivocal opinion: the missile was Ukrainian. He regretted Kyiv's lack of cooperation.",
+          "srcs": [
+            {
+              "src": "The Moscow Times, 28/09/2023 (en anglais)",
+              "src_en": "The Moscow Times, 28/09/2023",
+              "url": "https://www.themoscowtimes.com/2023/09/28/poland-says-missile-that-killed-2-in-2022-was-ukrainian-a82600",
+              "rel": "press"
+            },
+            {
+              "src": "Ukraïnska Pravda, 28/09/2023 (en anglais)",
+              "src_en": "Ukrainska Pravda, 28/09/2023",
+              "url": "https://www.pravda.com.ua/eng/news/2023/09/28/7421824",
+              "rel": "press"
+            }
+          ]
+        },
+        {
+          "date": "2024-01-23",
+          "h": "L'enquête est suspendue",
+          "h_en": "The investigation is suspended",
+          "t": "Le parquet national polonais la suspend, faute de réponse de l'Ukraine à ses demandes d'entraide judiciaire. Elle l'était toujours en octobre 2026.",
+          "t_en": "Poland's National Prosecutor's Office suspended it for lack of a Ukrainian response to its requests for legal assistance. It was still suspended in October 2026.",
+          "srcs": [
+            {
+              "src": "TVN24 (en polonais)",
+              "src_en": "TVN24 (in Polish)",
+              "url": "https://tvn24.pl/lublin/przewodow-prokuratura-zawiesila-sledztwo-ws-wybuchu-rakiety-w-przewodowie-st7736699",
+              "rel": "press"
+            },
+            {
+              "src": "Rzeczpospolita, 23/10/2026 (en polonais)",
+              "src_en": "Rzeczpospolita, 23/10/2026 (in Polish)",
+              "url": "https://www.rp.pl/konflikty-zbrojne/art45384281-wybuch-rakiety-w-przewodowie-ukraina-milczy-w-sprawie-zapytan-polskiej-prokuratury",
+              "rel": "press"
+            }
+          ]
+        }
+      ],
+      "exact": {
+        "t": "Rien n'indique une attaque délibérée contre la Pologne, selon l'OTAN. Le missile est tombé pendant une vague de frappes russes contre l'Ukraine.",
+        "t_en": "Nothing indicates a deliberate attack on Poland, according to NATO. The missile fell during a wave of Russian strikes on Ukraine.",
+        "srcs": [
+          {
+            "src": "OTAN, conférence de presse du 16/11/2022 (en anglais)",
+            "src_en": "NATO press conference, 16/11/2022",
+            "url": "https://www.nato.int/en/news-and-events/events/transcripts/2022/11/16/press-conference",
+            "rel": "off"
+          }
+        ]
+      },
+      "inconnu": [
+        {
+          "t": "Qui a tiré le missile et pourquoi il a fini sa course en Pologne : sans données de Kyiv, l'enquête ne peut pas l'établir.",
+          "t_en": "Who fired the missile and why it ended up in Poland: without data from Kyiv, the investigation cannot establish it.",
+          "srcs": [
+            {
+              "src": "Rzeczpospolita, 23/10/2026 (en polonais)",
+              "src_en": "Rzeczpospolita, 23/10/2026 (in Polish)",
+              "url": "https://www.rp.pl/konflikty-zbrojne/art45384281-wybuch-rakiety-w-przewodowie-ukraina-milczy-w-sprawie-zapytan-polskiej-prokuratury",
+              "rel": "press"
+            }
+          ]
+        },
+        {
+          "t": "Le détail de l'expertise polonaise : elle est classifiée.",
+          "t_en": "The details of the Polish expert report: it is classified.",
+          "srcs": [
+            {
+              "src": "Rzeczpospolita, 23/10/2026 (en polonais)",
+              "src_en": "Rzeczpospolita, 23/10/2026 (in Polish)",
+              "url": "https://www.rp.pl/konflikty-zbrojne/art45384281-wybuch-rakiety-w-przewodowie-ukraina-milczy-w-sprawie-zapytan-polskiej-prokuratury",
+              "rel": "press"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "promesse-otan",
+      "verif": "2026-12-26",
+      "dossier": "guerre-ukraine",
+      "verdict": "trompeur",
+      "title": "L'OTAN avait promis de ne pas s'élargir à l'Est",
+      "title_en": "NATO had promised not to expand eastward",
+      "text": "Des assurances orales ont bien été données en 1990, pendant les négociations sur l'Allemagne. Mais le traité signé cette année-là ne contient aucun engagement à ne pas élargir l'Alliance.",
+      "text_en": "Oral assurances were indeed given in 1990, during the negotiations on Germany. But the treaty signed that year contains no commitment not to enlarge the Alliance.",
+      "cit": {
+        "t": "Данные нам обещания по нерасширению НАТО игнорируются",
+        "lang": "ru",
+        "fr": "Les promesses qui nous ont été faites de ne pas élargir l'OTAN sont ignorées",
+        "en": "The promises made to us not to expand NATO are being ignored",
+        "who": "Vladimir Poutine, président de la Russie",
+        "who_en": "Vladimir Putin, President of Russia",
+        "date": "2025-12-19",
+        "src": "Meduza (en russe)",
+        "src_en": "Meduza (in Russian)",
+        "url": "https://meduza.io/feature/2025/12/19/chtoby-ne-bylo-voyny-k-nam-nado-otnositsya-s-uvazheniem-inoagentov-nikto-ne-sazhaet-internet-otklyuchayut-iz-za-dronov"
+      },
+      "facts": [
+        {
+          "date": "1990-02-09",
+          "h": "Une assurance orale américaine, à propos de l'Allemagne",
+          "h_en": "An oral US assurance, about Germany",
+          "t": "Devant Mikhaïl Gorbatchev, le secrétaire d'État américain James Baker évoque une OTAN qui ne s'étendrait pas « d'un pouce vers l'est » si les États-Unis restaient présents dans une Allemagne membre de l'Alliance.",
+          "t_en": "Speaking to Mikhail Gorbachev, US Secretary of State James Baker described a NATO that would not extend “one inch to the east” if the United States kept a presence in a Germany that was part of the Alliance.",
+          "srcs": [
+            {
+              "src": "Compte rendu américain, National Security Archive (en anglais)",
+              "src_en": "US memorandum, National Security Archive",
+              "url": "https://nsarchive.gwu.edu/media/16116/ocr",
+              "rel": "off"
+            }
+          ]
+        },
+        {
+          "date": "1990-09-12",
+          "h": "Le traité sur l'Allemagne ne dit rien de l'élargissement",
+          "h_en": "The treaty on Germany says nothing about enlargement",
+          "t": "Il interdit les forces étrangères et les armes nucléaires sur le territoire de l'ex-Allemagne de l'Est. Il ne mentionne ni l'OTAN ni son élargissement.",
+          "t_en": "It bars foreign forces and nuclear weapons from the territory of the former East Germany. It mentions neither NATO nor its enlargement.",
+          "srcs": [
+            {
+              "src": "Traité « 2+4 », article 5 (en anglais)",
+              "src_en": "“Two Plus Four” Treaty, article 5",
+              "url": "https://treaties.fcdo.gov.uk/data/Library2/pdf/1991-TS0088.pdf",
+              "rel": "off"
+            }
+          ]
+        },
+        {
+          "date": "1997-05-27",
+          "h": "La Russie signe un texte sur le libre choix des États",
+          "h_en": "Russia signs a text on states' freedom of choice",
+          "t": "L'Acte fondateur OTAN-Russie reconnaît aux États le droit de « choisir les moyens d'assurer leur sécurité ». Il évoque de « nouveaux membres » de l'Alliance.",
+          "t_en": "The NATO-Russia Founding Act recognises the right of states to choose how to ensure their own security. It refers to new members of the Alliance.",
+          "srcs": [
+            {
+              "src": "OTAN, Acte fondateur",
+              "src_en": "NATO, Founding Act (in French)",
+              "url": "https://www.nato.int/cps/fr/natolive/official_texts_25470.htm",
+              "rel": "off"
+            }
+          ]
+        },
+        {
+          "date": "2014-10-16",
+          "h": "Gorbatchev : le sujet n'a pas été discuté",
+          "h_en": "Gorbachev: the subject was not discussed",
+          "t": "L'ancien dirigeant soviétique affirme que l'élargissement de l'OTAN n'a « pas du tout » été discuté à l'époque. Il y voit pourtant une violation de l'esprit des assurances reçues en 1990.",
+          "t_en": "The former Soviet leader said NATO enlargement was “not discussed at all” at the time. He nonetheless saw it as a violation of the spirit of the assurances received in 1990.",
+          "srcs": [
+            {
+              "src": "Russia Beyond (en anglais)",
+              "src_en": "Russia Beyond",
+              "url": "https://www.rbth.com/international/2014/10/16/mikhail_gorbachev_i_am_against_all_walls_40673.html",
+              "rel": "press"
+            }
+          ]
+        }
+      ],
+      "exact": {
+        "t": "Des responsables occidentaux ont tenu des propos rassurants en 1990. Le ministre ouest-allemand Hans-Dietrich Genscher a dit à son homologue soviétique que l'OTAN ne s'élargirait pas à l'Est.",
+        "t_en": "Western officials did make reassuring statements in 1990. West German Foreign Minister Hans-Dietrich Genscher told his Soviet counterpart that NATO would not expand to the East.",
+        "srcs": [
+          {
+            "src": "Bruno Tertrais, Vie publique",
+            "src_en": "Bruno Tertrais, Vie publique (in French)",
+            "url": "https://www.vie-publique.fr/parole-dexpert/284591-la-russie-face-lelargissement-de-lotan-par-bruno-tertrais",
+            "rel": "analyse"
+          }
+        ]
+      },
+      "inconnu": [
+        {
+          "t": "La portée exacte des propos de 1990 : des chercheurs y voient un engagement, d'autres une remarque limitée à l'Allemagne de l'Est.",
+          "t_en": "The exact scope of the 1990 statements: some scholars see a pledge, others a remark limited to East Germany.",
+          "srcs": [
+            {
+              "src": "Steven Pifer, Just Security, 07/01/2026 (en anglais)",
+              "src_en": "Steven Pifer, Just Security, 07/01/2026",
+              "url": "https://www.justsecurity.org/128151/nato-promise-enlarge-putin/",
+              "rel": "analyse"
+            }
+          ]
         }
       ]
     }

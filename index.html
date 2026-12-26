@@ -318,6 +318,27 @@
   .voeux strong{font:600 13px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ochre);margin-right:8px}
   .voeux .s{color:var(--muted)}
   .voeux a{color:var(--cyan)}
+  /* ---- Rappel des faits (validé par JP le 26/12/2026) ---- */
+  .constat{display:inline-block;border:1px solid;padding:0 9px;margin-right:8px;font-weight:700;white-space:nowrap}
+  .c-faux{color:var(--red)}.c-trompeur{color:var(--ochre)}.c-inverifiable{color:#a9bcc7}.c-exact{color:var(--green)}
+  .rf-somm{list-style:none;margin:0 0 14px;padding:0;background:var(--panel);border:1px solid var(--cyan-d)}
+  .rf-somm li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 16px;border-bottom:1px solid var(--cyan-d)}
+  .rf-somm li:last-child{border-bottom:0}
+  .rf-somm .constat{margin:0}
+  .rf-legende{display:flex;flex-wrap:wrap;gap:6px 20px;margin:0 0 30px;font-size:14px;color:#a9bcc7}
+  .rf{margin:0 0 54px;scroll-margin-top:16px}
+  .rf-top{padding:16px 18px;margin:0}
+  .rf-top h2{margin:0 0 12px;color:#fff;font:600 26px/1.25 var(--sans);text-transform:none;letter-spacing:0}
+  .rf-top .rf-constat{font-size:18px;line-height:1.45;color:#fff;max-width:820px}
+  .rf-top .meta{margin-top:10px;font-size:14px}
+  .rf-plus{margin:12px 0 0}
+  .rf-plus b{color:#fff}
+  .rf .timeline h3{color:#fff;font:700 17.5px/1.3 var(--sans);text-transform:none;letter-spacing:0;margin:2px 0 4px}
+  .rf aside{padding-top:30px}
+  .rf aside li{margin-bottom:9px}
+  .rf aside p.src{margin-top:8px;font-size:13px}
+  .rf a{overflow-wrap:anywhere}
+  @media (max-width:760px){.rf aside{padding-top:0}}
   html:lang(fr) [data-lang="en"], html:lang(en) [data-lang="fr"]{display:none!important}
 </style>
 </head>
@@ -331,6 +352,7 @@
     <nav aria-label="Navigation">
       <button data-go="dossiers" data-i18n="nav_dossiers">Dossiers suivis</button>
       <button data-go="chrono" data-i18n="nav_chrono">Chronologie</button>
+      <button data-go="rappels" data-i18n="nav_rappels">Rappel des faits</button>
       <button data-go="doctrine" data-i18n="nav_doctrine">Doctrine</button>
       <button data-go="sources" data-i18n="nav_sources">Sources</button>
       <button data-go="methode" data-i18n="nav_methode">Méthode</button>
@@ -419,6 +441,13 @@
     <p class="compte" id="c-compte" role="status"></p>
     <p class="compte" id="c-doctrine" hidden></p>
     <div class="scroll"><table class="stack"><thead><tr><th data-i18n="th_date">Date</th><th data-i18n="th_dossier">Dossier</th><th data-i18n="th_fait">Fait</th><th data-i18n="th_source">Source</th></tr></thead><tbody id="chrono-body"></tbody></table></div>
+  </section>
+
+  <!-- Rappel des faits (validé par JP le 26/12/2026) : données dans data.js, clé rappels -->
+  <section id="v-rappels" hidden>
+    <h1 data-i18n="nav_rappels">Rappel des faits</h1>
+    <p class="lead" data-i18n="lead_rappels">Des affirmations très diffusées, confrontées aux textes et aux dates. Kriseis vérifie les déclarations de tous les camps.</p>
+    <div id="rappels-list"></div>
   </section>
 
   <section id="v-doctrine" hidden>
@@ -523,7 +552,7 @@
 <noscript><p class="wrap" style="color:#ffb627">Ce site a besoin de JavaScript pour afficher les dossiers. / This site needs JavaScript to display the files.</p></noscript>
 
 
-<script src="data.js?v=20261226c"></script>
+<script src="data.js?v=20261226d"></script>
 <script src="carte-fond.js?v=20261210a"></script>
 <script>
 const DATA = window.KRISEIS;
@@ -536,7 +565,9 @@ const byDate = (a,b) => b.date.localeCompare(a.date);
 
 // ================= Langue =================
 const I18N = {
-  fr:{tagline:"// veille européenne", nav_dossiers:"Dossiers suivis", nav_chrono:"Chronologie", nav_sources:"Sources", nav_doctrine:"Doctrine", h_track:"Suivi en temps réel", lead_doctrine:"Les textes de référence des États, des institutions et des centres de recherche, pour travailler les sujets de fond. Une fiche par texte : ce qu'il faut retenir et le lien vers l'original.", d_read:"Lire le texte original →", d_linked:"Dossiers liés", nav_methode:"Méthode", nav_apropos:"À propos", nav_acces:"Accès",
+  fr:{tagline:"// veille européenne", nav_rappels:"Rappel des faits", lead_rappels:"Des affirmations très diffusées, confrontées aux textes et aux dates. Kriseis vérifie les déclarations de tous les camps.",
+      rf_dit:"Ce qui est affirmé", rf_faits:"Ce que disent les sources", rf_exact:"Ce qui est exact", rf_inconnu:"Ce qu'on ne sait pas", rf_dossier:"Dossier :", rf_verif:"vérifié le",
+      v_faux:"Faux", v_trompeur:"Trompeur", v_inverifiable:"Invérifiable", v_exact:"Exact", vd_faux:"contredit par les sources", vd_trompeur:"une part de vrai, une conclusion fausse", vd_inverifiable:"rien ne permet de trancher", vd_exact:"confirmé par les sources", nav_dossiers:"Dossiers suivis", nav_chrono:"Chronologie", nav_sources:"Sources", nav_doctrine:"Doctrine", h_track:"Suivi en temps réel", lead_doctrine:"Les textes de référence des États, des institutions et des centres de recherche, pour travailler les sujets de fond. Une fiche par texte : ce qu'il faut retenir et le lien vers l'original.", d_read:"Lire le texte original →", d_linked:"Dossiers liés", nav_methode:"Méthode", nav_apropos:"À propos", nav_acces:"Accès",
       h_situation:"Situation Europe", lead_home:"Les dossiers qui engagent les Européens, suivis dans la durée : ce qui a changé, l'historique daté et les sources. Les plus récents d'abord.",
       h_map:"Carte des dossiers", lead_map:"Carte mise à jour chaque jour. Chaque dossier a son point, placé sur un lieu qui le symbolise (celui des menaces hybrides suit le dernier incident) ; quelques lieux à suivre ont leur propre point. Points clignotants : nouveautés de la dernière mise à jour. Cliquez pour ouvrir le dossier.", m_none:"Aucun dossier à afficher.",
       mnote:"Fond Natural Earth (domaine public). Frontières selon le droit international : Crimée rattachée à l'Ukraine.", h_dossiers:"Dossiers suivis",
@@ -553,7 +584,9 @@ const I18N = {
       m_legend:"LÉGENDE", m_panel:"DOSSIERS // CLIQUER POUR AFFICHER", m_dev:"DÉVELOPPEMENTS →", m_dev_card:"Développements →", m_hud:"THÉÂTRE : EUROPE // SOURCES OUVERTES",
       m_credit:"KRISEIS // FAITS SOURCÉS AU {d} // FOND NATURAL EARTH", m_err:"La carte n'a pas pu être chargée.", m_aria:"Carte thématique des dossiers européens", m_leg_card:"Légende",
       lang_btn:"EN", lang_aria:"Switch to English", title:"Kriseis — veille européenne : suivi et prospective"},
-  en:{tagline:"// European watch", nav_dossiers:"Tracked files", nav_chrono:"Timeline", nav_sources:"Sources", nav_doctrine:"Doctrine", h_track:"Live tracking", lead_doctrine:"Reference texts from states, institutions and research centres, for in-depth work. One sheet per text: key points and a link to the original.", d_read:"Read the original →", d_linked:"Related files", nav_methode:"Method", nav_apropos:"About", nav_acces:"Access",
+  en:{tagline:"// European watch", nav_rappels:"Fact check", lead_rappels:"Widely circulated claims, set against texts and dates. Kriseis checks statements from all sides.",
+      rf_dit:"What is claimed", rf_faits:"What the sources say", rf_exact:"What is true", rf_inconnu:"What is not known", rf_dossier:"File:", rf_verif:"checked on",
+      v_faux:"False", v_trompeur:"Misleading", v_inverifiable:"Unverifiable", v_exact:"True", vd_faux:"contradicted by the sources", vd_trompeur:"partly true, wrong conclusion", vd_inverifiable:"nothing allows a conclusion", vd_exact:"confirmed by the sources", nav_dossiers:"Tracked files", nav_chrono:"Timeline", nav_sources:"Sources", nav_doctrine:"Doctrine", h_track:"Live tracking", lead_doctrine:"Reference texts from states, institutions and research centres, for in-depth work. One sheet per text: key points and a link to the original.", d_read:"Read the original →", d_linked:"Related files", nav_methode:"Method", nav_apropos:"About", nav_acces:"Access",
       h_situation:"Europe situation", lead_home:"The files that matter to Europeans, tracked over time: what has changed, dated history and sources. Most recent first.",
       h_map:"Map of the files", lead_map:"Map updated daily. Each file has its own point, placed on a location that stands for it (the hybrid threats point follows the latest incident); a few places to watch have their own point. Blinking points: new in the latest update. Click to open the file.", m_none:"No file to display.",
       mnote:"Natural Earth base map (public domain). Borders according to international law: Crimea shown as part of Ukraine.", h_dossiers:"Tracked files",
@@ -632,6 +665,24 @@ function renderChrono(){
 }
 function ouvrirRecherche(){ show("chrono"); history.replaceState(null,"","#chrono"); $("q").focus(); }
 
+// Rappel des faits : sommaire, légende des constats, puis une fiche par affirmation.
+function renderRappels(){
+  const srcs = x => (x.srcs||[]).map(s=>srcHtml({...s, src:L(s,"src")})).join(" · ");
+  const constat = v => `<b class="constat c-${v}">${t("v_"+v)}</b>`;
+  const rs = DATA.rappels||[];
+  $("rappels-list").innerHTML =
+    `<ul class="rf-somm">${rs.map(x=>`<li><a href="#rappel-${x.id}">${esc(guill(L(x,"title"),LANG))}</a>${constat(x.verdict)}</li>`).join("")}</ul>`+
+    `<p class="rf-legende">${["faux","trompeur","inverifiable","exact"].map(v=>`<span>${constat(v)}${t("vd_"+v)}</span>`).join("")}</p>`+
+    rs.map(x=>{
+      const d = DATA.dossiers.find(dd=>dd.id===x.dossier);
+      return `<article class="rf" id="rappel-${x.id}"><div class="box rf-top"><h2>${esc(guill(L(x,"title"),LANG))}</h2><p class="rf-constat">${constat(x.verdict)}${esc(L(x,"text"))}</p>`+
+        `<p class="meta">${d?`${typo(t("rf_dossier"))} <a href="#${d.id}">${esc(L(d,"title"))}</a> · `:""}${t("rf_verif")} ${fmt(x.verif)}</p></div>`+
+        `<div class="cols"><div><h2>${t("rf_dit")}</h2>${citHtml(x)}${(x.plus||[]).map(p=>`<p class="rf-plus"><b>${esc(L(p,"b"))}</b> ${esc(L(p,"t"))} ${srcs(p)}</p>`).join("")}`+
+        `<h2>${t("rf_faits")}</h2><ol class="timeline">${x.facts.map(f=>`<li><div class="date">${fmt(f.date)}</div><h3>${esc(L(f,"h"))}</h3><div>${esc(L(f,"t"))}</div><div class="src">${srcs(f)}</div></li>`).join("")}</ol></div>`+
+        `<aside><div class="box"><h3>${t("rf_exact")}</h3><p>${esc(L(x.exact,"t"))}</p><p class="src">${srcs(x.exact)}</p></div>`+
+        `<div class="box"><h3>${t("rf_inconnu")}</h3><ul>${x.inconnu.map(u=>`<li>${esc(L(u,"t"))} <span class="src">${srcs(u)}</span></li>`).join("")}</ul></div></aside></div></article>`;
+    }).join("");
+}
 function renderDoctrine(){
   const box = $("doctrine-list"); if(!box || !DATA.doctrine) return;
   box.innerHTML = [...DATA.doctrine].sort((a,b)=>b.date.localeCompare(a.date)).map(x=>{
@@ -669,6 +720,7 @@ function renderTexts(){
   $("updated").textContent = t("updated") + fmt(DATA.updated);
   $("copie").textContent = t("copie").replace("{d}", fmt(DATA.updated)); $("copie").hidden = !window.KRISEIS_COPIE;
   renderDoctrine();
+  renderRappels();
   $("voeux").hidden = new Date() >= new Date(2027,0,7); // vœux masqués à partir du 7 janvier 2027 (heure locale du visiteur)
   renderChiffres();
   renderEssentiel();
@@ -981,10 +1033,12 @@ document.addEventListener("click", e=>{
   const g = e.target.closest("[data-go]"); if(g){ e.preventDefault(); show(g.dataset.go); history.replaceState(null,"",g.dataset.go==="dossiers"?location.pathname+location.search:"#"+g.dataset.go); return; }
   const c = e.target.closest("[data-dossier]"); if(c){ openDossier(c.dataset.dossier); }
 });
-const VIEWS = ["chrono","doctrine","sources","methode","apropos","legal"]; // "acces" à rajouter au lancement de l'offre e-mail
+const VIEWS = ["chrono","rappels","doctrine","sources","methode","apropos","legal"]; // "acces" à rajouter au lancement de l'offre e-mail
 function route(){
   const h = location.hash.slice(1);
-  if (h && DATA.dossiers.some(d=>d.id===h)) openDossier(h); else if (VIEWS.includes(h)) show(h); else show("dossiers");
+  if (h && DATA.dossiers.some(d=>d.id===h)) openDossier(h); else if (VIEWS.includes(h)) show(h);
+  else if (h.startsWith("rappel-")) { show("rappels"); const f = $(h); if (f) f.scrollIntoView(); } // lien direct vers une fiche
+  else show("dossiers");
 }
 window.addEventListener("hashchange", route);
 route();
