@@ -12,6 +12,7 @@ const SITE = "https://kriseis.eu";
 const ctx = { window: {} };
 vm.runInNewContext(fs.readFileSync(path.join(RACINE, "data.js"), "utf8"), ctx);
 const K = ctx.window.KRISEIS;
+const ARTICLES = require(path.join(RACINE, "articles.js"));
 
 const MOIS = ["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"];
 const esc = s => String(s == null ? "" : s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
@@ -23,20 +24,13 @@ const source = x => x.url
   ? `<span class="src">Source : <a href="${esc(x.url)}" rel="noopener" target="_blank">${esc(x.src || x.url)}</a>${x.rel ? ` <span class="rel r-${esc(x.rel)}">${esc(REL[x.rel] || x.rel)}</span>` : ""}</span>`
   : (x.src ? `<span class="src">Source : ${esc(x.src)}</span>` : "");
 
-function page(d) {
-  const url = `${SITE}/dossiers/${d.id}/`;
-  const chg = Array.isArray(d.change) ? d.change : (d.change ? [d.change] : []);
-  const desc = coupe(chg.join(" "), 155);
-  const today = K.updated;
-  const evts = (d.events || []).slice().sort((a,b) => (b.date||"").localeCompare(a.date||""));
-  const ech = [...(d.echeances || []), ...(K.agenda || []).filter(a => a.dossier === d.id)]
-    .filter(e => !e.d || (e.d2 || e.d) >= today)
-    .sort((a,b) => (a.d || "9999").localeCompare(b.d || "9999"));
+// Habillage commun aux pages de dossier et aux articles.
+function coquille({ title, url, desc, date, fichier }, corps) {
   const ld = {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": d.title, "url": url, "inLanguage": "fr", "description": desc,
-    "dateModified": d.updated || K.updated,
+    "name": title, "url": url, "inLanguage": "fr", "description": desc,
+    "dateModified": date,
     "isPartOf": { "@id": `${SITE}/#site` },
     "publisher": { "@id": `${SITE}/#organisation` }
   };
@@ -45,8 +39,8 @@ function page(d) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- Page générée par outils/pages-dossiers.js à partir de data.js : ne pas modifier à la main. -->
-<title>${esc(d.title)} — Kriseis</title>
+<!-- Page générée par outils/pages-dossiers.js à partir de ${fichier} : ne pas modifier à la main. -->
+<title>${esc(title)} — Kriseis</title>
 <meta name="description" content="${esc(desc)}">
 <meta name="theme-color" content="#0a1a2e">
 <meta name="color-scheme" content="dark">
@@ -57,7 +51,7 @@ function page(d) {
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Kriseis">
 <meta property="og:url" content="${url}">
-<meta property="og:title" content="${esc(d.title)} — Kriseis">
+<meta property="og:title" content="${esc(title)} — Kriseis">
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:image" content="${SITE}/partage.jpg">
 <meta property="og:image:width" content="1200">
@@ -65,7 +59,7 @@ function page(d) {
 <meta property="og:locale" content="fr_FR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@KRISEISEU">
-<meta name="twitter:title" content="${esc(d.title)} — Kriseis">
+<meta name="twitter:title" content="${esc(title)} — Kriseis">
 <meta name="twitter:description" content="${esc(desc)}">
 <meta name="twitter:image" content="${SITE}/partage.jpg">
 <script type="application/ld+json">
@@ -98,15 +92,35 @@ ul.watch li{margin-bottom:6px}
 .r-off{color:var(--green);border-color:rgba(62,224,143,.4)}.r-press{color:var(--cyan);border-color:var(--cyan-d)}
 .r-analyse{color:#b9a7ff;border-color:rgba(185,167,255,.4)}.r-claim{color:var(--red);border-color:rgba(255,75,62,.4)}
 .btn{display:inline-block;font:13px var(--mono);letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--cyan);padding:8px 14px;text-decoration:none;margin-top:8px}
+.article{border:1px solid var(--cyan-d);padding:10px 14px;margin:16px 0}.article a{font-weight:700}
+.pos{list-style:none;margin:0;padding:0}.pos li{padding:0 0 16px}.pos b{color:#fff}.pos .parti{color:#93a9b6}
 footer{border-top:1px solid var(--cyan-d);padding:18px 0 30px;font-size:14px;color:var(--muted)}
 </style>
 </head>
 <body>
 <header><div class="wrap"><a class="brand" href="/">KRISEIS<span>// veille européenne</span></a></div></header>
 <main class="wrap">
-  <p class="meta"><a href="/">Tous les dossiers</a> · <span class="tag st-${esc(d.status)}">${esc(STATUT[d.status] || d.status)}</span> · Suivi depuis le ${dateFr(d.since)} · Mis à jour le ${dateFr(d.updated)}</p>
+${corps}</main>
+<footer><div class="wrap">KRISEIS · <a href="/#apropos">À propos</a> · <a href="/#methode">Méthode</a> · <a href="/#legal">Mentions légales</a> · <a href="https://x.com/KRISEISEU" rel="me noopener" target="_blank">X</a> · <a href="https://bsky.app/profile/kriseis.bsky.social" rel="me noopener" target="_blank">Bluesky</a> · <a href="https://www.linkedin.com/company/147115908" rel="me noopener" target="_blank">LinkedIn</a></div></footer>
+<script data-goatcounter="https://kriseis.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
+`;
+}
+
+function page(d) {
+  const url = `${SITE}/dossiers/${d.id}/`;
+  const chg = Array.isArray(d.change) ? d.change : (d.change ? [d.change] : []);
+  const desc = coupe(chg.join(" "), 155);
+  const today = K.updated;
+  const evts = (d.events || []).slice().sort((a,b) => (b.date||"").localeCompare(a.date||""));
+  const ech = [...(d.echeances || []), ...(K.agenda || []).filter(a => a.dossier === d.id)]
+    .filter(e => !e.d || (e.d2 || e.d) >= today)
+    .sort((a,b) => (a.d || "9999").localeCompare(b.d || "9999"));
+  return coquille({ title: d.title, url, desc, date: d.updated || K.updated, fichier: "data.js" }, `  <p class="meta"><a href="/">Tous les dossiers</a> · <span class="tag st-${esc(d.status)}">${esc(STATUT[d.status] || d.status)}</span> · Suivi depuis le ${dateFr(d.since)} · Mis à jour le ${dateFr(d.updated)}</p>
   <h1>${esc(d.title)}</h1>
-  <h2>Ce qui a changé</h2>
+${ARTICLES.filter(a => a.dossier === d.id).map(a => `  <p class="article"><span class="date">Article</span><br><a href="/dossiers/${esc(d.id)}/${esc(a.id)}/">${esc(a.title)}</a></p>
+`).join("")}  <h2>Ce qui a changé</h2>
   <ul class="change">${chg.map(c => `<li>${esc(c)}</li>`).join("")}</ul>
 ${(d.watch && d.watch.length) ? `  <h2>Points à surveiller</h2>
   <ul class="watch">${d.watch.map(w => `<li>${esc(w)}</li>`).join("")}</ul>
@@ -119,12 +133,28 @@ ${(d.watch && d.watch.length) ? `  <h2>Points à surveiller</h2>
     <li><span class="date">${dateFr(e.date)}</span><br>${esc(e.text)}${source(e)}</li>`).join("")}
   </ul>
   <a class="btn" href="/#${esc(d.id)}">Voir le dossier sur la carte</a>
-</main>
-<footer><div class="wrap">KRISEIS · <a href="/#apropos">À propos</a> · <a href="/#methode">Méthode</a> · <a href="/#legal">Mentions légales</a> · <a href="https://x.com/KRISEISEU" rel="me noopener" target="_blank">X</a> · <a href="https://bsky.app/profile/kriseis.bsky.social" rel="me noopener" target="_blank">Bluesky</a> · <a href="https://www.linkedin.com/company/147115908" rel="me noopener" target="_blank">LinkedIn</a></div></footer>
-<script data-goatcounter="https://kriseis.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-</body>
-</html>
-`;
+`);
+}
+
+const sources = l => `<span class="src">${l.length > 1 ? "Sources" : "Source"} : ${l.map(([t,u,rel]) => `<a href="${esc(u)}" rel="noopener" target="_blank">${esc(t)}</a>${rel ? ` <span class="rel r-${rel}">${REL[rel]}</span>` : ""}`).join(" · ")}</span>`;
+
+// Espaces insécables autour des guillemets et de la ponctuation double.
+const typo = x => esc(x).replace(/« /g, "«\u00a0").replace(/ ([»:;?!])/g, "\u00a0$1");
+
+function pageArticle(a, d) {
+  const url = `${SITE}/dossiers/${d.id}/${a.id}/`;
+  return coquille({ title: a.title, url, desc: a.desc, date: a.date, fichier: "articles.js" }, `  <p class="meta"><a href="/dossiers/${esc(d.id)}/">Dossier : ${esc(d.title)}</a> · Mis à jour le ${dateFr(a.date)}</p>
+  <h1>${typo(a.title)}</h1>
+${a.intro.map(p => `  <p>${typo(p)}</p>`).join("\n")}
+  ${sources(a.introSrc)}
+${a.groupes.map(g => `  <h2>${typo(g.titre)}${g.liste.length > 1 ? ` (${g.liste.length})` : ""}</h2>
+${g.note ? `  <p>${typo(g.note)}</p>\n` : ""}  <ul class="pos">${g.liste.map(c => `
+    <li><b>${esc(c.n)}</b>${c.p ? ` <span class="parti">· ${esc(c.p)}</span>` : ""}<br>${typo(c.t)}${sources(c.s)}</li>`).join("")}
+  </ul>
+${g.fin ? `  <p>${typo(g.fin)}</p>\n` : ""}`).join("")}  <p class="meta">${typo(a.note)}</p>
+  ${sources(a.noteSrc)}
+  <p><a class="btn" href="/dossiers/${esc(d.id)}/">Voir le dossier</a></p>
+`);
 }
 
 const dossiers = K.dossiers.filter(d => d.status !== "brouillon");
@@ -133,9 +163,16 @@ for (const d of dossiers) {
   fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(path.join(dir, "index.html"), page(d));
 }
-// Sitemap : accueil + une entrée par dossier.
+const articles = ARTICLES.map(a => ({ a, d: dossiers.find(d => d.id === a.dossier) })).filter(x => x.d);
+for (const { a, d } of articles) {
+  const dir = path.join(RACINE, "dossiers", d.id, a.id);
+  fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(path.join(dir, "index.html"), pageArticle(a, d));
+}
+// Sitemap : accueil + une entrée par dossier et par article.
 const urls = [`  <url><loc>${SITE}/</loc><lastmod>${K.updated}</lastmod></url>`]
-  .concat(dossiers.map(d => `  <url><loc>${SITE}/dossiers/${d.id}/</loc><lastmod>${d.updated || K.updated}</lastmod></url>`));
+  .concat(dossiers.map(d => `  <url><loc>${SITE}/dossiers/${d.id}/</loc><lastmod>${d.updated || K.updated}</lastmod></url>`))
+  .concat(articles.map(({ a, d }) => `  <url><loc>${SITE}/dossiers/${d.id}/${a.id}/</loc><lastmod>${a.date}</lastmod></url>`));
 fs.writeFileSync(path.join(RACINE, "sitemap.xml"),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join("\n")}\n</urlset>\n`);
-console.log(`${dossiers.length} pages de dossier générées, sitemap à ${urls.length} adresses.`);
+console.log(`${dossiers.length} pages de dossier et ${articles.length} article(s) générés, sitemap à ${urls.length} adresses.`);

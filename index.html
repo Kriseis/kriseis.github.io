@@ -390,6 +390,7 @@
     <p class="meta" id="d-meta"></p>
     <div class="cols">
       <div>
+        <p id="d-article" hidden></p>
         <h2 data-i18n="h_change">Ce qui a changé</h2>
         <div id="d-change"></div>
         <div class="prosp" id="d-ech" hidden></div>
@@ -552,7 +553,7 @@
 <noscript><p class="wrap" style="color:#ffb627">Ce site a besoin de JavaScript pour afficher les dossiers. / This site needs JavaScript to display the files.</p></noscript>
 
 
-<script src="data.js?v=20261227e"></script>
+<script src="data.js?v=20261227f"></script>
 <script src="carte-fond.js?v=20261210a"></script>
 <script>
 const DATA = window.KRISEIS;
@@ -918,6 +919,8 @@ function fillHisto(d){
 function fillDossier(d){
   $("d-title").innerHTML = icon(d.id) + esc(typo(L(d,"title")));
   $("d-meta").innerHTML = `<span class="tag ${STATUS[d.status][1]}">${t(STATUS[d.status][0])}</span> ${t("since")} ${fmt(d.since)} · ${t("upd")} ${fmt(d.updated)} · <a href="/dossiers/${esc(d.id)}/">${LANG==="fr"?"Page du dossier (à partager)":"Dossier page (to share)"}</a>`;
+  $("d-article").hidden = !d.article;
+  $("d-article").innerHTML = d.article ? `${LANG==="fr"?"Article :":"Article:"} <a href="${esc(d.article.url)}"><strong>${esc(L(d.article,"t"))}</strong></a>` : "";
   $("d-change").innerHTML = puces(L(d,"change"));
   fillHisto(d);
   const w = L(d,"watch");
