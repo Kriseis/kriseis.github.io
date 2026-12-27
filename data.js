@@ -6260,6 +6260,212 @@ window.KRISEIS = {
           ]
         }
       ]
+    },
+    {
+      "id": "aide-ukraine-france",
+      "verif": "2026-12-27",
+      "dossier": "ukraine-financement",
+      "verdict": "trompeur",
+      "title": "L'aide à l'Ukraine ruine la France",
+      "title_en": "Aid to Ukraine is ruining France",
+      "text": "L'aide a un coût réel, mais trop faible pour expliquer l'état des finances publiques. Même l'estimation la plus large, environ 6 milliards d'euros par an, équivaut à 0,35 % des dépenses publiques.",
+      "text_en": "The aid has a real cost, but one too small to explain the state of public finances. Even the broadest estimate, about 6 billion euros a year, equals 0.35% of public spending.",
+      "cit": {
+        "t": "Nous n'avons plus les moyens financiers d'apporter une aide qui nous a coûté jusqu'à présent six milliards d'euros par an",
+        "lang": "fr",
+        "en": "We no longer have the financial means to provide aid that has so far cost us six billion euros a year",
+        "who": "Marine Le Pen, candidate à la présidentielle, sur CNews",
+        "who_en": "Marine Le Pen, presidential candidate, on CNews",
+        "date": "2026-10-15",
+        "src": "L'Express, repris par Orange, 16/10/2026",
+        "src_en": "L'Express, via Orange, 16/10/2026 (in French)",
+        "url": "https://actu.orange.fr/politique/je-n-ai-rien-contre-lui-je-viendrais-avec-plaisir-en-ukraine-marine-le-pen-qui-veut-stopper-l-aide-a-kiev-repond-a-volodymyr-zelensky-l-express-via-6medias-CNT000002sUUG6.html"
+      },
+      "plus": [
+        {
+          "b": "Une formule qui résume.",
+          "b_en": "A summary phrase.",
+          "t": "« Ruine la France » n'est pas une citation de Marine Le Pen. La formule résume l'idée que la France ne peut plus payer. Elle a aussi déclaré à la télévision flamande VRT : « la France est au bord du défaut ».",
+          "t_en": "“Ruining France” is not a quote from Marine Le Pen. The phrase sums up the idea that France can no longer pay. She also told the Flemish broadcaster VRT that France was on the verge of default.",
+          "srcs": [
+            {
+              "src": "Belga, repris par Paris Match Belgique, 15/10/2026",
+              "src_en": "Belga, via Paris Match Belgique, 15/10/2026 (in French)",
+              "url": "https://www.parismatch.be/actualites/monde/2026/10/15/presidentielle-francaise-si-elle-arrive-a-lelysee-marine-le-pen-promet-de-couper-laide-a-lukraine-je-ne-prends-personne-en-traitre-EKOIX7JLGZBBTPVJXNLDVDTVXY/",
+              "rel": "press"
+            }
+          ]
+        },
+        {
+          "b": "Ce qu'elle propose.",
+          "b_en": "What she proposes.",
+          "t": "Arrêter l'aide financière, mais poursuivre l'aide militaire, éventuellement en matériel.",
+          "t_en": "Ending financial aid, but continuing military aid, possibly including equipment.",
+          "srcs": [
+            {
+              "src": "AFP, repris par Boursorama, 16/10/2026",
+              "src_en": "AFP, via Boursorama, 16/10/2026 (in French)",
+              "url": "https://www.boursorama.com/actualite-economique/actualites/suspension-de-l-aide-a-l-ukraine-le-pen-joue-l-apaisement-ses-lieutenants-montent-au-front-880ec05f04cc722af57919e38b6e5a04",
+              "rel": "press"
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "date": "2021-12-31",
+          "h": "Avant l'invasion, la dette dépasse déjà 2 800 milliards",
+          "h_en": "Before the invasion, debt already exceeds 2,800 billion",
+          "t": "La dette publique atteint 2 813,1 milliards d'euros, soit 112,9 % du PIB, deux mois avant le début de l'invasion russe.",
+          "t_en": "Public debt stands at 2,813.1 billion euros, or 112.9% of GDP, two months before the start of the Russian invasion.",
+          "srcs": [
+            {
+              "src": "Insee, dette publique fin 2021",
+              "src_en": "Insee, public debt at end of 2021 (in French)",
+              "url": "https://www.insee.fr/fr/statistiques/6324852",
+              "rel": "off"
+            }
+          ]
+        },
+        {
+          "date": "2025-12-31",
+          "h": "Quatre ans plus tard, 647 milliards de dette en plus",
+          "h_en": "Four years later, 647 billion more in debt",
+          "t": "La dette atteint 3 460,5 milliards d'euros, soit 115,6 % du PIB. En 2025, les dépenses publiques s'élèvent à 1 714,1 milliards, le déficit à 152,5 milliards et les intérêts de la dette à 64,7 milliards.",
+          "t_en": "Debt reaches 3,460.5 billion euros, or 115.6% of GDP. In 2025, public spending totals 1,714.1 billion, the deficit 152.5 billion and debt interest 64.7 billion.",
+          "srcs": [
+            {
+              "src": "Insee, comptes publics 2025",
+              "src_en": "Insee, 2025 public accounts (in French)",
+              "url": "https://www.insee.fr/fr/statistiques/fichier/version-html/8956575/IR78-APU-ann%C3%A9e2025.pdf",
+              "rel": "off"
+            }
+          ]
+        },
+        {
+          "date": "2026-08-31",
+          "h": "Entre 7,9 et 27,2 milliards d'aide depuis 2022",
+          "h_en": "Between 7.9 and 27.2 billion in aid since 2022",
+          "t": "L'Institut de Kiel compte 7,9 milliards d'euros d'aide française directe : 6,2 militaires, 0,9 humanitaire et 0,8 financière. Le total atteint 27,2 milliards avec la part de la France dans l'aide européenne, prêts comptés en entier.",
+          "t_en": "The Kiel Institute counts 7.9 billion euros of direct French aid: 6.2 military, 0.9 humanitarian and 0.8 financial. The total reaches 27.2 billion with France's share of European aid, counting loans in full.",
+          "srcs": [
+            {
+              "src": "Chiffres publics, d'après l'Institut de Kiel (données à fin août 2026)",
+              "src_en": "Chiffres publics, based on the Kiel Institute (data to end of August 2026, in French)",
+              "url": "https://chiffrespublics.fr/debats/aide-a-l-ukraine/",
+              "rel": "analyse"
+            },
+            {
+              "src": "BFMTV, repris par Yahoo, 16/10/2026",
+              "src_en": "BFMTV, via Yahoo, 16/10/2026 (in French)",
+              "url": "https://fr.news.yahoo.com/viendrais-plaisir-marine-pen-dit-054543123.html",
+              "rel": "press"
+            }
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "h": "Les ordres de grandeur",
+          "h_en": "Orders of magnitude",
+          "items": [
+            {
+              "date_txt": "Calcul de Kriseis",
+              "date_txt_en": "Kriseis calculation",
+              "h": "Les « 6 milliards par an »",
+              "h_en": "The “6 billion a year”",
+              "t": "27,2 milliards sur quatre ans et demi donnent bien environ 6 milliards par an. Mais ce chiffre mêle dons, matériel militaire et prêts européens : ce n'est pas une dépense annuelle du budget français. L'aide financière directe, elle, totalise 0,8 milliard sur toute la période.",
+              "t_en": "27.2 billion over four and a half years does come to about 6 billion a year. But this figure mixes grants, military equipment and European loans: it is not an annual expense in the French budget. Direct financial aid totals 0.8 billion over the whole period.",
+              "srcs": [
+                {
+                  "src": "Chiffres publics, d'après l'Institut de Kiel (données à fin août 2026)",
+                  "src_en": "Chiffres publics, based on the Kiel Institute (data to end of August 2026, in French)",
+                  "url": "https://chiffrespublics.fr/debats/aide-a-l-ukraine/",
+                  "rel": "analyse"
+                },
+                {
+                  "src": "BFMTV, repris par Yahoo, 16/10/2026",
+                  "src_en": "BFMTV, via Yahoo, 16/10/2026 (in French)",
+                  "url": "https://fr.news.yahoo.com/viendrais-plaisir-marine-pen-dit-054543123.html",
+                  "rel": "press"
+                }
+              ]
+            },
+            {
+              "date_txt": "Calcul de Kriseis",
+              "date_txt_en": "Kriseis calculation",
+              "h": "Comparés au budget et à la dette",
+              "h_en": "Compared with the budget and the debt",
+              "t": "6 milliards équivalent à 0,35 % des dépenses publiques de 2025 et à environ 4 % du déficit. Même si les 27,2 milliards avaient été entièrement empruntés, ils ne représenteraient qu'environ 4 % de la hausse de la dette depuis fin 2021.",
+              "t_en": "6 billion equals 0.35% of 2025 public spending and about 4% of the deficit. Even if the full 27.2 billion had been borrowed, it would account for only about 4% of the rise in debt since the end of 2021.",
+              "srcs": [
+                {
+                  "src": "Insee, comptes publics 2025",
+                  "src_en": "Insee, 2025 public accounts (in French)",
+                  "url": "https://www.insee.fr/fr/statistiques/fichier/version-html/8956575/IR78-APU-ann%C3%A9e2025.pdf",
+                  "rel": "off"
+                },
+                {
+                  "src": "Insee, dette publique fin 2021",
+                  "src_en": "Insee, public debt at end of 2021 (in French)",
+                  "url": "https://www.insee.fr/fr/statistiques/6324852",
+                  "rel": "off"
+                },
+                {
+                  "src": "Chiffres publics, d'après l'Institut de Kiel (données à fin août 2026)",
+                  "src_en": "Chiffres publics, based on the Kiel Institute (data to end of August 2026, in French)",
+                  "url": "https://chiffrespublics.fr/debats/aide-a-l-ukraine/",
+                  "rel": "analyse"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "exact": {
+        "t": "L'aide coûte de l'argent public. En 2025, le soutien à l'Ukraine a entraîné 588 millions d'euros de surcoûts pour la Défense, et le Sénat relève qu'il n'est toujours pas budgété. La Facilité européenne pour l'Ukraine coûtera 2,9 milliards à la France sur 2024-2027.",
+        "t_en": "The aid costs public money. In 2025, support for Ukraine led to 588 million euros in extra costs for Defence, and the Senate notes that it is still not budgeted for. The EU's Ukraine Facility will cost France 2.9 billion over 2024-2027.",
+        "srcs": [
+          {
+            "src": "Sénat, rapport sur l'exécution du budget 2025, Défense",
+            "src_en": "French Senate, report on 2025 budget execution, Defence (in French)",
+            "url": "https://www.senat.fr/rap/l25-736-29/l25-736-291.pdf",
+            "rel": "off"
+          },
+          {
+            "src": "Sénat, rapport sur l'exécution du budget 2025, Affaires européennes",
+            "src_en": "French Senate, report on 2025 budget execution, European affairs (in French)",
+            "url": "https://www.senat.fr/rap/l25-736-233/l25-736-2331.pdf",
+            "rel": "off"
+          }
+        ]
+      },
+      "inconnu": [
+        {
+          "t": "Le coût final des prêts européens : si l'Ukraine ne remboursait pas 33 milliards de prêts, la Cour des comptes estime le coût pour la France à 5,6 milliards, étalés sur plusieurs années.",
+          "t_en": "The final cost of European loans: if Ukraine failed to repay 33 billion in loans, France's Court of Auditors puts the cost to France at 5.6 billion, spread over several years.",
+          "srcs": [
+            {
+              "src": "Sénat, rapport sur l'exécution du budget 2025, Affaires européennes",
+              "src_en": "French Senate, report on 2025 budget execution, European affairs (in French)",
+              "url": "https://www.senat.fr/rap/l25-736-233/l25-736-2331.pdf",
+              "rel": "off"
+            }
+          ]
+        },
+        {
+          "t": "Le coût pour la France du nouveau prêt européen de 90 milliards : le rapport du Sénat ne le chiffre pas.",
+          "t_en": "The cost to France of the new 90-billion EU loan: the Senate report gives no figure.",
+          "srcs": [
+            {
+              "src": "Sénat, rapport sur l'exécution du budget 2025, Affaires européennes",
+              "src_en": "French Senate, report on 2025 budget execution, European affairs (in French)",
+              "url": "https://www.senat.fr/rap/l25-736-233/l25-736-2331.pdf",
+              "rel": "off"
+            }
+          ]
+        }
+      ]
     }
   ],
   "doctrine": [
