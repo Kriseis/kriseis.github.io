@@ -12,7 +12,7 @@
 // dossiers[].echeances (facultatif, dossier Élections, 20/12/2026) : tableau « Échéances » de la page du dossier = ces lignes + les échéances de l'agenda rattachées au dossier ; mêmes champs que l'agenda (d, d2, k, t/t_en, src, url, rel) ; dtxt/dtxt_en remplace la date affichée (fenêtre, saison), d ne sert alors qu'au tri ; d null = à déterminer. Les dates passées disparaissent d'elles-mêmes.
 // chiffres : bandeau « Chiffres clés » au-dessus de L'essentiel (validé par JP le 19/12/2026) : v = valeur, t = libellé court, tip = infobulle, src/url/date = source datée. calc "jours" = compteur automatique depuis le 24/02/2022 (jour 1). Les autres chiffres sont vérifiés CHAQUE JOUR par la revue quotidienne auprès de leur source primaire (dernière vérification complète : 27/12/2026) ; date = date réelle de la donnée, jamais la date de vérification. Pertes militaires : décomptes nominatifs (minimums), estimations en note.
 // events[].cit (facultatif, demande de JP, 23/12/2026) : citation exacte affichée sous le fait. t = texte MOT POUR MOT dans la langue d'origine, sans guillemets ; lang = "fr", "en"… ; fr / en = traduction par Kriseis dans l'autre langue du site (signalée comme telle à l'écran ; inutile si t est déjà dans cette langue) ; who/who_en = auteur et fonction ; date = date des propos si elle diffère de celle du fait ; src/src_en + url = page où la citation se lit, si ce n'est pas la source du fait. Jamais de citation tirée d'un résumé ou retraduite : la lire dans le texte d'origine et la confirmer sur une seconde page ; au moindre doute, ne pas la mettre. Coupe signalée par […].
-// rappels : onglet « Rappel des faits » (validé par JP le 26/12/2026), affiché dans l'ordre du tableau. Une fiche = une affirmation déjà très diffusée, de n'importe quel camp. id = ancre du lien direct (#rappel-<id>) ; title = l'affirmation, sans guillemets ; verdict = "faux", "trompeur", "nondemontre" (non établi par les enquêtes à ce jour, enquête ou procès en cours), "inverifiable" ou "exact" ; question:true = question posée par Kriseis (titre sans guillemets, verdict "non", `cit` = une prise de position dans le débat) ; text = le constat en une ou deux phrases ; verif = date de vérification ; cit = citation exacte (mêmes règles que events[].cit) ; plus (facultatif) = précisions b (début en gras) + t ; facts = faits datés, du plus ancien au plus récent (date, h = titre, t) ; sections (facultatif) = compléments après les faits : h + items (date_txt = repère affiché, h, t, srcs) ; exact = ce qui est exact ; inconnu = ce qu'on ne sait pas. srcs = sources (src/src_en, url, rel).
+// rappels : onglet « Rappel des faits » (validé par JP le 26/12/2026), affiché dans l'ordre du tableau. Une fiche = une affirmation déjà très diffusée, de n'importe quel camp. id = ancre du lien direct (#rappel-<id>) ; title = l'affirmation, sans guillemets ; verdict = "faux", "trompeur", "nondemontre" (pas prouvé à ce jour, enquête ou procès en cours), "inverifiable" ou "exact" ; question:true = question posée par Kriseis (titre sans guillemets, verdict "non", `cit` = une prise de position dans le débat) ; text = le constat en une ou deux phrases ; verif = date de vérification ; cit = citation exacte (mêmes règles que events[].cit) ; plus (facultatif) = précisions b (début en gras) + t ; facts = faits datés, du plus ancien au plus récent (date, h = titre, t) ; sections (facultatif) = compléments après les faits : h + items (date_txt = repère affiché, h, t, srcs) ; exact = ce qui est exact ; inconnu = ce qu'on ne sait pas. srcs = sources (src/src_en, url, rel).
 window.KRISEIS = {
   "updated": "2026-12-27",
   "chiffres": {
@@ -5870,42 +5870,22 @@ window.KRISEIS = {
       "verif": "2026-12-27",
       "dossier": "guerre-ukraine",
       "verdict": "nondemontre",
-      "title": "C'est la Russie qui a saboté les gazoducs Nord Stream",
-      "title_en": "Russia sabotaged the Nord Stream pipelines",
-      "text": "Le parquet allemand n'accuse pas la Russie. Il accuse un ancien officier ukrainien et son groupe d'avoir agi sur ordre d'organes de l'État ukrainien, ce que Kyiv dément. Le procès est en cours : rien n'est encore jugé.",
-      "text_en": "German prosecutors do not accuse Russia. They accuse a former Ukrainian officer and his group of acting by order of Ukrainian state agencies, which Kyiv denies. The trial is under way: nothing has been decided yet.",
+      "title": "C'est l'Ukraine qui a saboté les gazoducs Nord Stream",
+      "title_en": "Ukraine sabotaged the Nord Stream pipelines",
+      "text": "C'est la thèse du parquet allemand, qui accuse un ancien officier ukrainien et son groupe d'avoir agi sur ordre d'organes de l'État ukrainien. Mais une accusation n'est pas un jugement : le procès est en cours et Kyiv dément.",
+      "text_en": "This is the case made by German prosecutors, who accuse a former Ukrainian officer and his group of acting by order of Ukrainian state agencies. But an accusation is not a verdict: the trial is under way and Kyiv denies involvement.",
       "cit": {
-        "t": "a terrorist attack planned by Russia",
+        "t": "Those who blew up Nord Stream are the ones who shut down Druzhba: the Ukrainians.",
         "lang": "en",
-        "fr": "une attaque terroriste planifiée par la Russie",
-        "who": "Mykhaïlo Podoliak, conseiller de la présidence ukrainienne",
-        "who_en": "Mykhailo Podolyak, adviser to Ukraine's presidential office",
-        "date": "2022-09-27",
-        "src": "Ukraïnska Pravda (en anglais)",
-        "src_en": "Ukrainska Pravda",
-        "url": "https://www.pravda.com.ua/eng/news/2022/09/27/7369307/"
+        "fr": "Ceux qui ont fait sauter Nord Stream sont ceux qui ont fermé Droujba : les Ukrainiens.",
+        "who": "Viktor Orbán, alors Premier ministre hongrois, cité en anglais",
+        "who_en": "Viktor Orbán, then Prime Minister of Hungary",
+        "date": "2026-02-19",
+        "src": "EUobserver, 20/02/2026 (en anglais)",
+        "src_en": "EUobserver, 20/02/2026",
+        "url": "https://euobserver.com/203950/orban-bashes-ukraine-on-nord-stream-as-trump-tells-hungarians-how-to-vote"
       },
       "plus": [
-        {
-          "b": "Moscou accuse Washington.",
-          "b_en": "Moscow accuses Washington.",
-          "t": "En février 2024, Vladimir Poutine met en cause la CIA, sans présenter de preuve.",
-          "t_en": "In February 2024, Vladimir Putin pointed to the CIA, without presenting evidence.",
-          "srcs": [
-            {
-              "src": "TASS, 09/02/2024 (en anglais)",
-              "src_en": "TASS, 09/02/2024",
-              "url": "https://tass.com/politics/1744035/amp",
-              "rel": "claim"
-            },
-            {
-              "src": "Meduza, 09/02/2024 (en anglais)",
-              "src_en": "Meduza, 09/02/2024",
-              "url": "https://meduza.io/en/feature/2024/02/09/tucker-carlson-asks-putin-about-war-in-ukraine-nord-stream-attack-and-jailed-u-s-journalist-evan-gershkovich-in-two-hour-interview",
-              "rel": "press"
-            }
-          ]
-        },
         {
           "b": "Kyiv dément.",
           "b_en": "Kyiv denies involvement.",
@@ -5917,6 +5897,38 @@ window.KRISEIS = {
               "src_en": "The Guardian, via AOL, 24/08/2026",
               "url": "https://www.aol.co.uk/articles/ukraine-war-briefing-nord-stream-011308000.html",
               "rel": "press"
+            }
+          ]
+        },
+        {
+          "b": "D'autres accusations.",
+          "b_en": "Other accusations.",
+          "t": "En septembre 2022, un conseiller de la présidence ukrainienne accuse la Russie. En février 2024, Vladimir Poutine met en cause la CIA, sans présenter de preuve. Le parquet allemand n'a retenu aucune de ces deux thèses dans son accusation.",
+          "t_en": "In September 2022, an adviser to Ukraine's presidential office accused Russia. In February 2024, Vladimir Putin pointed to the CIA, without presenting evidence. German prosecutors' charges adopt neither theory.",
+          "srcs": [
+            {
+              "src": "Ukraïnska Pravda (en anglais), 27/09/2022",
+              "src_en": "Ukrainska Pravda, 27/09/2022",
+              "url": "https://www.pravda.com.ua/eng/news/2022/09/27/7369307/",
+              "rel": "press"
+            },
+            {
+              "src": "TASS, 09/02/2024 (en anglais)",
+              "src_en": "TASS, 09/02/2024",
+              "url": "https://tass.com/politics/1744035/amp",
+              "rel": "claim"
+            },
+            {
+              "src": "Meduza, 09/02/2024 (en anglais)",
+              "src_en": "Meduza, 09/02/2024",
+              "url": "https://meduza.io/en/feature/2024/02/09/tucker-carlson-asks-putin-about-war-in-ukraine-nord-stream-attack-and-jailed-u-s-journalist-evan-gershkovich-in-two-hour-interview",
+              "rel": "press"
+            },
+            {
+              "src": "Parquet fédéral allemand, 02/07/2026 (en anglais)",
+              "src_en": "German Federal Prosecutor, 02/07/2026",
+              "url": "https://www.generalbundesanwalt.de/SharedDocs/Pressemitteilungen/EN/2026/Pressemitteilung-vom-02-07-2026-engl.html?nn=677796",
+              "rel": "off"
             }
           ]
         }
@@ -5962,14 +5974,20 @@ window.KRISEIS = {
           "date": "2025-12-10",
           "h": "La Cour fédérale allemande : très probablement l'œuvre d'un État étranger",
           "h_en": "Germany's Federal Court of Justice: very probably the work of a foreign state",
-          "t": "En maintenant un suspect ukrainien en détention, la Cour estime que le groupe a « très probablement » agi pour le compte d'un État étranger. C'est une décision sur la détention, pas sur la culpabilité.",
-          "t_en": "In keeping a Ukrainian suspect in custody, the Court finds that the group “very probably” acted on behalf of a foreign state. This is a ruling on detention, not on guilt.",
+          "t": "En maintenant un suspect ukrainien en détention, la Cour estime que le groupe a « très probablement » agi pour le compte d'un « État étranger » (traduit par Kriseis). Elle n'affirme pas que cet État est l'Ukraine : elle ne raisonne sur ce point que par hypothèse. Cette décision porte sur la détention, pas sur la culpabilité.",
+          "t_en": "In keeping a Ukrainian suspect in custody, the Court finds that the group “very probably” acted on behalf of a “foreign state” (translated by Kriseis). It does not state that this state is Ukraine: it reasons on that point only as a hypothesis. This is a ruling on detention, not on guilt.",
           "srcs": [
             {
               "src": "Cour fédérale de justice, décision StB 60/25 (en allemand)",
               "src_en": "Federal Court of Justice, decision StB 60/25 (in German)",
               "url": "https://www.hrr-strafrecht.de/hrr/2/25/stb-60-25.pdf",
               "rel": "off"
+            },
+            {
+              "src": "Traduction anglaise non officielle, Just Security",
+              "src_en": "Unofficial English translation, Just Security",
+              "url": "https://www.justsecurity.org/wp-content/uploads/2026/11/BGH-Translation-1.pdf",
+              "rel": "analyse"
             }
           ]
         },
@@ -5992,8 +6010,8 @@ window.KRISEIS = {
           "date": "2026-10-14",
           "h": "Le procès s'ouvre à Hambourg",
           "h_en": "The trial opens in Hamburg",
-          "t": "L'accusé nie toute faute. Des audiences se tenaient encore à la mi-décembre 2026.",
-          "t_en": "The defendant denies any wrongdoing. Hearings were still being held in mid-December 2026.",
+          "t": "L'accusé nie toute faute. Après la 16e journée d'audience, le 21 décembre, le procès est suspendu pour les fêtes. Aucun jugement n'est rendu.",
+          "t_en": "The defendant denies any wrongdoing. After the 16th day of hearings, on 21 December, the trial paused for the holidays. No judgment has been handed down.",
           "srcs": [
             {
               "src": "Courthouse News, 14/10/2026 (en anglais)",
@@ -6002,17 +6020,17 @@ window.KRISEIS = {
               "rel": "press"
             },
             {
-              "src": "News5, 16/12/2026 (en allemand)",
-              "src_en": "News5, 16/12/2026 (in German)",
-              "url": "https://www.news5.de/news/news/read/44315",
+              "src": "LTO, 21/12/2026 (en allemand)",
+              "src_en": "LTO, 21/12/2026 (in German)",
+              "url": "https://lto.de/recht/hintergruende/h/nord-stream-prozess-tag-16-richterin-glaubt-ukrainischem-zeugen-nicht-weihnachtsgeschenk?r=rss",
               "rel": "press"
             }
           ]
         }
       ],
       "exact": {
-        "t": "Le sabotage est établi : le parquet allemand et la police danoise parlent d'un acte délibéré. Les soupçons contre la Russie ont existé : selon Courthouse News, des responsables occidentaux l'ont d'abord accusée, avant de prendre leurs distances avec cette thèse.",
-        "t_en": "The sabotage is established: German prosecutors and Danish police describe a deliberate act. Suspicions about Russia did exist: according to Courthouse News, Western officials first accused it, then backed away.",
+        "t": "Le sabotage est établi, et l'enquête allemande vise des Ukrainiens. Le communiqué du parquet ne met en cause ni la Russie ni les États-Unis. Selon Courthouse News, des responsables occidentaux avaient d'abord accusé la Russie, avant de prendre leurs distances avec cette thèse.",
+        "t_en": "The sabotage is established, and the German investigation targets Ukrainians. The prosecutors' release accuses neither Russia nor the United States. According to Courthouse News, Western officials had first accused Russia, then backed away.",
         "srcs": [
           {
             "src": "Parquet fédéral allemand, 02/07/2026 (en anglais)",
@@ -6042,8 +6060,26 @@ window.KRISEIS = {
           ]
         },
         {
-          "t": "Qui, à Kyiv, aurait donné l'ordre : le communiqué du parquet parle d'« organes de l'État » sans les nommer.",
-          "t_en": "Who in Kyiv allegedly gave the order: the prosecutors' release refers to “state agencies” without naming them.",
+          "t": "Si l'État ukrainien a donné l'ordre : le parquet l'affirme, Kyiv le nie, aucun tribunal ne l'a établi.",
+          "t_en": "Whether the Ukrainian state gave the order: prosecutors say so, Kyiv denies it, and no court has established it.",
+          "srcs": [
+            {
+              "src": "Parquet fédéral allemand, 02/07/2026 (en anglais)",
+              "src_en": "German Federal Prosecutor, 02/07/2026",
+              "url": "https://www.generalbundesanwalt.de/SharedDocs/Pressemitteilungen/EN/2026/Pressemitteilung-vom-02-07-2026-engl.html?nn=677796",
+              "rel": "off"
+            },
+            {
+              "src": "The Guardian, repris par AOL, 24/08/2026 (en anglais)",
+              "src_en": "The Guardian, via AOL, 24/08/2026",
+              "url": "https://www.aol.co.uk/articles/ukraine-war-briefing-nord-stream-011308000.html",
+              "rel": "press"
+            }
+          ]
+        },
+        {
+          "t": "Qui aurait donné cet ordre : le communiqué du parquet parle d'« organes de l'État » sans les nommer.",
+          "t_en": "Who allegedly gave that order: the prosecutors' release refers to “state agencies” without naming them.",
           "srcs": [
             {
               "src": "Parquet fédéral allemand, 02/07/2026 (en anglais)",
