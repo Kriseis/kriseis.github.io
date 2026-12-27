@@ -72,14 +72,27 @@ ul.watch li{margin-bottom:6px}
 .btn{display:inline-block;font:13px var(--mono);letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--cyan);padding:8px 14px;text-decoration:none;margin-top:8px}
 .article{border:1px solid var(--cyan-d);padding:10px 14px;margin:16px 0}.article a{font-weight:700}
 .pos{list-style:none;margin:0;padding:0}.pos li{padding:0 0 16px}.pos b{color:#fff}.pos .parti{color:#93a9b6}
+.partage{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:12px 0 4px;font-size:14px;color:var(--muted)}
+.partage>span:first-child{margin-right:4px}
+.partage a,.partage button{background:none;border:1px solid var(--cyan-d);color:var(--cyan);font:14px/1.3 var(--sans);padding:6px 10px;text-decoration:none;cursor:pointer}
+.partage a:hover,.partage button:hover{border-color:var(--cyan)}
+.partage a:focus-visible,.partage button:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+.partage button{display:none}.js-partage [data-partage="copier"],.menu-partage [data-partage="autre"]{display:inline-block}
+.partage-etat{color:var(--green);overflow-wrap:anywhere}
+.constat{display:inline-block;border:1px solid;padding:0 9px;margin-right:8px;font-weight:700;white-space:nowrap}
+.c-faux{color:var(--red)}.c-trompeur{color:var(--ochre)}.c-nondemontre{color:#b9a7ff}.c-inverifiable{color:#a9bcc7}.c-exact{color:var(--green)}
+.cit{margin:8px 0 14px;padding:1px 0 1px 12px;border-left:2px solid var(--cyan-d)}.cit p{margin:0;font-style:italic;color:#fff}
+.cit .orig{font-size:14.5px;color:#a9bcc7}.cit footer{border:0;padding:2px 0 0;font-size:13px}
+.timeline h3{font:700 17.5px/1.3 var(--sans);color:#fff;margin:2px 0 4px}
 footer{border-top:1px solid var(--cyan-d);padding:18px 0 30px;font-size:14px;color:var(--muted)}
 </style>
 </head>
 <body>
 <header><div class="wrap"><a class="brand" href="/">KRISEIS<span>// veille européenne</span></a></div></header>
 <main class="wrap">
-  <p class="meta"><a href="/">Tous les dossiers</a> · <span class="tag st-actif">Suivi actif</span> · Suivi depuis le 29 mai 2025 · Mis à jour le 17 décembre 2026</p>
+  <p class="meta"><a href="/">Tous les dossiers</a> · <span class="tag st-actif">Suivi actif</span> · Suivi depuis le 29 mai 2025 · Mis à jour le 17 décembre 2026 · <a href="/?lang=en#safe" lang="en">Read in English</a></p>
   <h1>Réarmement européen : l'instrument SAFE</h1>
+  <div class="partage" role="group" aria-label="Partager" data-url="https://kriseis.eu/dossiers/safe/" data-texte="Réarmement européen : l'instrument SAFE" data-lang-p="fr"><span>Partager</span><a href="https://x.com/intent/post?text=R%C3%A9armement%20europ%C3%A9en%20%3A%20l'instrument%20SAFE&amp;url=https%3A%2F%2Fkriseis.eu%2Fdossiers%2Fsafe%2F" target="_blank" rel="noopener" aria-label="Partager sur X (nouvelle fenêtre)">X</a><a href="https://bsky.app/intent/compose?text=R%C3%A9armement%20europ%C3%A9en%20%3A%20l'instrument%20SAFE%0Ahttps%3A%2F%2Fkriseis.eu%2Fdossiers%2Fsafe%2F" target="_blank" rel="noopener" aria-label="Partager sur Bluesky (nouvelle fenêtre)">Bluesky</a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fkriseis.eu%2Fdossiers%2Fsafe%2F" target="_blank" rel="noopener" aria-label="Partager sur LinkedIn (nouvelle fenêtre)">LinkedIn</a><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fkriseis.eu%2Fdossiers%2Fsafe%2F" target="_blank" rel="noopener" aria-label="Partager sur Facebook (nouvelle fenêtre)">Facebook</a><a href="https://wa.me/?text=R%C3%A9armement%20europ%C3%A9en%20%3A%20l'instrument%20SAFE%0Ahttps%3A%2F%2Fkriseis.eu%2Fdossiers%2Fsafe%2F" target="_blank" rel="noopener" aria-label="Partager sur WhatsApp (nouvelle fenêtre)">WhatsApp</a><button type="button" data-partage="copier">Copier le lien</button><button type="button" data-partage="autre">Autre appli…</button><span class="partage-etat" role="status"></span></div>
   <h2>Ce qui a changé</h2>
   <ul class="change"><li>Allocation provisoire (17/12) : les 12,7 milliards d'euros restants vont à dix États membres, dont près de 3,2 milliards pour la coopération avec l'Ukraine.</li><li>Bilan : 21 États ont recours à plus de 141 milliards d'euros de prêts ; 18,3 milliards versés à 13 États au titre du premier appel.</li></ul>
   <h2>Points à surveiller</h2>
@@ -102,6 +115,7 @@ footer{border-top:1px solid var(--cyan-d);padding:18px 0 30px;font-size:14px;col
   <a class="btn" href="/#safe">Voir le dossier sur la carte</a>
 </main>
 <footer><div class="wrap">KRISEIS · <a href="/#apropos">À propos</a> · <a href="/#methode">Méthode</a> · <a href="/#legal">Mentions légales</a> · <a href="https://x.com/KRISEISEU" rel="me noopener" target="_blank">X</a> · <a href="https://bsky.app/profile/kriseis.bsky.social" rel="me noopener" target="_blank">Bluesky</a> · <a href="https://www.linkedin.com/company/147115908" rel="me noopener" target="_blank">LinkedIn</a></div></footer>
+<script src="/partage.js?v=20261227a"></script>
 <script data-goatcounter="https://kriseis.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
