@@ -14,7 +14,7 @@
 // events[].cit (facultatif, demande de JP, 23/12/2026) : citation exacte affichée sous le fait. t = texte MOT POUR MOT dans la langue d'origine, sans guillemets ; lang = "fr", "en"… ; fr / en = traduction par Kriseis dans l'autre langue du site (signalée comme telle à l'écran ; inutile si t est déjà dans cette langue) ; who/who_en = auteur et fonction ; date = date des propos si elle diffère de celle du fait ; src/src_en + url = page où la citation se lit, si ce n'est pas la source du fait. Jamais de citation tirée d'un résumé ou retraduite : la lire dans le texte d'origine et la confirmer sur une seconde page ; au moindre doute, ne pas la mettre. Coupe signalée par […].
 // rappels : onglet « Rappel des faits » (validé par JP le 26/12/2026), affiché dans l'ordre du tableau. Une fiche = une affirmation déjà très diffusée, de n'importe quel camp. id = ancre du lien direct (#rappel-<id>) ; title = l'affirmation, sans guillemets ; verdict = "faux", "trompeur", "inverifiable" ou "exact" ; text = le constat en une ou deux phrases ; verif = date de vérification ; cit = citation exacte (mêmes règles que events[].cit) ; plus (facultatif) = précisions b (début en gras) + t ; facts = faits datés, du plus ancien au plus récent (date, h = titre, t) ; exact = ce qui est exact ; inconnu = ce qu'on ne sait pas. srcs = sources (src/src_en, url, rel).
 window.KRISEIS = {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "chiffres": {
     "note": "Tués identifiés : noms recensés un par un, donc des minimums. Estimations des renseignements occidentaux pour la Russie : plus de 600 000 tués (MI6, 05/12/2026), environ 700 000 (OTAN, 07/12/2026).",
     "note_en": "Identified dead: names counted one by one, hence minimums. Western intelligence estimates for Russia: over 600,000 killed (MI6, 05/12/2026), about 700,000 (NATO, 07/12/2026).",
@@ -28,122 +28,100 @@ window.KRISEIS = {
     ]
   },
   "essentiel": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "items": [
       {
-        "t": "Kyiv : une heure après la fin de la trêve de 48 heures, des missiles balistiques russes frappent la capitale dans la nuit du 25 au 26 décembre ; 11 blessés et l'eau coupée dans une grande partie de la ville, selon les autorités.",
-        "t_en": "Kyiv: an hour after the end of the 48-hour truce, Russian ballistic missiles hit the capital on the night of 25 to 26 December; 11 injured and water cut off in much of the city, according to the authorities.",
+        "t": "Kyiv : la frappe russe qui a suivi la fin de la trêve fait un mort et 14 blessés, selon le maire ; au moins 3 000 immeubles sont sans chauffage, selon le président Zelensky, qui avertit d'une possible frappe massive avant le Nouvel An.",
+        "t_en": "Kyiv: the Russian strike that followed the end of the truce leaves one dead and 14 injured, according to the mayor; at least 3,000 apartment buildings are without heating, according to President Zelensky, who warns of a possible massive strike before the New Year.",
         "srcs": [
           {
             "src": "The Daily Star (AFP)",
             "rel": "press",
-            "url": "https://www.thedailystar.net/news/world/news/russian-missiles-target-kyiv-after-christmas-truce-ends-4369771"
+            "url": "https://www.thedailystar.net/news/world/news/fighting-resumes-ukraine-truce-ends-4370536"
           },
           {
-            "src": "Censor.NET",
+            "src": "LB.ua",
             "rel": "press",
-            "url": "https://censor.net/ua/news/4040667/rosiia-vdruhe-za-nich-atakuvala-kyiv-balistykoiu-poshkodzheno-zhytlovyi-budynok-11-postrazhdalykh"
+            "url": "https://en.lb.ua/news/2026/12/26/56330_zelensky_russia_stockpiling.html"
           }
         ],
         "dossier": "guerre-ukraine"
       },
       {
-        "t": "Trêve : aucune frappe majeure à longue portée n'a été signalée pendant le cessez-le-feu, selon le commandement américain en Europe ; le Kremlin dit n'avoir reçu aucune proposition concrète de prolongation. Prochaine trêve prévue du 31 décembre au 2 janvier.",
-        "t_en": "Truce: no major long-range strikes were reported during the ceasefire, according to the US European Command; the Kremlin says it has received no concrete proposals for an extension. The next truce is planned from 31 December to 2 January.",
+        "t": "Pologne : un drone « très probablement russe », selon le ministre de la Défense, s'écrase le 26 décembre au soir près de Hrubieszów, sans faire de blessé ; le brouillage ukrainien l'aurait dévié.",
+        "t_en": "Poland: a drone that is \"most likely Russian\", according to the defence minister, crashes near Hrubieszów on the evening of 26 December, injuring no one; Ukrainian jamming is thought to have diverted it.",
         "srcs": [
           {
-            "src": "Arab News (Reuters)",
+            "src": "Wirtualna Polska (en polonais)",
+            "src_en": "Wirtualna Polska (in Polish)",
             "rel": "press",
-            "url": "https://www.arabnews.com/world/christmas-ceasefire-is-holding-us-european-command-says-3017777"
+            "url": "https://wiadomosci.wp.pl/rosyjski-dron-spadl-w-polsce-jest-komunikat-wojska-7365952730364320a"
           },
           {
-            "src": "PBS (AP)",
+            "src": "Kyiv Independent",
             "rel": "press",
-            "url": "https://www.pbs.org/newshour/world/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-violating-christmas-ceasefire"
+            "url": "https://kyivindependent.com/russian-drone-violates-polish-airspace-officials-say/"
+          }
+        ],
+        "dossier": "hybride"
+      },
+      {
+        "t": "Zaporijjia : une attaque russe fait quatre blessés et prive d'électricité plus de 50 000 abonnés dans la soirée du 26 décembre, selon l'administration régionale.",
+        "t_en": "Zaporizhzhia: a Russian attack injures four people and cuts power to more than 50,000 customers on the evening of 26 December, according to the regional administration.",
+        "srcs": [
+          {
+            "src": "inform.zp.ua",
+            "rel": "press",
+            "url": "https://www.inform.zp.ua/uk/2026/12/27/412928_u-zaporizhzhi-vnaslidok-rosijskoyi-ata"
           }
         ],
         "dossier": "guerre-ukraine"
       },
       {
-        "t": "Finlande : l'engin abattu le 23 décembre est « très probablement » un missile de croisière russe Kh-101 chargé d'explosifs, annonce le président Alexander Stubb, qui ne voit à ce stade aucun indice d'un acte délibéré ; l'ambassadeur de Russie est convoqué.",
-        "t_en": "Finland: the object shot down on 23 December is \"highly likely\" a Russian Kh-101 cruise missile carrying explosives, President Alexander Stubb announces, seeing no sign so far of a deliberate act; Russia's ambassador is summoned.",
+        "t": "Finlande : gardes-frontières finlandais et russes doivent se rencontrer en début de semaine au sujet du missile de croisière russe Kh-101 abattu le 23 décembre, selon Yle.",
+        "t_en": "Finland: Finnish and Russian border guards are due to meet early in the week about the Russian Kh-101 cruise missile shot down on 23 December, according to Yle.",
         "srcs": [
           {
-            "src": "Yahoo (Reuters)",
+            "src": "Yle (en russe)",
+            "src_en": "Yle (in Russian)",
             "rel": "press",
-            "url": "https://www.yahoo.com/news/articles/finlands-president-says-object-shot-105840901.html"
-          },
-          {
-            "src": "CP24",
-            "rel": "press",
-            "url": "https://www.cp24.com/news/world/2026/12/25/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile/"
+            "url": "https://yle.fi/a/74-20264057"
           }
         ],
         "dossier": "hybride"
       },
       {
-        "t": "Golfe de Finlande : un avion militaire russe est soupçonné d'avoir violé l'espace aérien finlandais au large de Porvoo dans la soirée du 25 décembre ; une enquête est ouverte.",
-        "t_en": "Gulf of Finland: a Russian military aircraft is suspected of having violated Finnish airspace off Porvoo on the evening of 25 December; an investigation is opened.",
+        "t": "Russie : 286 000 hommes de 18 à 30 ans seront appelés au service militaire en 2027, 25 000 de plus que le plan de 2026, selon un décret signé le 25 décembre par Vladimir Poutine.",
+        "t_en": "Russia: 286,000 men aged 18 to 30 will be called up for military service in 2027, 25,000 more than the 2026 plan, under a decree signed by Vladimir Putin on 25 December.",
         "srcs": [
           {
-            "src": "Kyiv Post",
+            "src": "RBC (média russe)",
+            "src_en": "RBC (Russian media)",
             "rel": "press",
-            "url": "https://www.kyivpost.com/post/93989"
+            "url": "https://www.rbc.ru/society/25/12/2026/6b2e4dde6c4db50ec3889ed1"
           },
           {
-            "src": "Verkkouutiset (en finnois)",
-            "src_en": "Verkkouutiset (in Finnish)",
+            "src": "Meduza (en russe)",
+            "src_en": "Meduza (in Russian)",
             "rel": "press",
-            "url": "https://www.verkkouutiset.fi/a/venajan-sotilaskoneen-epaillaan-loukanneen-suomen-ilmatilaa/"
+            "url": "https://meduza.io/news/2026/12/25/putin-podpisal-ukaz-o-prizyve-286-tysyach-chelovek-na-voennuyu-sluzhbu-v-2027-godu"
           }
         ],
-        "dossier": "hybride"
+        "dossier": "guerre-ukraine"
       },
       {
-        "t": "Aide à l'Ukraine : l'UE a versé près de 10 milliards d'euros le 22 décembre, dont 8,37 milliards pour la défense ; plus de 44,7 milliards ont été versés sur les 45 prévus en 2026.",
-        "t_en": "Aid to Ukraine: the EU disbursed nearly €10 billion on 22 December, of which €8.37 billion for defence; more than €44.7 billion of the €45 billion planned for 2026 has been paid.",
+        "t": "Serbie : élection présidentielle anticipée ce dimanche 27 décembre, avec trois candidats ; les bureaux de vote ferment à 20 h.",
+        "t_en": "Serbia: early presidential election this Sunday 27 December, with three candidates; polls close at 8 p.m.",
         "srcs": [
           {
-            "src": "Commission européenne, DG DEFIS",
-            "src_en": "European Commission, DG DEFIS",
-            "rel": "off",
-            "url": "https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur10-billion-ukraine-under-eur90-billion-ukraine-support-loan-2026-12-22_en"
-          }
-        ],
-        "dossier": "ukraine-financement"
-      },
-      {
-        "t": "Énergies russes : l'UE interdit le GNL russe sous contrat à long terme à partir du 1er janvier 2027 ; selon le Financial Times, Washington prévoit de vendre 45 milliards de dollars de GNL à l'Europe en 13 ans.",
-        "t_en": "Russian energy: the EU bans Russian LNG under long-term contracts from 1 January 2027; according to the Financial Times, Washington plans to sell $45 billion of LNG to Europe over 13 years.",
-        "srcs": [
-          {
-            "src": "Parlement européen, OEIL",
-            "src_en": "European Parliament, OEIL",
-            "rel": "off",
-            "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-document-summary/pdf?id=1885505"
+            "src": "Beta",
+            "rel": "press",
+            "url": "https://beta.rs/content/258386-srbija-danas-bira-predsednika-pravo-glasa-ima-6-448-150-gradana"
           },
           {
-            "src": "Reuters (Devdiscourse), d'après le FT",
-            "src_en": "Reuters (Devdiscourse), citing the FT",
+            "src": "Republika",
             "rel": "press",
-            "url": "https://www.devdiscourse.com/article/international/4025454-us-plans-45-billion-in-lng-sales-to-europe-over-next-13-years-ft-reports"
-          }
-        ],
-        "dossier": "energie-russe"
-      },
-      {
-        "t": "Serbie : élection présidentielle anticipée le 27 décembre, avec trois candidats ; le silence électoral a commencé le 25 à 0 h.",
-        "t_en": "Serbia: early presidential election on 27 December, with three candidates; election silence began on the 25th at midnight.",
-        "srcs": [
-          {
-            "src": "Danas",
-            "rel": "press",
-            "url": "https://www.danas.rs/vesti/politika/izborna-tisina-predsednicki-izbori/"
-          },
-          {
-            "src": "KoSSev",
-            "rel": "press",
-            "url": "https://kossev.info/rik-utvrdio-redosled-predsednickih-kandidata-karic-prvi-dacic-drugi-saicic-treci/"
+            "url": "https://www.republika.rs/vesti/politika/790834/predsednicki-izbori-srbija-predsednik"
           }
         ],
         "dossier": "elections"
@@ -164,13 +142,26 @@ window.KRISEIS = {
           }
         ],
         "dossier": "elections"
+      },
+      {
+        "t": "Énergies russes : l'UE interdit le GNL russe sous contrat à long terme à partir du 1er janvier 2027.",
+        "t_en": "Russian energy: the EU bans Russian LNG under long-term contracts from 1 January 2027.",
+        "srcs": [
+          {
+            "src": "Parlement européen, OEIL",
+            "src_en": "European Parliament, OEIL",
+            "rel": "off",
+            "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-document-summary/pdf?id=1885505"
+          }
+        ],
+        "dossier": "energie-russe"
       }
     ]
   },
   "nouveaux": [
     "guerre-ukraine",
     "hybride",
-    "ukraine-financement"
+    "elections"
   ],
   "spots": [
     {
@@ -555,9 +546,10 @@ window.KRISEIS = {
       "title_en": "Elections in Europe",
       "status": "actif",
       "since": "2026-12-20",
-      "updated": "2026-12-25",
+      "updated": "2026-12-27",
       "change": [
-        "Serbie (25/12) : silence électoral avant la présidentielle anticipée du 27 décembre ; trois candidats en lice. Dejan Šoškić, proposé par la Liste étudiante, est chargé de former le gouvernement (23/12).",
+        "Serbie (27/12) : élection présidentielle anticipée ce dimanche, de 7 h à 20 h ; trois candidats, près de 6,45 millions d'électeurs inscrits. Le SNS d'Aleksandar Vučić n'en soutient aucun.",
+        "Serbie (23/12) : Dejan Šoškić, proposé par la Liste étudiante, est chargé de former le gouvernement.",
         "Espagne (23/12) : les consultations du roi avec les partis sont fixées aux 28 et 29 décembre.",
         "Espagne (23/12) : Cayetana Álvarez de Toledo (PP) est élue présidente du Congrès avec 186 voix ; Vox obtient la première vice-présidence.",
         "Investiture en Espagne : Alberto Núñez Feijóo la prévoit la semaine du 11 janvier ; Vox garantit ses voix, sans accord de programme à ce stade.",
@@ -565,7 +557,8 @@ window.KRISEIS = {
         "Estonie (14/12) : Kristen Michal renonce à un nouveau mandat de Premier ministre ; législatives le 7 mars."
       ],
       "change_en": [
-        "Serbia (25/12): election silence ahead of the early presidential election on 27 December; three candidates are running. Dejan Šoškić, proposed by the Student List, is named prime minister-designate (23/12).",
+        "Serbia (27/12): early presidential election this Sunday, from 7 a.m. to 8 p.m.; three candidates, nearly 6.45 million registered voters. Aleksandar Vučić's SNS backs none of them.",
+        "Serbia (23/12): Dejan Šoškić, proposed by the Student List, is named prime minister-designate.",
         "Spain (23/12): the King's consultations with the parties are set for 28 and 29 December.",
         "Spain (23/12): Cayetana Álvarez de Toledo (PP) is elected President of Congress with 186 votes; Vox gets the first vice-presidency.",
         "Investiture in Spain: Alberto Núñez Feijóo expects it in the week of 11 January; Vox guarantees its votes, with no programme agreement at this stage.",
@@ -649,6 +642,32 @@ window.KRISEIS = {
         }
       ],
       "events": [
+        {
+          "date": "2026-12-27",
+          "text": "Serbie : élection présidentielle anticipée, bureaux ouverts de 7 h à 20 h. 6 448 150 électeurs sont inscrits et 8 307 bureaux prévus, dont 81 à l'étranger. Le Parti progressiste serbe (SNS) d'Aleksandar Vučić, qui a démissionné de la présidence le 27 septembre, ne soutient aucun des trois candidats. Si aucun n'obtient la majorité des voix, un second tour oppose les deux premiers dans les 15 jours suivant la décision qui l'ordonne.",
+          "text_en": "Serbia: early presidential election, with polls open from 7 a.m. to 8 p.m. There are 6,448,150 registered voters and 8,307 polling stations, 81 of them abroad. The Serbian Progressive Party (SNS) of Aleksandar Vučić, who resigned as president on 27 September, backs none of the three candidates. If none wins a majority of votes, a run-off between the top two is held within 15 days of the decision ordering it.",
+          "src": "Beta",
+          "url": "https://beta.rs/content/258386-srbija-danas-bira-predsednika-pravo-glasa-ima-6-448-150-gradana",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "Beta",
+              "rel": "press",
+              "url": "https://beta.rs/content/258386-srbija-danas-bira-predsednika-pravo-glasa-ima-6-448-150-gradana"
+            },
+            {
+              "src": "Republika",
+              "rel": "press",
+              "url": "https://www.republika.rs/vesti/politika/790834/predsednicki-izbori-srbija-predsednik"
+            }
+          ],
+          "ll": [
+            20.46,
+            44.82
+          ],
+          "lieu": "Belgrade",
+          "lieu_en": "Belgrade"
+        },
         {
           "date": "2026-12-25",
           "text": "Serbie : le silence électoral commence à 0 h, jusqu'à la fermeture des bureaux de vote le 27 décembre à 20 h. Trois candidats figurent sur le bulletin de l'élection présidentielle : Bogoljub Karić, Ivica Dačić et Radomir Saičić (« Les étudiants gagnent de nouveau ») ; Zorana Mihajlović s'est retirée. Un second tour oppose les deux premiers si aucun n'obtient plus de la moitié des voix.",
@@ -899,20 +918,20 @@ window.KRISEIS = {
       "since": "2026-12-16",
       "updated": "2026-12-26",
       "change": [
-        "Kyiv (26/12) : une heure après la fin de la trêve, des missiles balistiques russes frappent la capitale ; 11 blessés et coupures d'eau, selon les autorités.",
-        "Frappes de drones (26/12) : des entreprises et des logements sont endommagés à Vinnytsia, selon l'administration régionale ; Moscou affirme avoir abattu 87 drones ukrainiens dans la nuit, chiffre non vérifié.",
+        "Kyiv (26/12) : la frappe qui a suivi la fin de la trêve fait un mort et 14 blessés, selon le maire ; au moins 3 000 immeubles sont sans chauffage, selon Volodymyr Zelensky, qui avertit d'une possible frappe massive avant le Nouvel An.",
+        "Autres frappes russes (26/12) : quatre blessés et plus de 50 000 abonnés sans électricité à Zaporijjia, un immeuble en partie détruit à Ternopil, des dégâts à Vinnytsia, selon les autorités.",
+        "Drones sur la Russie (26/12) : 48 abattus dans la région de Perm, selon son gouverneur ; Moscou en revendique 172 en douze heures sur l'ensemble du pays, chiffres non vérifiés.",
         "Trêve (25/12) : terminée à 22 h 01 (heure de Bruxelles), sans frappe majeure à longue portée signalée, selon le commandement américain en Europe ; violations sur le front, avec des morts selon Kyiv. Le Kremlin dit n'avoir reçu aucune proposition concrète de prolongation.",
-        "Kramatorsk (24/12) : une frappe russe prive la ville d'électricité et de gaz, selon le maire.",
-        "F-16 (24/12) : la Belgique transfère à l'Ukraine la propriété de dix avions, dont six en état de vol.",
+        "Conscription (25/12) : Vladimir Poutine ordonne l'appel de 286 000 hommes en 2027, soit 25 000 de plus que le plan de 2026.",
         "Kyiv (23/12) : les attaques russes précédant la trêve font 10 morts et plus de 40 blessés, selon la police ; un drone frappe les bureaux du CICR.",
         "Garanties de sécurité (21/12) : l'émissaire américain Jared Kushner les conditionne à un cadre convenu entre l'Europe et la Russie."
       ],
       "change_en": [
-        "Kyiv (26/12): an hour after the truce ends, Russian ballistic missiles hit the capital; 11 injured and water cuts, according to the authorities.",
-        "Drone strikes (26/12): businesses and homes are damaged in Vinnytsia, according to the regional administration; Moscow says it shot down 87 Ukrainian drones overnight, an unverified figure.",
+        "Kyiv (26/12): the strike that followed the end of the truce leaves one dead and 14 injured, according to the mayor; at least 3,000 apartment buildings are without heating, according to Volodymyr Zelensky, who warns of a possible massive strike before the New Year.",
+        "Other Russian strikes (26/12): four injured and more than 50,000 customers without power in Zaporizhzhia, a residential building partly destroyed in Ternopil, damage in Vinnytsia, according to the authorities.",
+        "Drones over Russia (26/12): 48 shot down in the Perm region, according to its governor; Moscow claims 172 in twelve hours across the country, unverified figures.",
         "Truce (25/12): ended at 22:01 (Brussels time) with no major long-range strikes reported, according to the US European Command; violations along the front, with deaths according to Kyiv. The Kremlin says it has received no concrete proposals for an extension.",
-        "Kramatorsk (24/12): a Russian strike leaves the city without electricity and gas, according to the mayor.",
-        "F-16s (24/12): Belgium transfers ownership of ten aircraft to Ukraine, six of them airworthy.",
+        "Conscription (25/12): Vladimir Putin orders the call-up of 286,000 men in 2027, 25,000 more than the 2026 plan.",
         "Kyiv (23/12): the Russian attacks before the truce leave 10 dead and more than 40 injured, according to police; a drone hits the ICRC's offices.",
         "Security guarantees (21/12): US envoy Jared Kushner makes them conditional on a framework agreed between Europe and Russia."
       ],
@@ -935,6 +954,113 @@ window.KRISEIS = {
         "Black Sea: further drone strikes near the Romanian coast and entry into service, expected in January, of counter-drone equipment sent by NATO allies"
       ],
       "events": [
+        {
+          "date": "2026-12-26",
+          "text": "Kyiv : le bilan de la frappe de la nuit passe à un mort et 14 blessés, dont quatre graves, selon le maire, Vitali Klitschko. Selon le président Volodymyr Zelensky, des centrales, le réseau de transport d'électricité et une station de pompage sont touchés, et au moins 3 000 immeubles sont sans chauffage après les deux dernières attaques ; la Russie a tiré 11 missiles balistiques. Il affirme, sur la foi du renseignement militaire ukrainien, que Moscou accumule des missiles pour une frappe massive dans les derniers jours de l'année ; cette prévision n'est pas vérifiable de source indépendante. Une aide d'urgence (générateurs, carburant) est convenue avec la présidente de la Commission européenne, dit-il.",
+          "text_en": "Kyiv: the toll of the overnight strike rises to one dead and 14 injured, four of them seriously, according to the mayor, Vitali Klitschko. According to President Volodymyr Zelensky, power plants, the electricity transmission system and a pumping station are hit, and at least 3,000 apartment buildings are without heating after the last two attacks; Russia fired 11 ballistic missiles. Citing Ukrainian military intelligence, he says Moscow is stockpiling missiles for a massive strike in the last days of the year; this forecast cannot be independently verified. Emergency support (generators, fuel) has been agreed with the President of the European Commission, he says.",
+          "src": "The Daily Star (AFP)",
+          "url": "https://www.thedailystar.net/news/world/news/fighting-resumes-ukraine-truce-ends-4370536",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "The Daily Star (AFP)",
+              "rel": "press",
+              "url": "https://www.thedailystar.net/news/world/news/fighting-resumes-ukraine-truce-ends-4370536"
+            },
+            {
+              "src": "LB.ua",
+              "rel": "press",
+              "url": "https://en.lb.ua/news/2026/12/26/56330_zelensky_russia_stockpiling.html"
+            },
+            {
+              "src": "kyiv.news",
+              "rel": "press",
+              "url": "https://kyiv.news/energy/zelenskyi-kyiv-budynky-bez-opalennia/"
+            }
+          ],
+          "ll": [
+            30.52,
+            50.45
+          ],
+          "lieu": "Kyiv",
+          "lieu_en": "Kyiv"
+        },
+        {
+          "date": "2026-12-26",
+          "text": "Zaporijjia : dans la soirée, une attaque russe blesse quatre personnes, endommage des immeubles d'habitation et prive d'électricité plus de 50 000 abonnés, annonce l'administration militaire régionale ; bilan provisoire.",
+          "text_en": "Zaporizhzhia: in the evening, a Russian attack injures four people, damages residential buildings and cuts power to more than 50,000 customers, the regional military administration announces; provisional toll.",
+          "src": "inform.zp.ua",
+          "url": "https://www.inform.zp.ua/uk/2026/12/27/412928_u-zaporizhzhi-vnaslidok-rosijskoyi-ata",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "inform.zp.ua",
+              "rel": "press",
+              "url": "https://www.inform.zp.ua/uk/2026/12/27/412928_u-zaporizhzhi-vnaslidok-rosijskoyi-ata"
+            }
+          ],
+          "ll": [
+            35.14,
+            47.84
+          ],
+          "lieu": "Zaporijjia",
+          "lieu_en": "Zaporizhzhia"
+        },
+        {
+          "date": "2026-12-26",
+          "text": "Ternopil : un drone russe détruit en partie les étages supérieurs d'un immeuble d'habitation et blesse une personne, selon le service ukrainien des situations d'urgence. Dix régions ont été visées après la fin de la trêve, selon le ministre des Affaires étrangères, Andrii Sybiha.",
+          "text_en": "Ternopil: a Russian drone partly destroys the upper floors of a residential building and injures one person, according to Ukraine's State Emergency Service. Ten regions were targeted after the truce ended, according to Foreign Minister Andrii Sybiha.",
+          "src": "Interfax-Ukraine",
+          "url": "https://interfax.com.ua/news/general/1258176.html",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "Interfax-Ukraine",
+              "rel": "press",
+              "url": "https://interfax.com.ua/news/general/1258176.html"
+            },
+            {
+              "src": "Kyiv Independent",
+              "rel": "press",
+              "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+            }
+          ],
+          "ll": [
+            25.59,
+            49.55
+          ],
+          "lieu": "Ternopil",
+          "lieu_en": "Ternopil"
+        },
+        {
+          "date": "2026-12-26",
+          "text": "Russie : le gouverneur du kraï de Perm, Dmitri Makhonine, affirme que 48 drones ont été abattus dans la région ; il signale des dégâts mineurs sur des maisons et aucune victime. Le ministère russe de la Défense dit avoir abattu 172 drones ukrainiens entre 8 h et 20 h au-dessus de plusieurs régions. Ces chiffres ne sont pas vérifiés de source indépendante.",
+          "text_en": "Russia: the governor of Perm Krai, Dmitry Makhonin, says 48 drones were shot down in the region; he reports minor damage to houses and no casualties. Russia's Defence Ministry says it shot down 172 Ukrainian drones between 8 a.m. and 8 p.m. over several regions. These figures are not independently verified.",
+          "src": "59.ru (média russe)",
+          "src_en": "59.ru (Russian media)",
+          "url": "https://59.ru/text/gorod/2026/12/26/76860891/",
+          "rel": "claim",
+          "srcs": [
+            {
+              "src": "59.ru (média russe)",
+              "src_en": "59.ru (Russian media)",
+              "rel": "claim",
+              "url": "https://59.ru/text/gorod/2026/12/26/76860891/"
+            },
+            {
+              "src": "BryanskToday (média russe)",
+              "src_en": "BryanskToday (Russian media)",
+              "rel": "claim",
+              "url": "https://bryansktoday.ru/article/278628"
+            }
+          ],
+          "ll": [
+            56.25,
+            58.01
+          ],
+          "lieu": "Perm (Russie)",
+          "lieu_en": "Perm (Russia)"
+        },
         {
           "date": "2026-12-26",
           "text": "Kyiv : environ une heure après la fin de la première trêve, la Russie frappe la capitale avec des missiles balistiques, puis de nouveau vers 2 h 10 (heure de Kyiv). L'administration militaire compte 11 blessés ; un immeuble de cinq étages est endommagé dans le quartier de Desnianskyi. Selon le maire, Vitali Klitschko, une infrastructure est touchée et l'eau est coupée sur la rive gauche et une partie de la rive droite. Le ministère russe de la Défense dit avoir visé la centrale thermique TETs-4 « Darnytska » et touché un cargo se dirigeant vers Odessa avec, selon lui, du matériel militaire ; cette dernière affirmation n'est pas confirmée de source indépendante.",
@@ -1035,6 +1161,35 @@ window.KRISEIS = {
               "url": "https://lb.ua/society/2026/12/26/791078_vorog_prodovzhuie_tisk.html"
             }
           ]
+        },
+        {
+          "date": "2026-12-25",
+          "text": "Russie : Vladimir Poutine signe le décret de conscription pour 2027 : 286 000 hommes de 18 à 30 ans seront appelés entre le 1er janvier et le 31 décembre, soit 25 000 de plus que le plan de 2026 (261 000) et 9 000 de moins qu'en 2025.",
+          "text_en": "Russia: Vladimir Putin signs the conscription decree for 2027: 286,000 men aged 18 to 30 will be called up between 1 January and 31 December, 25,000 more than the 2026 plan (261,000) and 9,000 fewer than in 2025.",
+          "src": "RBC (média russe)",
+          "src_en": "RBC (Russian media)",
+          "url": "https://www.rbc.ru/society/25/12/2026/6b2e4dde6c4db50ec3889ed1",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "RBC (média russe)",
+              "src_en": "RBC (Russian media)",
+              "rel": "press",
+              "url": "https://www.rbc.ru/society/25/12/2026/6b2e4dde6c4db50ec3889ed1"
+            },
+            {
+              "src": "Meduza (en russe)",
+              "src_en": "Meduza (in Russian)",
+              "rel": "press",
+              "url": "https://meduza.io/news/2026/12/25/putin-podpisal-ukaz-o-prizyve-286-tysyach-chelovek-na-voennuyu-sluzhbu-v-2027-godu"
+            }
+          ],
+          "ll": [
+            37.62,
+            55.75
+          ],
+          "lieu": "Moscou",
+          "lieu_en": "Moscow"
         },
         {
           "date": "2026-12-25",
@@ -2270,7 +2425,7 @@ window.KRISEIS = {
       ],
       "watch": [
         "Examen par le Conseil et le Parlement de la proposition de 45 Md€ pour 2027",
-        "Réunion des dirigeants de la seconde moitié de janvier 2027 (date à communiquer)",
+        "Sommet européen du 21 janvier 2027 sur le budget 2028-2034, auquel certains États lient le soutien de 2027",
         "Reliquat de 256 M€ de 2026, lié à des réformes restant à achever par l'Ukraine"
       ],
       "events": [
@@ -2452,7 +2607,7 @@ window.KRISEIS = {
       ],
       "watch_en": [
         "Council and Parliament review of the €45bn proposal for 2027",
-        "Leaders' meeting in the second half of January 2027 (date to be announced)",
+        "EU summit of 21 January 2027 on the 2028-2034 budget, to which some member states link 2027 support",
         "Remaining €256m for 2026, tied to reforms Ukraine has yet to complete"
       ],
       "prospective": {
@@ -2462,13 +2617,13 @@ window.KRISEIS = {
         "result": null,
         "dates": [
           {
-            "d": null,
-            "k": "tbd",
-            "t": "Réunion des dirigeants sur le budget pluriannuel, auquel certains États lient le soutien de 2027, reportée à la seconde moitié de janvier 2027 (date à communiquer).",
-            "t_en": "Leaders' meeting on the multiannual budget, to which some member states link 2027 support, postponed to the second half of January 2027 (date to be announced).",
-            "src": "Conseil européen",
-            "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/17-18-december-european-council-statement-by-the-spokesperson-for-the-president-of-the-european-council/",
-            "rel": "off"
+            "d": "2027-01-21",
+            "k": "ann",
+            "t": "Réunion des dirigeants sur le budget pluriannuel, auquel certains États lient le soutien de 2027, reportée au 21 janvier 2027.",
+            "t_en": "Leaders' meeting on the multiannual budget, to which some member states link 2027 support, postponed to 21 January 2027.",
+            "src": "Demócrata",
+            "url": "https://www.democrata.es/en/international/costa-cites-the-eu-leaders-on-january-21-to-negotiate-the-budget-for-seven-years/",
+            "rel": "press"
           },
           {
             "d": "2026-12-31",
@@ -4705,27 +4860,28 @@ window.KRISEIS = {
       "title_en": "Hybrid threats against Europe",
       "status": "actif",
       "since": "2026-12-11",
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "change": [
-        "Finlande (25/12) : l'engin abattu le 23 est « très probablement » un missile de croisière russe Kh-101, selon le président Stubb, sans indice d'un acte délibéré ; l'ambassadeur de Russie est convoqué.",
+        "Pologne (26/12) : un drone, « très probablement russe » selon le ministre de la Défense, s'écrase près de Hrubieszów après deux minutes et demie dans l'espace aérien polonais ; aucun blessé. Il aurait été dévié par le brouillage ukrainien.",
+        "Mer Baltique (26/12) : la chasse polonaise intercepte un avion de reconnaissance russe Il-20 dans l'espace international.",
+        "Finlande (26/12) : gardes-frontières finlandais et russes doivent se rencontrer en début de semaine au sujet du missile Kh-101 abattu le 23, selon Yle.",
         "Finlande (25/12) : un avion militaire russe est soupçonné d'avoir violé l'espace aérien au large de Porvoo ; enquête ouverte.",
         "Allemagne (22/12) : deux Lettons sont en détention provisoire pour un projet d'incendie contre une entreprise liée aux drones ; commanditaires non identifiés.",
         "Explosions de Barič, Serbie (22/12) : selon le New York Times, qui cite des responsables occidentaux, des drones armés les auraient provoquées sur ordre de Moscou, qui dément ; éléments préliminaires, non vérifiés.",
-        "Enquête serbe (22/12) : le bilan passe à 20 morts ; Belgrade n'a pas annoncé de cause et n'exclut pas un sabotage.",
-        "Pologne (21/12) : quatre Polonais inculpés pour des sabotages à Gdańsk et à Riga, commandités par le GRU selon Varsovie.",
-        "Roumanie (17/12) : les autorités disent avoir empêché plusieurs tentatives de sabotage « coordonnées depuis la Fédération de Russie »."
+        "Enquête serbe (22/12) : le bilan passe à 20 morts ; Belgrade n'a pas annoncé de cause et n'exclut pas un sabotage."
       ],
       "change_en": [
-        "Finland (25/12): the object shot down on the 23rd is \"highly likely\" a Russian Kh-101 cruise missile, according to President Stubb, with no sign of a deliberate act; Russia's ambassador is summoned.",
+        "Poland (26/12): a drone, \"most likely Russian\" according to the defence minister, crashes near Hrubieszów after two and a half minutes in Polish airspace; no injuries. Ukrainian jamming is thought to have diverted it.",
+        "Baltic Sea (26/12): Polish fighters intercept a Russian Il-20 reconnaissance aircraft in international airspace.",
+        "Finland (26/12): Finnish and Russian border guards are due to meet early in the week about the Kh-101 missile shot down on the 23rd, according to Yle.",
         "Finland (25/12): a Russian military aircraft is suspected of violating airspace off Porvoo; investigation opened.",
         "Germany (22/12): two Latvians are in pre-trial detention over a planned arson attack on a drone-related company; those who ordered it are not identified.",
         "Barič explosions, Serbia (22/12): according to the New York Times, citing Western officials, armed drones apparently caused them on the orders of Moscow, which denies it; preliminary, unverified evidence.",
-        "Serbian investigation (22/12): the death toll rises to 20; Belgrade has not announced a cause and does not rule out sabotage.",
-        "Poland (21/12): four Poles charged over sabotage in Gdańsk and Riga, ordered by the GRU according to Warsaw.",
-        "Romania (17/12): the authorities say they prevented several sabotage attempts \"coordinated from the Russian Federation\"."
+        "Serbian investigation (22/12): the death toll rises to 20; Belgrade has not announced a cause and does not rule out sabotage."
       ],
       "watch": [
-        "Finlande : explications de Moscou sur le missile abattu le 23 décembre et conclusions des deux enquêtes (missile, avion au large de Porvoo)",
+        "Finlande : rencontre des gardes-frontières finlandais et russes en début de semaine, puis conclusions des deux enquêtes (missile, avion au large de Porvoo)",
+        "Pologne : expertise du drone tombé près de Hrubieszów le 26 décembre (type, charge, origine)",
         "Allemagne : commanditaires du projet d'incendie déjoué dans le sud du pays de Bade",
         "Serbie : conclusions de l'enquête sur les explosions de Barič (12 décembre) et position officielle de Belgrade sur la piste du GRU",
         "Enquête polonaise sur la cyberattaque contre Orlen (17 décembre) : attribution officielle ou non",
@@ -4734,7 +4890,8 @@ window.KRISEIS = {
         "Attributions officielles des incidents en cours (drones, câbles sous-marins, sabotages)"
       ],
       "watch_en": [
-        "Finland: Moscow's explanation of the missile shot down on 23 December and findings of the two investigations (missile, aircraft off Porvoo)",
+        "Finland: meeting of Finnish and Russian border guards early in the week, then findings of the two investigations (missile, aircraft off Porvoo)",
+        "Poland: examination of the drone that fell near Hrubieszów on 26 December (type, payload, origin)",
         "Germany: who ordered the foiled arson attack in southern Baden",
         "Serbia: findings of the investigation into the Barič explosions (12 December) and Belgrade's official position on the GRU lead",
         "Polish investigation into the cyberattack on Orlen (17 December): official attribution or not",
@@ -4796,6 +4953,77 @@ window.KRISEIS = {
         ]
       },
       "events": [
+        {
+          "date": "2026-12-26",
+          "text": "Pologne : un drone viole l'espace aérien polonais à 19 h 24, pendant une attaque russe contre l'Ukraine, et s'écrase dans un champ à Miętkie-Kolonia, à environ 13 km au sud de Hrubieszów, sans faire de blessé. Le ministre de la Défense, Władysław Kosiniak-Kamysz, le dit « très probablement russe » ; il a volé environ deux minutes et demie et 20 km en Pologne. Selon le commandement opérationnel, le brouillage ukrainien l'a probablement dévié. Le parquet de Lublin enquête.",
+          "text_en": "Poland: a drone violates Polish airspace at 7:24 p.m., during a Russian attack on Ukraine, and crashes in a field at Miętkie-Kolonia, about 13 km south of Hrubieszów, injuring no one. Defence Minister Władysław Kosiniak-Kamysz says it is \"most likely Russian\"; it flew for about two and a half minutes and 20 km inside Poland. According to the Operational Command, Ukrainian jamming probably diverted it. The Lublin prosecutor's office is investigating.",
+          "src": "Wirtualna Polska (en polonais)",
+          "src_en": "Wirtualna Polska (in Polish)",
+          "url": "https://wiadomosci.wp.pl/rosyjski-dron-spadl-w-polsce-jest-komunikat-wojska-7365952730364320a",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "Wirtualna Polska (en polonais)",
+              "src_en": "Wirtualna Polska (in Polish)",
+              "rel": "press",
+              "url": "https://wiadomosci.wp.pl/rosyjski-dron-spadl-w-polsce-jest-komunikat-wojska-7365952730364320a"
+            },
+            {
+              "src": "Kyiv Independent",
+              "rel": "press",
+              "url": "https://kyivindependent.com/russian-drone-violates-polish-airspace-officials-say/"
+            },
+            {
+              "src": "RMF24 (en polonais)",
+              "src_en": "RMF24 (in Polish)",
+              "rel": "press",
+              "url": "https://www.rmf24.pl/regiony/lublin/news-upadek-drona-w-rejonie-wsi-mietkie-kolonia-prokuratura-rozpo,nIdn,1031811"
+            }
+          ],
+          "ll": [
+            23.89,
+            50.81
+          ],
+          "lieu": "Hrubieszów (Pologne)",
+          "lieu_en": "Hrubieszów (Poland)"
+        },
+        {
+          "date": "2026-12-26",
+          "text": "Mer Baltique : deux chasseurs polonais interceptent un avion de reconnaissance russe Il-20 au-dessus des eaux internationales, à environ 140 km au nord de Łeba. L'appareil volait sans plan de vol ni système d'identification actif ; l'espace aérien polonais n'a pas été violé, précise le ministre de la Défense.",
+          "text_en": "Baltic Sea: two Polish fighters intercept a Russian Il-20 reconnaissance aircraft over international waters, about 140 km north of Łeba. The aircraft was flying without a flight plan or active identification system; Polish airspace was not violated, the defence minister says.",
+          "src": "Kyiv Independent",
+          "url": "https://kyivindependent.com/polish-fighter-jets-intercept-russian-aircraft-over-baltic-sea/",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "Kyiv Independent",
+              "rel": "press",
+              "url": "https://kyivindependent.com/polish-fighter-jets-intercept-russian-aircraft-over-baltic-sea/"
+            },
+            {
+              "src": "Ukrinform",
+              "rel": "press",
+              "url": "https://www.ukrinform.net/rubric-ato/4199210-poland-says-russian-drone-violated-its-airspace.html"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-26",
+          "text": "Finlande : des représentants des gardes-frontières finlandais et russes doivent se rencontrer en début de semaine pour établir comment un missile Kh-101 est entré en Finlande le 23 décembre, rapporte Yle. L'électronique de l'engin n'a subi que des dégâts mineurs ; les enquêteurs cherchent à reconstituer sa trajectoire et sa cible.",
+          "text_en": "Finland: representatives of the Finnish and Russian border guards are due to meet early in the week to establish how a Kh-101 missile entered Finland on 23 December, Yle reports. The missile's electronics suffered only minor damage; investigators are trying to reconstruct its route and target.",
+          "src": "Yle (en russe)",
+          "src_en": "Yle (in Russian)",
+          "url": "https://yle.fi/a/74-20264057",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "Yle (en russe)",
+              "src_en": "Yle (in Russian)",
+              "rel": "press",
+              "url": "https://yle.fi/a/74-20264057"
+            }
+          ]
+        },
         {
           "date": "2026-12-25",
           "text": "Finlande : l'engin abattu le 23 décembre est « très probablement » un missile de croisière russe Kh-101 chargé d'explosifs, annonce le président Alexander Stubb. Rien n'indique à ce stade un acte délibéré contre la Finlande, selon lui ; l'enquête continue. L'ambassadeur de Russie est convoqué. Le missile est détruit sur place par explosion contrôlée vers 17 h (heure locale). Moscou ne donne pas d'explication dans l'immédiat. Le secrétaire général de l'OTAN, Mark Rutte, parle d'un nouvel « incident dangereux » lié à la guerre russe contre l'Ukraine.",

@@ -552,7 +552,7 @@
 <noscript><p class="wrap" style="color:#ffb627">Ce site a besoin de JavaScript pour afficher les dossiers. / This site needs JavaScript to display the files.</p></noscript>
 
 
-<script src="data.js?v=20261227a"></script>
+<script src="data.js?v=20261227b"></script>
 <script src="carte-fond.js?v=20261210a"></script>
 <script>
 const DATA = window.KRISEIS;
@@ -833,9 +833,9 @@ const PTS={"guerre-ukraine":[37.6,48.4],"ukraine-financement":[30.52,50.45],"ela
 const PT_DYN={"hybride":1};
 const PT_LEFT={"dissuasion":1,"hybride":1,"ukraine-financement":1,"energie-russe":1,"elections":1};
 // Décalage vertical du libellé, en hauteurs de police (évite un chevauchement entre libellés voisins).
-const PT_DY={};
+const PT_DY={"ukraine-financement":-1,"hybride":-0.2};
 // Sur mobile (libellés plus grands) : financement au-dessus de son point, guerre en dessous.
-const PT_DY_N={"ukraine-financement":-1.1,"guerre-ukraine":1};
+const PT_DY_N={"ukraine-financement":-1.1,"guerre-ukraine":1,"elections":-0.8,"hybride":-0.1};
 const PT_LEFT_N={"safe":1};
 const SHORT={"guerre-ukraine":"Guerre en Ukraine","ukraine-financement":"Financement de l'Ukraine","elargissement":"Élargissement","safe":"Réarmement (SAFE)","sanctions":"Sanctions","energie-russe":"Énergies russes","dissuasion":"Dissuasion","resilience":"Résilience","groenland":"Groenland","hybride":"Menaces hybrides","elections":"Élections"};
 const SHORT_EN={"guerre-ukraine":"War in Ukraine","ukraine-financement":"Ukraine funding","elargissement":"Enlargement","safe":"Rearmament (SAFE)","sanctions":"Sanctions","energie-russe":"Russian energy","dissuasion":"Deterrence","resilience":"Resilience","groenland":"Greenland","hybride":"Hybrid threats","elections":"Elections"};
