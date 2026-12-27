@@ -545,6 +545,11 @@ window.KRISEIS = {
       "places": [],
       "title": "Élections en Europe",
       "title_en": "Elections in Europe",
+      "article": {
+        "t": "Présidentielle 2027 : les candidats et l'aide à l'Ukraine",
+        "t_en": "French presidential election 2027: the candidates and aid to Ukraine (in French)",
+        "url": "/dossiers/elections/presidentielle-2027-ukraine/"
+      },
       "status": "actif",
       "since": "2026-12-20",
       "updated": "2026-12-27",

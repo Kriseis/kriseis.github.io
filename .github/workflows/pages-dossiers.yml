@@ -3,7 +3,7 @@ name: Pages de dossier
 on:
   push:
     branches: [main]
-    paths: [data.js, outils/pages-dossiers.js]
+    paths: [data.js, articles.js, outils/pages-dossiers.js]
   workflow_dispatch:
 permissions:
   contents: write
