@@ -12,7 +12,7 @@
 // dossiers[].echeances (facultatif, dossier Élections, 20/12/2026) : tableau « Échéances » de la page du dossier = ces lignes + les échéances de l'agenda rattachées au dossier ; mêmes champs que l'agenda (d, d2, k, t/t_en, src, url, rel) ; dtxt/dtxt_en remplace la date affichée (fenêtre, saison), d ne sert alors qu'au tri ; d null = à déterminer. Les dates passées disparaissent d'elles-mêmes.
 // chiffres : bandeau « Chiffres clés » au-dessus de L'essentiel (validé par JP le 19/12/2026) : v = valeur, t = libellé court, tip = infobulle, src/url/date = source datée. calc "jours" = compteur automatique depuis le 24/02/2022 (jour 1). Les autres chiffres sont vérifiés CHAQUE JOUR par la revue quotidienne auprès de leur source primaire (dernière vérification complète : 27/12/2026) ; date = date réelle de la donnée, jamais la date de vérification. Pertes militaires : décomptes nominatifs (minimums), estimations en note.
 // events[].cit (facultatif, demande de JP, 23/12/2026) : citation exacte affichée sous le fait. t = texte MOT POUR MOT dans la langue d'origine, sans guillemets ; lang = "fr", "en"… ; fr / en = traduction par Kriseis dans l'autre langue du site (signalée comme telle à l'écran ; inutile si t est déjà dans cette langue) ; who/who_en = auteur et fonction ; date = date des propos si elle diffère de celle du fait ; src/src_en + url = page où la citation se lit, si ce n'est pas la source du fait. Jamais de citation tirée d'un résumé ou retraduite : la lire dans le texte d'origine et la confirmer sur une seconde page ; au moindre doute, ne pas la mettre. Coupe signalée par […].
-// rappels : onglet « Rappel des faits » (validé par JP le 26/12/2026), affiché dans l'ordre du tableau. Une fiche = une affirmation déjà très diffusée, de n'importe quel camp. id = ancre du lien direct (#rappel-<id>) ; title = l'affirmation, sans guillemets ; verdict = "faux", "trompeur", "inverifiable" ou "exact" ; text = le constat en une ou deux phrases ; verif = date de vérification ; cit = citation exacte (mêmes règles que events[].cit) ; plus (facultatif) = précisions b (début en gras) + t ; facts = faits datés, du plus ancien au plus récent (date, h = titre, t) ; exact = ce qui est exact ; inconnu = ce qu'on ne sait pas. srcs = sources (src/src_en, url, rel).
+// rappels : onglet « Rappel des faits » (validé par JP le 26/12/2026), affiché dans l'ordre du tableau. Une fiche = une affirmation déjà très diffusée, de n'importe quel camp. id = ancre du lien direct (#rappel-<id>) ; title = l'affirmation, sans guillemets ; verdict = "faux", "trompeur", "nondemontre" (non établi par les enquêtes à ce jour, enquête ou procès en cours), "inverifiable" ou "exact" ; text = le constat en une ou deux phrases ; verif = date de vérification ; cit = citation exacte (mêmes règles que events[].cit) ; plus (facultatif) = précisions b (début en gras) + t ; facts = faits datés, du plus ancien au plus récent (date, h = titre, t) ; sections (facultatif) = compléments après les faits : h + items (date_txt = repère affiché, h, t, srcs) ; exact = ce qui est exact ; inconnu = ce qu'on ne sait pas. srcs = sources (src/src_en, url, rel).
 window.KRISEIS = {
   "updated": "2026-12-27",
   "chiffres": {
@@ -5582,7 +5582,7 @@ window.KRISEIS = {
   "rappels": [
     {
       "id": "debut-guerre",
-      "verif": "2026-12-26",
+      "verif": "2026-12-27",
       "dossier": "guerre-ukraine",
       "verdict": "faux",
       "title": "C'est l'Ukraine qui a commencé la guerre",
@@ -5766,144 +5766,285 @@ window.KRISEIS = {
             }
           ]
         }
+      ],
+      "sections": [
+        {
+          "h": "Les précédents : Moldavie et Géorgie",
+          "h_en": "The precedents: Moldova and Georgia",
+          "items": [
+            {
+              "date_txt": "Moldavie, depuis 1992",
+              "date_txt_en": "Moldova, since 1992",
+              "h": "Transnistrie : des militaires russes aux côtés des séparatistes",
+              "h_en": "Transnistria: Russian servicemen alongside the separatists",
+              "t": "La Cour européenne des droits de l'homme retient que des militaires russes ont combattu aux côtés des séparatistes en 1991-1992. En 2004, elle juge la Transnistrie sous « l'autorité effective, ou tout au moins sous l'influence décisive » de la Russie. En 2018, l'Assemblée générale de l'ONU demande le retrait des forces étrangères de Moldavie, par 64 voix contre 15 et 83 abstentions.",
+              "t_en": "The European Court of Human Rights found that Russian servicemen fought alongside the separatists in 1991-1992. In 2004, it held that Transnistria was under Russia's effective authority, or at the very least its decisive influence. In 2018, the UN General Assembly called for the withdrawal of foreign forces from Moldova, by 64 votes to 15, with 83 abstentions.",
+              "srcs": [
+                {
+                  "src": "CEDH, affaire Ilaşcu, note de juillet 2004",
+                  "src_en": "ECHR, Ilaşcu case, July 2004 note (in French)",
+                  "url": "https://ks.echr.coe.int/documents/d/echr-ks/clin_july_2004_fre",
+                  "rel": "off"
+                },
+                {
+                  "src": "ONU, résolution 72/282 (en anglais)",
+                  "src_en": "UN, resolution 72/282",
+                  "url": "https://digitallibrary.un.org/record/1632767?ln=fr",
+                  "rel": "off"
+                }
+              ]
+            },
+            {
+              "date_txt": "Géorgie, août 2008",
+              "date_txt_en": "Georgia, August 2008",
+              "h": "Ossétie du Sud et Abkhazie : une guerre, puis la reconnaissance par Moscou",
+              "h_en": "South Ossetia and Abkhazia: a war, then recognition by Moscow",
+              "t": "Selon l'enquête commandée par l'UE, le bombardement géorgien de Tskhinvali, dans la nuit du 7 au 8 août, a ouvert la guerre et n'était pas justifié. La riposte russe est allée bien au-delà des limites de la défense. Le 26 août, Moscou reconnaît l'indépendance des deux territoires. La Cour européenne des droits de l'homme y constate le contrôle effectif de la Russie après le 12 août.",
+              "t_en": "According to the EU-commissioned inquiry, the Georgian shelling of Tskhinvali on the night of 7 to 8 August opened the war and was not justified. Russia's response went far beyond the limits of defence. On 26 August, Moscow recognised the independence of both territories. The European Court of Human Rights found that Russia had effective control there after 12 August.",
+              "srcs": [
+                {
+                  "src": "Swissinfo, sur le rapport d'enquête européen de 2009 (en anglais)",
+                  "src_en": "Swissinfo, on the 2009 EU-commissioned report",
+                  "url": "https://www.swissinfo.ch/eng/demographics/report-says-no-side-blameless-in-south-ossetia/4292",
+                  "rel": "press"
+                },
+                {
+                  "src": "Irish Times, sur le même rapport (en anglais)",
+                  "src_en": "Irish Times, on the same report",
+                  "url": "https://www.irishtimes.com/news/georgia-blamed-for-war-as-russia-s-reaction-criticised-1.748369",
+                  "rel": "press"
+                },
+                {
+                  "src": "Déclaration du président russe, 26/08/2008, document OSCE (en anglais)",
+                  "src_en": "Statement by the Russian President, 26/08/2008, OSCE document",
+                  "url": "https://cdn.osce.org/sites/default/files/f/documents/d/6/33163.pdf",
+                  "rel": "off"
+                },
+                {
+                  "src": "CEDH, Géorgie c. Russie (II), analyse de l'American Journal of International Law (en anglais)",
+                  "src_en": "ECHR, Georgia v. Russia (II), analysis in the American Journal of International Law",
+                  "url": "https://www.cambridge.org/core/product/2B9B61486C215969C7FD63CACCB72A31/core-reader",
+                  "rel": "analyse"
+                }
+              ]
+            },
+            {
+              "date_txt": "Comparaison",
+              "date_txt_en": "Comparison",
+              "h": "Des méthodes communes, mais pas trois guerres identiques",
+              "h_en": "Shared methods, but not three identical wars",
+              "t": "Points communs : un appui armé à des territoires séparatistes et une présence militaire russe durable. En Géorgie comme dans le Donbass, Moscou a aussi reconnu l'indépendance de ces territoires et invoqué un « génocide », accusation que l'enquête européenne a jugée infondée pour la Géorgie. Différence majeure : en Géorgie, l'attaque géorgienne a ouvert la guerre ouverte ; en Ukraine, c'est la Russie qui a lancé l'invasion.",
+              "t_en": "In common: armed support for separatist territories and a lasting Russian military presence. In Georgia as in the Donbas, Moscow also recognised the independence of these territories and alleged “genocide”, a claim the European inquiry found unfounded in Georgia's case. A major difference: in Georgia, the Georgian attack opened the full-scale fighting; in Ukraine, it was Russia that launched the invasion.",
+              "srcs": [
+                {
+                  "src": "Déclaration du président russe, 26/08/2008, document OSCE (en anglais)",
+                  "src_en": "Statement by the Russian President, 26/08/2008, OSCE document",
+                  "url": "https://cdn.osce.org/sites/default/files/f/documents/d/6/33163.pdf",
+                  "rel": "off"
+                },
+                {
+                  "src": "Lettre de la Russie à l'ONU, S/2022/154 (en russe)",
+                  "src_en": "Russia's letter to the UN, S/2022/154 (in Russian)",
+                  "url": "https://digitallibrary.un.org/record/3959647/files/S_2022_154-RU.pdf",
+                  "rel": "off"
+                },
+                {
+                  "src": "Swissinfo, sur le rapport d'enquête européen de 2009 (en anglais)",
+                  "src_en": "Swissinfo, on the 2009 EU-commissioned report",
+                  "url": "https://www.swissinfo.ch/eng/demographics/report-says-no-side-blameless-in-south-ossetia/4292",
+                  "rel": "press"
+                }
+              ]
+            }
+          ]
+        }
       ]
     },
     {
-      "id": "missile-pologne",
-      "verif": "2026-12-26",
+      "id": "nord-stream",
+      "verif": "2026-12-27",
       "dossier": "guerre-ukraine",
-      "verdict": "faux",
-      "title": "Le missile tombé en Pologne n'était pas ukrainien",
-      "title_en": "The missile that fell in Poland was not Ukrainian",
-      "text": "L'enquête polonaise conclut à un missile ukrainien, probablement tiré pour intercepter une attaque russe. L'expertise reste classifiée et Kyiv n'a pas confirmé.",
-      "text_en": "The Polish investigation concluded that the missile was Ukrainian, probably launched to intercept a Russian attack. The expert report remains classified and Kyiv has not confirmed it.",
+      "verdict": "nondemontre",
+      "title": "C'est la Russie qui a saboté les gazoducs Nord Stream",
+      "title_en": "Russia sabotaged the Nord Stream pipelines",
+      "text": "Le parquet allemand n'accuse pas la Russie. Il accuse un ancien officier ukrainien et son groupe d'avoir agi sur ordre d'organes de l'État ukrainien, ce que Kyiv dément. Le procès est en cours : rien n'est encore jugé.",
+      "text_en": "German prosecutors do not accuse Russia. They accuse a former Ukrainian officer and his group of acting by order of Ukrainian state agencies, which Kyiv denies. The trial is under way: nothing has been decided yet.",
       "cit": {
-        "t": "я не сумніваюсь, що це була не наша ракета",
-        "lang": "uk",
-        "fr": "Je ne doute pas que ce n'était pas notre missile",
-        "en": "I have no doubt that it was not our missile",
-        "who": "Volodymyr Zelensky, président de l'Ukraine",
-        "who_en": "Volodymyr Zelenskyy, President of Ukraine",
-        "date": "2022-11-16",
-        "src": "Ukrinform (en ukrainien)",
-        "src_en": "Ukrinform (in Ukrainian)",
-        "url": "https://www.ukrinform.ua/rubric-ato/3616015-zelenskij-pro-vibuh-u-polsi-ne-sumnivaus-so-ce-bula-nasa-raketa.html"
+        "t": "a terrorist attack planned by Russia",
+        "lang": "en",
+        "fr": "une attaque terroriste planifiée par la Russie",
+        "who": "Mykhaïlo Podoliak, conseiller de la présidence ukrainienne",
+        "who_en": "Mykhailo Podolyak, adviser to Ukraine's presidential office",
+        "date": "2022-09-27",
+        "src": "Ukraïnska Pravda (en anglais)",
+        "src_en": "Ukrainska Pravda",
+        "url": "https://www.pravda.com.ua/eng/news/2022/09/27/7369307/"
       },
       "plus": [
         {
-          "b": "Le contexte.",
-          "b_en": "The context.",
-          "t": "La veille, une explosion a tué deux personnes à Przewodów, un village polonais proche de la frontière ukrainienne.",
-          "t_en": "The day before, an explosion had killed two people in Przewodów, a Polish village near the Ukrainian border."
-        },
-        {
-          "b": "Nuancé dès le lendemain.",
-          "b_en": "Qualified the next day.",
-          "t": "Le 17 novembre 2022, il déclare ne pas savoir ce qui s'est passé : « Nous ne le savons pas avec certitude » (en anglais : “We don't know for sure”, traduit par Kriseis).",
-          "t_en": "On 17 November 2022, he said he did not know what had happened: “We don't know for sure.”",
+          "b": "Moscou accuse Washington.",
+          "b_en": "Moscow accuses Washington.",
+          "t": "En février 2024, Vladimir Poutine met en cause la CIA, sans présenter de preuve.",
+          "t_en": "In February 2024, Vladimir Putin pointed to the CIA, without presenting evidence.",
           "srcs": [
             {
-              "src": "Présidence ukrainienne (en anglais)",
-              "src_en": "President of Ukraine",
-              "url": "https://www.president.gov.ua/en/news/ukrayinska-storona-doluchitsya-do-roboti-spilnoyi-mizhnarodn-79209",
-              "rel": "off"
+              "src": "TASS, 09/02/2024 (en anglais)",
+              "src_en": "TASS, 09/02/2024",
+              "url": "https://tass.com/politics/1744035/amp",
+              "rel": "claim"
+            },
+            {
+              "src": "Meduza, 09/02/2024 (en anglais)",
+              "src_en": "Meduza, 09/02/2024",
+              "url": "https://meduza.io/en/feature/2024/02/09/tucker-carlson-asks-putin-about-war-in-ukraine-nord-stream-attack-and-jailed-u-s-journalist-evan-gershkovich-in-two-hour-interview",
+              "rel": "press"
+            }
+          ]
+        },
+        {
+          "b": "Kyiv dément.",
+          "b_en": "Kyiv denies involvement.",
+          "t": "En août 2026, Volodymyr Zelensky répète que l'Ukraine n'est à l'origine ni de l'exécution ni de la conception de l'opération.",
+          "t_en": "In August 2026, Volodymyr Zelenskyy repeated that Ukraine was behind neither the execution nor the conception of the operation.",
+          "srcs": [
+            {
+              "src": "The Guardian, repris par AOL, 24/08/2026 (en anglais)",
+              "src_en": "The Guardian, via AOL, 24/08/2026",
+              "url": "https://www.aol.co.uk/articles/ukraine-war-briefing-nord-stream-011308000.html",
+              "rel": "press"
             }
           ]
         }
       ],
       "facts": [
         {
-          "date": "2022-11-16",
-          "h": "L'OTAN : probablement un missile de défense ukrainien",
-          "h_en": "NATO: probably a Ukrainian air defence missile",
-          "t": "Son secrétaire général, Jens Stoltenberg, juge l'incident « probablement causé par un missile de défense aérienne ukrainien » et ne voit aucun signe d'attaque délibérée. Il ajoute que ce n'est pas la faute de l'Ukraine et que la Russie porte la responsabilité ultime.",
-          "t_en": "Secretary General Jens Stoltenberg said the incident was “likely caused by a Ukrainian air defence missile” and saw no indication of a deliberate attack. He added that this was not Ukraine's fault and that Russia bore ultimate responsibility.",
+          "date": "2022-09-26",
+          "h": "Des explosions endommagent Nord Stream 1 et 2",
+          "h_en": "Explosions damage Nord Stream 1 and 2",
+          "t": "Les deux gazoducs, qui relient la Russie à l'Allemagne par la mer Baltique, sont gravement endommagés par des charges explosives.",
+          "t_en": "The two gas pipelines, which link Russia to Germany under the Baltic Sea, are severely damaged by explosive devices.",
           "srcs": [
             {
-              "src": "OTAN, conférence de presse du 16/11/2022 (en anglais)",
-              "src_en": "NATO press conference, 16/11/2022",
-              "url": "https://www.nato.int/en/news-and-events/events/transcripts/2022/11/16/press-conference",
+              "src": "Parquet fédéral allemand, 02/07/2026 (en anglais)",
+              "src_en": "German Federal Prosecutor, 02/07/2026",
+              "url": "https://www.generalbundesanwalt.de/SharedDocs/Pressemitteilungen/EN/2026/Pressemitteilung-vom-02-07-2026-engl.html?nn=677796",
               "rel": "off"
             }
           ]
         },
         {
-          "date": "2023-09-28",
-          "h": "La Pologne : une expertise « sans équivoque »",
-          "h_en": "Poland: an “unequivocal” expert opinion",
-          "t": "Le ministre de la Justice, Zbigniew Ziobro, annonce que l'enquête des procureurs polonais aboutit à un avis sans équivoque : le missile était ukrainien. Il regrette l'absence de coopération de Kyiv.",
-          "t_en": "Justice Minister Zbigniew Ziobro announced that the Polish prosecutors' investigation had led to an unequivocal opinion: the missile was Ukrainian. He regretted Kyiv's lack of cooperation.",
+          "date": "2024-02-07",
+          "h": "La Suède, puis le Danemark, classent leur enquête",
+          "h_en": "Sweden, then Denmark, close their investigations",
+          "t": "Le parquet suédois se déclare incompétent. Le 26 février, la police de Copenhague conclut à un sabotage délibéré, mais sans base suffisante pour des poursuites au Danemark. Leurs communiqués ne désignent aucun auteur.",
+          "t_en": "The Swedish prosecutor concludes that Sweden lacks jurisdiction. On 26 February, Copenhagen police conclude that the sabotage was deliberate, but that there is no sufficient basis for a criminal case in Denmark. Their statements name no perpetrator.",
           "srcs": [
             {
-              "src": "The Moscow Times, 28/09/2023 (en anglais)",
-              "src_en": "The Moscow Times, 28/09/2023",
-              "url": "https://www.themoscowtimes.com/2023/09/28/poland-says-missile-that-killed-2-in-2022-was-ukrainian-a82600",
-              "rel": "press"
+              "src": "Parquet suédois, 07/02/2024 (en anglais)",
+              "src_en": "Swedish Prosecution Authority, 07/02/2024",
+              "url": "https://www.aklagare.se/en/media/press-releases/2024/february/the-prosecutor-closes-the-swedish-investigation-concerning-gross-sabotage-against-nord-stream/",
+              "rel": "off"
             },
             {
-              "src": "Ukraïnska Pravda, 28/09/2023 (en anglais)",
-              "src_en": "Ukrainska Pravda, 28/09/2023",
-              "url": "https://www.pravda.com.ua/eng/news/2023/09/28/7421824",
+              "src": "The Moscow Times, 26/02/2024 (en anglais)",
+              "src_en": "The Moscow Times, 26/02/2024",
+              "url": "https://www.themoscowtimes.com/2024/02/26/denmark-closes-nord-stream-sabotage-probe-a84245/pdf",
               "rel": "press"
             }
           ]
         },
         {
-          "date": "2024-01-23",
-          "h": "L'enquête est suspendue",
-          "h_en": "The investigation is suspended",
-          "t": "Le parquet national polonais la suspend, faute de réponse de l'Ukraine à ses demandes d'entraide judiciaire. Elle l'était toujours en octobre 2026.",
-          "t_en": "Poland's National Prosecutor's Office suspended it for lack of a Ukrainian response to its requests for legal assistance. It was still suspended in October 2026.",
+          "date": "2025-12-10",
+          "h": "La Cour fédérale allemande : très probablement l'œuvre d'un État étranger",
+          "h_en": "Germany's Federal Court of Justice: very probably the work of a foreign state",
+          "t": "En maintenant un suspect ukrainien en détention, la Cour estime que le groupe a « très probablement » agi pour le compte d'un État étranger. C'est une décision sur la détention, pas sur la culpabilité.",
+          "t_en": "In keeping a Ukrainian suspect in custody, the Court finds that the group “very probably” acted on behalf of a foreign state. This is a ruling on detention, not on guilt.",
           "srcs": [
             {
-              "src": "TVN24 (en polonais)",
-              "src_en": "TVN24 (in Polish)",
-              "url": "https://tvn24.pl/lublin/przewodow-prokuratura-zawiesila-sledztwo-ws-wybuchu-rakiety-w-przewodowie-st7736699",
+              "src": "Cour fédérale de justice, décision StB 60/25 (en allemand)",
+              "src_en": "Federal Court of Justice, decision StB 60/25 (in German)",
+              "url": "https://www.hrr-strafrecht.de/hrr/2/25/stb-60-25.pdf",
+              "rel": "off"
+            }
+          ]
+        },
+        {
+          "date": "2026-06-30",
+          "h": "Le parquet allemand inculpe un ancien officier ukrainien",
+          "h_en": "German prosecutors indict a former Ukrainian officer",
+          "t": "Selon l'acte d'accusation, Serhii K. dirigeait un groupe de plongeurs embarqué sur un voilier affrété à Rostock, « sur ordre d'organes de l'État ukrainien » (traduit par Kriseis). But allégué : priver la Russie de ses revenus gaziers.",
+          "t_en": "According to the indictment, Serhii K. led a group of divers on a sailing yacht chartered in Rostock, “acting by order of Ukrainian state agencies”. The alleged aim: to deprive Russia of its gas revenue.",
+          "srcs": [
+            {
+              "src": "Parquet fédéral allemand, 02/07/2026 (en anglais)",
+              "src_en": "German Federal Prosecutor, 02/07/2026",
+              "url": "https://www.generalbundesanwalt.de/SharedDocs/Pressemitteilungen/EN/2026/Pressemitteilung-vom-02-07-2026-engl.html?nn=677796",
+              "rel": "off"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-14",
+          "h": "Le procès s'ouvre à Hambourg",
+          "h_en": "The trial opens in Hamburg",
+          "t": "L'accusé nie toute faute. Des audiences se tenaient encore à la mi-décembre 2026.",
+          "t_en": "The defendant denies any wrongdoing. Hearings were still being held in mid-December 2026.",
+          "srcs": [
+            {
+              "src": "Courthouse News, 14/10/2026 (en anglais)",
+              "src_en": "Courthouse News, 14/10/2026",
+              "url": "https://www.courthousenews.com/nord-stream-sabotage-trial-opens-against-ex-ukrainian-officer",
               "rel": "press"
             },
             {
-              "src": "Rzeczpospolita, 23/10/2026 (en polonais)",
-              "src_en": "Rzeczpospolita, 23/10/2026 (in Polish)",
-              "url": "https://www.rp.pl/konflikty-zbrojne/art45384281-wybuch-rakiety-w-przewodowie-ukraina-milczy-w-sprawie-zapytan-polskiej-prokuratury",
+              "src": "News5, 16/12/2026 (en allemand)",
+              "src_en": "News5, 16/12/2026 (in German)",
+              "url": "https://www.news5.de/news/news/read/44315",
               "rel": "press"
             }
           ]
         }
       ],
       "exact": {
-        "t": "Rien n'indique une attaque délibérée contre la Pologne, selon l'OTAN. Le missile est tombé pendant une vague de frappes russes contre l'Ukraine.",
-        "t_en": "Nothing indicates a deliberate attack on Poland, according to NATO. The missile fell during a wave of Russian strikes on Ukraine.",
+        "t": "Le sabotage est établi : le parquet allemand et la police danoise parlent d'un acte délibéré. Les soupçons contre la Russie ont existé : selon Courthouse News, des responsables occidentaux l'ont d'abord accusée, avant de prendre leurs distances avec cette thèse.",
+        "t_en": "The sabotage is established: German prosecutors and Danish police describe a deliberate act. Suspicions about Russia did exist: according to Courthouse News, Western officials first accused it, then backed away.",
         "srcs": [
           {
-            "src": "OTAN, conférence de presse du 16/11/2022 (en anglais)",
-            "src_en": "NATO press conference, 16/11/2022",
-            "url": "https://www.nato.int/en/news-and-events/events/transcripts/2022/11/16/press-conference",
+            "src": "Parquet fédéral allemand, 02/07/2026 (en anglais)",
+            "src_en": "German Federal Prosecutor, 02/07/2026",
+            "url": "https://www.generalbundesanwalt.de/SharedDocs/Pressemitteilungen/EN/2026/Pressemitteilung-vom-02-07-2026-engl.html?nn=677796",
             "rel": "off"
+          },
+          {
+            "src": "Courthouse News, 14/10/2026 (en anglais)",
+            "src_en": "Courthouse News, 14/10/2026",
+            "url": "https://www.courthousenews.com/nord-stream-sabotage-trial-opens-against-ex-ukrainian-officer",
+            "rel": "press"
           }
         ]
       },
       "inconnu": [
         {
-          "t": "Qui a tiré le missile et pourquoi il a fini sa course en Pologne : sans données de Kyiv, l'enquête ne peut pas l'établir.",
-          "t_en": "Who fired the missile and why it ended up in Poland: without data from Kyiv, the investigation cannot establish it.",
+          "t": "Si l'accusé est coupable : il est présumé innocent jusqu'au jugement.",
+          "t_en": "Whether the defendant is guilty: he is presumed innocent until judgment.",
           "srcs": [
             {
-              "src": "Rzeczpospolita, 23/10/2026 (en polonais)",
-              "src_en": "Rzeczpospolita, 23/10/2026 (in Polish)",
-              "url": "https://www.rp.pl/konflikty-zbrojne/art45384281-wybuch-rakiety-w-przewodowie-ukraina-milczy-w-sprawie-zapytan-polskiej-prokuratury",
+              "src": "Courthouse News, 14/10/2026 (en anglais)",
+              "src_en": "Courthouse News, 14/10/2026",
+              "url": "https://www.courthousenews.com/nord-stream-sabotage-trial-opens-against-ex-ukrainian-officer",
               "rel": "press"
             }
           ]
         },
         {
-          "t": "Le détail de l'expertise polonaise : elle est classifiée.",
-          "t_en": "The details of the Polish expert report: it is classified.",
+          "t": "Qui, à Kyiv, aurait donné l'ordre : le communiqué du parquet parle d'« organes de l'État » sans les nommer.",
+          "t_en": "Who in Kyiv allegedly gave the order: the prosecutors' release refers to “state agencies” without naming them.",
           "srcs": [
             {
-              "src": "Rzeczpospolita, 23/10/2026 (en polonais)",
-              "src_en": "Rzeczpospolita, 23/10/2026 (in Polish)",
-              "url": "https://www.rp.pl/konflikty-zbrojne/art45384281-wybuch-rakiety-w-przewodowie-ukraina-milczy-w-sprawie-zapytan-polskiej-prokuratury",
-              "rel": "press"
+              "src": "Parquet fédéral allemand, 02/07/2026 (en anglais)",
+              "src_en": "German Federal Prosecutor, 02/07/2026",
+              "url": "https://www.generalbundesanwalt.de/SharedDocs/Pressemitteilungen/EN/2026/Pressemitteilung-vom-02-07-2026-engl.html?nn=677796",
+              "rel": "off"
             }
           ]
         }
@@ -5911,7 +6052,7 @@ window.KRISEIS = {
     },
     {
       "id": "promesse-otan",
-      "verif": "2026-12-26",
+      "verif": "2026-12-27",
       "dossier": "guerre-ukraine",
       "verdict": "trompeur",
       "title": "L'OTAN avait promis de ne pas s'élargir à l'Est",
@@ -6014,6 +6155,102 @@ window.KRISEIS = {
               "src_en": "Steven Pifer, Just Security, 07/01/2026",
               "url": "https://www.justsecurity.org/128151/nato-promise-enlarge-putin/",
               "rel": "analyse"
+            }
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "h": "Le contexte : l'OTAN et ses membres",
+          "h_en": "The context: NATO and its members",
+          "items": [
+            {
+              "date_txt": "Depuis 1949",
+              "date_txt_en": "Since 1949",
+              "h": "Une alliance défensive",
+              "h_en": "A defensive alliance",
+              "t": "Une attaque contre un membre est considérée comme une attaque contre tous : c'est l'article 5. Il n'a été invoqué qu'une fois, après les attentats du 11 septembre 2001. En 2022, au sommet de Madrid, les Alliés écrivent que l'OTAN « est une alliance défensive et ne représente une menace pour aucun pays ».",
+              "t_en": "An attack on one member is considered an attack on all: this is Article 5. It has been invoked only once, after the attacks of 11 September 2001. In 2022, at the Madrid summit, the Allies stated that NATO is a defensive alliance and poses no threat to any country.",
+              "srcs": [
+                {
+                  "src": "OTAN, présentation",
+                  "src_en": "NATO, overview (in French)",
+                  "url": "https://www.nato.int/nato-welcome/index_fr.html",
+                  "rel": "off"
+                },
+                {
+                  "src": "OTAN, déclaration de Madrid, 29/06/2022",
+                  "src_en": "NATO, Madrid Summit Declaration, 29/06/2022 (in French)",
+                  "url": "https://www.nato.int/cps/fr/natohq/official_texts_196951.htm",
+                  "rel": "off"
+                }
+              ]
+            },
+            {
+              "date_txt": "7 novembre 2019",
+              "date_txt_en": "7 November 2019",
+              "h": "« Mort cérébrale » : la formule d'Emmanuel Macron",
+              "h_en": "“Brain death”: Emmanuel Macron's phrase",
+              "t": "« Ce qu'on est en train de vivre, c'est pour moi la mort cérébrale de l'OTAN », dit-il à The Economist. Il vise le manque de coordination politique entre Alliés, après l'offensive turque en Syrie, et non les moyens militaires. Le 31 mai 2023, il juge que Vladimir Poutine a réveillé l'Alliance « avec le pire des électrochocs ».",
+              "t_en": "“What we are currently experiencing is, to me, the brain death of NATO” (translated by Kriseis), he told The Economist. He meant the lack of political coordination among Allies, after the Turkish offensive in Syria, not military capabilities. On 31 May 2023, he said Vladimir Putin had woken the Alliance with the worst of electroshocks.",
+              "srcs": [
+                {
+                  "src": "The Economist, transcription française",
+                  "src_en": "The Economist, transcript in French",
+                  "url": "https://www.bruxelles2.eu/wp-content/uploads/itw-macron-transcript-@economist191106fr.pdf",
+                  "rel": "press"
+                },
+                {
+                  "src": "Élysée, discours de Bratislava",
+                  "src_en": "Élysée, Bratislava speech (in French)",
+                  "url": "https://www.elysee.fr/emmanuel-macron/2023/06/01/sommet-globsec-a-bratislava",
+                  "rel": "off"
+                }
+              ]
+            },
+            {
+              "date_txt": "Aujourd'hui",
+              "date_txt_en": "Today",
+              "h": "Des États sans arme nucléaire accueillent des troupes américaines",
+              "h_en": "States without nuclear weapons host US troops",
+              "t": "L'Allemagne (environ 37 500 militaires) et l'Italie (environ 12 900) en accueillent le plus dans ce cas en Europe, fin septembre 2026. Certains États le demandent : la Pologne a proposé en 2026 d'accueillir une base américaine permanente. La Finlande a conclu un accord de défense avec Washington pour renforcer sa sécurité.",
+              "t_en": "Germany (about 37,500 personnel) and Italy (about 12,900) host the most among such states in Europe, as of the end of September 2026. Some states ask for it: in 2026, Poland offered to host a permanent US base. Finland concluded a defence agreement with Washington to strengthen its security.",
+              "srcs": [
+                {
+                  "src": "Modern Diplomacy, avec Reuters, 09/12/2026 (en anglais)",
+                  "src_en": "Modern Diplomacy, with Reuters, 09/12/2026",
+                  "url": "https://moderndiplomacy.eu/2026/12/09/us-military-presence-in-europe-where-american-troops-are-based/",
+                  "rel": "press"
+                },
+                {
+                  "src": "Ministère polonais de la Défense, 18/06/2026 (en anglais)",
+                  "src_en": "Polish Ministry of National Defence, 18/06/2026",
+                  "url": "https://www.gov.pl/web/national-defence/deputy-prime-minister-w-kosiniak-kamysz-the-united-states-have-responded-positively-to-the-proposition-of-establishing-a-permanent-military-base-in-poland",
+                  "rel": "off"
+                },
+                {
+                  "src": "Gouvernement finlandais, 30/05/2024 (en anglais)",
+                  "src_en": "Finnish Government, 30/05/2024",
+                  "url": "https://valtioneuvosto.fi/en/-/government-proposal-on-defence-cooperation-agreement-between-finland-and-the-united-states-submitted-to-parliament",
+                  "rel": "off"
+                }
+              ]
+            },
+            {
+              "date_txt": "À noter",
+              "date_txt_en": "Note",
+              "h": "L'OTAN a aussi agi hors de l'article 5",
+              "h_en": "NATO has also acted outside Article 5",
+              "t": "En 1999, elle a mené 78 jours de frappes aériennes contre la Yougoslavie pendant la crise du Kosovo, sans qu'un de ses membres ait été attaqué.",
+              "t_en": "In 1999, it carried out 78 days of air strikes on Yugoslavia during the Kosovo crisis, although no member had been attacked.",
+              "srcs": [
+                {
+                  "src": "OTAN, campagne aérienne au Kosovo",
+                  "src_en": "NATO, Kosovo air campaign (in French)",
+                  "url": "https://www.nato.int/fr/what-we-do/operations-and-missions/kosovo-air-campaign-march-june-1999?selectedLocale=en",
+                  "rel": "off"
+                }
+              ]
             }
           ]
         }
