@@ -12,7 +12,7 @@
 // dossiers[].echeances (facultatif, dossier Élections, 20/12/2026) : tableau « Échéances » de la page du dossier = ces lignes + les échéances de l'agenda rattachées au dossier ; mêmes champs que l'agenda (d, d2, k, t/t_en, src, url, rel) ; dtxt/dtxt_en remplace la date affichée (fenêtre, saison), d ne sert alors qu'au tri ; d null = à déterminer. Les dates passées disparaissent d'elles-mêmes.
 // chiffres : bandeau « Chiffres clés » au-dessus de L'essentiel (validé par JP le 19/12/2026) : v = valeur, t = libellé court, tip = infobulle, src/url/date = source datée. calc "jours" = compteur automatique depuis le 24/02/2022 (jour 1). Les autres chiffres sont vérifiés CHAQUE JOUR par la revue quotidienne auprès de leur source primaire (dernière vérification complète : 27/12/2026) ; date = date réelle de la donnée, jamais la date de vérification. Pertes militaires : décomptes nominatifs (minimums), estimations en note.
 // events[].cit (facultatif, demande de JP, 23/12/2026) : citation exacte affichée sous le fait. t = texte MOT POUR MOT dans la langue d'origine, sans guillemets ; lang = "fr", "en"… ; fr / en = traduction par Kriseis dans l'autre langue du site (signalée comme telle à l'écran ; inutile si t est déjà dans cette langue) ; who/who_en = auteur et fonction ; date = date des propos si elle diffère de celle du fait ; src/src_en + url = page où la citation se lit, si ce n'est pas la source du fait. Jamais de citation tirée d'un résumé ou retraduite : la lire dans le texte d'origine et la confirmer sur une seconde page ; au moindre doute, ne pas la mettre. Coupe signalée par […].
-// rappels : onglet « Rappel des faits » (validé par JP le 26/12/2026), affiché dans l'ordre du tableau. Une fiche = une affirmation déjà très diffusée, de n'importe quel camp. id = ancre du lien direct (#rappel-<id>) ; title = l'affirmation, sans guillemets ; verdict = "faux", "trompeur", "nondemontre" (non établi par les enquêtes à ce jour, enquête ou procès en cours), "inverifiable" ou "exact" ; text = le constat en une ou deux phrases ; verif = date de vérification ; cit = citation exacte (mêmes règles que events[].cit) ; plus (facultatif) = précisions b (début en gras) + t ; facts = faits datés, du plus ancien au plus récent (date, h = titre, t) ; sections (facultatif) = compléments après les faits : h + items (date_txt = repère affiché, h, t, srcs) ; exact = ce qui est exact ; inconnu = ce qu'on ne sait pas. srcs = sources (src/src_en, url, rel).
+// rappels : onglet « Rappel des faits » (validé par JP le 26/12/2026), affiché dans l'ordre du tableau. Une fiche = une affirmation déjà très diffusée, de n'importe quel camp. id = ancre du lien direct (#rappel-<id>) ; title = l'affirmation, sans guillemets ; verdict = "faux", "trompeur", "nondemontre" (non établi par les enquêtes à ce jour, enquête ou procès en cours), "inverifiable" ou "exact" ; question:true = question posée par Kriseis (titre sans guillemets, verdict "non", `cit` = une prise de position dans le débat) ; text = le constat en une ou deux phrases ; verif = date de vérification ; cit = citation exacte (mêmes règles que events[].cit) ; plus (facultatif) = précisions b (début en gras) + t ; facts = faits datés, du plus ancien au plus récent (date, h = titre, t) ; sections (facultatif) = compléments après les faits : h + items (date_txt = repère affiché, h, t, srcs) ; exact = ce qui est exact ; inconnu = ce qu'on ne sait pas. srcs = sources (src/src_en, url, rel).
 window.KRISEIS = {
   "updated": "2026-12-27",
   "chiffres": {
@@ -6265,9 +6265,10 @@ window.KRISEIS = {
       "id": "aide-ukraine-france",
       "verif": "2026-12-27",
       "dossier": "ukraine-financement",
-      "verdict": "trompeur",
-      "title": "L'aide à l'Ukraine ruine la France",
-      "title_en": "Aid to Ukraine is ruining France",
+      "verdict": "non",
+      "question": true,
+      "title": "L'aide à l'Ukraine ruine la France ?",
+      "title_en": "Is aid to Ukraine ruining France?",
       "text": "L'aide a un coût réel, mais trop faible pour expliquer l'état des finances publiques. Même l'estimation la plus large, environ 6 milliards d'euros par an, équivaut à 0,35 % des dépenses publiques.",
       "text_en": "The aid has a real cost, but one too small to explain the state of public finances. Even the broadest estimate, about 6 billion euros a year, equals 0.35% of public spending.",
       "cit": {
@@ -6283,10 +6284,10 @@ window.KRISEIS = {
       },
       "plus": [
         {
-          "b": "Une formule qui résume.",
-          "b_en": "A summary phrase.",
-          "t": "« Ruine la France » n'est pas une citation de Marine Le Pen. La formule résume l'idée que la France ne peut plus payer. Elle a aussi déclaré à la télévision flamande VRT : « la France est au bord du défaut ».",
-          "t_en": "“Ruining France” is not a quote from Marine Le Pen. The phrase sums up the idea that France can no longer pay. She also told the Flemish broadcaster VRT that France was on the verge of default.",
+          "b": "Son argument.",
+          "b_en": "Her argument.",
+          "t": "Elle met en avant l'état des finances publiques. Elle a aussi déclaré à la télévision flamande VRT : « la France est au bord du défaut ».",
+          "t_en": "She points to the state of public finances. She also told the Flemish broadcaster VRT that France was on the verge of default.",
           "srcs": [
             {
               "src": "Belga, repris par Paris Match Belgique, 15/10/2026",
