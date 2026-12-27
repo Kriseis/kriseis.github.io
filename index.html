@@ -320,7 +320,7 @@
   .voeux a{color:var(--cyan)}
   /* ---- Rappel des faits (validé par JP le 26/12/2026) ---- */
   .constat{display:inline-block;border:1px solid;padding:0 9px;margin-right:8px;font-weight:700;white-space:nowrap}
-  .c-faux{color:var(--red)}.c-trompeur{color:var(--ochre)}.c-nondemontre{color:#b9a7ff}.c-inverifiable{color:#a9bcc7}.c-exact{color:var(--green)}
+  .c-faux{color:var(--red)}.c-trompeur{color:var(--ochre)}.c-nondemontre{color:#b9a7ff}.c-inverifiable{color:#a9bcc7}.c-exact{color:var(--green)}.c-non{color:var(--cyan)}
   .rf-somm{list-style:none;margin:0 0 14px;padding:0;background:var(--panel);border:1px solid var(--cyan-d)}
   .rf-somm li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 16px;border-bottom:1px solid var(--cyan-d)}
   .rf-somm li:last-child{border-bottom:0}
@@ -562,7 +562,7 @@
 <noscript><p class="wrap" style="color:#ffb627">Ce site a besoin de JavaScript pour afficher les dossiers. / This site needs JavaScript to display the files.</p></noscript>
 
 
-<script src="data.js?v=20261227g"></script>
+<script src="data.js?v=20261227i"></script>
 <script src="partage.js?v=20261227a"></script>
 <script src="carte-fond.js?v=20261210a"></script>
 <script>
@@ -577,7 +577,7 @@ const byDate = (a,b) => b.date.localeCompare(a.date);
 // ================= Langue =================
 const I18N = {
   fr:{tagline:"// veille européenne", nav_rappels:"Rappel des faits", lead_rappels:"Des affirmations très diffusées, confrontées aux textes et aux dates. Kriseis vérifie les déclarations de tous les camps.",
-      rf_dit:"Ce qui est affirmé", rf_faits:"Ce que disent les sources", rf_exact:"Ce qui est exact", rf_inconnu:"Ce qu'on ne sait pas", rf_dossier:"Dossier :", rf_verif:"vérifié le",
+      rf_dit:"Ce qui est affirmé", rf_debat:"Dans le débat", rf_question:"Question posée par Kriseis", v_non:"Non", rf_faits:"Ce que disent les sources", rf_exact:"Ce qui est exact", rf_inconnu:"Ce qu'on ne sait pas", rf_dossier:"Dossier :", rf_verif:"vérifié le",
       v_faux:"Faux", v_trompeur:"Trompeur", v_nondemontre:"Non démontré", vd_nondemontre:"non établi par les enquêtes à ce jour", v_inverifiable:"Invérifiable", v_exact:"Exact", vd_faux:"contredit par les sources", vd_trompeur:"une part de vrai, une conclusion fausse", vd_inverifiable:"rien ne permet de trancher", vd_exact:"confirmé par les sources", nav_dossiers:"Dossiers suivis", nav_chrono:"Chronologie", nav_sources:"Sources", nav_doctrine:"Doctrine", h_track:"Suivi en temps réel", lead_doctrine:"Les textes de référence des États, des institutions et des centres de recherche, pour travailler les sujets de fond. Une fiche par texte : ce qu'il faut retenir et le lien vers l'original.", d_read:"Lire le texte original →", d_linked:"Dossiers liés", nav_methode:"Méthode", nav_apropos:"À propos", nav_acces:"Accès",
       h_situation:"Situation Europe", lead_home:"Les dossiers qui engagent les Européens, suivis dans la durée : ce qui a changé, l'historique daté et les sources. Les plus récents d'abord.",
       h_map:"Carte des dossiers", lead_map:"Carte mise à jour chaque jour. Chaque dossier a son point, placé sur un lieu qui le symbolise (celui des menaces hybrides suit le dernier incident) ; quelques lieux à suivre ont leur propre point. Points clignotants : nouveautés de la dernière mise à jour. Cliquez pour ouvrir le dossier.", m_none:"Aucun dossier à afficher.",
@@ -596,7 +596,7 @@ const I18N = {
       m_credit:"KRISEIS // FAITS SOURCÉS AU {d} // FOND NATURAL EARTH", m_err:"La carte n'a pas pu être chargée.", m_aria:"Carte thématique des dossiers européens", m_leg_card:"Légende",
       lang_btn:"EN", lang_aria:"Switch to English", title:"Kriseis — veille européenne : suivi et prospective"},
   en:{tagline:"// European watch", nav_rappels:"Fact check", lead_rappels:"Widely circulated claims, set against texts and dates. Kriseis checks statements from all sides.",
-      rf_dit:"What is claimed", rf_faits:"What the sources say", rf_exact:"What is true", rf_inconnu:"What is not known", rf_dossier:"File:", rf_verif:"checked on",
+      rf_dit:"What is claimed", rf_debat:"In the debate", rf_question:"Question asked by Kriseis", v_non:"No", rf_faits:"What the sources say", rf_exact:"What is true", rf_inconnu:"What is not known", rf_dossier:"File:", rf_verif:"checked on",
       v_faux:"False", v_trompeur:"Misleading", v_nondemontre:"Unproven", vd_nondemontre:"not established by investigations to date", v_inverifiable:"Unverifiable", v_exact:"True", vd_faux:"contradicted by the sources", vd_trompeur:"partly true, wrong conclusion", vd_inverifiable:"nothing allows a conclusion", vd_exact:"confirmed by the sources", nav_dossiers:"Tracked files", nav_chrono:"Timeline", nav_sources:"Sources", nav_doctrine:"Doctrine", h_track:"Live tracking", lead_doctrine:"Reference texts from states, institutions and research centres, for in-depth work. One sheet per text: key points and a link to the original.", d_read:"Read the original →", d_linked:"Related files", nav_methode:"Method", nav_apropos:"About", nav_acces:"Access",
       h_situation:"Europe situation", lead_home:"The files that matter to Europeans, tracked over time: what has changed, dated history and sources. Most recent first.",
       h_map:"Map of the files", lead_map:"Map updated daily. Each file has its own point, placed on a location that stands for it (the hybrid threats point follows the latest incident); a few places to watch have their own point. Blinking points: new in the latest update. Click to open the file.", m_none:"No file to display.",
@@ -687,17 +687,18 @@ function renderRappels(){
   const srcs = x => (x.srcs||[]).map(s=>srcHtml({...s, src:L(s,"src")})).join(" · ");
   const constat = v => `<b class="constat c-${v}">${t("v_"+v)}</b>`;
   const etapes = (l, date) => `<ol class="timeline">${l.map(f=>`<li><div class="date">${date(f)}</div><h3>${esc(L(f,"h"))}</h3><div>${esc(L(f,"t"))}</div><div class="src">${srcs(f)}</div></li>`).join("")}</ol>`;
+  const titre = x => x.question ? typo(L(x,"title")) : guill(L(x,"title"),LANG);
   const rs = DATA.rappels||[];
   $("rappels-list").innerHTML =
-    `<ul class="rf-somm">${rs.map(x=>`<li><a href="#rappel-${x.id}">${esc(guill(L(x,"title"),LANG))}</a>${constat(x.verdict)}</li>`).join("")}</ul>`+
+    `<ul class="rf-somm">${rs.map(x=>`<li><a href="#rappel-${x.id}">${esc(titre(x))}</a>${constat(x.verdict)}</li>`).join("")}</ul>`+
     `<p class="rf-legende">${["faux","trompeur","nondemontre","inverifiable","exact"].map(v=>`<span>${constat(v)}${t("vd_"+v)}</span>`).join("")}</p>`+
     rs.map(x=>{
       const d = DATA.dossiers.find(dd=>dd.id===x.dossier);
-      return `<article class="rf" id="rappel-${x.id}"><div class="box rf-top"><h2>${esc(guill(L(x,"title"),LANG))}</h2><p class="rf-constat">${constat(x.verdict)}${esc(L(x,"text"))}</p>`+
-        `<p class="meta">${d?`${typo(t("rf_dossier"))} <a href="#${d.id}">${esc(L(d,"title"))}</a> · `:""}${t("rf_verif")} ${fmt(x.verif)}</p>`+
+      return `<article class="rf" id="rappel-${x.id}"><div class="box rf-top"><h2>${esc(titre(x))}</h2><p class="rf-constat">${constat(x.verdict)}${esc(L(x,"text"))}</p>`+
+        `<p class="meta">${x.question?t("rf_question")+" · ":""}${d?`${typo(t("rf_dossier"))} <a href="#${d.id}">${esc(L(d,"title"))}</a> · `:""}${t("rf_verif")} ${fmt(x.verif)}</p>`+
         // le constat précède toujours l'affirmation, pour ne pas diffuser une affirmation fausse seule
-        `${partage(`rappels/${x.id}`, `rappel-${x.id}`, typo(`${t("v_"+x.verdict)}${LANG==="fr"?" :":":"} ${guill(L(x,"title"),LANG)}`))}</div>`+
-        `<div class="cols"><div><h2>${t("rf_dit")}</h2>${citHtml(x)}${(x.plus||[]).map(p=>`<p class="rf-plus"><b>${esc(L(p,"b"))}</b> ${esc(L(p,"t"))} ${srcs(p)}</p>`).join("")}`+
+        `${partage(`rappels/${x.id}`, `rappel-${x.id}`, x.question ? `${titre(x)} ${t("v_"+x.verdict)}.` : typo(`${t("v_"+x.verdict)}${LANG==="fr"?" :":":"} ${guill(L(x,"title"),LANG)}`))}</div>`+
+        `<div class="cols"><div><h2>${t(x.question?"rf_debat":"rf_dit")}</h2>${citHtml(x)}${(x.plus||[]).map(p=>`<p class="rf-plus"><b>${esc(L(p,"b"))}</b> ${esc(L(p,"t"))} ${srcs(p)}</p>`).join("")}`+
         `<h2>${t("rf_faits")}</h2>${etapes(x.facts, f=>fmt(f.date))}${(x.sections||[]).map(s=>`<h2>${esc(L(s,"h"))}</h2>${etapes(s.items, f=>esc(L(f,"date_txt")))}`).join("")}</div>`+
         `<aside><div class="box"><h3>${t("rf_exact")}</h3><p>${esc(L(x.exact,"t"))}</p><p class="src">${srcs(x.exact)}</p></div>`+
         `<div class="box"><h3>${t("rf_inconnu")}</h3><ul>${x.inconnu.map(u=>`<li>${esc(L(u,"t"))} <span class="src">${srcs(u)}</span></li>`).join("")}</ul></div></aside></div></article>`;

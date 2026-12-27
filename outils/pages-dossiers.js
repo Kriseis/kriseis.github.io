@@ -104,7 +104,7 @@ ul.watch li{margin-bottom:6px}
 .partage button{display:none}.js-partage [data-partage="copier"],.menu-partage [data-partage="autre"]{display:inline-block}
 .partage-etat{color:var(--green);overflow-wrap:anywhere}
 .constat{display:inline-block;border:1px solid;padding:0 9px;margin-right:8px;font-weight:700;white-space:nowrap}
-.c-faux{color:var(--red)}.c-trompeur{color:var(--ochre)}.c-nondemontre{color:#b9a7ff}.c-inverifiable{color:#a9bcc7}.c-exact{color:var(--green)}
+.c-faux{color:var(--red)}.c-trompeur{color:var(--ochre)}.c-nondemontre{color:#b9a7ff}.c-inverifiable{color:#a9bcc7}.c-exact{color:var(--green)}.c-non{color:var(--cyan)}
 .cit{margin:8px 0 14px;padding:1px 0 1px 12px;border-left:2px solid var(--cyan-d)}.cit p{margin:0;font-style:italic;color:#fff}
 .cit .orig{font-size:14.5px;color:#a9bcc7}.cit footer{border:0;padding:2px 0 0;font-size:13px}
 .timeline h3{font:700 17.5px/1.3 var(--sans);color:#fff;margin:2px 0 4px}
@@ -176,7 +176,7 @@ ${g.fin ? `  <p>${typo(g.fin)}</p>\n` : ""}`).join("")}  <p class="meta">${typo(
 
 // Fiche « Rappel des faits ». Le constat précède toujours l'affirmation (titre, aperçu, texte partagé) :
 // une affirmation fausse ne doit pas circuler seule sous le nom de Kriseis.
-const CONSTAT = { faux:"Faux", trompeur:"Trompeur", nondemontre:"Non démontré", inverifiable:"Invérifiable", exact:"Exact" };
+const CONSTAT = { faux:"Faux", trompeur:"Trompeur", nondemontre:"Non démontré", inverifiable:"Invérifiable", exact:"Exact", non:"Non" };
 const srcs = x => x.srcs && x.srcs.length ? sources(x.srcs.map(s => [s.src, s.url, s.rel])) : "";
 function citation(c) {
   const trad = c.lang !== "fr" && c.fr;
@@ -184,16 +184,16 @@ function citation(c) {
 }
 function pageRappel(x) {
   const url = `${SITE}/rappels/${x.id}/`, d = dossiers.find(d => d.id === x.dossier);
-  const title = `${CONSTAT[x.verdict]} : « ${x.title} »`.replace(/« | [»:]/g, m => m.replace(" ", "\u00a0"));
+  const title = (x.question ? `${x.title} ${CONSTAT[x.verdict]}.` : `${CONSTAT[x.verdict]} : « ${x.title} »`).replace(/« | [»:?]/g, m => m.replace(" ", "\u00a0"));
   const etapes = (l, date) => `  <ul class="timeline">${l.map(f => `
     <li><span class="date">${date(f)}</span><h3>${typo(f.h)}</h3>${typo(f.t)}${srcs(f)}</li>`).join("")}
   </ul>
 `;
-  return coquille({ title, url, desc: coupe(x.text, 155), date: x.verif, fichier: "data.js" }, `  <p class="meta"><a href="/#rappels">Rappel des faits</a>${d ? ` · Dossier : <a href="/dossiers/${esc(d.id)}/">${esc(d.title)}</a>` : ""} · Vérifié le ${dateFr(x.verif)} · <a href="/?lang=en#rappel-${esc(x.id)}" lang="en">Read in English</a></p>
-  <h1>${typo(`« ${x.title} »`)}</h1>
+  return coquille({ title, url, desc: coupe(x.text, 155), date: x.verif, fichier: "data.js" }, `  <p class="meta"><a href="/#rappels">Rappel des faits</a>${d ? ` · Dossier : <a href="/dossiers/${esc(d.id)}/">${esc(d.title)}</a>` : ""} ${x.question ? "· Question posée par Kriseis " : ""}· Vérifié le ${dateFr(x.verif)} · <a href="/?lang=en#rappel-${esc(x.id)}" lang="en">Read in English</a></p>
+  <h1>${typo(x.question ? x.title : `« ${x.title} »`)}</h1>
   <p><b class="constat c-${esc(x.verdict)}">${CONSTAT[x.verdict]}</b>${typo(x.text)}</p>
   ${boutonsPartage({ url, texte: title })}
-  <h2>Ce qui est affirmé</h2>
+  <h2>${x.question ? "Dans le débat" : "Ce qui est affirmé"}</h2>
   ${citation(x.cit)}
 ${(x.plus || []).map(p => `  <p><b>${typo(p.b)}</b> ${typo(p.t)}${srcs(p)}</p>\n`).join("")}  <h2>Ce que disent les sources</h2>
 ${etapes(x.facts, f => dateFr(f.date))}${(x.sections || []).map(s => `  <h2>${typo(s.h)}</h2>\n${etapes(s.items, f => esc(f.date_txt))}`).join("")}  <h2>Ce qui est exact</h2>
