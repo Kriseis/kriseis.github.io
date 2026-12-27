@@ -3,7 +3,7 @@
 // et la page affiche alors un bandeau « Hors connexion ». Rien à modifier ici lors des mises à jour de data.js.
 const CACHE = "kriseis-1";
 const PAGE = "/", DONNEES = "/data.js";
-const FICHIERS = [PAGE, DONNEES, "/carte-fond.js",
+const FICHIERS = [PAGE, DONNEES, "/partage.js", "/carte-fond.js",
   "/polices/share-tech-mono-latin-400-normal.woff2",
   "/polices/roboto-condensed-latin-400-normal.woff2",
   "/polices/roboto-condensed-latin-700-normal.woff2"];
