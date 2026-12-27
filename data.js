@@ -66,13 +66,14 @@ window.KRISEIS = {
         "dossier": "hybride"
       },
       {
-        "t": "Zaporijjia : une attaque russe fait quatre blessés et prive d'électricité plus de 50 000 abonnés dans la soirée du 26 décembre, selon l'administration régionale.",
-        "t_en": "Zaporizhzhia: a Russian attack injures four people and cuts power to more than 50,000 customers on the evening of 26 December, according to the regional administration.",
+        "t": "Ukraine : la Russie lance 229 drones dans la nuit du 26 au 27 décembre, dont 192 abattus ou neutralisés, selon l'armée de l'air ukrainienne ; 24 sites sont touchés (bilan provisoire à 8 h, heure de Kyiv).",
+        "t_en": "Ukraine: Russia launches 229 drones on the night of 26 to 27 December, 192 of them shot down or neutralised, according to the Ukrainian Air Force; 24 sites are hit (provisional toll at 8 a.m., Kyiv time).",
         "srcs": [
           {
-            "src": "inform.zp.ua",
-            "rel": "press",
-            "url": "https://www.inform.zp.ua/uk/2026/12/27/412928_u-zaporizhzhi-vnaslidok-rosijskoyi-ata"
+            "src": "ArmyInform (ministère ukrainien de la Défense)",
+            "src_en": "ArmyInform (Ukrainian Defence Ministry)",
+            "rel": "claim",
+            "url": "https://armyinform.com.ua/2026/12/27/povitryani-syly-zsu-protyvnyk-vnochi-atakuvav-229-dronamy/"
           }
         ],
         "dossier": "guerre-ukraine"
@@ -916,26 +917,27 @@ window.KRISEIS = {
       "title_en": "War in Ukraine",
       "status": "actif",
       "since": "2026-12-16",
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
       "change": [
+        "Ukraine (27/12) : 229 drones russes dans la nuit, dont 192 abattus ou neutralisés, selon l'armée de l'air ; 24 sites touchés. Un blessé et une installation énergétique atteinte dans la région de Dnipropetrovsk.",
+        "Russie (27/12) : deux blessés dans le kraï de Krasnodar, selon le gouverneur. Une usine de composants de missiles aurait été visée à Karatchev (région de Briansk) ; frappe et dégâts non confirmés.",
         "Kyiv (26/12) : la frappe qui a suivi la fin de la trêve fait un mort et 14 blessés, selon le maire ; au moins 3 000 immeubles sont sans chauffage, selon Volodymyr Zelensky, qui avertit d'une possible frappe massive avant le Nouvel An.",
         "Autres frappes russes (26/12) : quatre blessés et plus de 50 000 abonnés sans électricité à Zaporijjia, un immeuble en partie détruit à Ternopil, des dégâts à Vinnytsia, selon les autorités.",
-        "Drones sur la Russie (26/12) : 48 abattus dans la région de Perm, selon son gouverneur ; Moscou en revendique 172 en douze heures sur l'ensemble du pays, chiffres non vérifiés.",
         "Trêve (25/12) : terminée à 22 h 01 (heure de Bruxelles), sans frappe majeure à longue portée signalée, selon le commandement américain en Europe ; violations sur le front, avec des morts selon Kyiv. Le Kremlin dit n'avoir reçu aucune proposition concrète de prolongation.",
         "Conscription (25/12) : Vladimir Poutine ordonne l'appel de 286 000 hommes en 2027, soit 25 000 de plus que le plan de 2026.",
-        "Kyiv (23/12) : les attaques russes précédant la trêve font 10 morts et plus de 40 blessés, selon la police ; un drone frappe les bureaux du CICR.",
         "Garanties de sécurité (21/12) : l'émissaire américain Jared Kushner les conditionne à un cadre convenu entre l'Europe et la Russie."
       ],
       "change_en": [
+        "Ukraine (27/12): 229 Russian drones overnight, 192 of them shot down or neutralised, according to the Air Force; 24 sites hit. One person injured and an energy facility struck in the Dnipropetrovsk region.",
+        "Russia (27/12): two injured in Krasnodar Krai, according to the governor. A missile-component plant was reportedly targeted in Karachev (Bryansk region); strike and damage unconfirmed.",
         "Kyiv (26/12): the strike that followed the end of the truce leaves one dead and 14 injured, according to the mayor; at least 3,000 apartment buildings are without heating, according to Volodymyr Zelensky, who warns of a possible massive strike before the New Year.",
         "Other Russian strikes (26/12): four injured and more than 50,000 customers without power in Zaporizhzhia, a residential building partly destroyed in Ternopil, damage in Vinnytsia, according to the authorities.",
-        "Drones over Russia (26/12): 48 shot down in the Perm region, according to its governor; Moscow claims 172 in twelve hours across the country, unverified figures.",
         "Truce (25/12): ended at 22:01 (Brussels time) with no major long-range strikes reported, according to the US European Command; violations along the front, with deaths according to Kyiv. The Kremlin says it has received no concrete proposals for an extension.",
         "Conscription (25/12): Vladimir Putin orders the call-up of 286,000 men in 2027, 25,000 more than the 2026 plan.",
-        "Kyiv (23/12): the Russian attacks before the truce leave 10 dead and more than 40 injured, according to police; a drone hits the ICRC's offices.",
         "Security guarantees (21/12): US envoy Jared Kushner makes them conditional on a framework agreed between Europe and Russia."
       ],
       "watch": [
+        "Usine Elektrodetal de Karatchev : confirmation ou non de la frappe du 27 décembre, des missiles employés et des dégâts",
         "Kaliningrad : redéploiement effectif ou non de troupes russes (projet d'armée de plus de 40 000 hommes selon Kiev)",
         "Étapes suivantes de l'échange de prisonniers (environ 700 personnes de plus avant la fin de l'année, selon Kyiv)",
         "Respect des deux prochaines trêves (31 décembre-2 janvier, 6-8 janvier), y compris en mer Noire selon le Kremlin",
@@ -945,6 +947,7 @@ window.KRISEIS = {
         "Mer Noire : nouvelles frappes de drones près des côtes roumaines et mise en service, attendue en janvier, des équipements antidrones envoyés par des alliés de l'OTAN"
       ],
       "watch_en": [
+        "Elektrodetal plant in Karachev: whether the 27 December strike, the missiles used and the damage are confirmed",
         "Kaliningrad: whether Russian troops are actually redeployed (planned army of over 40,000 according to Kyiv)",
         "Next stages of the prisoner exchange (about 700 more people before the end of the year, according to Kyiv)",
         "Compliance with the next two truces (31 December-2 January, 6-8 January), including in the Black Sea according to the Kremlin",
@@ -954,6 +957,129 @@ window.KRISEIS = {
         "Black Sea: further drone strikes near the Romanian coast and entry into service, expected in January, of counter-drone equipment sent by NATO allies"
       ],
       "events": [
+        {
+          "date": "2026-12-27",
+          "text": "Ukraine : la Russie lance 229 drones dans la nuit (depuis 18 h la veille, heure de Kyiv), dont 144 Shahed à réaction ; 192 sont abattus ou neutralisés à 8 h, selon l'armée de l'air ukrainienne. Des impacts sont enregistrés sur 24 sites et des débris tombent sur 9 autres. Une quinzaine de drones étaient encore en vol à cette heure : bilan provisoire, non vérifié de source indépendante.",
+          "text_en": "Ukraine: Russia launches 229 drones overnight (from 6 p.m. the previous day, Kyiv time), including 144 jet-powered Shaheds; 192 are shot down or neutralised by 8 a.m., according to the Ukrainian Air Force. Hits are recorded at 24 sites and debris falls on 9 others. About 15 drones were still in the air at that time: provisional toll, not independently verified.",
+          "src": "ArmyInform (ministère ukrainien de la Défense)",
+          "src_en": "ArmyInform (Ukrainian Defence Ministry)",
+          "url": "https://armyinform.com.ua/2026/12/27/povitryani-syly-zsu-protyvnyk-vnochi-atakuvav-229-dronamy/",
+          "rel": "claim",
+          "srcs": [
+            {
+              "src": "ArmyInform (ministère ukrainien de la Défense)",
+              "src_en": "ArmyInform (Ukrainian Defence Ministry)",
+              "rel": "claim",
+              "url": "https://armyinform.com.ua/2026/12/27/povitryani-syly-zsu-protyvnyk-vnochi-atakuvav-229-dronamy/"
+            },
+            {
+              "src": "Censor.net (en ukrainien)",
+              "src_en": "Censor.net (in Ukrainian)",
+              "rel": "claim",
+              "url": "https://censor.net/ua/news/4040777/nichna-ataka-na-ukrainu-27-hrudnia-zbyto-192-iz-229-vorozhykh-bpla"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
+          "text": "Région de Dnipropetrovsk : neuf drones russes attaquent la région dans la nuit, annonce le chef de l'administration militaire régionale, Oleksandr Hanja. Un homme de 27 ans est blessé dans le district de Dnipro. À Kryvyï Rih, une installation énergétique est touchée et des autobus sont endommagés par le feu ; des maisons brûlent dans le district de Synelnykove.",
+          "text_en": "Dnipropetrovsk region: nine Russian drones attack the region overnight, the head of the regional military administration, Oleksandr Hanzha, announces. A 27-year-old man is injured in Dnipro district. In Kryvyi Rih, an energy facility is hit and buses are damaged by fire; houses burn in Synelnykove district.",
+          "src": "Interfax-Ukraine",
+          "url": "https://interfax.com.ua/news/general/1258305.html",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "Interfax-Ukraine",
+              "rel": "press",
+              "url": "https://interfax.com.ua/news/general/1258305.html"
+            },
+            {
+              "src": "Nache Misto (en ukrainien)",
+              "src_en": "Nashe Misto (in Ukrainian)",
+              "rel": "press",
+              "url": "https://nashemisto.dp.ua/2026/12/27/vnochi-u-dnipri-bulo-chutno-vybukhy-iaka-sytuatsiia-v-rehioni-na-ranok-27-hrudnia/"
+            }
+          ],
+          "ll": [
+            33.39,
+            47.91
+          ],
+          "lieu": "Kryvyï Rih (Ukraine)",
+          "lieu_en": "Kryvyi Rih (Ukraine)"
+        },
+        {
+          "date": "2026-12-27",
+          "text": "Russie : l'usine Elektrodetal de Karatchev (région de Briansk) aurait été visée dans la nuit par des missiles ukrainiens, dont un missile balistique FP-7, selon des canaux Telegram de suivi. Elle fabrique des connecteurs électriques utilisés notamment dans les missiles Iskander-K et Kinjal. Le Kyiv Independent dit ne pouvoir vérifier ni l'attaque ni les armes employées ; l'armée ukrainienne ne s'est pas exprimée à ce stade et l'étendue des dégâts est inconnue.",
+          "text_en": "Russia: the Elektrodetal plant in Karachev (Bryansk region) was reportedly targeted overnight by Ukrainian missiles, including an FP-7 ballistic missile, according to Telegram monitoring channels. It makes electrical connectors used in Iskander-K and Kinzhal missiles, among others. The Kyiv Independent says it can verify neither the attack nor the weapons used; Ukraine's military has not commented at this stage and the extent of the damage is unknown.",
+          "src": "Kyiv Independent",
+          "url": "https://kyivindependent.com/ukrainian-fp-7-missile-reportedly-strikes-russian-electronics-manufacturing-plant-in-bryansk-oblast/",
+          "rel": "claim",
+          "srcs": [
+            {
+              "src": "Kyiv Independent",
+              "rel": "claim",
+              "url": "https://kyivindependent.com/ukrainian-fp-7-missile-reportedly-strikes-russian-electronics-manufacturing-plant-in-bryansk-oblast/"
+            },
+            {
+              "src": "TSN (en russe)",
+              "src_en": "TSN (in Russian)",
+              "rel": "claim",
+              "url": "https://tsn.ua/ru/svit/vzryvy-v-rossii-po-zavodu-otrabotali-ukrainskie-rakety-monitory-3253703.html"
+            }
+          ],
+          "ll": [
+            34.98,
+            53.12
+          ],
+          "lieu": "Karatchev (Russie)",
+          "lieu_en": "Karachev (Russia)"
+        },
+        {
+          "date": "2026-12-27",
+          "text": "Russie : une attaque de drones blesse deux personnes dans la nuit dans le kraï de Krasnodar, à Anapa et à Goriatchi Klioutch, selon le gouverneur, Veniamine Kondratiev. À Novorossiïsk, le toit d'une école maternelle prend feu et trois immeubles sont endommagés. Le ministère russe de la Défense dit avoir abattu 153 drones ukrainiens dans la nuit au-dessus de neuf régions, dont la Crimée, annexée, et de la mer Noire ; chiffre non vérifié de source indépendante.",
+          "text_en": "Russia: a drone attack injures two people overnight in Krasnodar Krai, in Anapa and Goryachy Klyuch, according to the governor, Veniamin Kondratyev. In Novorossiysk, the roof of a nursery school catches fire and three apartment buildings are damaged. Russia's Defence Ministry says it shot down 153 Ukrainian drones overnight over nine regions, including annexed Crimea, and the Black Sea; figure not independently verified.",
+          "src": "Interfax (agence russe)",
+          "src_en": "Interfax (Russian agency)",
+          "url": "https://www.interfax.ru/russia/1139159",
+          "rel": "claim",
+          "srcs": [
+            {
+              "src": "Interfax (agence russe)",
+              "src_en": "Interfax (Russian agency)",
+              "rel": "claim",
+              "url": "https://www.interfax.ru/russia/1139159"
+            },
+            {
+              "src": "Obyektiv (média de Sébastopol, Crimée annexée)",
+              "src_en": "Obyektiv (Sevastopol media, annexed Crimea)",
+              "rel": "claim",
+              "url": "https://obyektiv.press/news/153-bespilotnika-sbili-v-noch-na-27-dekabrya-nad-chernym-morem-krymom-i-esche-8-yu-regionami-rf/"
+            }
+          ],
+          "ll": [
+            37.77,
+            44.72
+          ],
+          "lieu": "Novorossiïsk (Russie)",
+          "lieu_en": "Novorossiysk (Russia)"
+        },
+        {
+          "date": "2026-12-27",
+          "text": "Front : dans son point du matin, l'état-major ukrainien recense 154 affrontements au cours de la journée écoulée, contre 74 dans le point de la veille ; le secteur de Pokrovsk est le plus touché (22 attaques). Il impute aux forces russes 4 240 drones kamikazes et 1 610 bombardements. Ces décomptes ne sont pas vérifiés de source indépendante.",
+          "text_en": "Front line: in its morning update, Ukraine's General Staff records 154 clashes over the past day, against 74 in the previous day's update; the Pokrovsk sector is the most affected (22 attacks). It attributes 4,240 kamikaze drones and 1,610 shellings to Russian forces. These counts are not independently verified.",
+          "src": "LB.ua (en ukrainien)",
+          "src_en": "LB.ua (in Ukrainian)",
+          "url": "https://lb.ua/society/2026/12/27/791290_genshtab_fronti_vidbulosya_154.html",
+          "rel": "claim",
+          "srcs": [
+            {
+              "src": "LB.ua (en ukrainien)",
+              "src_en": "LB.ua (in Ukrainian)",
+              "rel": "claim",
+              "url": "https://lb.ua/society/2026/12/27/791290_genshtab_fronti_vidbulosya_154.html"
+            }
+          ]
+        },
         {
           "date": "2026-12-26",
           "text": "Kyiv : le bilan de la frappe de la nuit passe à un mort et 14 blessés, dont quatre graves, selon le maire, Vitali Klitschko. Selon le président Volodymyr Zelensky, des centrales, le réseau de transport d'électricité et une station de pompage sont touchés, et au moins 3 000 immeubles sont sans chauffage après les deux dernières attaques ; la Russie a tiré 11 missiles balistiques. Il affirme, sur la foi du renseignement militaire ukrainien, que Moscou accumule des missiles pour une frappe massive dans les derniers jours de l'année ; cette prévision n'est pas vérifiable de source indépendante. Une aide d'urgence (générateurs, carburant) est convenue avec la présidente de la Commission européenne, dit-il.",
