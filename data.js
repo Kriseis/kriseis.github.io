@@ -402,7 +402,7 @@ window.KRISEIS = {
       "s_en": "Estonian election"
     },
     {
-      "d": "2027-04-18",
+      "d": "2027-04-11",
       "k": "off",
       "t": "Présidentielle française, premier tour",
       "t_en": "French presidential election, first round",
@@ -427,7 +427,7 @@ window.KRISEIS = {
       "s_en": "Finnish election"
     },
     {
-      "d": "2027-05-02",
+      "d": "2027-04-25",
       "k": "off",
       "t": "Présidentielle française, second tour",
       "t_en": "French presidential election, second round",
@@ -4604,10 +4604,10 @@ window.KRISEIS = {
             "t_en": "Next meetings of the bilateral nuclear steering groups (no public schedule)."
           },
           {
-            "d": "2027-04-18",
+            "d": "2027-04-11",
             "k": "off",
-            "t": "Élection présidentielle française, premier tour (second tour le 2 mai 2027).",
-            "t_en": "French presidential election, first round (second round on 2 May 2027).",
+            "t": "Élection présidentielle française, premier tour (second tour le 25 avril 2027).",
+            "t_en": "French presidential election, first round (second round on 25 April 2027).",
             "src": "info.gouv.fr",
             "url": "https://www.info.gouv.fr/actualite/presidentielle-2027-date-a-retenir-et-informations-cles",
             "rel": "off"
@@ -4795,10 +4795,10 @@ window.KRISEIS = {
             "rel": "off"
           },
           {
-            "d": "2027-04-18",
+            "d": "2027-04-11",
             "k": "off",
-            "t": "Élection présidentielle française, premier tour (second tour le 2 mai 2027).",
-            "t_en": "French presidential election, first round (second round on 2 May 2027).",
+            "t": "Élection présidentielle française, premier tour (second tour le 25 avril 2027).",
+            "t_en": "French presidential election, first round (second round on 25 April 2027).",
             "src": "info.gouv.fr",
             "url": "https://www.info.gouv.fr/actualite/presidentielle-2027-date-a-retenir-et-informations-cles",
             "rel": "off"
