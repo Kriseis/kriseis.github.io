@@ -58,8 +58,8 @@ window.KRISEIS = {
             "url": "https://www.brecorder.com/news/40455604/russia-wont-agree-to-a-permanent-ceasefire-lavrov-tells-tass"
           },
           {
-            "src": "International Affairs (revue du ministère russe des Affaires étrangères, en russe)",
-            "src_en": "International Affairs (Russian Foreign Ministry journal, in Russian)",
+            "src": "Interaffairs (MID, en russe)",
+            "src_en": "Interaffairs (Russian MFA)",
             "rel": "press",
             "url": "https://interaffairs.ru/news/show/58517"
           }
@@ -1070,14 +1070,14 @@ window.KRISEIS = {
           "date": "2026-12-28",
           "text": "Russie : dans un entretien à l'agence TASS, le ministre des Affaires étrangères, Sergueï Lavrov, rejette un cessez-le-feu permanent, que Kyiv demanderait selon lui pour regrouper et reconstituer ses forces. Il affirme que, faute d'accord, les opérations militaires se poursuivront indépendamment des négociations. Une deuxième trêve est prévue du 31 décembre au 2 janvier.",
           "text_en": "Russia: in an interview with the TASS agency, Foreign Minister Sergey Lavrov rejects a permanent ceasefire, which he claims Kyiv wants in order to regroup and restore its forces. He says that without an agreement, military operations will continue regardless of the negotiations. A second truce is planned from 31 December to 2 January.",
-          "src": "International Affairs (revue du ministère russe des Affaires étrangères, en russe)",
-          "src_en": "International Affairs (Russian Foreign Ministry journal, in Russian)",
+          "src": "Interaffairs (MID, en russe)",
+          "src_en": "Interaffairs (Russian MFA)",
           "url": "https://interaffairs.ru/news/show/58517",
           "rel": "press",
           "srcs": [
             {
-              "src": "International Affairs (revue du ministère russe des Affaires étrangères, en russe)",
-              "src_en": "International Affairs (Russian Foreign Ministry journal, in Russian)",
+              "src": "Interaffairs (MID, en russe)",
+              "src_en": "Interaffairs (Russian MFA)",
               "rel": "press",
               "url": "https://interaffairs.ru/news/show/58517"
             },
