@@ -7306,6 +7306,33 @@ window.KRISEIS = {
       ]
     },
     {
+      "date": "2026-04-24",
+      "date_txt": "European View, 2026 (annoncé par OPEWI le 24/04/2026)",
+      "date_txt_en": "European View, 2026 (announced by OPEWI on 24/04/2026)",
+      "rel": "analyse",
+      "author": "Juha Vauhkonen, contre-amiral finlandais à la retraite, conseil consultatif d'OPEWI (revue du Martens Centre, think tank du PPE)",
+      "author_en": "Juha Vauhkonen, retired Finnish rear admiral, OPEWI Advisory Council (journal of the Martens Centre, the EPP's think tank)",
+      "title": "Russia and China: Reflections and security challenges for the Arctic region",
+      "title_en": "Russia and China: Reflections and security challenges for the Arctic region",
+      "keys": [
+        "Selon l'auteur, la Russie est la principale menace à court terme pour l'Arctique européen, tandis que le rôle de la Chine y grandit ; l'article estime que la Russie pourra reconstituer ses forces 5 à 10 ans après la fin de la guerre en Ukraine.",
+        "Prévision de l'auteur : la fonte du passage du Nord-Est amènera « bientôt » la marine chinoise à patrouiller dans les eaux européennes, peut-être avec la marine russe.",
+        "Propositions : une stratégie arctique commune aux pays nordiques et baltes, un filtrage renforcé des investissements et des contrôles de sécurité dans la coopération scientifique.",
+        "Limites relevées par Kriseis : un essai fondé surtout sur des sources secondaires, sans méthode exposée ; la prévision sur la marine chinoise n'a ni date précise ni source citée."
+      ],
+      "keys_en": [
+        "According to the author, Russia is the main short-term threat to the European Arctic, while China's role there is growing; the article estimates that Russia will be able to rebuild its forces within 5 to 10 years of the end of the war in Ukraine.",
+        "The author's forecast: the melting of the Northeast Passage will \"soon\" lead to the Chinese navy patrolling European waters, perhaps together with the Russian navy.",
+        "Proposals: a common Arctic strategy for the Nordic and Baltic countries, stronger investment screening and security clearances in research cooperation.",
+        "Limits noted by Kriseis: an essay based mostly on secondary sources, with no stated method; the forecast about the Chinese navy has neither a precise date nor a cited source."
+      ],
+      "url": "https://www.martenscentre.eu/wp-content/uploads/2026/03/10.pdf",
+      "dossiers": [
+        "groenland",
+        "hybride"
+      ]
+    },
+    {
       "date": "2025-07-14",
       "rel": "off",
       "author": "SGDSN (France)",
