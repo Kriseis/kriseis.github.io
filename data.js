@@ -49,6 +49,24 @@ window.KRISEIS = {
         "dossier": "elections"
       },
       {
+        "t": "Cessez-le-feu : le ministre russe des Affaires étrangères, Sergueï Lavrov, rejette le 28 décembre une trêve permanente en Ukraine et affirme que les opérations militaires continueront tant qu'il n'y aura pas d'accord (entretien à TASS).",
+        "t_en": "Ceasefire: on 28 December, Russian Foreign Minister Sergey Lavrov rejects a permanent truce in Ukraine and says military operations will continue until there is an agreement (interview with TASS).",
+        "srcs": [
+          {
+            "src": "Reuters (Business Recorder)",
+            "rel": "press",
+            "url": "https://www.brecorder.com/news/40455604/russia-wont-agree-to-a-permanent-ceasefire-lavrov-tells-tass"
+          },
+          {
+            "src": "International Affairs (revue du ministère russe des Affaires étrangères, en russe)",
+            "src_en": "International Affairs (Russian Foreign Ministry journal, in Russian)",
+            "rel": "press",
+            "url": "https://interaffairs.ru/news/show/58517"
+          }
+        ],
+        "dossier": "guerre-ukraine"
+      },
+      {
         "t": "Zaporijjia : une frappe russe tue trois personnes dans la nuit du 27 au 28 décembre, selon l'administration régionale.",
         "t_en": "Zaporizhzhia: a Russian strike kills three people on the night of 27 to 28 December, according to the regional administration.",
         "srcs": [
@@ -1008,22 +1026,22 @@ window.KRISEIS = {
       "since": "2026-12-16",
       "updated": "2026-12-28",
       "change": [
-        "Zaporijjia (28/12) : une frappe russe nocturne tue trois personnes et en blesse une, selon l'administration régionale.",
+        "Cessez-le-feu (28/12) : Sergueï Lavrov rejette une trêve permanente et affirme que les opérations continueront tant qu'il n'y aura pas d'accord, indépendamment des négociations.",
+        "Ukraine (28/12) : une frappe russe nocturne tue trois personnes à Zaporijjia, selon l'administration régionale ; 197 drones lancés dans la nuit, dont 165 neutralisés, selon l'armée de l'air.",
         "Russie (28/12) : un site industriel est endommagé dans la région de Smolensk, selon le gouverneur ; il s'agirait de l'usine aéronautique, qui fabrique des missiles Kh-59. Neuf blessés à Rostov-sur-le-Don et Nevinnomyssk.",
         "Missiles ukrainiens (27/12) : Volodymyr Zelensky confirme la frappe sur l'usine Elektrodetal de Karatchev, menée selon lui avec quatre types de missiles nationaux, dont les balistiques Sapsan et FP-7. Le gouverneur russe confirme une frappe sur la ville, sans citer l'usine.",
         "Frappes russes (27/12) : un mort et 29 blessés à Krementchouk, un mort et huit blessés à Kyiv, selon les autorités locales ; 229 drones lancés dans la nuit, selon l'armée de l'air.",
         "Kyiv (26/12) : la frappe qui a suivi la fin de la trêve fait un mort et 14 blessés, selon le maire ; au moins 3 000 immeubles sont sans chauffage, selon Volodymyr Zelensky, qui avertit d'une possible frappe massive avant le Nouvel An.",
-        "Trêve (25/12) : terminée à 22 h 01 (heure de Bruxelles), sans frappe majeure à longue portée signalée, selon le commandement américain en Europe ; violations sur le front, avec des morts selon Kyiv. Le Kremlin dit n'avoir reçu aucune proposition concrète de prolongation.",
-        "Garanties de sécurité (21/12) : l'émissaire américain Jared Kushner les conditionne à un cadre convenu entre l'Europe et la Russie."
+        "Trêve (25/12) : terminée à 22 h 01 (heure de Bruxelles), sans frappe majeure à longue portée signalée, selon le commandement américain en Europe ; violations sur le front, avec des morts selon Kyiv. Le Kremlin dit n'avoir reçu aucune proposition concrète de prolongation."
       ],
       "change_en": [
-        "Zaporizhzhia (28/12): an overnight Russian strike kills three people and injures one, according to the regional administration.",
+        "Ceasefire (28/12): Sergey Lavrov rejects a permanent truce and says operations will continue until there is an agreement, regardless of the negotiations.",
+        "Ukraine (28/12): an overnight Russian strike kills three people in Zaporizhzhia, according to the regional administration; 197 drones launched overnight, 165 of them neutralised, according to the Air Force.",
         "Russia (28/12): an industrial facility is damaged in the Smolensk region, according to the governor; it is reportedly the aviation plant, which makes Kh-59 missiles. Nine injured in Rostov-on-Don and Nevinnomyssk.",
         "Ukrainian missiles (27/12): Volodymyr Zelensky confirms the strike on the Elektrodetal plant in Karachev, carried out, he says, with four types of domestic missiles, including the Sapsan and FP-7 ballistic missiles. The Russian governor confirms a strike on the town, without naming the plant.",
         "Russian strikes (27/12): one dead and 29 injured in Kremenchuk, one dead and eight injured in Kyiv, according to local authorities; 229 drones launched overnight, according to the Air Force.",
         "Kyiv (26/12): the strike that followed the end of the truce leaves one dead and 14 injured, according to the mayor; at least 3,000 apartment buildings are without heating, according to Volodymyr Zelensky, who warns of a possible massive strike before the New Year.",
-        "Truce (25/12): ended at 22:01 (Brussels time) with no major long-range strikes reported, according to the US European Command; violations along the front, with deaths according to Kyiv. The Kremlin says it has received no concrete proposals for an extension.",
-        "Security guarantees (21/12): US envoy Jared Kushner makes them conditional on a framework agreed between Europe and Russia."
+        "Truce (25/12): ended at 22:01 (Brussels time) with no major long-range strikes reported, according to the US European Command; violations along the front, with deaths according to Kyiv. The Kremlin says it has received no concrete proposals for an extension."
       ],
       "watch": [
         "Usine aéronautique de Smolensk : confirmation ou non de la cible et étendue des dégâts (nuit du 27 au 28 décembre)",
@@ -1048,6 +1066,36 @@ window.KRISEIS = {
         "Black Sea: further drone strikes near the Romanian coast and entry into service, expected in January, of counter-drone equipment sent by NATO allies"
       ],
       "events": [
+        {
+          "date": "2026-12-28",
+          "text": "Russie : dans un entretien à l'agence TASS, le ministre des Affaires étrangères, Sergueï Lavrov, rejette un cessez-le-feu permanent, que Kyiv demanderait selon lui pour regrouper et reconstituer ses forces. Il affirme que, faute d'accord, les opérations militaires se poursuivront indépendamment des négociations. Une deuxième trêve est prévue du 31 décembre au 2 janvier.",
+          "text_en": "Russia: in an interview with the TASS agency, Foreign Minister Sergey Lavrov rejects a permanent ceasefire, which he claims Kyiv wants in order to regroup and restore its forces. He says that without an agreement, military operations will continue regardless of the negotiations. A second truce is planned from 31 December to 2 January.",
+          "src": "International Affairs (revue du ministère russe des Affaires étrangères, en russe)",
+          "src_en": "International Affairs (Russian Foreign Ministry journal, in Russian)",
+          "url": "https://interaffairs.ru/news/show/58517",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "International Affairs (revue du ministère russe des Affaires étrangères, en russe)",
+              "src_en": "International Affairs (Russian Foreign Ministry journal, in Russian)",
+              "rel": "press",
+              "url": "https://interaffairs.ru/news/show/58517"
+            },
+            {
+              "src": "Reuters (Business Recorder)",
+              "rel": "press",
+              "url": "https://www.brecorder.com/news/40455604/russia-wont-agree-to-a-permanent-ceasefire-lavrov-tells-tass"
+            }
+          ],
+          "cit": {
+            "t": "Мы на это не пойдем.",
+            "lang": "ru",
+            "fr": "Nous ne l'accepterons pas.",
+            "en": "We will not agree to this.",
+            "who": "Sergueï Lavrov, ministre russe des Affaires étrangères",
+            "who_en": "Sergey Lavrov, Russian Foreign Minister"
+          }
+        },
         {
           "date": "2026-12-28",
           "text": "Zaporijjia : une frappe russe détruit une maison dans la nuit et tue trois personnes, deux femmes et un homme, dans le district Dniprovskyï. Une femme de 70 ans est blessée dans le district Chevtchenkivskyï, annonce le chef par intérim de l'administration militaire régionale, Mykhaïlo Semikine.",
@@ -1139,6 +1187,75 @@ window.KRISEIS = {
           ],
           "lieu": "Rostov-sur-le-Don (Russie)",
           "lieu_en": "Rostov-on-Don (Russia)"
+        },
+        {
+          "date": "2026-12-28",
+          "text": "Ukraine : la Russie lance 197 drones d'attaque dans la nuit (depuis 18 h la veille, heure de Kyiv), dont 155 Shahed à réaction ; 165 sont abattus ou neutralisés à 8 h, selon l'armée de l'air ukrainienne. Des impacts sont enregistrés sur 15 sites et des débris tombent sur 14 autres. Jusqu'à dix drones étaient encore en vol à cette heure : bilan provisoire, non vérifié de source indépendante.",
+          "text_en": "Ukraine: Russia launches 197 attack drones overnight (from 6 p.m. the previous day, Kyiv time), including 155 jet-powered Shaheds; 165 are shot down or neutralised by 8 a.m., according to the Ukrainian Air Force. Hits are recorded at 15 sites and debris falls on 14 others. Up to ten drones were still in the air at that time: provisional toll, not independently verified.",
+          "src": "ArmyInform (ministère ukrainien de la Défense)",
+          "src_en": "ArmyInform (Ukrainian Defence Ministry)",
+          "url": "https://armyinform.com.ua/2026/12/28/syly-ppo-vnochi-zbyly-129-reaktyvnyh-droniv/",
+          "rel": "claim",
+          "srcs": [
+            {
+              "src": "ArmyInform (ministère ukrainien de la Défense)",
+              "src_en": "ArmyInform (Ukrainian Defence Ministry)",
+              "rel": "claim",
+              "url": "https://armyinform.com.ua/2026/12/28/syly-ppo-vnochi-zbyly-129-reaktyvnyh-droniv/"
+            },
+            {
+              "src": "LB.ua (en ukrainien)",
+              "src_en": "LB.ua (in Ukrainian)",
+              "rel": "claim",
+              "url": "https://lb.ua/society/2026/12/28/791442_sili_ppo_zneshkodili_165_197.html"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "text": "Région de Dnipropetrovsk : des drones russes attaquent trois districts dans la nuit, selon l'administration militaire régionale. Une installation énergétique est endommagée dans le district de Kryvyï Rih, une entreprise est touchée à Synelnykove et des maisons brûlent dans la communauté de Vasylkivka. Aucune victime n'est signalée dans ce bilan.",
+          "text_en": "Dnipropetrovsk region: Russian drones attack three districts overnight, according to the regional military administration. An energy facility is damaged in Kryvyi Rih district, a business is hit in Synelnykove and houses burn in the Vasylkivka community. No casualties are reported in this update.",
+          "src": "Kstati+ (en ukrainien)",
+          "src_en": "Kstati+ (in Ukrainian)",
+          "url": "https://kstati.dp.ua/uk/politika/situaciya-na-dnipropetrovschini-na-ranok-28-grudnya-0",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "Kstati+ (en ukrainien)",
+              "src_en": "Kstati+ (in Ukrainian)",
+              "rel": "press",
+              "url": "https://kstati.dp.ua/uk/politika/situaciya-na-dnipropetrovschini-na-ranok-28-grudnya-0"
+            },
+            {
+              "src": "Kamenskoe.city (en ukrainien)",
+              "src_en": "Kamenskoe.city (in Ukrainian)",
+              "rel": "press",
+              "url": "https://kamenskoe.city/news/view/nichni-obstrili-dnipropetrovshhini-28-grudnya-golovni-dani-vid-ova"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "text": "Russie : le ministère de la Défense dit avoir abattu 198 drones ukrainiens dans la nuit au-dessus du pays, contre 153 la nuit précédente ; chiffre non vérifié de source indépendante.",
+          "text_en": "Russia: the Defence Ministry says it shot down 198 Ukrainian drones overnight over the country, against 153 the previous night; figure not independently verified.",
+          "src": "Ridus (média russe)",
+          "src_en": "Ridus (Russian media)",
+          "url": "https://www.ridus.ru/minoborony-soobshilo-o-198-sbityh-za-noch-ukrainskih-bespilotnikah-1027597.html",
+          "rel": "claim",
+          "srcs": [
+            {
+              "src": "Ridus (média russe)",
+              "src_en": "Ridus (Russian media)",
+              "rel": "claim",
+              "url": "https://www.ridus.ru/minoborony-soobshilo-o-198-sbityh-za-noch-ukrainskih-bespilotnikah-1027597.html"
+            },
+            {
+              "src": "News.ru (média russe)",
+              "src_en": "News.ru (Russian media)",
+              "rel": "claim",
+              "url": "https://news.ru/regions/sily-pvo-unichtozhili-198-bpla-nad-rossiej-za-noch"
+            }
+          ]
         },
         {
           "date": "2026-12-27",
