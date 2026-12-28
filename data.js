@@ -14,7 +14,7 @@
 // events[].cit (facultatif, demande de JP, 23/12/2026) : citation exacte affichée sous le fait. t = texte MOT POUR MOT dans la langue d'origine, sans guillemets ; lang = "fr", "en"… ; fr / en = traduction par Kriseis dans l'autre langue du site (signalée comme telle à l'écran ; inutile si t est déjà dans cette langue) ; who/who_en = auteur et fonction ; date = date des propos si elle diffère de celle du fait ; src/src_en + url = page où la citation se lit, si ce n'est pas la source du fait. Jamais de citation tirée d'un résumé ou retraduite : la lire dans le texte d'origine et la confirmer sur une seconde page ; au moindre doute, ne pas la mettre. Coupe signalée par […].
 // rappels : onglet « Rappel des faits » (validé par JP le 26/12/2026), affiché dans l'ordre du tableau. Une fiche = une affirmation déjà très diffusée, de n'importe quel camp. id = ancre du lien direct (#rappel-<id>) ; title = l'affirmation, sans guillemets ; verdict = "faux", "trompeur", "nondemontre" (pas prouvé à ce jour, enquête ou procès en cours), "inverifiable" ou "exact" ; question:true = question posée par Kriseis (titre sans guillemets, verdict "non", `cit` = une prise de position dans le débat) ; text = le constat en une ou deux phrases ; verif = date de vérification ; cit = citation exacte (mêmes règles que events[].cit) ; plus (facultatif) = précisions b (début en gras) + t ; facts = faits datés, du plus ancien au plus récent (date, h = titre, t) ; sections (facultatif) = compléments après les faits : h + items (date_txt = repère affiché, h, t, srcs) ; exact = ce qui est exact ; inconnu = ce qu'on ne sait pas. srcs = sources (src/src_en, url, rel).
 window.KRISEIS = {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "chiffres": {
     "note": "Tués identifiés : noms recensés un par un, donc des minimums. Estimations des renseignements occidentaux pour la Russie : plus de 600 000 tués (MI6, 05/12/2026), environ 700 000 (OTAN, 07/12/2026).",
     "note_en": "Identified dead: names counted one by one, hence minimums. Western intelligence estimates for Russia: over 600,000 killed (MI6, 05/12/2026), about 700,000 (NATO, 07/12/2026).",
@@ -28,55 +28,136 @@ window.KRISEIS = {
     ]
   },
   "essentiel": {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "items": [
       {
-        "t": "Kyiv : la frappe russe qui a suivi la fin de la trêve fait un mort et 14 blessés, selon le maire ; au moins 3 000 immeubles sont sans chauffage, selon le président Zelensky, qui avertit d'une possible frappe massive avant le Nouvel An.",
-        "t_en": "Kyiv: the Russian strike that followed the end of the truce leaves one dead and 14 injured, according to the mayor; at least 3,000 apartment buildings are without heating, according to President Zelensky, who warns of a possible massive strike before the New Year.",
+        "t": "Serbie : Radomir Saičić, candidat du mouvement étudiant, est élu président dès le premier tour avec environ 84,8 % des voix, selon des résultats provisoires portant sur 98,5 % des bureaux ; participation d'environ 33 %.",
+        "t_en": "Serbia: Radomir Saičić, the student movement's candidate, is elected president in the first round with about 84.8% of the vote, according to provisional results from 98.5% of polling stations; turnout of about 33%.",
         "srcs": [
           {
-            "src": "The Daily Star (AFP)",
+            "src": "Mondo (en serbe)",
+            "src_en": "Mondo (in Serbian)",
             "rel": "press",
-            "url": "https://www.thedailystar.net/news/world/news/fighting-resumes-ukraine-truce-ends-4370536"
+            "url": "https://mondo.rs/Info/Politika/a2332805/preliminarni-rezultati-predsednickih-izbora.html"
           },
           {
-            "src": "LB.ua",
+            "src": "AFP (Korea Times)",
             "rel": "press",
-            "url": "https://en.lb.ua/news/2026/12/26/56330_zelensky_russia_stockpiling.html"
+            "url": "https://www.koreatimes.co.kr/world/20261228/student-backed-professor-radomir-saicic-wins-serbia-presidential-vote"
+          }
+        ],
+        "dossier": "elections"
+      },
+      {
+        "t": "Zaporijjia : une frappe russe tue trois personnes dans la nuit du 27 au 28 décembre, selon l'administration régionale.",
+        "t_en": "Zaporizhzhia: a Russian strike kills three people on the night of 27 to 28 December, according to the regional administration.",
+        "srcs": [
+          {
+            "src": "Censor.net (en ukrainien)",
+            "src_en": "Censor.net (in Ukrainian)",
+            "rel": "press",
+            "url": "https://censor.net/ua/news/4040861/nichna-ataka-rf-na-zaporizhzhia-pid-zavalamy-znaishly-tila-trokh-liudei"
+          },
+          {
+            "src": "Inform.zp.ua (en ukrainien)",
+            "src_en": "Inform.zp.ua (in Ukrainian)",
+            "rel": "press",
+            "url": "https://www.inform.zp.ua/uk/2026/12/28/413053_nichnyj-obstril-zaporizhzhya-troye-lyudej-zagynuly-shhe-odna-zhinka-distala-poranennya"
           }
         ],
         "dossier": "guerre-ukraine"
       },
       {
-        "t": "Pologne : un drone « très probablement russe », selon le ministre de la Défense, s'écrase le 26 décembre au soir près de Hrubieszów, sans faire de blessé ; le brouillage ukrainien l'aurait dévié.",
-        "t_en": "Poland: a drone that is \"most likely Russian\", according to the defence minister, crashes near Hrubieszów on the evening of 26 December, injuring no one; Ukrainian jamming is thought to have diverted it.",
+        "t": "Missiles ukrainiens : Volodymyr Zelensky confirme la frappe du 27 décembre sur l'usine Elektrodetal de Karatchev (Russie), menée selon lui avec des missiles exclusivement ukrainiens, dont deux types balistiques.",
+        "t_en": "Ukrainian missiles: Volodymyr Zelensky confirms the 27 December strike on the Elektrodetal plant in Karachev (Russia), carried out, he says, with exclusively Ukrainian missiles, including two ballistic types.",
         "srcs": [
           {
-            "src": "Wirtualna Polska (en polonais)",
-            "src_en": "Wirtualna Polska (in Polish)",
+            "src": "Reuters (GMA News)",
             "rel": "press",
-            "url": "https://wiadomosci.wp.pl/rosyjski-dron-spadl-w-polsce-jest-komunikat-wojska-7365952730364320a"
+            "url": "https://www.gmanetwork.com/news/topstories/world/1013865/ukraine-strikes-russia-using-only-domestic-missiles-for-first-time-zelenskiy-says/story/"
           },
+          {
+            "src": "Kyiv Post",
+            "rel": "press",
+            "url": "https://www.kyivpost.com/post/94061"
+          }
+        ],
+        "dossier": "guerre-ukraine"
+      },
+      {
+        "t": "Russie : un site industriel est endommagé dans la région de Smolensk dans la nuit du 27 au 28 décembre, selon le gouverneur ; il s'agirait de l'usine aéronautique, qui fabrique des missiles de croisière Kh-59 (non confirmé).",
+        "t_en": "Russia: an industrial facility is damaged in the Smolensk region on the night of 27 to 28 December, according to the governor; it is reportedly the aviation plant, which makes Kh-59 cruise missiles (unconfirmed).",
+        "srcs": [
+          {
+            "src": "Kommersant (média russe)",
+            "src_en": "Kommersant (Russian media)",
+            "rel": "press",
+            "url": "https://www.kommersant.ru/doc/9225391"
+          },
+          {
+            "src": "Meduza (en russe)",
+            "src_en": "Meduza (in Russian)",
+            "rel": "press",
+            "url": "https://meduza.io/news/2026/12/28/v-rostovskoy-oblasti-i-stavropolskom-krae-povrezhdeny-zhilye-doma-posle-udara-vsu-est-postradavshie-telegram-kanaly-soobschayut-chto-v-smolenskoy-oblasti-atakovan-aviazavod"
+          }
+        ],
+        "dossier": "guerre-ukraine"
+      },
+      {
+        "t": "Krementchouk et Kyiv : les frappes de drones russes du 27 décembre font un mort et 29 blessés dans la première ville, un mort et huit blessés dans la capitale, selon les autorités locales.",
+        "t_en": "Kremenchuk and Kyiv: Russian drone strikes on 27 December leave one dead and 29 injured in the former, one dead and eight injured in the capital, according to local authorities.",
+        "srcs": [
+          {
+            "src": "Ukrinform (en ukrainien)",
+            "src_en": "Ukrinform (in Ukrainian)",
+            "rel": "press",
+            "url": "https://ukrinform.ua/rubric-regions/4199412-udar-rf-po-kremencuku-odna-ludina-zaginula-kilkist-poranenih-zrosla-do-29.html"
+          },
+          {
+            "src": "ZN.ua (en ukrainien)",
+            "src_en": "ZN.ua (in Ukrainian)",
+            "rel": "press",
+            "url": "https://zn.ua/ukr/UKRAINE/druha-bahatopoverkhivka-za-den-rosijskij-dron-potsiliv-u-budinok-u-kijevi.html"
+          }
+        ],
+        "dossier": "guerre-ukraine"
+      },
+      {
+        "t": "Moldavie : un drone de type Geran, soupçonné d'être russe, explose le 27 décembre dans un champ près de Mihăileni, à environ 250 mètres d'une habitation ; aucun blessé signalé.",
+        "t_en": "Moldova: a Geran-type drone, suspected to be Russian, explodes on 27 December in a field near Mihăileni, about 250 metres from a home; no injuries reported.",
+        "srcs": [
           {
             "src": "Kyiv Independent",
             "rel": "press",
-            "url": "https://kyivindependent.com/russian-drone-violates-polish-airspace-officials-say/"
+            "url": "https://kyivindependent.com/suspected-russian-drone-crashes-explodes-in-moldova-near-border-with-ukraine-amid-overnight-attack/"
+          },
+          {
+            "src": "TVR Moldova (en roumain)",
+            "src_en": "TVR Moldova (in Romanian)",
+            "rel": "press",
+            "url": "https://tvrmoldova.md/article/5f8cad1a46b5da1e/incidente-inadmisibile-mae-condamna-survolurile-neautorizate-si-explozia-dronei-de-la-briceni.html"
           }
         ],
         "dossier": "hybride"
       },
       {
-        "t": "Ukraine : la Russie lance 229 drones dans la nuit du 26 au 27 décembre, dont 192 abattus ou neutralisés, selon l'armée de l'air ukrainienne ; 24 sites sont touchés (bilan provisoire à 8 h, heure de Kyiv).",
-        "t_en": "Ukraine: Russia launches 229 drones on the night of 26 to 27 December, 192 of them shot down or neutralised, according to the Ukrainian Air Force; 24 sites are hit (provisional toll at 8 a.m., Kyiv time).",
+        "t": "Pologne : le drone tombé le 26 décembre près de Hrubieszów portait une charge explosive, selon le parquet de Lublin ; il s'agit très probablement d'un Geran-5 russe.",
+        "t_en": "Poland: the drone that fell near Hrubieszów on 26 December carried a warhead, according to Lublin prosecutors; it is most likely a Russian Geran-5.",
         "srcs": [
           {
-            "src": "ArmyInform (ministère ukrainien de la Défense)",
-            "src_en": "ArmyInform (Ukrainian Defence Ministry)",
-            "rel": "claim",
-            "url": "https://armyinform.com.ua/2026/12/27/povitryani-syly-zsu-protyvnyk-vnochi-atakuvav-229-dronamy/"
+            "src": "Rzeczpospolita (en polonais)",
+            "src_en": "Rzeczpospolita (in Polish)",
+            "rel": "press",
+            "url": "https://rp.pl/bezpieczenstwo/art45685981-dron-w-mietkiem-kolonii-mial-glowice-bojowa-prokuratura-najpewniej-gieran-5"
+          },
+          {
+            "src": "Radio Lublin (en polonais)",
+            "src_en": "Radio Lublin (in Polish)",
+            "rel": "press",
+            "url": "https://radio.lublin.pl/2026/12/upadek-drona-w-powiecie-hrubieszowskim-na-miejscu-pracuje-prokuratura-aktualizacja/"
           }
         ],
-        "dossier": "guerre-ukraine"
+        "dossier": "hybride"
       },
       {
         "t": "Finlande : gardes-frontières finlandais et russes doivent se rencontrer en début de semaine au sujet du missile de croisière russe Kh-101 abattu le 23 décembre, selon Yle.",
@@ -90,42 +171,6 @@ window.KRISEIS = {
           }
         ],
         "dossier": "hybride"
-      },
-      {
-        "t": "Russie : 286 000 hommes de 18 à 30 ans seront appelés au service militaire en 2027, 25 000 de plus que le plan de 2026, selon un décret signé le 25 décembre par Vladimir Poutine.",
-        "t_en": "Russia: 286,000 men aged 18 to 30 will be called up for military service in 2027, 25,000 more than the 2026 plan, under a decree signed by Vladimir Putin on 25 December.",
-        "srcs": [
-          {
-            "src": "RBC (média russe)",
-            "src_en": "RBC (Russian media)",
-            "rel": "press",
-            "url": "https://www.rbc.ru/society/25/12/2026/6b2e4dde6c4db50ec3889ed1"
-          },
-          {
-            "src": "Meduza (en russe)",
-            "src_en": "Meduza (in Russian)",
-            "rel": "press",
-            "url": "https://meduza.io/news/2026/12/25/putin-podpisal-ukaz-o-prizyve-286-tysyach-chelovek-na-voennuyu-sluzhbu-v-2027-godu"
-          }
-        ],
-        "dossier": "guerre-ukraine"
-      },
-      {
-        "t": "Serbie : élection présidentielle anticipée ce dimanche 27 décembre, avec trois candidats ; les bureaux de vote ferment à 20 h.",
-        "t_en": "Serbia: early presidential election this Sunday 27 December, with three candidates; polls close at 8 p.m.",
-        "srcs": [
-          {
-            "src": "Beta",
-            "rel": "press",
-            "url": "https://beta.rs/content/258386-srbija-danas-bira-predsednika-pravo-glasa-ima-6-448-150-gradana"
-          },
-          {
-            "src": "Republika",
-            "rel": "press",
-            "url": "https://www.republika.rs/vesti/politika/790834/predsednicki-izbori-srbija-predsednik"
-          }
-        ],
-        "dossier": "elections"
       },
       {
         "t": "Espagne : le roi Felipe VI consulte les partis les 28 et 29 décembre en vue de l'investiture du prochain chef du gouvernement.",
@@ -305,11 +350,11 @@ window.KRISEIS = {
     {
       "d": "2026-12-27",
       "k": "off",
-      "t": "Serbie : élection présidentielle anticipée (trois candidats ; second tour si aucun n'obtient la majorité)",
-      "t_en": "Serbia: early presidential election (three candidates; run-off if none wins a majority)",
+      "t": "Serbie : élection présidentielle anticipée ; Radomir Saičić élu dès le premier tour, selon les résultats provisoires",
+      "t_en": "Serbia: early presidential election; Radomir Saičić elected in the first round, according to provisional results",
       "dossier": "elections",
-      "src": "Danas",
-      "url": "https://www.danas.rs/vesti/politika/izborna-tisina-predsednicki-izbori/",
+      "src": "AFP (Korea Times)",
+      "url": "https://www.koreatimes.co.kr/world/20261228/student-backed-professor-radomir-saicic-wins-serbia-presidential-vote",
       "rel": "press",
       "s": "Présidentielle serbe",
       "s_en": "Serbian president"
@@ -552,9 +597,9 @@ window.KRISEIS = {
       },
       "status": "actif",
       "since": "2026-12-20",
-      "updated": "2026-12-27",
+      "updated": "2026-12-28",
       "change": [
-        "Serbie (27/12) : élection présidentielle anticipée ce dimanche, de 7 h à 20 h ; trois candidats, près de 6,45 millions d'électeurs inscrits. Le SNS d'Aleksandar Vučić n'en soutient aucun.",
+        "Serbie (28/12) : Radomir Saičić, candidat du mouvement étudiant, remporte la présidentielle dès le premier tour avec environ 84,8 % des voix, selon des résultats provisoires ; participation d'environ 33 %.",
         "Serbie (23/12) : Dejan Šoškić, proposé par la Liste étudiante, est chargé de former le gouvernement.",
         "Espagne (23/12) : les consultations du roi avec les partis sont fixées aux 28 et 29 décembre.",
         "Espagne (23/12) : Cayetana Álvarez de Toledo (PP) est élue présidente du Congrès avec 186 voix ; Vox obtient la première vice-présidence.",
@@ -563,7 +608,7 @@ window.KRISEIS = {
         "Estonie (14/12) : Kristen Michal renonce à un nouveau mandat de Premier ministre ; législatives le 7 mars."
       ],
       "change_en": [
-        "Serbia (27/12): early presidential election this Sunday, from 7 a.m. to 8 p.m.; three candidates, nearly 6.45 million registered voters. Aleksandar Vučić's SNS backs none of them.",
+        "Serbia (28/12): Radomir Saičić, the student movement's candidate, wins the presidential election in the first round with about 84.8% of the vote, according to provisional results; turnout of about 33%.",
         "Serbia (23/12): Dejan Šoškić, proposed by the Student List, is named prime minister-designate.",
         "Spain (23/12): the King's consultations with the parties are set for 28 and 29 December.",
         "Spain (23/12): Cayetana Álvarez de Toledo (PP) is elected President of Congress with 186 votes; Vox gets the first vice-presidency.",
@@ -572,14 +617,14 @@ window.KRISEIS = {
         "Estonia (14/12): Kristen Michal will not seek a new term as prime minister; general election on 7 March."
       ],
       "watch": [
-        "Serbie : résultat de la présidentielle du 27 décembre (second tour si aucun candidat n'obtient la majorité) et vote du Parlement sur le gouvernement, attendu en janvier",
+        "Serbie : résultats définitifs de la présidentielle, puis vote du Parlement sur le gouvernement, attendu en janvier",
         "Investiture d'Alberto Núñez Feijóo en Espagne : consultations du roi les 28 et 29 décembre, puis accord de programme avec Vox",
         "Nouvelle prolongation, ou non, de la loi martiale en Ukraine avant le 29 janvier",
         "Date exacte des législatives grecques, polonaises et italiennes",
         "Ingérences étrangères signalées pendant les campagnes (voir le dossier Menaces hybrides)"
       ],
       "watch_en": [
-        "Serbia: result of the 27 December presidential election (run-off if no candidate wins a majority) and Parliament's vote on the government, expected in January",
+        "Serbia: final results of the presidential election, then Parliament's vote on the government, expected in January",
         "Investiture of Alberto Núñez Feijóo in Spain: the King's consultations on 28 and 29 December, then a programme agreement with Vox",
         "Whether martial law in Ukraine is extended again before 29 January",
         "Exact dates of the Greek, Polish and Italian general elections",
@@ -648,6 +693,45 @@ window.KRISEIS = {
         }
       ],
       "events": [
+        {
+          "date": "2026-12-28",
+          "text": "Serbie : Radomir Saičić, professeur de chimie soutenu par le mouvement étudiant, remporte l'élection présidentielle anticipée dès le premier tour. Il obtient 84,75 % des voix, devant Ivica Dačić (8,5 %) et Bogoljub Karić (4,19 %), selon les résultats provisoires de la commission électorale, portant sur 98,5 % des bureaux. La participation est d'environ 33 %, contre près de 70 % aux législatives d'octobre. Ses deux rivaux, Aleksandar Vučić et Ursula von der Leyen le félicitent. Il soutient des réformes liées à l'UE, mais s'oppose à des sanctions contre la Russie.",
+          "text_en": "Serbia: Radomir Saičić, a chemistry professor backed by the student movement, wins the early presidential election in the first round. He takes 84.75% of the vote, ahead of Ivica Dačić (8.5%) and Bogoljub Karić (4.19%), according to the electoral commission's provisional results from 98.5% of polling stations. Turnout is about 33%, against nearly 70% in October's parliamentary election. His two rivals, Aleksandar Vučić and Ursula von der Leyen congratulate him. He supports EU-related reforms but opposes sanctions on Russia.",
+          "src": "Mondo (en serbe)",
+          "src_en": "Mondo (in Serbian)",
+          "url": "https://mondo.rs/Info/Politika/a2332805/preliminarni-rezultati-predsednickih-izbora.html",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "Mondo (en serbe)",
+              "src_en": "Mondo (in Serbian)",
+              "rel": "press",
+              "url": "https://mondo.rs/Info/Politika/a2332805/preliminarni-rezultati-predsednickih-izbora.html"
+            },
+            {
+              "src": "AFP (Korea Times)",
+              "rel": "press",
+              "url": "https://www.koreatimes.co.kr/world/20261228/student-backed-professor-radomir-saicic-wins-serbia-presidential-vote"
+            },
+            {
+              "src": "N1 (en serbe)",
+              "src_en": "N1 (in Serbian)",
+              "rel": "press",
+              "url": "https://n1info.rs/vesti/ko-je-sve-cestitao-saicicu/"
+            },
+            {
+              "src": "Irish Times",
+              "rel": "press",
+              "url": "https://www.irishtimes.com/world/europe/2026/12/27/serbias-student-movement-declares-radomir-saicic-winner-of-presidential-election/"
+            }
+          ],
+          "ll": [
+            20.46,
+            44.82
+          ],
+          "lieu": "Belgrade",
+          "lieu_en": "Belgrade"
+        },
         {
           "date": "2026-12-27",
           "text": "Serbie : élection présidentielle anticipée, bureaux ouverts de 7 h à 20 h. 6 448 150 électeurs sont inscrits et 8 307 bureaux prévus, dont 81 à l'étranger. Le Parti progressiste serbe (SNS) d'Aleksandar Vučić, qui a démissionné de la présidence le 27 septembre, ne soutient aucun des trois candidats. Si aucun n'obtient la majorité des voix, un second tour oppose les deux premiers dans les 15 jours suivant la décision qui l'ordonne.",
@@ -922,27 +1006,28 @@ window.KRISEIS = {
       "title_en": "War in Ukraine",
       "status": "actif",
       "since": "2026-12-16",
-      "updated": "2026-12-27",
+      "updated": "2026-12-28",
       "change": [
-        "Ukraine (27/12) : 229 drones russes dans la nuit, dont 192 abattus ou neutralisés, selon l'armée de l'air ; 24 sites touchés. Un blessé et une installation énergétique atteinte dans la région de Dnipropetrovsk.",
-        "Russie (27/12) : deux blessés dans le kraï de Krasnodar, selon le gouverneur. Une usine de composants de missiles aurait été visée à Karatchev (région de Briansk) ; frappe et dégâts non confirmés.",
+        "Zaporijjia (28/12) : une frappe russe nocturne tue trois personnes et en blesse une, selon l'administration régionale.",
+        "Russie (28/12) : un site industriel est endommagé dans la région de Smolensk, selon le gouverneur ; il s'agirait de l'usine aéronautique, qui fabrique des missiles Kh-59. Neuf blessés à Rostov-sur-le-Don et Nevinnomyssk.",
+        "Missiles ukrainiens (27/12) : Volodymyr Zelensky confirme la frappe sur l'usine Elektrodetal de Karatchev, menée selon lui avec quatre types de missiles nationaux, dont les balistiques Sapsan et FP-7. Le gouverneur russe confirme une frappe sur la ville, sans citer l'usine.",
+        "Frappes russes (27/12) : un mort et 29 blessés à Krementchouk, un mort et huit blessés à Kyiv, selon les autorités locales ; 229 drones lancés dans la nuit, selon l'armée de l'air.",
         "Kyiv (26/12) : la frappe qui a suivi la fin de la trêve fait un mort et 14 blessés, selon le maire ; au moins 3 000 immeubles sont sans chauffage, selon Volodymyr Zelensky, qui avertit d'une possible frappe massive avant le Nouvel An.",
-        "Autres frappes russes (26/12) : quatre blessés et plus de 50 000 abonnés sans électricité à Zaporijjia, un immeuble en partie détruit à Ternopil, des dégâts à Vinnytsia, selon les autorités.",
         "Trêve (25/12) : terminée à 22 h 01 (heure de Bruxelles), sans frappe majeure à longue portée signalée, selon le commandement américain en Europe ; violations sur le front, avec des morts selon Kyiv. Le Kremlin dit n'avoir reçu aucune proposition concrète de prolongation.",
-        "Conscription (25/12) : Vladimir Poutine ordonne l'appel de 286 000 hommes en 2027, soit 25 000 de plus que le plan de 2026.",
         "Garanties de sécurité (21/12) : l'émissaire américain Jared Kushner les conditionne à un cadre convenu entre l'Europe et la Russie."
       ],
       "change_en": [
-        "Ukraine (27/12): 229 Russian drones overnight, 192 of them shot down or neutralised, according to the Air Force; 24 sites hit. One person injured and an energy facility struck in the Dnipropetrovsk region.",
-        "Russia (27/12): two injured in Krasnodar Krai, according to the governor. A missile-component plant was reportedly targeted in Karachev (Bryansk region); strike and damage unconfirmed.",
+        "Zaporizhzhia (28/12): an overnight Russian strike kills three people and injures one, according to the regional administration.",
+        "Russia (28/12): an industrial facility is damaged in the Smolensk region, according to the governor; it is reportedly the aviation plant, which makes Kh-59 missiles. Nine injured in Rostov-on-Don and Nevinnomyssk.",
+        "Ukrainian missiles (27/12): Volodymyr Zelensky confirms the strike on the Elektrodetal plant in Karachev, carried out, he says, with four types of domestic missiles, including the Sapsan and FP-7 ballistic missiles. The Russian governor confirms a strike on the town, without naming the plant.",
+        "Russian strikes (27/12): one dead and 29 injured in Kremenchuk, one dead and eight injured in Kyiv, according to local authorities; 229 drones launched overnight, according to the Air Force.",
         "Kyiv (26/12): the strike that followed the end of the truce leaves one dead and 14 injured, according to the mayor; at least 3,000 apartment buildings are without heating, according to Volodymyr Zelensky, who warns of a possible massive strike before the New Year.",
-        "Other Russian strikes (26/12): four injured and more than 50,000 customers without power in Zaporizhzhia, a residential building partly destroyed in Ternopil, damage in Vinnytsia, according to the authorities.",
         "Truce (25/12): ended at 22:01 (Brussels time) with no major long-range strikes reported, according to the US European Command; violations along the front, with deaths according to Kyiv. The Kremlin says it has received no concrete proposals for an extension.",
-        "Conscription (25/12): Vladimir Putin orders the call-up of 286,000 men in 2027, 25,000 more than the 2026 plan.",
         "Security guarantees (21/12): US envoy Jared Kushner makes them conditional on a framework agreed between Europe and Russia."
       ],
       "watch": [
-        "Usine Elektrodetal de Karatchev : confirmation ou non de la frappe du 27 décembre, des missiles employés et des dégâts",
+        "Usine aéronautique de Smolensk : confirmation ou non de la cible et étendue des dégâts (nuit du 27 au 28 décembre)",
+        "Frappe russe massive avant le Nouvel An, jugée possible par Volodymyr Zelensky",
         "Kaliningrad : redéploiement effectif ou non de troupes russes (projet d'armée de plus de 40 000 hommes selon Kiev)",
         "Étapes suivantes de l'échange de prisonniers (environ 700 personnes de plus avant la fin de l'année, selon Kyiv)",
         "Respect des deux prochaines trêves (31 décembre-2 janvier, 6-8 janvier), y compris en mer Noire selon le Kremlin",
@@ -952,7 +1037,8 @@ window.KRISEIS = {
         "Mer Noire : nouvelles frappes de drones près des côtes roumaines et mise en service, attendue en janvier, des équipements antidrones envoyés par des alliés de l'OTAN"
       ],
       "watch_en": [
-        "Elektrodetal plant in Karachev: whether the 27 December strike, the missiles used and the damage are confirmed",
+        "Smolensk aviation plant: whether the target is confirmed and extent of the damage (night of 27 to 28 December)",
+        "A massive Russian strike before the New Year, deemed possible by Volodymyr Zelensky",
         "Kaliningrad: whether Russian troops are actually redeployed (planned army of over 40,000 according to Kyiv)",
         "Next stages of the prisoner exchange (about 700 more people before the end of the year, according to Kyiv)",
         "Compliance with the next two truces (31 December-2 January, 6-8 January), including in the Black Sea according to the Kremlin",
@@ -962,6 +1048,219 @@ window.KRISEIS = {
         "Black Sea: further drone strikes near the Romanian coast and entry into service, expected in January, of counter-drone equipment sent by NATO allies"
       ],
       "events": [
+        {
+          "date": "2026-12-28",
+          "text": "Zaporijjia : une frappe russe détruit une maison dans la nuit et tue trois personnes, deux femmes et un homme, dans le district Dniprovskyï. Une femme de 70 ans est blessée dans le district Chevtchenkivskyï, annonce le chef par intérim de l'administration militaire régionale, Mykhaïlo Semikine.",
+          "text_en": "Zaporizhzhia: a Russian strike destroys a house overnight and kills three people, two women and a man, in the Dniprovskyi district. A 70-year-old woman is injured in the Shevchenkivskyi district, the acting head of the regional military administration, Mykhailo Semikin, announces.",
+          "src": "Censor.net (en ukrainien)",
+          "src_en": "Censor.net (in Ukrainian)",
+          "url": "https://censor.net/ua/news/4040861/nichna-ataka-rf-na-zaporizhzhia-pid-zavalamy-znaishly-tila-trokh-liudei",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "Censor.net (en ukrainien)",
+              "src_en": "Censor.net (in Ukrainian)",
+              "rel": "press",
+              "url": "https://censor.net/ua/news/4040861/nichna-ataka-rf-na-zaporizhzhia-pid-zavalamy-znaishly-tila-trokh-liudei"
+            },
+            {
+              "src": "Inform.zp.ua (en ukrainien)",
+              "src_en": "Inform.zp.ua (in Ukrainian)",
+              "rel": "press",
+              "url": "https://www.inform.zp.ua/uk/2026/12/28/413053_nichnyj-obstril-zaporizhzhya-troye-lyudej-zagynuly-shhe-odna-zhinka-distala-poranennya"
+            }
+          ],
+          "ll": [
+            35.14,
+            47.84
+          ],
+          "lieu": "Zaporijjia (Ukraine)",
+          "lieu_en": "Zaporizhzhia (Ukraine)"
+        },
+        {
+          "date": "2026-12-28",
+          "text": "Russie : un site industriel est endommagé dans la nuit dans la région de Smolensk, sans victime, annonce le gouverneur, Vassili Anokhine, sans nommer le site. Selon le média Astra, qui a analysé des vidéos, et des canaux de suivi ukrainiens, il s'agit de l'usine aéronautique de Smolensk, qui fabrique des missiles de croisière Kh-59. Kyiv ne s'est pas exprimée à ce stade et l'étendue des dégâts est inconnue.",
+          "text_en": "Russia: an industrial facility is damaged overnight in the Smolensk region, with no casualties, the governor, Vasily Anokhin, announces, without naming the site. According to the outlet Astra, which analysed videos, and Ukrainian monitoring channels, it is the Smolensk aviation plant, which makes Kh-59 cruise missiles. Kyiv has not commented at this stage and the extent of the damage is unknown.",
+          "src": "Kommersant (média russe)",
+          "src_en": "Kommersant (Russian media)",
+          "url": "https://www.kommersant.ru/doc/9225391",
+          "rel": "claim",
+          "srcs": [
+            {
+              "src": "Kommersant (média russe)",
+              "src_en": "Kommersant (Russian media)",
+              "rel": "press",
+              "url": "https://www.kommersant.ru/doc/9225391"
+            },
+            {
+              "src": "Meduza (en russe)",
+              "src_en": "Meduza (in Russian)",
+              "rel": "press",
+              "url": "https://meduza.io/news/2026/12/28/v-rostovskoy-oblasti-i-stavropolskom-krae-povrezhdeny-zhilye-doma-posle-udara-vsu-est-postradavshie-telegram-kanaly-soobschayut-chto-v-smolenskoy-oblasti-atakovan-aviazavod"
+            },
+            {
+              "src": "Kyiv Independent",
+              "rel": "claim",
+              "url": "https://kyivindependent.com/ukrainian-missiles-reportedly-strike-russian-aerospace-plant-in-smolensk/"
+            }
+          ],
+          "ll": [
+            32.04,
+            54.78
+          ],
+          "lieu": "Smolensk (Russie)",
+          "lieu_en": "Smolensk (Russia)"
+        },
+        {
+          "date": "2026-12-28",
+          "text": "Russie : des drones blessent six personnes à Rostov-sur-le-Don, dont cinq sont hospitalisées, et provoquent des incendies dans des bâtiments administratifs et un immeuble, selon le gouverneur, Iouri Slioussar. À Nevinnomyssk (kraï de Stavropol), dont la zone industrielle est visée, trois personnes sont légèrement blessées, selon le gouverneur, Vladimir Vladimirov.",
+          "text_en": "Russia: drones injure six people in Rostov-on-Don, five of whom are hospitalised, and start fires in administrative buildings and an apartment block, according to the governor, Yury Slyusar. In Nevinnomyssk (Stavropol Krai), where the industrial zone is targeted, three people are lightly injured, according to the governor, Vladimir Vladimirov.",
+          "src": "Meduza (en russe)",
+          "src_en": "Meduza (in Russian)",
+          "url": "https://meduza.io/news/2026/12/28/v-rostovskoy-oblasti-i-stavropolskom-krae-povrezhdeny-zhilye-doma-posle-udara-vsu-est-postradavshie-telegram-kanaly-soobschayut-chto-v-smolenskoy-oblasti-atakovan-aviazavod",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "Meduza (en russe)",
+              "src_en": "Meduza (in Russian)",
+              "rel": "press",
+              "url": "https://meduza.io/news/2026/12/28/v-rostovskoy-oblasti-i-stavropolskom-krae-povrezhdeny-zhilye-doma-posle-udara-vsu-est-postradavshie-telegram-kanaly-soobschayut-chto-v-smolenskoy-oblasti-atakovan-aviazavod"
+            },
+            {
+              "src": "The Moscow Times (en russe)",
+              "src_en": "The Moscow Times (in Russian)",
+              "rel": "press",
+              "url": "https://ru.themoscowtimes.com/2026/12/28/ukraina-udarila-po-proizvodyashchemu-krylatye-rakety-aviazavodu-v-smolenske-i-a815067"
+            }
+          ],
+          "ll": [
+            39.72,
+            47.24
+          ],
+          "lieu": "Rostov-sur-le-Don (Russie)",
+          "lieu_en": "Rostov-on-Don (Russia)"
+        },
+        {
+          "date": "2026-12-27",
+          "text": "Volodymyr Zelensky confirme que l'Ukraine a frappé dans la nuit l'usine Elektrodetal de Karatchev (région de Briansk), qui produit selon lui des composants des missiles Iskander et Kinjal. Il dit que seuls des missiles ukrainiens ont été employés : FP-5, Neptune, Sapsan et FP-7, ces deux derniers étant balistiques. Le gouverneur russe, Egor Kovaltchouk, confirme une frappe de missiles sur la ville, avec trois blessés et des bâtiments civils endommagés, sans mentionner l'usine. Reuters n'a pas pu vérifier la vidéo diffusée par le fabricant du FP-7.",
+          "text_en": "Volodymyr Zelensky confirms that Ukraine struck the Elektrodetal plant in Karachev (Bryansk region) overnight, which he says makes components for Iskander and Kinzhal missiles. He says only Ukrainian missiles were used: FP-5, Neptune, Sapsan and FP-7, the last two being ballistic. The Russian governor, Egor Kovalchuk, confirms a missile strike on the town, with three injured and civilian buildings damaged, without mentioning the plant. Reuters could not verify the video released by the FP-7's manufacturer.",
+          "src": "Reuters (GMA News)",
+          "url": "https://www.gmanetwork.com/news/topstories/world/1013865/ukraine-strikes-russia-using-only-domestic-missiles-for-first-time-zelenskiy-says/story/",
+          "rel": "claim",
+          "srcs": [
+            {
+              "src": "Reuters (GMA News)",
+              "rel": "press",
+              "url": "https://www.gmanetwork.com/news/topstories/world/1013865/ukraine-strikes-russia-using-only-domestic-missiles-for-first-time-zelenskiy-says/story/"
+            },
+            {
+              "src": "Kyiv Post",
+              "rel": "press",
+              "url": "https://www.kyivpost.com/post/94061"
+            }
+          ],
+          "ll": [
+            34.98,
+            53.12
+          ],
+          "lieu": "Karatchev (Russie)",
+          "lieu_en": "Karachev (Russia)"
+        },
+        {
+          "date": "2026-12-27",
+          "text": "Krementchouk : un drone russe frappe le matin un immeuble de cinq étages et en détruit en partie les deux derniers niveaux ; une autre frappe détruit ensuite une maison. Le bilan est d'un mort et 29 blessés, dont un enfant, selon le chef de l'administration régionale de Poltava, Vitaliï Diakivnytch.",
+          "text_en": "Kremenchuk: a Russian drone hits a five-storey apartment building in the morning, severely damaging its two upper floors; another strike later destroys a house. The toll is one dead and 29 injured, including a child, according to the head of the Poltava regional administration, Vitalii Diakivnych.",
+          "src": "Ukrinform (en ukrainien)",
+          "src_en": "Ukrinform (in Ukrainian)",
+          "url": "https://ukrinform.ua/rubric-regions/4199412-udar-rf-po-kremencuku-odna-ludina-zaginula-kilkist-poranenih-zrosla-do-29.html",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "Ukrinform (en ukrainien)",
+              "src_en": "Ukrinform (in Ukrainian)",
+              "rel": "press",
+              "url": "https://ukrinform.ua/rubric-regions/4199412-udar-rf-po-kremencuku-odna-ludina-zaginula-kilkist-poranenih-zrosla-do-29.html"
+            },
+            {
+              "src": "Kyiv Independent",
+              "rel": "press",
+              "url": "https://kyivindependent.com/russian-drone-attacks-on-residential-buildings-in-kremenchuk-kill-1-injure-26/"
+            }
+          ],
+          "ll": [
+            33.42,
+            49.07
+          ],
+          "lieu": "Krementchouk (Ukraine)",
+          "lieu_en": "Kremenchuk (Ukraine)"
+        },
+        {
+          "date": "2026-12-27",
+          "text": "Kyiv : des drones russes touchent en journée un immeuble de cinq étages du district Dniprovskyï, où une personne est tuée, puis une tour du district Desnianskyï. Huit personnes sont blessées dans la capitale au total, dont un adolescent de 13 ans, selon le maire, Vitali Klitschko.",
+          "text_en": "Kyiv: Russian drones hit a five-storey apartment building in the Dniprovskyi district during the day, killing one person, then a high-rise in the Desnianskyi district. Eight people are injured in the capital in total, including a 13-year-old, according to the mayor, Vitali Klitschko.",
+          "src": "ZN.ua (en ukrainien)",
+          "src_en": "ZN.ua (in Ukrainian)",
+          "url": "https://zn.ua/ukr/UKRAINE/druha-bahatopoverkhivka-za-den-rosijskij-dron-potsiliv-u-budinok-u-kijevi.html",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "ZN.ua (en ukrainien)",
+              "src_en": "ZN.ua (in Ukrainian)",
+              "rel": "press",
+              "url": "https://zn.ua/ukr/UKRAINE/druha-bahatopoverkhivka-za-den-rosijskij-dron-potsiliv-u-budinok-u-kijevi.html"
+            },
+            {
+              "src": "LB.ua (en ukrainien)",
+              "src_en": "LB.ua (in Ukrainian)",
+              "rel": "press",
+              "url": "https://lb.ua/kyiv/2026/12/27/791346_kiievi_vnaslidok_ataki_rf_ie.html"
+            }
+          ],
+          "ll": [
+            30.52,
+            50.45
+          ],
+          "lieu": "Kyiv",
+          "lieu_en": "Kyiv"
+        },
+        {
+          "date": "2026-12-27",
+          "text": "Ukraine : la Russie lance encore 161 drones en journée, de 7 h à 18 h 30 (heure de Kyiv), dont 129 Shahed à réaction ; 127 sont abattus ou neutralisés et 17 sites sont touchés, selon l'armée de l'air ukrainienne. Bilan provisoire, non vérifié de source indépendante.",
+          "text_en": "Ukraine: Russia launches another 161 drones during the day, from 7 a.m. to 6:30 p.m. (Kyiv time), including 129 jet-powered Shaheds; 127 are shot down or neutralised and 17 sites are hit, according to the Ukrainian Air Force. Provisional toll, not independently verified.",
+          "src": "Interfax-Ukraine (en ukrainien)",
+          "src_en": "Interfax-Ukraine (in Ukrainian)",
+          "url": "https://interfax.com.ua/news/general/1258383.html",
+          "rel": "claim",
+          "srcs": [
+            {
+              "src": "Interfax-Ukraine (en ukrainien)",
+              "src_en": "Interfax-Ukraine (in Ukrainian)",
+              "rel": "claim",
+              "url": "https://interfax.com.ua/news/general/1258383.html"
+            },
+            {
+              "src": "Radio Svoboda (en ukrainien)",
+              "src_en": "Radio Svoboda (in Ukrainian)",
+              "rel": "claim",
+              "url": "https://www.radiosvoboda.org/a/news-povitryani-syly-ataka-rosiya/33928763.html"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
+          "text": "Ukraine : les attaques russes ont fait au moins 10 morts et 36 blessés en une journée, selon les autorités régionales, dont quatre morts dans la région de Kharkiv et quatre dans celle de Donetsk (trois à Sloviansk). Kyiv et cinq régions subissent des coupures d'électricité, selon le ministère de l'Énergie.",
+          "text_en": "Ukraine: Russian attacks killed at least 10 people and injured 36 in one day, according to regional authorities, including four dead in the Kharkiv region and four in the Donetsk region (three in Sloviansk). Kyiv and five regions face power cuts, according to the Energy Ministry.",
+          "src": "Kyiv Independent",
+          "url": "https://kyivindependent.com/russian-attacks-kill-10-injure-36-across-ukraine-over-past-day-leaving-six-regions-partially-without-power/",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "Kyiv Independent",
+              "rel": "press",
+              "url": "https://kyivindependent.com/russian-attacks-kill-10-injure-36-across-ukraine-over-past-day-leaving-six-regions-partially-without-power/"
+            }
+          ]
+        },
         {
           "date": "2026-12-27",
           "text": "Ukraine : la Russie lance 229 drones dans la nuit (depuis 18 h la veille, heure de Kyiv), dont 144 Shahed à réaction ; 192 sont abattus ou neutralisés à 8 h, selon l'armée de l'air ukrainienne. Des impacts sont enregistrés sur 24 sites et des débris tombent sur 9 autres. Une quinzaine de drones étaient encore en vol à cette heure : bilan provisoire, non vérifié de source indépendante.",
@@ -1011,33 +1310,6 @@ window.KRISEIS = {
           ],
           "lieu": "Kryvyï Rih (Ukraine)",
           "lieu_en": "Kryvyi Rih (Ukraine)"
-        },
-        {
-          "date": "2026-12-27",
-          "text": "Russie : l'usine Elektrodetal de Karatchev (région de Briansk) aurait été visée dans la nuit par des missiles ukrainiens, dont un missile balistique FP-7, selon des canaux Telegram de suivi. Elle fabrique des connecteurs électriques utilisés notamment dans les missiles Iskander-K et Kinjal. Le Kyiv Independent dit ne pouvoir vérifier ni l'attaque ni les armes employées ; l'armée ukrainienne ne s'est pas exprimée à ce stade et l'étendue des dégâts est inconnue.",
-          "text_en": "Russia: the Elektrodetal plant in Karachev (Bryansk region) was reportedly targeted overnight by Ukrainian missiles, including an FP-7 ballistic missile, according to Telegram monitoring channels. It makes electrical connectors used in Iskander-K and Kinzhal missiles, among others. The Kyiv Independent says it can verify neither the attack nor the weapons used; Ukraine's military has not commented at this stage and the extent of the damage is unknown.",
-          "src": "Kyiv Independent",
-          "url": "https://kyivindependent.com/ukrainian-fp-7-missile-reportedly-strikes-russian-electronics-manufacturing-plant-in-bryansk-oblast/",
-          "rel": "claim",
-          "srcs": [
-            {
-              "src": "Kyiv Independent",
-              "rel": "claim",
-              "url": "https://kyivindependent.com/ukrainian-fp-7-missile-reportedly-strikes-russian-electronics-manufacturing-plant-in-bryansk-oblast/"
-            },
-            {
-              "src": "TSN (en russe)",
-              "src_en": "TSN (in Russian)",
-              "rel": "claim",
-              "url": "https://tsn.ua/ru/svit/vzryvy-v-rossii-po-zavodu-otrabotali-ukrainskie-rakety-monitory-3253703.html"
-            }
-          ],
-          "ll": [
-            34.98,
-            53.12
-          ],
-          "lieu": "Karatchev (Russie)",
-          "lieu_en": "Karachev (Russia)"
         },
         {
           "date": "2026-12-27",
@@ -4991,10 +5263,10 @@ window.KRISEIS = {
       "title_en": "Hybrid threats against Europe",
       "status": "actif",
       "since": "2026-12-11",
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
       "change": [
-        "Pologne (26/12) : un drone, « très probablement russe » selon le ministre de la Défense, s'écrase près de Hrubieszów après deux minutes et demie dans l'espace aérien polonais ; aucun blessé. Il aurait été dévié par le brouillage ukrainien.",
-        "Mer Baltique (26/12) : la chasse polonaise intercepte un avion de reconnaissance russe Il-20 dans l'espace international.",
+        "Moldavie (27/12) : un drone de type Geran, soupçonné d'être russe, s'écrase et explose dans un champ près de Mihăileni, à environ 250 mètres d'une habitation ; aucun blessé signalé. Quatre survols non autorisés recensés en 24 heures.",
+        "Pologne (27/12) : le drone tombé la veille près de Hrubieszów portait une charge explosive, selon le parquet de Lublin ; il s'agit très probablement d'un Geran-5 russe à réaction. Il aurait été dévié par le brouillage ukrainien.",
         "Finlande (26/12) : gardes-frontières finlandais et russes doivent se rencontrer en début de semaine au sujet du missile Kh-101 abattu le 23, selon Yle.",
         "Finlande (25/12) : un avion militaire russe est soupçonné d'avoir violé l'espace aérien au large de Porvoo ; enquête ouverte.",
         "Allemagne (22/12) : deux Lettons sont en détention provisoire pour un projet d'incendie contre une entreprise liée aux drones ; commanditaires non identifiés.",
@@ -5002,8 +5274,8 @@ window.KRISEIS = {
         "Enquête serbe (22/12) : le bilan passe à 20 morts ; Belgrade n'a pas annoncé de cause et n'exclut pas un sabotage."
       ],
       "change_en": [
-        "Poland (26/12): a drone, \"most likely Russian\" according to the defence minister, crashes near Hrubieszów after two and a half minutes in Polish airspace; no injuries. Ukrainian jamming is thought to have diverted it.",
-        "Baltic Sea (26/12): Polish fighters intercept a Russian Il-20 reconnaissance aircraft in international airspace.",
+        "Moldova (27/12): a Geran-type drone, suspected to be Russian, crashes and explodes in a field near Mihăileni, about 250 metres from a home; no injuries reported. Four unauthorised overflights recorded in 24 hours.",
+        "Poland (27/12): the drone that fell near Hrubieszów the previous day carried a warhead, according to Lublin prosecutors; it is most likely a Russian jet-powered Geran-5. It is thought to have been diverted by Ukrainian jamming.",
         "Finland (26/12): Finnish and Russian border guards are due to meet early in the week about the Kh-101 missile shot down on the 23rd, according to Yle.",
         "Finland (25/12): a Russian military aircraft is suspected of violating airspace off Porvoo; investigation opened.",
         "Germany (22/12): two Latvians are in pre-trial detention over a planned arson attack on a drone-related company; those who ordered it are not identified.",
@@ -5012,7 +5284,7 @@ window.KRISEIS = {
       ],
       "watch": [
         "Finlande : rencontre des gardes-frontières finlandais et russes en début de semaine, puis conclusions des deux enquêtes (missile, avion au large de Porvoo)",
-        "Pologne : expertise du drone tombé près de Hrubieszów le 26 décembre (type, charge, origine)",
+        "Pologne : confirmation du modèle et de l'explosif du drone tombé près de Hrubieszów le 26 décembre",
         "Allemagne : commanditaires du projet d'incendie déjoué dans le sud du pays de Bade",
         "Serbie : conclusions de l'enquête sur les explosions de Barič (12 décembre) et position officielle de Belgrade sur la piste du GRU",
         "Enquête polonaise sur la cyberattaque contre Orlen (17 décembre) : attribution officielle ou non",
@@ -5022,7 +5294,7 @@ window.KRISEIS = {
       ],
       "watch_en": [
         "Finland: meeting of Finnish and Russian border guards early in the week, then findings of the two investigations (missile, aircraft off Porvoo)",
-        "Poland: examination of the drone that fell near Hrubieszów on 26 December (type, payload, origin)",
+        "Poland: confirmation of the model and explosive of the drone that fell near Hrubieszów on 26 December",
         "Germany: who ordered the foiled arson attack in southern Baden",
         "Serbia: findings of the investigation into the Barič explosions (12 December) and Belgrade's official position on the GRU lead",
         "Polish investigation into the cyberattack on Orlen (17 December): official attribution or not",
@@ -5084,6 +5356,68 @@ window.KRISEIS = {
         ]
       },
       "events": [
+        {
+          "date": "2026-12-27",
+          "text": "Moldavie : pendant une attaque russe contre l'Ukraine, un drone s'écrase et explose dans la nuit dans un champ près de Mihăileni (district de Briceni), à environ 250 mètres d'une habitation, sans faire de blessé signalé. La police y retrouve des fragments d'un drone de type Geran, dont des éléments de la charge explosive. Le ministère de la Défense recense trois survols non autorisés entre la nuit et la matinée, puis un quatrième à 19 h 28 côté transnistrien. Le ministère des Affaires étrangères juge ces incidents « inadmissibles » et demande à la Russie de respecter la souveraineté du pays.",
+          "text_en": "Moldova: during a Russian attack on Ukraine, a drone crashes and explodes overnight in a field near Mihăileni (Briceni district), about 250 metres from a home, with no injuries reported. Police find fragments of a Geran-type drone there, including parts of the warhead. The Defence Ministry records three unauthorised overflights between the night and the morning, then a fourth at 7:28 p.m. on the Transnistrian side. The Foreign Ministry calls the incidents \"unacceptable\" and urges Russia to respect the country's sovereignty.",
+          "src": "Kyiv Independent",
+          "url": "https://kyivindependent.com/suspected-russian-drone-crashes-explodes-in-moldova-near-border-with-ukraine-amid-overnight-attack/",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "Kyiv Independent",
+              "rel": "press",
+              "url": "https://kyivindependent.com/suspected-russian-drone-crashes-explodes-in-moldova-near-border-with-ukraine-amid-overnight-attack/"
+            },
+            {
+              "src": "TVR Moldova (en roumain)",
+              "src_en": "TVR Moldova (in Romanian)",
+              "rel": "press",
+              "url": "https://tvrmoldova.md/article/5f8cad1a46b5da1e/incidente-inadmisibile-mae-condamna-survolurile-neautorizate-si-explozia-dronei-de-la-briceni.html"
+            },
+            {
+              "src": "TVR Moldova (en roumain)",
+              "src_en": "TVR Moldova (in Romanian)",
+              "rel": "press",
+              "url": "https://tvrmoldova.md/article/8a75dc773242e848/a-patra-drona-a-survolat-republica-moldova-in-ultimele-24-de-ore.html"
+            }
+          ],
+          "ll": [
+            27.08,
+            48.36
+          ],
+          "lieu": "Briceni (Moldavie)",
+          "lieu_en": "Briceni (Moldova)"
+        },
+        {
+          "date": "2026-12-27",
+          "text": "Pologne : le drone tombé la veille près de Hrubieszów portait une charge explosive, dont des éléments ont été retrouvés dans le cratère, annonce le parquet de Lublin. Il s'agit très probablement d'un Geran-5 russe à réaction, mais le modèle n'est pas formellement confirmé ; la nature de l'explosif reste à déterminer en laboratoire.",
+          "text_en": "Poland: the drone that fell near Hrubieszów the previous day carried a warhead, parts of which were found in the crater, Lublin prosecutors announce. It is most likely a Russian jet-powered Geran-5, but the model is not formally confirmed; the type of explosive remains to be determined in the laboratory.",
+          "src": "Rzeczpospolita (en polonais)",
+          "src_en": "Rzeczpospolita (in Polish)",
+          "url": "https://rp.pl/bezpieczenstwo/art45685981-dron-w-mietkiem-kolonii-mial-glowice-bojowa-prokuratura-najpewniej-gieran-5",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "Rzeczpospolita (en polonais)",
+              "src_en": "Rzeczpospolita (in Polish)",
+              "rel": "press",
+              "url": "https://rp.pl/bezpieczenstwo/art45685981-dron-w-mietkiem-kolonii-mial-glowice-bojowa-prokuratura-najpewniej-gieran-5"
+            },
+            {
+              "src": "Radio Lublin (en polonais)",
+              "src_en": "Radio Lublin (in Polish)",
+              "rel": "press",
+              "url": "https://radio.lublin.pl/2026/12/upadek-drona-w-powiecie-hrubieszowskim-na-miejscu-pracuje-prokuratura-aktualizacja/"
+            }
+          ],
+          "ll": [
+            23.89,
+            50.81
+          ],
+          "lieu": "Hrubieszów (Pologne)",
+          "lieu_en": "Hrubieszów (Poland)"
+        },
         {
           "date": "2026-12-26",
           "text": "Pologne : un drone viole l'espace aérien polonais à 19 h 24, pendant une attaque russe contre l'Ukraine, et s'écrase dans un champ à Miętkie-Kolonia, à environ 13 km au sud de Hrubieszów, sans faire de blessé. Le ministre de la Défense, Władysław Kosiniak-Kamysz, le dit « très probablement russe » ; il a volé environ deux minutes et demie et 20 km en Pologne. Selon le commandement opérationnel, le brouillage ukrainien l'a probablement dévié. Le parquet de Lublin enquête.",
