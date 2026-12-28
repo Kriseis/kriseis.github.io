@@ -6837,6 +6837,256 @@ window.KRISEIS = {
           ]
         }
       ]
+    },
+    {
+      "id": "reforme-ue-unanimite",
+      "verif": "2026-12-28",
+      "dossier": "elargissement",
+      "verdict": "trompeur",
+      "title": "L'Union européenne ne peut pas être réformée car il faut l'unanimité",
+      "title_en": "The European Union cannot be reformed because unanimity is required",
+      "text": "L'unanimité est bien exigée pour modifier les traités, ce qui rend toute grande réforme difficile. Mais elle ne l'a pas rendue impossible : cinq traités ont réformé l'Union entre 1987 et 2009. Et beaucoup de changements ne passent pas par les traités.",
+      "text_en": "Unanimity is indeed required to amend the treaties, which makes any major reform difficult. But it has not made it impossible: five treaties reformed the Union between 1987 and 2009. And many changes do not require amending the treaties.",
+      "cit": {
+        "t": "on ne peut pas changer l'Europe puisqu'il faut l'unanimité des États membres",
+        "lang": "fr",
+        "en": "we cannot change Europe, since the unanimity of the member states is required",
+        "who": "François Asselineau, président de l'UPR, sur Sud Radio",
+        "who_en": "François Asselineau, president of the UPR party, on Sud Radio",
+        "date": "2018-10-26",
+        "src": "Public Sénat, 26/10/2018",
+        "src_en": "Public Sénat, 26/10/2018 (in French)",
+        "url": "https://www.publicsenat.fr/actualites/politique/francois-asselineau-prendra-la-tete-d-une-liste-aux-europeennes-pour-le-frexit"
+      },
+      "plus": [
+        {
+          "b": "Un argument pour le « Frexit ».",
+          "b_en": "An argument for “Frexit”.",
+          "t": "L'UPR s'appuie sur l'article 48 du traité sur l'Union européenne pour juger qu'une réorientation profonde « n'arrivera jamais ».",
+          "t_en": "The UPR relies on Article 48 of the Treaty on European Union to argue that a profound change of direction will never happen.",
+          "srcs": [
+            {
+              "src": "Europe 1, 26/10/2018",
+              "src_en": "Europe 1, 26/10/2018 (in French)",
+              "url": "https://www.europe1.fr/politique/francois-asselineau-prendra-la-tete-dune-liste-aux-europeennes-en-faveur-du-frexit-3787721",
+              "rel": "press"
+            },
+            {
+              "src": "Dossier de presse de l'UPR, 31/10/2019",
+              "src_en": "UPR press kit, 31/10/2019 (in French)",
+              "url": "https://upr.fr/post-img/uploads/2019/11/Dossier-de-presse-UPR-31-oct-2019-VF.pdf",
+              "rel": "claim"
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "date": "1987-07-01",
+          "h": "L'Acte unique ouvre une série de cinq réformes",
+          "h_en": "The Single European Act opens a series of five reforms",
+          "t": "Suivent les traités de Maastricht (1993), d'Amsterdam (1999), de Nice (2003) et de Lisbonne (2009). Tous ont dû être ratifiés par chaque État membre.",
+          "t_en": "It is followed by the treaties of Maastricht (1993), Amsterdam (1999), Nice (2003) and Lisbon (2009). Each had to be ratified by every member state.",
+          "srcs": [
+            {
+              "src": "Union européenne, les traités fondateurs",
+              "src_en": "European Union, founding agreements (in French)",
+              "url": "https://european-union.europa.eu/principles-countries-history/principles-and-values/founding-agreements_fr",
+              "rel": "off"
+            },
+            {
+              "src": "Article 48 du traité sur l'Union européenne (en anglais)",
+              "src_en": "Article 48 of the Treaty on European Union",
+              "url": "https://legislation.gov.uk/eut/teu/article/48/data.pdf",
+              "rel": "off"
+            }
+          ]
+        },
+        {
+          "date": "2005-05-29",
+          "h": "La Constitution européenne échoue",
+          "h_en": "The European Constitution fails",
+          "t": "La France, puis les Pays-Bas, rejettent le projet par référendum. Il est abandonné, mais le traité de Lisbonne en reprend une partie. Ce traité entre en vigueur le 1er décembre 2009.",
+          "t_en": "France, then the Netherlands, reject the draft by referendum. It is abandoned, but the Lisbon Treaty takes up part of it. That treaty enters into force on 1 December 2009.",
+          "srcs": [
+            {
+              "src": "Vie publique, le traité de Lisbonne",
+              "src_en": "Vie publique, the Lisbon Treaty (in French)",
+              "url": "https://www.vie-publique.fr/node/20315",
+              "rel": "off"
+            }
+          ]
+        },
+        {
+          "date": "2013-05-01",
+          "h": "Une révision ciblée des traités entre en vigueur",
+          "h_en": "A targeted treaty revision enters into force",
+          "t": "Les 27 États ont tous approuvé l'ajout qui autorise un mécanisme de stabilité pour la zone euro.",
+          "t_en": "All 27 states approved the addition allowing a stability mechanism for the euro area.",
+          "srcs": [
+            {
+              "src": "Journal officiel espagnol, 16/05/2013 (en espagnol)",
+              "src_en": "Spanish official gazette, 16/05/2013 (in Spanish)",
+              "url": "https://boe.es/boe/dias/2013/05/16/pdfs/BOE-A-2013-5126.pdf",
+              "rel": "off"
+            }
+          ]
+        },
+        {
+          "date": "2026-04-23",
+          "h": "24 États avancent sans les trois autres",
+          "h_en": "24 states move ahead without the other three",
+          "t": "Le prêt de 90 milliards d'euros à l'Ukraine est finalisé en coopération renforcée. La Hongrie, la Slovaquie et la Tchéquie n'y participent pas.",
+          "t_en": "The 90-billion-euro loan to Ukraine is finalised through enhanced cooperation. Hungary, Slovakia and Czechia do not take part.",
+          "srcs": [
+            {
+              "src": "Conseil de l'UE, coopération renforcée",
+              "src_en": "Council of the EU, enhanced cooperation (in French)",
+              "url": "https://www.consilium.europa.eu/fr/policies/enhanced-cooperation/",
+              "rel": "off"
+            },
+            {
+              "src": "SEAE, 23/04/2026 (en anglais)",
+              "src_en": "EEAS, 23/04/2026",
+              "url": "https://www.eeas.europa.eu/delegations/ukraine/council-finalises-%E2%82%AC90-billion-support-loan-ukraine_en",
+              "rel": "off"
+            }
+          ]
+        },
+        {
+          "date": "2026-10-06",
+          "h": "La Commission propose de réduire l'usage de l'unanimité",
+          "h_en": "The Commission proposes less use of unanimity",
+          "t": "Elle veut d'abord utiliser pleinement les traités actuels, et soutient leur modification « là où c'est nécessaire » (traduit par Kriseis). Le 16 octobre, les dirigeants demandent au Conseil d'analyser ces propositions, sans rien trancher sur l'unanimité.",
+          "t_en": "It wants to make full use of the current treaties first, and supports changing them “where needed”. On 16 October, leaders ask the Council to analyse these proposals, without settling anything on unanimity.",
+          "srcs": [
+            {
+              "src": "Commission européenne, COM(2026) 705, 06/10/2026 (en anglais)",
+              "src_en": "European Commission, COM(2026) 705, 06/10/2026",
+              "url": "https://commission.europa.eu/document/download/19022e79-d2b4-4d13-bdc6-0185da92856a_en?filename=COM-2026-705_en.pdf",
+              "rel": "off"
+            },
+            {
+              "src": "Conclusions du Conseil européen, 16/10/2026 (en anglais)",
+              "src_en": "European Council conclusions, 16/10/2026",
+              "url": "https://data.consilium.europa.eu/doc/document/ST-14-2026-INIT/en/pdf",
+              "rel": "off"
+            }
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "h": "Changer sans modifier les traités",
+          "h_en": "Changing without amending the treaties",
+          "items": [
+            {
+              "date_txt": "Au quotidien",
+              "date_txt_en": "Day to day",
+              "h": "La majorité qualifiée est la règle générale",
+              "h_en": "Qualified majority is the general rule",
+              "t": "Environ 80 % des lois européennes sont adoptées ainsi : il faut 55 % des États, soit 15 sur 27, représentant 65 % de la population.",
+              "t_en": "About 80% of EU laws are adopted this way: it takes 55% of member states, or 15 out of 27, representing 65% of the population.",
+              "srcs": [
+                {
+                  "src": "Conseil de l'UE, majorité qualifiée (en anglais)",
+                  "src_en": "Council of the EU, qualified majority",
+                  "url": "https://www.consilium.europa.eu/en/council-eu/voting-system/qualified-majority/",
+                  "rel": "off"
+                }
+              ]
+            },
+            {
+              "date_txt": "À quelques-uns",
+              "date_txt_en": "In smaller groups",
+              "h": "Neuf États suffisent pour une coopération renforcée",
+              "h_en": "Nine states are enough for enhanced cooperation",
+              "t": "Le Parquet européen et le brevet unitaire sont nés ainsi. Le Conseil l'autorise à la majorité qualifiée, sauf en politique étrangère, où il faut l'unanimité.",
+              "t_en": "The European Public Prosecutor's Office and the unitary patent were created this way. The Council authorises it by qualified majority, except in foreign policy, where unanimity is required.",
+              "srcs": [
+                {
+                  "src": "Conseil de l'UE, coopération renforcée",
+                  "src_en": "Council of the EU, enhanced cooperation (in French)",
+                  "url": "https://www.consilium.europa.eu/fr/policies/enhanced-cooperation/",
+                  "rel": "off"
+                }
+              ]
+            },
+            {
+              "date_txt": "Les « passerelles »",
+              "date_txt_en": "“Passerelle” clauses",
+              "h": "Passer de l'unanimité à la majorité",
+              "h_en": "Moving from unanimity to majority voting",
+              "t": "Les traités le permettent dans certains domaines, sans révision. Mais il faut l'accord unanime des dirigeants, et un seul parlement national peut bloquer la clause générale. Aucune passerelle n'a été utilisée depuis 2009, selon Euronews.",
+              "t_en": "The treaties allow this in some areas, without revision. But leaders must agree unanimously, and a single national parliament can block the general clause. No passerelle clause has been used since 2009, according to Euronews.",
+              "srcs": [
+                {
+                  "src": "Article 48 du traité sur l'Union européenne (en anglais)",
+                  "src_en": "Article 48 of the Treaty on European Union",
+                  "url": "https://legislation.gov.uk/eut/teu/article/48/data.pdf",
+                  "rel": "off"
+                },
+                {
+                  "src": "Euronews, 02/04/2026 (en anglais)",
+                  "src_en": "Euronews, 02/04/2026",
+                  "url": "https://www.euronews.com/2026/04/02/passerelles-article-7-coffee-breaks-how-the-eu-works-around-the-veto",
+                  "rel": "press"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "exact": {
+        "t": "Les traités ne changent qu'avec l'accord de tous les États, puis la ratification de chacun. L'unanimité reste aussi la règle pour la politique étrangère, l'élargissement, le budget à long terme et une partie de la fiscalité. Un seul État peut donc bloquer.",
+        "t_en": "The treaties change only with the agreement of all states, then ratification by each one. Unanimity also remains the rule for foreign policy, enlargement, the long-term budget and part of taxation. A single state can therefore block.",
+        "srcs": [
+          {
+            "src": "Article 48 du traité sur l'Union européenne (en anglais)",
+            "src_en": "Article 48 of the Treaty on European Union",
+            "url": "https://legislation.gov.uk/eut/teu/article/48/data.pdf",
+            "rel": "off"
+          },
+          {
+            "src": "Vie publique, révision des traités",
+            "src_en": "Vie publique, treaty revision (in French)",
+            "url": "https://www.vie-publique.fr/fiches/20317-quelle-est-la-procedure-de-revision-du-traite-de-lisbonne",
+            "rel": "off"
+          },
+          {
+            "src": "Conseil de l'UE, système de vote (en anglais)",
+            "src_en": "Council of the EU, voting system",
+            "url": "https://www.consilium.europa.eu/en/council-eu/voting-system/",
+            "rel": "off"
+          }
+        ]
+      },
+      "inconnu": [
+        {
+          "t": "Si les propositions d'octobre 2026 aboutiront : des diplomates cités anonymement par Euronews jugent leur adoption peu probable.",
+          "t_en": "Whether the October 2026 proposals will succeed: diplomats quoted anonymously by Euronews consider their adoption unlikely.",
+          "srcs": [
+            {
+              "src": "Euronews, 06/10/2026 (en anglais)",
+              "src_en": "Euronews, 06/10/2026",
+              "url": "https://www.euronews.com/2026/10/06/eu-commission-throws-down-the-gauntlet-to-member-states-on-reforming-the-bloc",
+              "rel": "press"
+            }
+          ]
+        },
+        {
+          "t": "Si un nouveau traité est possible à 27 : aucun calendrier de révision ne figure dans les conclusions d'octobre 2026.",
+          "t_en": "Whether a new treaty is possible with 27 members: the October 2026 conclusions contain no timetable for a revision.",
+          "srcs": [
+            {
+              "src": "Conclusions du Conseil européen, 16/10/2026 (en anglais)",
+              "src_en": "European Council conclusions, 16/10/2026",
+              "url": "https://data.consilium.europa.eu/doc/document/ST-14-2026-INIT/en/pdf",
+              "rel": "off"
+            }
+          ]
+        }
+      ]
     }
   ],
   "doctrine": [
