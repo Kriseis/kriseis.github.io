@@ -103,8 +103,8 @@ window.KRISEIS = {
         "dossier": "guerre-ukraine"
       },
       {
-        "t": "Prisonniers : 700 Ukrainiens doivent rentrer de captivité le 30 décembre, selon le négociateur ukrainien David Arakhamia.",
-        "t_en": "Prisoners: 700 Ukrainians are due to return from captivity on 30 December, according to Ukrainian negotiator David Arakhamia.",
+        "t": "Prisonniers et trêve : 700 Ukrainiens doivent rentrer de captivité le 30 décembre, selon le négociateur ukrainien David Arakhamia ; la trêve du Nouvel An, de 48 heures, doit commencer le même jour à 22 h 01 (heure de Bruxelles).",
+        "t_en": "Prisoners and truce: 700 Ukrainians are due to return from captivity on 30 December, according to Ukrainian negotiator David Arakhamia; the 48-hour New Year truce is due to begin the same day at 22:01 (Brussels time).",
         "srcs": [
           {
             "src": "Censor.net",
@@ -115,6 +115,12 @@ window.KRISEIS = {
             "src": "Kyiv Independent",
             "rel": "press",
             "url": "https://kyivindependent.com/ukraine-war-latest-putin-confesses-to-missile-incursion-in-call-with-finnish-president/"
+          },
+          {
+            "src": "ThePage (en ukrainien)",
+            "src_en": "ThePage (in Ukrainian)",
+            "rel": "press",
+            "url": "https://thepage.ua/ua/news/grafik-peremirya-na-svyata-utochnili-dati-i-chas-za-kiyevom"
           }
         ],
         "dossier": "guerre-ukraine"
@@ -179,14 +185,20 @@ window.KRISEIS = {
         "dossier": "elections"
       },
       {
-        "t": "Italie : un décret prolongeant en 2027 l'autorisation d'envoyer des armes à l'Ukraine est attendu au Conseil des ministres du 29 décembre.",
-        "t_en": "Italy: a decree extending into 2027 the authorisation to send arms to Ukraine is expected at the cabinet meeting of 29 December.",
+        "t": "Italie : le Conseil des ministres approuve le 29 décembre un décret-loi qui prolonge jusqu'au 31 décembre 2027 le cadre de l'aide militaire à l'Ukraine ; Matteo Salvini affirme avoir obtenu l'engagement qu'aucune nouvelle arme ne sera envoyée d'ici la fin de la législature.",
+        "t_en": "Italy: on 29 December the cabinet approves a decree-law extending the framework for military aid to Ukraine until 31 December 2027; Matteo Salvini says he obtained a commitment that no new weapons will be sent before the end of the legislature.",
         "srcs": [
           {
-            "src": "ANSA (en italien)",
-            "src_en": "ANSA (in Italian)",
+            "src": "Fanpage (en italien)",
+            "src_en": "Fanpage (in Italian)",
             "rel": "press",
-            "url": "https://www.ansa.it/sito/notizie/politica/2026/12/24/consiglio-dei-ministri-convocato-il-29-dicembre-atteso-il-decreto-ucraina_f760c8d7-7ba4-4b88-80ec-ed4d74bc9c5e.html"
+            "url": "https://www.fanpage.it/politica/decreto-ucraina-via-libera-del-cdm-al-provvedimento-per-gli-aiuti-a-kiev-cosa-prevede-il-testo/"
+          },
+          {
+            "src": "Il Post (en italien)",
+            "src_en": "Il Post (in Italian)",
+            "rel": "press",
+            "url": "https://www.ilpost.it/2026/12/29/decreto-ucraina-compromesso-elezioni"
           }
         ],
         "dossier": "guerre-ukraine"
@@ -397,13 +409,13 @@ window.KRISEIS = {
     {
       "d": "2026-12-29",
       "k": "ann",
-      "t": "Italie : Conseil des ministres, décret attendu pour prolonger en 2027 l'autorisation d'envoyer des armes à l'Ukraine",
-      "t_en": "Italy: cabinet meeting, decree expected to extend into 2027 the authorisation to send arms to Ukraine",
+      "t": "Italie : le Conseil des ministres approuve le décret-loi prolongeant jusqu'au 31 décembre 2027 le cadre de l'aide militaire à l'Ukraine",
+      "t_en": "Italy: the cabinet approves the decree-law extending the framework for military aid to Ukraine until 31 December 2027",
       "dossier": "guerre-ukraine",
-      "src": "ANSA (en italien)",
-      "src_en": "ANSA (in Italian)",
+      "src": "Fanpage (en italien)",
+      "src_en": "Fanpage (in Italian)",
       "rel": "press",
-      "url": "https://www.ansa.it/sito/notizie/politica/2026/12/24/consiglio-dei-ministri-convocato-il-29-dicembre-atteso-il-decreto-ucraina_f760c8d7-7ba4-4b88-80ec-ed4d74bc9c5e.html",
+      "url": "https://www.fanpage.it/politica/decreto-ucraina-via-libera-del-cdm-al-provvedimento-per-gli-aiuti-a-kiev-cosa-prevede-il-testo/",
       "s": "Italie : décret Ukraine",
       "s_en": "Italy: Ukraine decree"
     },
@@ -420,17 +432,18 @@ window.KRISEIS = {
       "s_en": "Prisoner exchange"
     },
     {
-      "d": "2026-12-31",
+      "d": "2026-12-30",
       "k": "ann",
-      "t": "Trêve annoncée par Moscou du 31/12 au 2/01",
-      "t_en": "Truce announced by Moscow from 31 Dec to 2 Jan",
+      "t": "Trêve du Nouvel An : 48 heures, du 30/12 à 22 h 01 au 1/01 à 22 h 01 (heure de Bruxelles)",
+      "t_en": "New Year truce: 48 hours, from 22:01 on 30 Dec to 22:01 on 1 Jan (Brussels time)",
       "dossier": "guerre-ukraine",
-      "src": "Euronews",
-      "url": "https://www.euronews.com/2026/12/14/russian-defence-ministry-confirms-holiday-ceasefires",
+      "src": "ThePage (en ukrainien)",
+      "url": "https://thepage.ua/ua/news/grafik-peremirya-na-svyata-utochnili-dati-i-chas-za-kiyevom",
       "rel": "press",
       "s": "Trêve du Nouvel An",
       "s_en": "New Year truce",
-      "d2": "2027-01-02"
+      "d2": "2027-01-01",
+      "src_en": "ThePage (in Ukrainian)"
     },
     {
       "d": "2027-01-01",
@@ -456,17 +469,18 @@ window.KRISEIS = {
       "s_en": "Russian LNG"
     },
     {
-      "d": "2027-01-06",
+      "d": "2027-01-05",
       "k": "ann",
-      "t": "Trêve annoncée par Moscou du 6 au 8/01",
-      "t_en": "Truce announced by Moscow from 6 to 8 Jan",
+      "t": "Trêve du Noël orthodoxe : 48 heures, du 5/01 à 22 h 01 au 7/01 à 22 h 01 (heure de Bruxelles)",
+      "t_en": "Orthodox Christmas truce: 48 hours, from 22:01 on 5 Jan to 22:01 on 7 Jan (Brussels time)",
       "dossier": "guerre-ukraine",
-      "src": "Euronews",
-      "url": "https://www.euronews.com/2026/12/14/russian-defence-ministry-confirms-holiday-ceasefires",
+      "src": "ThePage (en ukrainien)",
+      "url": "https://thepage.ua/ua/news/grafik-peremirya-na-svyata-utochnili-dati-i-chas-za-kiyevom",
       "rel": "press",
       "s": "Trêve du Noël orthodoxe",
       "s_en": "Orthodox Christmas truce",
-      "d2": "2027-01-08"
+      "d2": "2027-01-07",
+      "src_en": "ThePage (in Ukrainian)"
     },
     {
       "d": "2027-01-30",
@@ -1100,28 +1114,28 @@ window.KRISEIS = {
       "updated": "2026-12-29",
       "change": [
         "Attaque de la nuit (29/12) : 169 drones russes lancés, dont 130 neutralisés à 7 h 30 (heure de Kyiv), et 23 sites touchés, selon l'armée de l'air ; un blessé dans la région de Kirovohrad.",
-        "OTAN (29/12) : Sergueï Lavrov affirme que l'exigence russe d'un retour de l'Alliance à sa configuration de 1997 reste d'actualité.",
+        "Italie (29/12) : le gouvernement prolonge jusqu'au 31 décembre 2027 le cadre de l'aide militaire. Matteo Salvini affirme avoir obtenu qu'aucune nouvelle arme ne soit envoyée d'ici la fin de la législature ; aucune confirmation officielle trouvée.",
+        "Sergueï Lavrov (28 et 29/12) : il rejette une trêve permanente, affirme que les opérations continueront tant qu'il n'y aura pas d'accord et maintient l'exigence d'un retour de l'OTAN à sa configuration de 1997.",
         "Frappes russes (28/12) : trois morts à Chostka, à l'entrée d'un abri, quatre à Barvinkove, dans deux voitures civiles, et trois à Zaporijjia, selon les autorités locales ; 197 drones lancés dans la nuit, dont 165 neutralisés, selon l'armée de l'air.",
         "Menace de frappe massive (28/12) : la Russie prépare une attaque avec environ 70 missiles, selon Volodymyr Zelensky, qui signale un retard de livraison de missiles NASAMS.",
         "Prisonniers (28/12) : 700 Ukrainiens doivent rentrer le 30 décembre, selon le négociateur David Arakhamia.",
-        "Smolensk (28/12) : l'état-major ukrainien confirme avoir frappé l'usine aéronautique, qui fabrique des missiles Kh-59 ; dégâts à évaluer. Le gouverneur russe ne cite qu'un « site industriel ».",
-        "Cessez-le-feu (28/12) : Sergueï Lavrov rejette une trêve permanente et affirme que les opérations continueront tant qu'il n'y aura pas d'accord, indépendamment des négociations."
+        "Smolensk (28/12) : l'état-major ukrainien confirme avoir frappé l'usine aéronautique, qui fabrique des missiles Kh-59 ; dégâts à évaluer. Le gouverneur russe ne cite qu'un « site industriel »."
       ],
       "change_en": [
         "Overnight attack (29/12): 169 Russian drones launched, 130 of them neutralised by 7:30 (Kyiv time), and 23 sites hit, according to the Air Force; one injured in the Kirovohrad region.",
-        "NATO (29/12): Sergey Lavrov says Russia's demand that the Alliance return to its 1997 configuration remains relevant.",
+        "Italy (29/12): the government extends the framework for military aid until 31 December 2027. Matteo Salvini says he obtained a commitment that no new weapons will be sent before the end of the legislature; no official confirmation found.",
+        "Sergey Lavrov (28 and 29/12): he rejects a permanent truce, says operations will continue until there is an agreement and maintains the demand that NATO return to its 1997 configuration.",
         "Russian strikes (28/12): three dead in Shostka, at the entrance to a shelter, four in Barvinkove, in two civilian cars, and three in Zaporizhzhia, according to local authorities; 197 drones launched overnight, 165 of them neutralised, according to the Air Force.",
         "Threat of a massive strike (28/12): Russia is preparing an attack with around 70 missiles, according to Volodymyr Zelensky, who reports a delay in deliveries of NASAMS missiles.",
         "Prisoners (28/12): 700 Ukrainians are due to return on 30 December, according to negotiator David Arakhamia.",
-        "Smolensk (28/12): Ukraine's General Staff confirms striking the aviation plant, which makes Kh-59 missiles; damage still to be assessed. The Russian governor mentions only an \"industrial facility\".",
-        "Ceasefire (28/12): Sergey Lavrov rejects a permanent truce and says operations will continue until there is an agreement, regardless of the negotiations."
+        "Smolensk (28/12): Ukraine's General Staff confirms striking the aviation plant, which makes Kh-59 missiles; damage still to be assessed. The Russian governor mentions only an \"industrial facility\"."
       ],
       "watch": [
         "Usine aéronautique de Smolensk : étendue des dégâts de la frappe confirmée par Kyiv (nuit du 27 au 28 décembre)",
         "Frappe russe massive avant la trêve du Nouvel An : environ 70 missiles en préparation, selon Volodymyr Zelensky",
         "Kaliningrad : redéploiement effectif ou non de troupes russes (projet d'armée de plus de 40 000 hommes selon Kiev)",
         "Échange de prisonniers annoncé par Kyiv pour le 30 décembre (700 Ukrainiens)",
-        "Respect des deux prochaines trêves (31 décembre-2 janvier, 6-8 janvier), y compris en mer Noire selon le Kremlin",
+        "Respect des deux prochaines trêves (du 30 décembre au 1er janvier et du 5 au 7 janvier, à partir de 22 h 01, heure de Bruxelles), y compris en mer Noire selon le Kremlin",
         "Garanties de sécurité américaines : suites de la condition posée par Jared Kushner (cadre entre l'Europe et la Russie)",
         "Premier tir de l'intercepteur Freyja (fin 2026 ou début 2027, selon l'Élysée)",
         "Nouveau cycle de pourparlers tripartites à Abou Dhabi (après le Nouvel An, selon Kyiv ; date à déterminer)",
@@ -1132,13 +1146,36 @@ window.KRISEIS = {
         "A massive Russian strike before the New Year truce: around 70 missiles being prepared, according to Volodymyr Zelensky",
         "Kaliningrad: whether Russian troops are actually redeployed (planned army of over 40,000 according to Kyiv)",
         "Prisoner exchange announced by Kyiv for 30 December (700 Ukrainians)",
-        "Compliance with the next two truces (31 December-2 January, 6-8 January), including in the Black Sea according to the Kremlin",
+        "Compliance with the next two truces (30 December to 1 January and 5 to 7 January, from 22:01, Brussels time), including in the Black Sea according to the Kremlin",
         "US security guarantees: follow-up to the condition set by Jared Kushner (framework between Europe and Russia)",
         "First firing of the Freyja interceptor (late 2026 or early 2027, according to the Élysée)",
         "New round of trilateral talks in Abu Dhabi (after the New Year, according to Kyiv; date to be determined)",
         "Black Sea: further drone strikes near the Romanian coast and entry into service, expected in January, of counter-drone equipment sent by NATO allies"
       ],
       "events": [
+        {
+          "date": "2026-12-29",
+          "text": "Italie : le Conseil des ministres approuve un décret-loi qui prolonge jusqu'au 31 décembre 2027 le cadre légal de l'aide militaire à l'Ukraine, sans préciser les types ni les quantités de matériel. Le Parlement doit le convertir en loi dans les 60 jours. Matteo Salvini (Lega) affirme que le gouvernement s'est engagé à n'envoyer aucune nouvelle arme d'ici la fin de la législature ; selon Il Post, on ignore si cet engagement a été mis par écrit.",
+          "text_en": "Italy: the cabinet approves a decree-law extending the legal framework for military aid to Ukraine until 31 December 2027, without specifying types or quantities of equipment. Parliament must convert it into law within 60 days. Matteo Salvini (Lega) says the government has committed to sending no new weapons before the end of the legislature; according to Il Post, it is not known whether this commitment was put in writing.",
+          "src": "Fanpage (en italien)",
+          "src_en": "Fanpage (in Italian)",
+          "url": "https://www.fanpage.it/politica/decreto-ucraina-via-libera-del-cdm-al-provvedimento-per-gli-aiuti-a-kiev-cosa-prevede-il-testo/",
+          "rel": "press",
+          "srcs": [
+            {
+              "src": "Fanpage (en italien)",
+              "src_en": "Fanpage (in Italian)",
+              "rel": "press",
+              "url": "https://www.fanpage.it/politica/decreto-ucraina-via-libera-del-cdm-al-provvedimento-per-gli-aiuti-a-kiev-cosa-prevede-il-testo/"
+            },
+            {
+              "src": "Il Post (en italien)",
+              "src_en": "Il Post (in Italian)",
+              "rel": "press",
+              "url": "https://www.ilpost.it/2026/12/29/decreto-ucraina-compromesso-elezioni"
+            }
+          ]
+        },
         {
           "date": "2026-12-29",
           "text": "Ukraine : la Russie lance 169 drones d'attaque dans la nuit (depuis la veille au soir), dont 129 Shahed à réaction ; 130 sont abattus ou neutralisés à 7 h 30 (heure de Kyiv), selon l'armée de l'air ukrainienne. Des impacts sont enregistrés sur 23 sites et des débris tombent sur 14 autres. L'attaque se poursuivait à cette heure ; bilan provisoire.",
@@ -1310,8 +1347,8 @@ window.KRISEIS = {
         },
         {
           "date": "2026-12-28",
-          "text": "Russie : dans un entretien à l'agence TASS, le ministre des Affaires étrangères, Sergueï Lavrov, rejette un cessez-le-feu permanent, que Kyiv demanderait selon lui pour regrouper et reconstituer ses forces. Il affirme que, faute d'accord, les opérations militaires se poursuivront indépendamment des négociations. Une deuxième trêve est prévue du 31 décembre au 2 janvier.",
-          "text_en": "Russia: in an interview with the TASS agency, Foreign Minister Sergey Lavrov rejects a permanent ceasefire, which he claims Kyiv wants in order to regroup and restore its forces. He says that without an agreement, military operations will continue regardless of the negotiations. A second truce is planned from 31 December to 2 January.",
+          "text": "Russie : dans un entretien à l'agence TASS, le ministre des Affaires étrangères, Sergueï Lavrov, rejette un cessez-le-feu permanent, que Kyiv demanderait selon lui pour regrouper et reconstituer ses forces. Il affirme que, faute d'accord, les opérations militaires se poursuivront indépendamment des négociations. Une deuxième trêve est prévue du 31 décembre au 2 janvier (heure de Moscou).",
+          "text_en": "Russia: in an interview with the TASS agency, Foreign Minister Sergey Lavrov rejects a permanent ceasefire, which he claims Kyiv wants in order to regroup and restore its forces. He says that without an agreement, military operations will continue regardless of the negotiations. A second truce is planned from 31 December to 2 January (Moscow time).",
           "src": "Interaffairs (MID, en russe)",
           "src_en": "Interaffairs (Russian MFA)",
           "url": "https://interaffairs.ru/news/show/58517",
