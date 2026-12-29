@@ -1099,22 +1099,22 @@ window.KRISEIS = {
       "since": "2026-12-16",
       "updated": "2026-12-29",
       "change": [
+        "Attaque de la nuit (29/12) : 169 drones russes lancés, dont 130 neutralisés à 7 h 30 (heure de Kyiv), et 23 sites touchés, selon l'armée de l'air ; un blessé dans la région de Kirovohrad.",
+        "OTAN (29/12) : Sergueï Lavrov affirme que l'exigence russe d'un retour de l'Alliance à sa configuration de 1997 reste d'actualité.",
         "Frappes russes (28/12) : trois morts à Chostka, à l'entrée d'un abri, quatre à Barvinkove, dans deux voitures civiles, et trois à Zaporijjia, selon les autorités locales ; 197 drones lancés dans la nuit, dont 165 neutralisés, selon l'armée de l'air.",
         "Menace de frappe massive (28/12) : la Russie prépare une attaque avec environ 70 missiles, selon Volodymyr Zelensky, qui signale un retard de livraison de missiles NASAMS.",
         "Prisonniers (28/12) : 700 Ukrainiens doivent rentrer le 30 décembre, selon le négociateur David Arakhamia.",
         "Smolensk (28/12) : l'état-major ukrainien confirme avoir frappé l'usine aéronautique, qui fabrique des missiles Kh-59 ; dégâts à évaluer. Le gouverneur russe ne cite qu'un « site industriel ».",
-        "Cessez-le-feu (28/12) : Sergueï Lavrov rejette une trêve permanente et affirme que les opérations continueront tant qu'il n'y aura pas d'accord, indépendamment des négociations.",
-        "Missiles ukrainiens (27/12) : Volodymyr Zelensky confirme la frappe sur l'usine Elektrodetal de Karatchev, menée selon lui avec quatre types de missiles nationaux, dont les balistiques Sapsan et FP-7. Le gouverneur russe confirme une frappe sur la ville, sans citer l'usine.",
-        "Trêve (25/12) : terminée à 22 h 01 (heure de Bruxelles), sans frappe majeure à longue portée signalée, selon le commandement américain en Europe ; violations sur le front, avec des morts selon Kyiv. Le Kremlin dit n'avoir reçu aucune proposition concrète de prolongation."
+        "Cessez-le-feu (28/12) : Sergueï Lavrov rejette une trêve permanente et affirme que les opérations continueront tant qu'il n'y aura pas d'accord, indépendamment des négociations."
       ],
       "change_en": [
+        "Overnight attack (29/12): 169 Russian drones launched, 130 of them neutralised by 7:30 (Kyiv time), and 23 sites hit, according to the Air Force; one injured in the Kirovohrad region.",
+        "NATO (29/12): Sergey Lavrov says Russia's demand that the Alliance return to its 1997 configuration remains relevant.",
         "Russian strikes (28/12): three dead in Shostka, at the entrance to a shelter, four in Barvinkove, in two civilian cars, and three in Zaporizhzhia, according to local authorities; 197 drones launched overnight, 165 of them neutralised, according to the Air Force.",
         "Threat of a massive strike (28/12): Russia is preparing an attack with around 70 missiles, according to Volodymyr Zelensky, who reports a delay in deliveries of NASAMS missiles.",
         "Prisoners (28/12): 700 Ukrainians are due to return on 30 December, according to negotiator David Arakhamia.",
         "Smolensk (28/12): Ukraine's General Staff confirms striking the aviation plant, which makes Kh-59 missiles; damage still to be assessed. The Russian governor mentions only an \"industrial facility\".",
-        "Ceasefire (28/12): Sergey Lavrov rejects a permanent truce and says operations will continue until there is an agreement, regardless of the negotiations.",
-        "Ukrainian missiles (27/12): Volodymyr Zelensky confirms the strike on the Elektrodetal plant in Karachev, carried out, he says, with four types of domestic missiles, including the Sapsan and FP-7 ballistic missiles. The Russian governor confirms a strike on the town, without naming the plant.",
-        "Truce (25/12): ended at 22:01 (Brussels time) with no major long-range strikes reported, according to the US European Command; violations along the front, with deaths according to Kyiv. The Kremlin says it has received no concrete proposals for an extension."
+        "Ceasefire (28/12): Sergey Lavrov rejects a permanent truce and says operations will continue until there is an agreement, regardless of the negotiations."
       ],
       "watch": [
         "Usine aéronautique de Smolensk : étendue des dégâts de la frappe confirmée par Kyiv (nuit du 27 au 28 décembre)",
@@ -1139,6 +1139,42 @@ window.KRISEIS = {
         "Black Sea: further drone strikes near the Romanian coast and entry into service, expected in January, of counter-drone equipment sent by NATO allies"
       ],
       "events": [
+        {
+          "date": "2026-12-29",
+          "text": "Ukraine : la Russie lance 169 drones d'attaque dans la nuit (depuis la veille au soir), dont 129 Shahed à réaction ; 130 sont abattus ou neutralisés à 7 h 30 (heure de Kyiv), selon l'armée de l'air ukrainienne. Des impacts sont enregistrés sur 23 sites et des débris tombent sur 14 autres. L'attaque se poursuivait à cette heure ; bilan provisoire.",
+          "text_en": "Ukraine: Russia launches 169 attack drones overnight (since the previous evening), including 129 jet-powered Shaheds; 130 are shot down or neutralised by 7:30 (Kyiv time), according to the Ukrainian Air Force. Impacts are recorded at 23 sites and debris falls at 14 others. The attack was still under way at that time; provisional figures.",
+          "src": "ArmyInform (en ukrainien)",
+          "src_en": "ArmyInform (in Ukrainian)",
+          "url": "https://armyinform.com.ua/2026/12/29/syly-oborony-perehopyly-vnochi-130-vorozhyh-bpla/",
+          "rel": "off"
+        },
+        {
+          "date": "2026-12-29",
+          "text": "Région de Kirovohrad : des drones russes frappent dans la nuit un site d'infrastructure et des habitations ; un incendie est éteint. Un homme est blessé dans la commune de Znamianka, annonce le gouverneur, Andriï Raïkovytch.",
+          "text_en": "Kirovohrad region: Russian drones strike an infrastructure site and homes overnight; a fire is put out. One man is injured in the Znamianka community, Governor Andriy Raikovych announces.",
+          "src": "LB.ua (en ukrainien)",
+          "src_en": "LB.ua (in Ukrainian)",
+          "url": "https://lb.ua/society/2026/12/29/791710_rosiyski_viyska_atakuvali.html",
+          "rel": "press"
+        },
+        {
+          "date": "2026-12-29",
+          "text": "Région de Dnipropetrovsk : des drones et une bombe guidée russes frappent dans la nuit les districts de Synelnykove et de Pavlohrad. Des maisons sont endommagées ou détruites par le feu, selon l'administration militaire régionale ; aucune victime n'est signalée.",
+          "text_en": "Dnipropetrovsk region: Russian drones and a guided bomb strike the Synelnykove and Pavlohrad districts overnight. Houses are damaged or destroyed by fire, according to the regional military administration; no casualties are reported.",
+          "src": "LB.ua (en ukrainien)",
+          "src_en": "LB.ua (in Ukrainian)",
+          "url": "https://lb.ua/society/2026/12/29/791712_rf_atakuvala_dva_rayon.html",
+          "rel": "press"
+        },
+        {
+          "date": "2026-12-29",
+          "text": "Russie : dans un entretien à l'agence Interfax, le ministre des Affaires étrangères, Sergueï Lavrov, affirme que l'exigence d'un retour de l'OTAN à sa configuration de 1997, formulée par Moscou en 2021, reste d'actualité. Il veut en faire un sujet de négociation sur la sécurité en Europe, si des discussions avec l'Occident s'ouvrent.",
+          "text_en": "Russia: in an interview with the Interfax news agency, Foreign Minister Sergey Lavrov says the demand that NATO return to its 1997 configuration, put forward by Moscow in 2021, remains relevant. He wants it to be a subject of negotiation on security in Europe, if talks with the West begin.",
+          "src": "Interfax (agence russe)",
+          "src_en": "Interfax (Russian agency)",
+          "url": "https://www.interfax.ru/russia/1139512",
+          "rel": "press"
+        },
         {
           "date": "2026-12-29",
           "text": "Russie : le ministère de la Défense dit avoir abattu 21 drones ukrainiens dans la nuit, au-dessus de la région de Briansk et de la Crimée occupée, contre 198 la nuit précédente ; chiffre non vérifié de source indépendante.",
