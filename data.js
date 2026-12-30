@@ -231,14 +231,13 @@ window.KRISEIS = {
       "s_en": "Accession: postponed"
     },
     {
-      "d": "2026-12-16",
-      "approx": true,
-      "k": "ann",
-      "t": "Allocations du second appel SAFE",
-      "t_en": "Second SAFE call allocations",
+      "d": "2026-12-17",
+      "k": "off",
+      "t": "Allocations provisoires du second appel SAFE : 12,7 milliards d'euros à dix États membres",
+      "t_en": "Tentative allocations of the second SAFE call: €12.7 billion to ten Member States",
       "dossier": "safe",
       "src": "Commission européenne, DG DEFIS",
-      "url": "https://defence-industry-space.ec.europa.eu/commission-receives-expressions-interest-9-member-states-allocate-remaining-safe-loans-2026-12-02_en",
+      "url": "https://defence-industry-space.ec.europa.eu/commission-announces-tentative-allocation-remaining-eur127-billion-under-safe-2026-12-17_en",
       "rel": "off",
       "s": "Allocations SAFE",
       "s_en": "SAFE allocations"
@@ -4222,8 +4221,8 @@ window.KRISEIS = {
           {
             "d": null,
             "k": "tbd",
-            "t": "Plans d'investissement des neuf États demandeurs, puis préfinancement de 15 %.",
-            "t_en": "Investment plans of the nine requesting states, then 15% pre-financing.",
+            "t": "Plans d'investissement des dix États bénéficiaires, puis préfinancement de 15 %.",
+            "t_en": "Investment plans of the ten recipient states, then 15% pre-financing.",
             "src": "EU Perspectives",
             "url": "https://euperspectives.eu/2026/12/safe-defence-loans-nine-countries-e9bn-unclaimed-funds/",
             "rel": "press"
@@ -5500,7 +5499,7 @@ window.KRISEIS = {
       "since": "2025-11-17",
       "updated": "2026-12-24",
       "change": [
-        "France (24/12) : la loi « résilience » (NIS 2, REC, DORA) est publiée au Journal officiel ; plus de 18 000 entités de 18 secteurs critiques sont concernées, de nombreuses modalités restent à fixer par décret.",
+        "France (24/12) : la loi « résilience » (NIS 2, REC, DORA) est publiée au Journal officiel ; 18 secteurs et près de 15 000 entités concernés selon vie-publique.fr, plus de 18 000 selon Localtis ; de nombreuses modalités restent à fixer par décret.",
         "Lituanie (22/12) : le Parlement interdit aux citoyens russes et bélarusses d'acheter des biens immobiliers près de sites stratégiques."
       ],
       "watch": [
@@ -5565,11 +5564,23 @@ window.KRISEIS = {
         },
         {
           "date": "2026-12-15",
-          "text": "Adoption définitive par le Parlement du projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité : après l'Assemblée nationale le 14 décembre, le Sénat adopte le texte de la commission mixte paritaire le 15 décembre. Plus de 18 000 entités publiques et privées de 18 secteurs critiques (énergie, santé, transports…) sont concernées ; de nombreuses dispositions de NIS 2 sont renvoyées à des décrets.",
-          "text_en": "Parliament gives final approval to the bill on critical infrastructure resilience and cybersecurity: after the National Assembly on 14 December, the Senate adopts the joint committee text on 15 December. More than 18,000 public and private entities in 18 critical sectors (energy, health, transport, etc.) are covered; many NIS 2 provisions are left to decrees.",
+          "text": "Adoption définitive par le Parlement du projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité : après l'Assemblée nationale le 14 décembre, le Sénat adopte le texte de la commission mixte paritaire le 15 décembre. Plus de 18 000 entités publiques et privées de 18 secteurs critiques (énergie, santé, transports…) sont concernées selon Localtis, près de 15 000 selon vie-publique.fr ; de nombreuses dispositions de NIS 2 sont renvoyées à des décrets.",
+          "text_en": "Parliament gives final approval to the bill on critical infrastructure resilience and cybersecurity: after the National Assembly on 14 December, the Senate adopts the joint committee text on 15 December. More than 18,000 public and private entities in 18 critical sectors (energy, health, transport, etc.) are covered according to Localtis, nearly 15,000 according to vie-publique.fr; many NIS 2 provisions are left to decrees.",
           "src": "Banque des Territoires (Localtis)",
           "url": "https://www.banquedesterritoires.fr/cybersecurite-le-parlement-enfin-adopte-le-projet-de-loi",
           "rel": "press",
+          "srcs": [
+            {
+              "src": "Banque des Territoires (Localtis)",
+              "rel": "press",
+              "url": "https://www.banquedesterritoires.fr/cybersecurite-le-parlement-enfin-adopte-le-projet-de-loi"
+            },
+            {
+              "src": "vie-publique.fr",
+              "rel": "off",
+              "url": "https://www.vie-publique.fr/loi/295752-loi-resilience-infrastructures-critiques-cybersecurite-23-decembre-2026"
+            }
+          ],
           "ll": [
             2.35,
             48.86
@@ -5620,7 +5631,7 @@ window.KRISEIS = {
       ],
       "title_en": "Nations' resilience in the face of a major conflict",
       "change_en": [
-        "France (24/12): the \"resilience\" law (NIS 2, CER, DORA) is published in the Official Journal; more than 18,000 entities in 18 critical sectors are covered, many details are left to decrees.",
+        "France (24/12): the \"resilience\" law (NIS 2, CER, DORA) is published in the Official Journal; 18 sectors and nearly 15,000 entities covered according to vie-publique.fr, more than 18,000 according to Localtis; many details are left to decrees.",
         "Lithuania (22/12): Parliament bars Russian and Belarusian citizens from buying property near strategic sites."
       ],
       "watch_en": [
@@ -5893,7 +5904,7 @@ window.KRISEIS = {
         "Missile en Finlande (29/12) : lors d'une rencontre à Nuijamaa, les gardes-frontières russes reconnaissent un franchissement illégal de la frontière et présentent des excuses ; nouvelle réunion dans la première quinzaine de janvier.",
         "Finlande (29/12) : achat de radars antidrones pour 80 millions d'euros.",
         "Finlande (28/12) : Vladimir Poutine reconnaît que le missile Kh-101 abattu le 23 était russe et invoque une défaillance technique ; il admet aussi qu'un An-124 est entré « trois minutes » dans l'espace aérien finlandais. Helsinki décidera d'autres mesures avec ses alliés.",
-        "Îles Féroé (28/12) : les deux pétroliers de la flotte fantôme russe repérés près du câble sous-marin Shefa-2 quittent la zone, selon le Shetland Times ; aucun dégât signalé, intention non établie.",
+        "Îles Féroé (28/12) : les deux pétroliers de la flotte fantôme russe repérés près du câble sous-marin Shefa-2 quittent la zone, selon le Shetland Times ; ils sont restés à au moins 20 milles nautiques (37 km) du câble, selon son exploitant ; aucun dégât signalé, intention non établie.",
         "Moldavie (27/12) : un drone de type Geran, soupçonné d'être russe, s'écrase et explose dans un champ près de Mihăileni, à environ 250 mètres d'une habitation ; aucun blessé signalé. Quatre survols non autorisés recensés en 24 heures.",
         "Pologne (27/12) : le drone tombé la veille près de Hrubieszów portait une charge explosive, selon le parquet de Lublin ; il s'agit très probablement d'un Geran-5 russe. Vladimir Poutine nie toute entrée d'un drone russe en Pologne (28/12).",
         "Explosions de Barič, Serbie (22/12) : selon le New York Times, qui cite des responsables occidentaux, des drones armés les auraient provoquées sur ordre de Moscou, qui dément ; éléments préliminaires, non vérifiés. Bilan : 20 morts."
@@ -5902,7 +5913,7 @@ window.KRISEIS = {
         "Missile in Finland (29/12): at a meeting in Nuijamaa, Russian border guards acknowledge an unlawful border crossing and apologise; another meeting in the first half of January.",
         "Finland (29/12): purchase of counter-drone radars for €80 million.",
         "Finland (28/12): Vladimir Putin acknowledges that the Kh-101 missile shot down on the 23rd was Russian and cites a technical malfunction; he also admits that an An-124 entered Finnish airspace for \"three minutes\". Helsinki will decide on further measures with its allies.",
-        "Faroe Islands (28/12): the two Russian shadow-fleet tankers spotted near the Shefa-2 undersea cable leave the area, according to the Shetland Times; no damage reported, intent not established.",
+        "Faroe Islands (28/12): the two Russian shadow-fleet tankers spotted near the Shefa-2 undersea cable leave the area, according to the Shetland Times; they stayed at least 20 nautical miles (37 km) from the cable, according to its operator; no damage reported, intent not established.",
         "Moldova (27/12): a Geran-type drone, suspected to be Russian, crashes and explodes in a field near Mihăileni, about 250 metres from a home; no injuries reported. Four unauthorised overflights recorded in 24 hours.",
         "Poland (27/12): the drone that fell near Hrubieszów the previous day carried a warhead, according to Lublin prosecutors; it is most likely a Russian Geran-5. Vladimir Putin denies that any Russian drone entered Poland (28/12).",
         "Barič explosions, Serbia (22/12): according to the New York Times, citing Western officials, armed drones apparently caused them on the orders of Moscow, which denies it; preliminary, unverified evidence. Death toll: 20."
@@ -6068,8 +6079,8 @@ window.KRISEIS = {
         },
         {
           "date": "2026-12-28",
-          "text": "Îles Féroé : deux pétroliers de la flotte fantôme russe sanctionnés par le Royaume-Uni, le Listiga et le Prisma, tournent depuis plusieurs jours à environ 80 km de l'archipel, près du câble sous-marin Shefa-2 qui le relie à l'Écosse. Leur signal de suivi s'interrompt le 28 décembre, selon la société norvégienne Varde ; ils ont quitté la zone vers le sud-ouest ce jour-là, d'après le Shetland Times, et aucun n'est passé au-dessus du câble, selon le Centre for Information Resilience. Aucun dégât n'est signalé et l'intention des navires n'est pas établie.",
-          "text_en": "Faroe Islands: two Russian shadow-fleet tankers sanctioned by the United Kingdom, the Listiga and the Prisma, have been circling for several days about 80 km from the archipelago, near the Shefa-2 undersea cable linking it to Scotland. Their tracking signal stops on 28 December, according to the Norwegian company Varde; they left the area heading south-west that day, the Shetland Times reports, and neither passed over the cable, according to the Centre for Information Resilience. No damage is reported and the ships' intent is not established.",
+          "text": "Îles Féroé : deux pétroliers de la flotte fantôme russe sanctionnés par le Royaume-Uni, le Listiga et le Prisma, tournent depuis plusieurs jours à environ 80 km de l'archipel, près du câble sous-marin Shefa-2 qui le relie à l'Écosse. Leur signal de suivi s'interrompt le 28 décembre, selon la société norvégienne Varde ; ils ont quitté la zone vers le sud-ouest ce jour-là, d'après le Shetland Times, et aucun n'est passé au-dessus du câble, selon le Centre for Information Resilience ; ils en sont restés à au moins 20 milles nautiques (37 km), selon le directeur général de l'exploitant, cité par Daily Northern. Aucun dégât n'est signalé et l'intention des navires n'est pas établie.",
+          "text_en": "Faroe Islands: two Russian shadow-fleet tankers sanctioned by the United Kingdom, the Listiga and the Prisma, have been circling for several days about 80 km from the archipelago, near the Shefa-2 undersea cable linking it to Scotland. Their tracking signal stops on 28 December, according to the Norwegian company Varde; they left the area heading south-west that day, the Shetland Times reports, and neither passed over the cable, according to the Centre for Information Resilience; they stayed at least 20 nautical miles (37 km) away from it, according to the operator's chief executive, quoted by Daily Northern. No damage is reported and the ships' intent is not established.",
           "src": "The National",
           "url": "https://www.thenationalnews.com/news/uk/2026/12/28/russian-shadow-fleet-tankers-go-dark-near-north-atlantic-deep-sea-cable/",
           "rel": "press",
@@ -6093,6 +6104,11 @@ window.KRISEIS = {
               "src": "Euromaidan Press",
               "rel": "press",
               "url": "https://euromaidanpress.com/2026/12/28/russian-tankers-go-nowhere-for-days-near-a-cable-to-britain-and-europe-learns-of-its-second-undersea-alarm-in-five-days/"
+            },
+            {
+              "src": "Daily Northern",
+              "rel": "press",
+              "url": "https://www.dailynorthern.com/43535/both-tankers-leave-faroese-waters-vorn-says/"
             }
           ]
         },
