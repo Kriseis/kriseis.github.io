@@ -9,6 +9,7 @@
 // spots : repères ponctuels sur la carte (lieu à suivre), rattachés à un dossier : label/label_en (libellé), lieu/lieu_en (infobulle), ll [lon, lat], nouveau (clignote). À retirer quand le sujet retombe.
 // change / change_en : « Ce qui a changé », en puces courtes (demande de JP, 23/12/2026) : liste de textes « Sujet (JJ/MM) : fait », les plus récents d'abord, 2 à 7 puces ; garder l'attribution et les réserves (« non vérifié », « selon… »). Remplacer les puces dépassées au lieu d'en ajouter : le détail reste dans events. Un simple texte s'affiche encore en paragraphe.
 // essentiel : encadré « L'essentiel » en tête de l'accueil = les points élémentaires du jour, en puces, nombre libre, sans hashtag. RÈGLE (JP, 23/12/2026) : au moins un point de source officielle (rel "off") chaque jour ; sans fait officiel du jour, prendre une décision ou une échéance officielle proche, datée clairement ; ne rien inventer. t = le fait, dit précisément (sa conséquence vérifiable au besoin, jamais d'opinion) ; src/url/rel = source. Mis à jour à chaque revue et dans la journée quand JP fournit de nouvelles infos. Les échéances de ces dossiers datées du jour ou du lendemain ne sont pas répétées dans « Prochaines échéances ».
+// essentiel.items[].type et d : OBLIGATOIRES pour chaque point (choix de JP, 30/12/2026), affichés en tête du point. type = "mil" (Militaire), "dip" (Diplomatie), "pol" (Politique), "fin" (Finances) ou "ene" (Énergie) ; d = date réelle du fait (AAAA-MM-JJ), jamais celle de la publication ; d2 = dernier jour si le fait s'étale. Une date future affiche « à venir » d'elle-même. Autre type nécessaire : l'ajouter dans TYPES (index.html), en français et en anglais.
 // dossiers[].echeances (facultatif, dossier Élections, 20/12/2026) : tableau « Échéances » de la page du dossier = ces lignes + les échéances de l'agenda rattachées au dossier ; mêmes champs que l'agenda (d, d2, k, t/t_en, src, url, rel) ; dtxt/dtxt_en remplace la date affichée (fenêtre, saison), d ne sert alors qu'au tri ; d null = à déterminer. Les dates passées disparaissent d'elles-mêmes.
 // chiffres : bandeau « Chiffres clés » au-dessus de L'essentiel (validé par JP le 19/12/2026) : v = valeur, t = libellé court, tip = infobulle, src/url/date = source datée. calc "jours" = compteur automatique depuis le 24/02/2022 (jour 1). Les autres chiffres sont vérifiés CHAQUE JOUR par la revue quotidienne auprès de leur source primaire (dernière vérification complète : 30/12/2026) ; date = date réelle de la donnée, jamais la date de vérification. Pertes militaires : décomptes nominatifs (minimums), estimations en note.
 // events[].cit (facultatif, demande de JP, 23/12/2026) : citation exacte affichée sous le fait. t = texte MOT POUR MOT dans la langue d'origine, sans guillemets ; lang = "fr", "en"… ; fr / en = traduction par Kriseis dans l'autre langue du site (signalée comme telle à l'écran ; inutile si t est déjà dans cette langue) ; who/who_en = auteur et fonction ; date = date des propos si elle diffère de celle du fait ; src/src_en + url = page où la citation se lit, si ce n'est pas la source du fait. Jamais de citation tirée d'un résumé ou retraduite : la lire dans le texte d'origine et la confirmer sur une seconde page ; au moindre doute, ne pas la mettre. Coupe signalée par […].
@@ -31,6 +32,8 @@ window.KRISEIS = {
     "date": "2026-12-30",
     "items": [
       {
+        "type": "mil",
+        "d": "2026-12-30",
         "t": "Kyiv et sa région : la Russie frappe avec des missiles balistiques dans la nuit du 29 au 30 décembre. Un mort à Boryspil et quatre blessés dans la capitale, selon les autorités locales ; bilan provisoire.",
         "t_en": "Kyiv and its region: Russia strikes with ballistic missiles on the night of 29 to 30 December. One dead in Boryspil and four injured in the capital, according to local authorities; provisional toll.",
         "srcs": [
@@ -55,6 +58,9 @@ window.KRISEIS = {
         "dossier": "guerre-ukraine"
       },
       {
+        "type": "dip",
+        "d": "2026-12-30",
+        "d2": "2026-12-31",
         "t": "Prisonniers et trêve : 1 400 prisonniers, 700 de chaque côté, doivent être échangés en Bélarus les 30 et 31 décembre ; la trêve du Nouvel An, de 48 heures, doit commencer le 30 à 22 h 01 (heure de Bruxelles).",
         "t_en": "Prisoners and truce: 1,400 prisoners, 700 from each side, are due to be exchanged in Belarus on 30 and 31 December; the 48-hour New Year truce is due to begin on the 30th at 22:01 (Brussels time).",
         "srcs": [
@@ -72,6 +78,8 @@ window.KRISEIS = {
         "dossier": "guerre-ukraine"
       },
       {
+        "type": "fin",
+        "d": "2026-12-29",
         "t": "Financement : l'Ukraine approuve le 29 décembre un projet d'accord avec la Commission européenne pour affecter 1 milliard d'euros du prêt de soutien à la production d'armement, au titre de 2027.",
         "t_en": "Funding: on 29 December, Ukraine approves a draft agreement with the European Commission to allocate €1 billion of the Support Loan to weapons production, from 2027 funding.",
         "srcs": [
@@ -90,6 +98,8 @@ window.KRISEIS = {
         "dossier": "ukraine-financement"
       },
       {
+        "type": "dip",
+        "d": "2026-12-29",
         "t": "Finlande : les gardes-frontières russes reconnaissent le 29 décembre, face à leurs homologues finlandais, que le missile du 23 a franchi illégalement la frontière, et présentent des excuses ; nouvelle réunion dans la première quinzaine de janvier.",
         "t_en": "Finland: on 29 December, Russian border guards acknowledge to their Finnish counterparts that the missile of the 23rd crossed the border unlawfully, and apologise; another meeting in the first half of January.",
         "srcs": [
@@ -109,6 +119,8 @@ window.KRISEIS = {
         "dossier": "hybride"
       },
       {
+        "type": "mil",
+        "d": "2026-12-29",
         "t": "Finlande : le ministre de la Défense autorise l'achat de radars antidrones pour 80 millions d'euros auprès d'une entreprise néerlandaise.",
         "t_en": "Finland: the defence minister authorises the purchase of counter-drone radars for €80 million from a Dutch company.",
         "srcs": [
@@ -126,6 +138,8 @@ window.KRISEIS = {
         "dossier": "hybride"
       },
       {
+        "type": "pol",
+        "d": "2026-12-29",
         "t": "Espagne : le roi propose le 29 décembre Alberto Núñez Feijóo comme candidat à la présidence du gouvernement ; le débat d'investiture est fixé aux 12 et 13 janvier.",
         "t_en": "Spain: on 29 December the King proposes Alberto Núñez Feijóo as candidate for prime minister; the investiture debate is set for 12 and 13 January.",
         "srcs": [
@@ -145,6 +159,8 @@ window.KRISEIS = {
         "dossier": "elections"
       },
       {
+        "type": "ene",
+        "d": "2027-01-01",
         "t": "Énergies russes : l'UE interdit le GNL russe sous contrat à long terme à partir du 1er janvier 2027.",
         "t_en": "Russian energy: the EU bans Russian LNG under long-term contracts from 1 January 2027.",
         "srcs": [
