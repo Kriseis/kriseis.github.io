@@ -97,8 +97,8 @@ window.KRISEIS = {
         "type": "dip",
         "d": "2026-12-30",
         "d2": "2026-12-31",
-        "t": "Prisonniers : la Russie et l'Ukraine échangent 350 militaires de chaque côté le 30 décembre, à la frontière bélarusse. Le 31, 350 autres militaires ukrainiens rentrent de captivité, annonce Volodymyr Zelensky.",
-        "t_en": "Prisoners: Russia and Ukraine exchange 350 servicemen from each side on 30 December, at the Belarusian border. On the 31st, another 350 Ukrainian servicemen return from captivity, Volodymyr Zelensky announces.",
+        "t": "Prisonniers : la Russie et l'Ukraine échangent 350 militaires de chaque côté le 30 décembre, à la frontière bélarusse. Le 31, ils en échangent de nouveau 350 de chaque côté, selon Volodymyr Zelensky et le ministère russe de la Défense.",
+        "t_en": "Prisoners: Russia and Ukraine exchange 350 servicemen from each side on 30 December, at the Belarusian border. On the 31st, they exchange another 350 from each side, according to Volodymyr Zelensky and the Russian Defence Ministry.",
         "srcs": [
           {
             "src": "LIGA.net (en ukrainien)",
@@ -116,6 +116,12 @@ window.KRISEIS = {
             "src_en": "Suspilne (in Ukrainian)",
             "rel": "press",
             "url": "https://suspilne.media/1471803-ukraina-ta-rf-domovilis-pro-dodatkovij-etap-obminu-na-pocatku-sicna/"
+          },
+          {
+            "src": "Interfax (agence russe)",
+            "src_en": "Interfax (Russian agency)",
+            "rel": "press",
+            "url": "https://www.interfax.ru/russia/1139953"
           }
         ],
         "dossier": "guerre-ukraine"
@@ -1113,7 +1119,7 @@ window.KRISEIS = {
       "since": "2026-12-16",
       "updated": "2026-12-31",
       "change": [
-        "Prisonniers (31/12) : 350 militaires ukrainiens rentrés, selon Volodymyr Zelensky, après 350 échangés de chaque côté le 30 ; puis environ 500 de chaque côté autour du 7 janvier, selon Kyiv.",
+        "Prisonniers (31/12) : 350 militaires échangés de chaque côté, comme la veille, selon Kyiv et Moscou ; puis environ 500 de chaque côté autour du 7 janvier, selon Kyiv.",
         "Trêve du Nouvel An (30/12) : en vigueur depuis 22 h 01 (heure de Bruxelles), pour 48 heures ; l'Ukraine dit la respecter et prévient qu'elle répondra à toute violation.",
         "Pourparlers (30/12) : après un appel entre Vladimir Poutine et Donald Trump, le Kremlin évoque de nouvelles discussions à Abou Dhabi dès janvier ; aucune date fixée.",
         "Frappe massive sur l'énergie (30/12) : 55 missiles et 350 drones russes, selon l'armée de l'air ; coupures dans 12 régions et production nucléaire réduite. Situation en amélioration à Kyiv et à Kharkiv le 31.",
@@ -1122,7 +1128,7 @@ window.KRISEIS = {
         "Italie (29/12) : le gouvernement prolonge jusqu'au 31 décembre 2027 le cadre de l'aide militaire. Matteo Salvini affirme avoir obtenu qu'aucune nouvelle arme ne soit envoyée d'ici la fin de la législature ; aucune confirmation officielle trouvée."
       ],
       "change_en": [
-        "Prisoners (31/12): 350 Ukrainian servicemen returned, according to Volodymyr Zelensky, after 350 were exchanged from each side on the 30th; then around 500 from each side around 7 January, according to Kyiv.",
+        "Prisoners (31/12): 350 servicemen exchanged from each side, as on the previous day, according to Kyiv and Moscow; then around 500 from each side around 7 January, according to Kyiv.",
         "New Year truce (30/12): in force since 22:01 (Brussels time), for 48 hours; Ukraine says it is observing it and warns it will respond to any violation.",
         "Talks (30/12): after a call between Vladimir Putin and Donald Trump, the Kremlin raises the prospect of new discussions in Abu Dhabi as early as January; no date set.",
         "Massive strike on energy (30/12): 55 Russian missiles and 350 drones, according to the Air Force; outages in 12 regions and reduced nuclear output. Situation improving in Kyiv and Kharkiv on the 31st.",
@@ -1157,8 +1163,8 @@ window.KRISEIS = {
       "events": [
         {
           "date": "2026-12-31",
-          "text": "Échange de prisonniers, second jour : 350 militaires ukrainiens rentrent de captivité, annonce Volodymyr Zelensky. Deux avions les avaient conduits au matin à Gomel, au Bélarus. La formule prévue était de 350 de chaque côté ; le nombre de militaires remis à la Russie n'est pas donné par les sources consultées.",
-          "text_en": "Prisoner exchange, second day: 350 Ukrainian servicemen return from captivity, Volodymyr Zelensky announces. Two planes had taken them to Gomel, Belarus, in the morning. The planned formula was 350 from each side; the number of servicemen handed over to Russia is not given by the sources consulted.",
+          "text": "Échange de prisonniers, second jour : 350 militaires ukrainiens rentrent de captivité, annonce Volodymyr Zelensky. Deux avions les avaient conduits au matin à Gomel, au Bélarus. Le ministère russe de la Défense annonce le retour de 350 militaires russes, soit 700 de chaque côté en deux jours.",
+          "text_en": "Prisoner exchange, second day: 350 Ukrainian servicemen return from captivity, Volodymyr Zelensky announces. Two planes had taken them to Gomel, Belarus, in the morning. The Russian Defence Ministry announces the return of 350 Russian servicemen, making 700 from each side over two days.",
           "src": "LIGA.net (en ukrainien)",
           "src_en": "LIGA.net (in Ukrainian)",
           "rel": "press",
@@ -1181,6 +1187,12 @@ window.KRISEIS = {
               "src_en": "24 Kanal (in Ukrainian)",
               "rel": "press",
               "url": "https://24tv.ua/do-gomelya-pribuv-litak-dlya-drugogo-dnya-velikogo-obminu-polonenimi_n3236355"
+            },
+            {
+              "src": "Interfax (agence russe)",
+              "src_en": "Interfax (Russian agency)",
+              "rel": "press",
+              "url": "https://www.interfax.ru/russia/1139953"
             }
           ],
           "ll": [
