@@ -15,7 +15,7 @@
 // events[].cit (facultatif, demande de JP, 23/12/2026) : citation exacte affichée sous le fait. t = texte MOT POUR MOT dans la langue d'origine, sans guillemets ; lang = "fr", "en"… ; fr / en = traduction par Kriseis dans l'autre langue du site (signalée comme telle à l'écran ; inutile si t est déjà dans cette langue) ; who/who_en = auteur et fonction ; date = date des propos si elle diffère de celle du fait ; src/src_en + url = page où la citation se lit, si ce n'est pas la source du fait. Jamais de citation tirée d'un résumé ou retraduite : la lire dans le texte d'origine et la confirmer sur une seconde page ; au moindre doute, ne pas la mettre. Coupe signalée par […].
 // rappels : onglet « Rappel des faits » (validé par JP le 26/12/2026), affiché dans l'ordre du tableau. Une fiche = une affirmation déjà très diffusée, de n'importe quel camp. id = ancre du lien direct (#rappel-<id>) ; title = l'affirmation, sans guillemets ; verdict = "faux", "trompeur", "nondemontre" (pas prouvé à ce jour, enquête ou procès en cours), "inverifiable" ou "exact" ; question:true = question posée par Kriseis (titre sans guillemets, verdict "non", `cit` = une prise de position dans le débat) ; text = le constat en une ou deux phrases ; verif = date de vérification ; cit = citation exacte (mêmes règles que events[].cit) ; plus (facultatif) = précisions b (début en gras) + t ; facts = faits datés, du plus ancien au plus récent (date, h = titre, t) ; sections (facultatif) = compléments après les faits : h + items (date_txt = repère affiché, h, t, srcs) ; exact = ce qui est exact ; inconnu = ce qu'on ne sait pas. srcs = sources (src/src_en, url, rel).
 window.KRISEIS = {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "chiffres": {
     "note": "Tués identifiés : noms recensés un par un, donc des minimums. Estimations des renseignements occidentaux pour la Russie : plus de 600 000 tués (MI6, 05/12/2026), environ 700 000 (OTAN, 07/12/2026).",
     "note_en": "Identified dead: names counted one by one, hence minimums. Western intelligence estimates for Russia: over 600,000 killed (MI6, 05/12/2026), about 700,000 (NATO, 07/12/2026).",
@@ -29,30 +29,66 @@ window.KRISEIS = {
     ]
   },
   "essentiel": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "items": [
       {
-        "type": "mil",
+        "type": "dip",
         "d": "2026-12-30",
-        "t": "Kyiv et sa région : la Russie frappe avec des missiles balistiques dans la nuit du 29 au 30 décembre. Un mort à Boryspil et quatre blessés dans la capitale, selon les autorités locales ; bilan provisoire.",
-        "t_en": "Kyiv and its region: Russia strikes with ballistic missiles on the night of 29 to 30 December. One dead in Boryspil and four injured in the capital, according to local authorities; provisional toll.",
+        "d2": "2027-01-01",
+        "t": "Trêve du Nouvel An : elle est en vigueur depuis le 30 décembre à 22 h 01 et doit durer jusqu'au 1er janvier à 22 h 01 (heure de Bruxelles). L'Ukraine dit la respecter et prévient qu'elle répondra à toute violation.",
+        "t_en": "New Year truce: it has been in force since 22:01 on 30 December and is due to last until 22:01 on 1 January (Brussels time). Ukraine says it is observing it and warns it will respond to any violation.",
         "srcs": [
           {
-            "src": "UNN (en ukrainien)",
-            "src_en": "UNN (in Ukrainian)",
+            "src": "Meduza",
             "rel": "press",
-            "url": "https://unn.ua/news/vnaslidok-nichnykh-udariv-po-kyievu-poraneno-4-liudyny-sered-nykh-14-richna-divchyna"
+            "url": "https://meduza.io/en/news/2026/12/31/new-year-s-ceasefire-between-russia-and-ukraine-takes-effect"
           },
           {
-            "src": "Censor.net (en ukrainien)",
-            "src_en": "Censor.net (in Ukrainian)",
+            "src": "LIGA.net (en ukrainien)",
+            "src_en": "LIGA.net (in Ukrainian)",
             "rel": "press",
-            "url": "https://censor.net/ua/news/4041279/udar-rf-balistykoiu-po-kyievu-chetvero-postrazhdalykh-sered-nykh-dytyna"
+            "url": "https://news.liga.net/ua/war/news/startuvalo-novorichne-peremyria-mizh-ukrainoiu-ta-rosiieiu"
+          }
+        ],
+        "dossier": "guerre-ukraine"
+      },
+      {
+        "type": "mil",
+        "d": "2026-12-30",
+        "t": "Ukraine : avant la trêve, la Russie lance 55 missiles et 350 drones, selon l'armée de l'air. Le réseau électrique est visé : 12 régions subissent des coupures et les centrales nucléaires réduisent leur production, selon le ministère de l'Énergie.",
+        "t_en": "Ukraine: before the truce, Russia launches 55 missiles and 350 drones, according to the Air Force. The power grid is targeted: 12 regions suffer outages and nuclear power plants reduce output, according to the Energy Ministry.",
+        "srcs": [
+          {
+            "src": "LB.ua, d'après l'armée de l'air (en ukrainien)",
+            "src_en": "LB.ua, citing the Air Force (in Ukrainian)",
+            "rel": "press",
+            "url": "https://lb.ua/society/2026/12/30/792012_vechora_vivtorka_ppo_zbila_dvi.html"
           },
           {
-            "src": "UNN",
+            "src": "Censor.net, d'après le ministère de l'Énergie",
+            "src_en": "Censor.net, citing the Energy Ministry",
             "rel": "press",
-            "url": "https://unn.ua/en/news/russian-attack-on-the-kyiv-region-claims-one-life-causes-destruction-in-two-districts"
+            "url": "https://censor.net/en/news/4041321/russia-launched-massive-attack-on-energy-sector-overnight-and-this-morning-situation-is-most"
+          }
+        ],
+        "dossier": "guerre-ukraine"
+      },
+      {
+        "type": "mil",
+        "d": "2026-12-30",
+        "t": "Russie : une attaque attribuée à l'Ukraine fait 18 morts et 40 blessés à Lgov, dans la région de Koursk, selon le gouverneur. Affirmation non vérifiée de source indépendante ; Kyiv n'avait pas commenté le 30 au soir.",
+        "t_en": "Russia: an attack attributed to Ukraine kills 18 people and injures 40 in Lgov, in the Kursk region, according to the governor. Claim not independently verified; Kyiv had not commented by the evening of the 30th.",
+        "srcs": [
+          {
+            "src": "Kyiv Independent",
+            "rel": "claim",
+            "url": "https://kyivindependent.com/russian-governor-claims-ukrainian-attack-on-kursk-oblast-killed-18-injured-40/"
+          },
+          {
+            "src": "Interfax (agence russe)",
+            "src_en": "Interfax (Russian agency)",
+            "rel": "claim",
+            "url": "https://www.interfax.ru/russia/1139879"
           }
         ],
         "dossier": "guerre-ukraine"
@@ -60,103 +96,62 @@ window.KRISEIS = {
       {
         "type": "dip",
         "d": "2026-12-30",
-        "d2": "2026-12-31",
-        "t": "Prisonniers et trêve : 1 400 prisonniers, 700 de chaque côté, doivent être échangés en Bélarus les 30 et 31 décembre ; la trêve du Nouvel An, de 48 heures, doit commencer le 30 à 22 h 01 (heure de Bruxelles).",
-        "t_en": "Prisoners and truce: 1,400 prisoners, 700 from each side, are due to be exchanged in Belarus on 30 and 31 December; the 48-hour New Year truce is due to begin on the 30th at 22:01 (Brussels time).",
+        "t": "Prisonniers : la Russie et l'Ukraine échangent 350 militaires de chaque côté à la frontière bélarusse ; un second volet de même ampleur est prévu le 31 décembre.",
+        "t_en": "Prisoners: Russia and Ukraine exchange 350 servicemen from each side at the Belarusian border; a second part of the same size is due on 31 December.",
         "srcs": [
           {
-            "src": "ABC News",
+            "src": "Meduza",
             "rel": "press",
-            "url": "https://abcnews.com/Politics/trump-touts-us-brokered-russia-ukraine-prisoner-swap/story?id=139236391"
+            "url": "https://meduza.io/en/news/2026/12/30/russia-and-ukraine-swap-350-prisoners-each-at-the-belarusian-border-continuing-the-war-s-largest-exchange"
           },
           {
-            "src": "Interfax-Ukraine",
+            "src": "Suspilne (en ukrainien)",
+            "src_en": "Suspilne (in Ukrainian)",
             "rel": "press",
-            "url": "https://en.interfax.com.ua/news/general/1259411.html"
+            "url": "https://suspilne.media/1471803-ukraina-ta-rf-domovilis-pro-dodatkovij-etap-obminu-na-pocatku-sicna/"
           }
         ],
         "dossier": "guerre-ukraine"
       },
       {
-        "type": "fin",
-        "d": "2026-12-29",
-        "t": "Financement : l'Ukraine approuve le 29 décembre un projet d'accord avec la Commission européenne pour affecter 1 milliard d'euros du prêt de soutien à la production d'armement, au titre de 2027.",
-        "t_en": "Funding: on 29 December, Ukraine approves a draft agreement with the European Commission to allocate €1 billion of the Support Loan to weapons production, from 2027 funding.",
-        "srcs": [
-          {
-            "src": "Ministère ukrainien de la Défense",
-            "src_en": "Ukrainian Ministry of Defence",
-            "rel": "off",
-            "url": "https://mod.gov.ua/en/news/1-billion-from-the-eu-defence-loan-to-go-towards-weapons-for-ukraine-s-defence-forces"
-          },
-          {
-            "src": "Ukrinform",
-            "rel": "press",
-            "url": "https://www.ukrinform.net/rubric-economy/4200088-ukraine-to-channel-1b-from-eu-loan-into-weapons-production.html"
-          }
-        ],
-        "dossier": "ukraine-financement"
-      },
-      {
         "type": "dip",
-        "d": "2026-12-29",
-        "t": "Finlande : les gardes-frontières russes reconnaissent le 29 décembre, face à leurs homologues finlandais, que le missile du 23 a franchi illégalement la frontière, et présentent des excuses ; nouvelle réunion dans la première quinzaine de janvier.",
-        "t_en": "Finland: on 29 December, Russian border guards acknowledge to their Finnish counterparts that the missile of the 23rd crossed the border unlawfully, and apologise; another meeting in the first half of January.",
+        "d": "2026-12-30",
+        "t": "Pourparlers : après un appel entre Vladimir Poutine et Donald Trump, le Kremlin indique que de nouvelles discussions entre Russes et Ukrainiens pourraient avoir lieu à Abou Dhabi dès janvier. Aucune date n'est fixée.",
+        "t_en": "Talks: after a call between Vladimir Putin and Donald Trump, the Kremlin says new discussions between Russians and Ukrainians could take place in Abu Dhabi as early as January. No date has been set.",
         "srcs": [
           {
-            "src": "LB.ua, d'après les gardes-frontières finlandais",
-            "src_en": "LB.ua, citing the Finnish Border Guard",
+            "src": "Al-Monitor (Reuters)",
             "rel": "press",
-            "url": "https://en.lb.ua/news/2026/12/29/56778_finnish_russian_border_officials.html"
+            "url": "https://www.al-monitor.com/originals/2026/12/us-working-new-round-russia-ukraine-peace-talks-january-kremlin-says"
           },
           {
-            "src": "Daily Northern, d'après Yle",
-            "src_en": "Daily Northern, citing Yle",
+            "src": "The Moscow Times",
             "rel": "press",
-            "url": "https://www.dailynorthern.com/43545/finland-and-russia-meet-after-russian-missile-crossed-border/"
+            "url": "https://www.themoscowtimes.com/2026/12/30/trump-and-putin-discuss-ukraine-war-attack-on-cuba-in-latest-phone-call-a812644"
           }
         ],
-        "dossier": "hybride"
-      },
-      {
-        "type": "mil",
-        "d": "2026-12-29",
-        "t": "Finlande : le ministre de la Défense autorise l'achat de radars antidrones pour 80 millions d'euros auprès d'une entreprise néerlandaise.",
-        "t_en": "Finland: the defence minister authorises the purchase of counter-drone radars for €80 million from a Dutch company.",
-        "srcs": [
-          {
-            "src": "Yle",
-            "rel": "press",
-            "url": "https://yle.fi/a/74-20264335"
-          },
-          {
-            "src": "Euronews",
-            "rel": "press",
-            "url": "https://www.euronews.com/2026/12/29/finland-to-buy-80mn-anti-drone-radar-after-russian-missile-strays-across-border"
-          }
-        ],
-        "dossier": "hybride"
+        "dossier": "guerre-ukraine"
       },
       {
         "type": "pol",
-        "d": "2026-12-29",
-        "t": "Espagne : le roi propose le 29 décembre Alberto Núñez Feijóo comme candidat à la présidence du gouvernement ; le débat d'investiture est fixé aux 12 et 13 janvier.",
-        "t_en": "Spain: on 29 December the King proposes Alberto Núñez Feijóo as candidate for prime minister; the investiture debate is set for 12 and 13 January.",
+        "d": "2026-12-30",
+        "t": "Allemagne : le parquet fédéral reprend l'enquête sur un projet d'incendie contre un fabricant de composants de drones. Il soupçonne deux Lettons d'avoir agi pour le compte d'organes de l'État russe.",
+        "t_en": "Germany: the Federal Prosecutor takes over the investigation into a planned arson attack on a maker of drone components. It suspects two Latvians of acting on behalf of Russian state bodies.",
         "srcs": [
           {
-            "src": "Infobae (agences, en espagnol)",
-            "src_en": "Infobae (agencies, in Spanish)",
-            "rel": "press",
-            "url": "https://www.infobae.com/espana/agencias/2026/12/29/el-rey-propone-a-feijoo-que-se-someta-al-debate-de-investidura-para-ser-designado-presidente-del-gobierno/"
+            "src": "Parquet fédéral allemand (GBA, en allemand)",
+            "src_en": "German Federal Prosecutor (GBA, in German)",
+            "rel": "off",
+            "url": "https://www.presseportal.de/blaulicht/pm/14981/6418221"
           },
           {
-            "src": "Demócrata (en espagnol)",
-            "src_en": "Demócrata (in Spanish)",
+            "src": "Stuttgarter Nachrichten (dpa, en allemand)",
+            "src_en": "Stuttgarter Nachrichten (dpa, in German)",
             "rel": "press",
-            "url": "https://www.democrata.es/politica/debate-investidura-feijoo-12-13-enero/"
+            "url": "https://www.stuttgarter-nachrichten.de/baden-wuerttemberg/kriminalitaet-anschlagsplan-in-suedbaden-bundesanwaltschaft-ermittelt-79906522.html"
           }
         ],
-        "dossier": "elections"
+        "dossier": "hybride"
       },
       {
         "type": "ene",
@@ -177,9 +172,7 @@ window.KRISEIS = {
   },
   "nouveaux": [
     "guerre-ukraine",
-    "ukraine-financement",
     "hybride",
-    "elections",
     "energie-russe"
   ],
   "spots": [
@@ -420,6 +413,20 @@ window.KRISEIS = {
       "s_en": "Orthodox Christmas truce",
       "d2": "2027-01-07",
       "src_en": "ThePage (in Ukrainian)"
+    },
+    {
+      "d": "2027-01-07",
+      "approx": true,
+      "k": "ann",
+      "t": "Échange de prisonniers supplémentaire : environ 500 de chaque côté, selon Kyiv",
+      "t_en": "Additional prisoner exchange: around 500 from each side, according to Kyiv",
+      "dossier": "guerre-ukraine",
+      "src": "Suspilne (en ukrainien)",
+      "src_en": "Suspilne (in Ukrainian)",
+      "rel": "press",
+      "url": "https://suspilne.media/1471803-ukraina-ta-rf-domovilis-pro-dodatkovij-etap-obminu-na-pocatku-sicna/",
+      "s": "Échange de prisonniers",
+      "s_en": "Prisoner exchange"
     },
     {
       "d": "2027-01-12",
@@ -1097,48 +1104,243 @@ window.KRISEIS = {
       "title_en": "War in Ukraine",
       "status": "actif",
       "since": "2026-12-16",
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "change": [
-        "Kyiv et sa région (30/12) : des missiles balistiques russes frappent dans la nuit, avant la trêve ; un mort à Boryspil et quatre blessés dans la capitale, dont une adolescente de 14 ans, selon les autorités locales. Bilan provisoire.",
-        "Drones de la nuit (30/12) : cinq districts de la région de Dnipropetrovsk sont attaqués, sans victime signalée à ce stade, selon les autorités régionales ; Moscou dit avoir abattu 69 drones ukrainiens, chiffre non vérifié.",
-        "Prisonniers (29/12) : 1 400 prisonniers, 700 de chaque côté, doivent être échangés en Bélarus les 30 et 31 décembre, annonce Donald Trump ; Moscou et Kyiv confirment.",
-        "Italie (29/12) : le gouvernement prolonge jusqu'au 31 décembre 2027 le cadre de l'aide militaire. Matteo Salvini affirme avoir obtenu qu'aucune nouvelle arme ne soit envoyée d'ici la fin de la législature ; aucune confirmation officielle trouvée.",
-        "Sergueï Lavrov (28 et 29/12) : il rejette une trêve permanente, affirme que les opérations continueront tant qu'il n'y aura pas d'accord et maintient l'exigence d'un retour de l'OTAN à sa configuration de 1997.",
-        "Frappes russes (28/12) : trois morts à Chostka, à l'entrée d'un abri, quatre à Barvinkove, dans deux voitures civiles, et trois à Zaporijjia, selon les autorités locales ; 197 drones lancés dans la nuit, dont 165 neutralisés, selon l'armée de l'air.",
-        "Menace de frappe massive (28/12) : la Russie prépare une attaque avec environ 70 missiles, selon Volodymyr Zelensky. La Commission européenne évoque de nouvelles sanctions si les attaques continuent (29/12)."
+        "Trêve du Nouvel An (30/12) : en vigueur depuis 22 h 01 (heure de Bruxelles), pour 48 heures ; l'Ukraine dit la respecter et prévient qu'elle répondra à toute violation.",
+        "Pourparlers (30/12) : après un appel entre Vladimir Poutine et Donald Trump, le Kremlin évoque de nouvelles discussions à Abou Dhabi dès janvier ; aucune date fixée.",
+        "Prisonniers (30/12) : 350 militaires échangés de chaque côté à la frontière bélarusse ; second volet prévu le 31, puis environ 500 de chaque côté autour du 7 janvier, selon Kyiv.",
+        "Frappe massive sur l'énergie (30/12) : 55 missiles et 350 drones russes, selon l'armée de l'air ; coupures dans 12 régions et production nucléaire réduite. Situation en amélioration à Kyiv et à Kharkiv le 31.",
+        "Lgov, région russe de Koursk (30/12) : 18 morts et 40 blessés dans une attaque attribuée à l'Ukraine, selon le gouverneur ; affirmation non vérifiée, sans commentaire de Kyiv le 30 au soir.",
+        "Kyiv et sa région (30/12) : un mort à Boryspil et quatre blessés dans la capitale, selon les autorités locales ; bilan provisoire.",
+        "Italie (29/12) : le gouvernement prolonge jusqu'au 31 décembre 2027 le cadre de l'aide militaire. Matteo Salvini affirme avoir obtenu qu'aucune nouvelle arme ne soit envoyée d'ici la fin de la législature ; aucune confirmation officielle trouvée."
       ],
       "change_en": [
-        "Kyiv and its region (30/12): Russian ballistic missiles strike overnight, before the truce; one dead in Boryspil and four injured in the capital, including a 14-year-old girl, according to local authorities. Provisional toll.",
-        "Overnight drones (30/12): five districts of the Dnipropetrovsk region are attacked, with no casualties reported at this stage, according to regional authorities; Moscow says it shot down 69 Ukrainian drones, an unverified figure.",
-        "Prisoners (29/12): 1,400 prisoners, 700 from each side, are due to be exchanged in Belarus on 30 and 31 December, Donald Trump announces; Moscow and Kyiv confirm.",
-        "Italy (29/12): the government extends the framework for military aid until 31 December 2027. Matteo Salvini says he obtained a commitment that no new weapons will be sent before the end of the legislature; no official confirmation found.",
-        "Sergey Lavrov (28 and 29/12): he rejects a permanent truce, says operations will continue until there is an agreement and maintains the demand that NATO return to its 1997 configuration.",
-        "Russian strikes (28/12): three dead in Shostka, at the entrance to a shelter, four in Barvinkove, in two civilian cars, and three in Zaporizhzhia, according to local authorities; 197 drones launched overnight, 165 of them neutralised, according to the Air Force.",
-        "Threat of a massive strike (28/12): Russia is preparing an attack with around 70 missiles, according to Volodymyr Zelensky. The European Commission raises the prospect of new sanctions if attacks continue (29/12)."
+        "New Year truce (30/12): in force since 22:01 (Brussels time), for 48 hours; Ukraine says it is observing it and warns it will respond to any violation.",
+        "Talks (30/12): after a call between Vladimir Putin and Donald Trump, the Kremlin raises the prospect of new discussions in Abu Dhabi as early as January; no date set.",
+        "Prisoners (30/12): 350 servicemen exchanged from each side at the Belarusian border; second part due on the 31st, then around 500 from each side around 7 January, according to Kyiv.",
+        "Massive strike on energy (30/12): 55 Russian missiles and 350 drones, according to the Air Force; outages in 12 regions and reduced nuclear output. Situation improving in Kyiv and Kharkiv on the 31st.",
+        "Lgov, Russia's Kursk region (30/12): 18 dead and 40 injured in an attack attributed to Ukraine, according to the governor; unverified claim, with no comment from Kyiv by the evening of the 30th.",
+        "Kyiv and its region (30/12): one dead in Boryspil and four injured in the capital, according to local authorities; provisional toll.",
+        "Italy (29/12): the government extends the framework for military aid until 31 December 2027. Matteo Salvini says he obtained a commitment that no new weapons will be sent before the end of the legislature; no official confirmation found."
       ],
       "watch": [
         "Usine aéronautique de Smolensk : étendue des dégâts de la frappe confirmée par Kyiv (nuit du 27 au 28 décembre)",
-        "Frappe russe massive avant la trêve du Nouvel An : environ 70 missiles en préparation, selon Volodymyr Zelensky",
+        "Réseau électrique ukrainien : retour à la normale après la frappe du 30 décembre",
         "Kaliningrad : redéploiement effectif ou non de troupes russes (projet d'armée de plus de 40 000 hommes selon Kiev)",
-        "Échange de prisonniers prévu en Bélarus les 30 et 31 décembre (700 de chaque côté)",
-        "Respect des deux prochaines trêves (du 30 décembre au 1er janvier et du 5 au 7 janvier, à partir de 22 h 01, heure de Bruxelles), y compris en mer Noire selon le Kremlin",
+        "Échanges de prisonniers : second volet le 31 décembre (350 de chaque côté), puis environ 500 de chaque côté autour du 7 janvier",
+        "Respect de la trêve en cours (jusqu'au 1er janvier, 22 h 01, heure de Bruxelles), puis de celle du 5 au 7 janvier, y compris en mer Noire",
         "Garanties de sécurité américaines : suites de la condition posée par Jared Kushner (cadre entre l'Europe et la Russie)",
         "Premier tir de l'intercepteur Freyja (fin 2026 ou début 2027, selon l'Élysée)",
-        "Nouveau cycle de pourparlers tripartites à Abou Dhabi (après le Nouvel An, selon Kyiv ; date à déterminer)",
-        "Mer Noire : nouvelles frappes de drones près des côtes roumaines et mise en service, attendue en janvier, des équipements antidrones envoyés par des alliés de l'OTAN"
+        "Nouveau cycle de pourparlers à Abou Dhabi, possible dès janvier selon le Kremlin (date à déterminer)",
+        "Mer Noire : nouvelles frappes de drones près des côtes roumaines et mise en service, attendue en janvier, des équipements antidrones envoyés par des alliés de l'OTAN",
+        "Lgov (région de Koursk) : réaction de Kyiv et vérification indépendante du bilan"
       ],
       "watch_en": [
         "Smolensk aviation plant: extent of the damage from the strike confirmed by Kyiv (night of 27 to 28 December)",
-        "A massive Russian strike before the New Year truce: around 70 missiles being prepared, according to Volodymyr Zelensky",
+        "Ukrainian power grid: return to normal after the strike of 30 December",
         "Kaliningrad: whether Russian troops are actually redeployed (planned army of over 40,000 according to Kyiv)",
-        "Prisoner exchange due in Belarus on 30 and 31 December (700 from each side)",
-        "Compliance with the next two truces (30 December to 1 January and 5 to 7 January, from 22:01, Brussels time), including in the Black Sea according to the Kremlin",
+        "Prisoner exchanges: second part on 31 December (350 from each side), then around 500 from each side around 7 January",
+        "Compliance with the current truce (until 1 January, 22:01, Brussels time), then with that of 5 to 7 January, including in the Black Sea",
         "US security guarantees: follow-up to the condition set by Jared Kushner (framework between Europe and Russia)",
         "First firing of the Freyja interceptor (late 2026 or early 2027, according to the Élysée)",
-        "New round of trilateral talks in Abu Dhabi (after the New Year, according to Kyiv; date to be determined)",
-        "Black Sea: further drone strikes near the Romanian coast and entry into service, expected in January, of counter-drone equipment sent by NATO allies"
+        "New round of talks in Abu Dhabi, possible as early as January according to the Kremlin (date to be determined)",
+        "Black Sea: further drone strikes near the Romanian coast and entry into service, expected in January, of counter-drone equipment sent by NATO allies",
+        "Lgov (Kursk region): Kyiv's reaction and independent verification of the toll"
       ],
       "events": [
+        {
+          "date": "2026-12-31",
+          "text": "Ukraine : l'alimentation électrique s'améliore après l'attaque de la veille. Les coupures d'urgence sont levées à Kyiv, à Kharkiv et dans leurs régions, où s'appliquent de nouveau des coupures programmées, selon les distributeurs DTEK et Kharkivoblenergo. À Dnipro, des coupures de stabilisation sont maintenues. Le réseau reste dans une situation difficile.",
+          "text_en": "Ukraine: power supply improves after the previous day's attack. Emergency cuts are lifted in Kyiv, Kharkiv and their regions, where scheduled cuts apply again, according to the distributors DTEK and Kharkivoblenergo. In Dnipro, stabilisation cuts remain in place. The grid is still in a difficult situation.",
+          "src": "Slovo i Dilo (en ukrainien)",
+          "src_en": "Slovo i Dilo (in Ukrainian)",
+          "rel": "press",
+          "url": "https://www.slovoidilo.ua/2026/12/31/novyna/suspilstvo/kyyevi-ta-shhe-dvox-oblasnyx-centrax-skasuvaly-avarijni-vidklyuchennya-svitla-yaka-sytuacziya-rehionax"
+        },
+        {
+          "date": "2026-12-31",
+          "text": "Russie : le gouverneur de la région de Rostov, Iouri Sloussar, affirme que des drones ont été détruits dans la nuit à Kamensk-Chakhtinski et dans le district de Neklinovski. L'heure n'est pas précisée : on ignore si c'était avant ou après le début de la trêve. Affirmation non vérifiée de source indépendante.",
+          "text_en": "Russia: the governor of the Rostov region, Yury Slyusar, says drones were destroyed overnight in Kamensk-Shakhtinsky and in the Neklinovsky district. No time is given: it is not known whether this was before or after the truce began. Claim not independently verified.",
+          "src": "Interfax (agence russe)",
+          "src_en": "Interfax (Russian agency)",
+          "rel": "claim",
+          "url": "https://www.interfax.ru/russia/1139910"
+        },
+        {
+          "date": "2026-12-30",
+          "text": "Trêve du Nouvel An : elle entre en vigueur à 22 h 01 (heure de Bruxelles), pour 48 heures. C'est la deuxième des trois trêves négociées par les États-Unis. L'état-major ukrainien annonce qu'il la respecte sur tout le territoire et en mer Noire, et que Kyiv répondra à toute violation. Pendant la trêve de Noël, il avait compté 7 383 violations russes ; Moscou accusait aussi Kyiv de l'avoir enfreinte.",
+          "text_en": "New Year truce: it takes effect at 22:01 (Brussels time) for 48 hours. It is the second of three truces brokered by the United States. The Ukrainian General Staff says it is observing it across the whole territory and in the Black Sea, and that Kyiv will respond to any violation. During the Christmas truce it had counted 7,383 Russian violations; Moscow also accused Kyiv of breaching it.",
+          "src": "Meduza",
+          "rel": "press",
+          "url": "https://meduza.io/en/news/2026/12/31/new-year-s-ceasefire-between-russia-and-ukraine-takes-effect",
+          "srcs": [
+            {
+              "src": "Meduza",
+              "rel": "press",
+              "url": "https://meduza.io/en/news/2026/12/31/new-year-s-ceasefire-between-russia-and-ukraine-takes-effect"
+            },
+            {
+              "src": "LIGA.net (en ukrainien)",
+              "src_en": "LIGA.net (in Ukrainian)",
+              "rel": "press",
+              "url": "https://news.liga.net/ua/war/news/startuvalo-novorichne-peremyria-mizh-ukrainoiu-ta-rosiieiu"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "text": "Vladimir Poutine et Donald Trump s'entretiennent par téléphone pendant 40 minutes, à l'initiative de Moscou. Selon le conseiller du Kremlin Iouri Ouchakov, de nouveaux pourparlers entre Russes et Ukrainiens, sous l'égide des États-Unis, pourraient se tenir à Abou Dhabi dès janvier. Vladimir Poutine dit vouloir un règlement global plutôt qu'un cessez-le-feu de courte durée. Aucune date n'est fixée.",
+          "text_en": "Vladimir Putin and Donald Trump speak by phone for 40 minutes, at Moscow's initiative. According to Kremlin aide Yuri Ushakov, new US-brokered talks between Russians and Ukrainians could be held in Abu Dhabi as early as January. Vladimir Putin says he wants a comprehensive settlement rather than a short-term ceasefire. No date has been set.",
+          "src": "Al-Monitor (Reuters)",
+          "rel": "press",
+          "url": "https://www.al-monitor.com/originals/2026/12/us-working-new-round-russia-ukraine-peace-talks-january-kremlin-says",
+          "srcs": [
+            {
+              "src": "Al-Monitor (Reuters)",
+              "rel": "press",
+              "url": "https://www.al-monitor.com/originals/2026/12/us-working-new-round-russia-ukraine-peace-talks-january-kremlin-says"
+            },
+            {
+              "src": "The Moscow Times",
+              "rel": "press",
+              "url": "https://www.themoscowtimes.com/2026/12/30/trump-and-putin-discuss-ukraine-war-attack-on-cuba-in-latest-phone-call-a812644"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "text": "Échange de prisonniers : la Russie et l'Ukraine remettent chacune 350 militaires au poste frontière de Novaïa Gouta, entre le Bélarus et l'Ukraine. Le second volet, de même ampleur, est prévu le 31 décembre. Une étape supplémentaire, d'environ 500 prisonniers de chaque côté, est annoncée autour du 7 janvier par Davyd Arakhamia, chef du groupe parlementaire présidentiel ukrainien.",
+          "text_en": "Prisoner exchange: Russia and Ukraine each hand over 350 servicemen at the Novaya Guta crossing on the Belarus-Ukraine border. The second part, of the same size, is due on 31 December. An additional stage, of around 500 prisoners from each side, is announced for around 7 January by Davyd Arakhamia, leader of Ukraine's presidential parliamentary group.",
+          "src": "Meduza",
+          "rel": "press",
+          "url": "https://meduza.io/en/news/2026/12/30/russia-and-ukraine-swap-350-prisoners-each-at-the-belarusian-border-continuing-the-war-s-largest-exchange",
+          "srcs": [
+            {
+              "src": "Meduza",
+              "rel": "press",
+              "url": "https://meduza.io/en/news/2026/12/30/russia-and-ukraine-swap-350-prisoners-each-at-the-belarusian-border-continuing-the-war-s-largest-exchange"
+            },
+            {
+              "src": "Suspilne (en ukrainien)",
+              "src_en": "Suspilne (in Ukrainian)",
+              "rel": "press",
+              "url": "https://suspilne.media/1471803-ukraina-ta-rf-domovilis-pro-dodatkovij-etap-obminu-na-pocatku-sicna/"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "text": "Région de Koursk (Russie) : une attaque attribuée à l'Ukraine fait 18 morts, dont une enfant de 4 ans, et 40 blessés à Lgov, selon le gouverneur, Alexandre Khinchteïn. Un magasin d'alimentation et des locaux de la police sont touchés, et plusieurs policiers figurent parmi les morts. Kyiv n'avait pas commenté le 30 au soir. Le Kyiv Independent indique ne pas pouvoir vérifier ces affirmations.",
+          "text_en": "Kursk region (Russia): an attack attributed to Ukraine kills 18 people, including a 4-year-old girl, and injures 40 in Lgov, according to the governor, Alexander Khinshtein. A grocery store and police premises are hit, and several police officers are among the dead. Kyiv had not commented by the evening of the 30th. The Kyiv Independent says it cannot verify these claims.",
+          "src": "Kyiv Independent",
+          "rel": "claim",
+          "url": "https://kyivindependent.com/russian-governor-claims-ukrainian-attack-on-kursk-oblast-killed-18-injured-40/",
+          "srcs": [
+            {
+              "src": "Kyiv Independent",
+              "rel": "claim",
+              "url": "https://kyivindependent.com/russian-governor-claims-ukrainian-attack-on-kursk-oblast-killed-18-injured-40/"
+            },
+            {
+              "src": "Interfax (agence russe)",
+              "src_en": "Interfax (Russian agency)",
+              "rel": "claim",
+              "url": "https://www.interfax.ru/russia/1139879"
+            }
+          ],
+          "ll": [
+            35.26,
+            51.66
+          ],
+          "lieu": "Lgov (Russie)",
+          "lieu_en": "Lgov (Russia)"
+        },
+        {
+          "date": "2026-12-30",
+          "text": "Ukraine : la Russie lance 15 missiles balistiques, 40 missiles de croisière et 350 drones d'attaque entre la veille au soir et 11 h 30 (heure de Kyiv). 2 missiles balistiques, 38 missiles de croisière et 310 drones sont abattus ou neutralisés, selon l'armée de l'air. Le réseau électrique est visé : des coupures touchent 12 régions et les centrales nucléaires doivent réduire leur production, selon le ministère de l'Énergie.",
+          "text_en": "Ukraine: Russia launches 15 ballistic missiles, 40 cruise missiles and 350 attack drones between the previous evening and 11:30 (Kyiv time). 2 ballistic missiles, 38 cruise missiles and 310 drones are shot down or neutralised, according to the Air Force. The power grid is targeted: outages affect 12 regions and nuclear power plants have to reduce output, according to the Energy Ministry.",
+          "src": "LB.ua, d'après l'armée de l'air (en ukrainien)",
+          "src_en": "LB.ua, citing the Air Force (in Ukrainian)",
+          "rel": "press",
+          "url": "https://lb.ua/society/2026/12/30/792012_vechora_vivtorka_ppo_zbila_dvi.html",
+          "srcs": [
+            {
+              "src": "LB.ua, d'après l'armée de l'air (en ukrainien)",
+              "src_en": "LB.ua, citing the Air Force (in Ukrainian)",
+              "rel": "press",
+              "url": "https://lb.ua/society/2026/12/30/792012_vechora_vivtorka_ppo_zbila_dvi.html"
+            },
+            {
+              "src": "Radio Svoboda (en ukrainien)",
+              "src_en": "Radio Svoboda (in Ukrainian)",
+              "rel": "press",
+              "url": "https://www.radiosvoboda.org/a/news-povitriani-syly-ataka-rf/33930675.html"
+            },
+            {
+              "src": "Censor.net, d'après le ministère de l'Énergie",
+              "src_en": "Censor.net, citing the Energy Ministry",
+              "rel": "press",
+              "url": "https://censor.net/en/news/4041321/russia-launched-massive-attack-on-energy-sector-overnight-and-this-morning-situation-is-most"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "text": "Kryvyï Rih : la ville est entièrement privée d'électricité après les frappes de la nuit et 223 mineurs restent bloqués sous terre. Tous sont remontés à la surface dans la journée, annonce le chef de l'administration militaire de la ville, Oleksandr Vilkoul.",
+          "text_en": "Kryvyi Rih: the city loses all power after the overnight strikes and 223 miners are trapped underground. All are brought back to the surface during the day, the head of the city's military administration, Oleksandr Vilkul, announces.",
+          "src": "Gazeta.ua (en ukrainien)",
+          "src_en": "Gazeta.ua (in Ukrainian)",
+          "rel": "press",
+          "url": "https://gazeta.ua/articles/np/_usi-223-shahtari-na-poverhni-u-krivomu-rozi-zavershili-ryatuvalnu-operaciyu-pislya-blekautu/1265319",
+          "srcs": [
+            {
+              "src": "Gazeta.ua (en ukrainien)",
+              "src_en": "Gazeta.ua (in Ukrainian)",
+              "rel": "press",
+              "url": "https://gazeta.ua/articles/np/_usi-223-shahtari-na-poverhni-u-krivomu-rozi-zavershili-ryatuvalnu-operaciyu-pislya-blekautu/1265319"
+            },
+            {
+              "src": "Al Jazeera",
+              "rel": "press",
+              "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground"
+            }
+          ],
+          "ll": [
+            33.39,
+            47.91
+          ],
+          "lieu": "Kryvyï Rih",
+          "lieu_en": "Kryvyi Rih"
+        },
+        {
+          "date": "2026-12-30",
+          "text": "Région de Kherson : un homme de 67 ans est tué par un drone à Doudtchany vers 16 h 45. Vers 20 h 20, un drone frappe un appartement du centre de Kherson : une fillette de 12 jours est blessée très grièvement et deux femmes, dont sa mère, sont hospitalisées, selon le chef de l'administration militaire régionale, Oleksandr Prokoudine. Heures de Kyiv, avant la trêve.",
+          "text_en": "Kherson region: a 67-year-old man is killed by a drone in Dudchany at around 16:45. At around 20:20, a drone strikes a flat in central Kherson: a 12-day-old girl is critically injured and two women, including her mother, are taken to hospital, according to the head of the regional military administration, Oleksandr Prokudin. Kyiv times, before the truce.",
+          "src": "NV (en ukrainien)",
+          "src_en": "NV (in Ukrainian)",
+          "rel": "press",
+          "url": "https://nv.ua/ukr/ukraine/events/ataka-rf-na-hersonshchinu-u-seli-dudchani-vnaslidok-udaru-drona-zaginuv-cholovik-shche-odin-poraneniy-50672209.html",
+          "srcs": [
+            {
+              "src": "NV (en ukrainien)",
+              "src_en": "NV (in Ukrainian)",
+              "rel": "press",
+              "url": "https://nv.ua/ukr/ukraine/events/ataka-rf-na-hersonshchinu-u-seli-dudchani-vnaslidok-udaru-drona-zaginuv-cholovik-shche-odin-poraneniy-50672209.html"
+            },
+            {
+              "src": "Censor.net (en ukrainien)",
+              "src_en": "Censor.net (in Ukrainian)",
+              "rel": "press",
+              "url": "https://censor.net/ua/news/4041488/rosiiskyi-dron-vluchyv-u-kvartyru-v-khersoni-poraneno-12-denne-nemovlia-ta-dvokh-doroslykh"
+            }
+          ],
+          "ll": [
+            32.62,
+            46.64
+          ],
+          "lieu": "Kherson",
+          "lieu_en": "Kherson"
+        },
         {
           "date": "2026-12-30",
           "text": "Kyiv : la Russie frappe la capitale avec des missiles balistiques dans la nuit, quelques heures avant la trêve du Nouvel An. Quatre personnes sont blessées, dont une adolescente de 14 ans, selon le maire, Vitali Klitschko. Un établissement social est touché dans le district Dniprovskyi et des débris tombent sur des garages dans celui de Darnytskyi. Bilan provisoire.",
@@ -4726,15 +4928,15 @@ window.KRISEIS = {
       "title": "Sortie des énergies russes",
       "status": "actif",
       "since": "2025-12-02",
-      "updated": "2026-12-28",
+      "updated": "2026-12-30",
       "change": [
+        "Méthaniers de Yamal (30/12) : quatre navires sur 29 transportaient du GNL le 29 décembre, selon l'ONG Urgewald ; Novatek affirme avoir d'autres clients.",
+        "GNL : l'interdiction européenne des contrats à long terme s'applique le 1er janvier 2027.",
         "Slovaquie (28/12) : reçu par Vladimir Poutine à Moscou, Robert Fico critique la fin des importations d'énergie russe décidée par l'UE, que son pays conteste en justice.",
         "GNL russe (28/12) : Moscou annonce le rediriger vers d'autres pays à partir de 2027 ; la part russe dans les importations de gaz de l'Europe passerait de 13 % à environ 6 %, selon les calculs de Reuters.",
         "GNL américain (24/12) : Washington prévoit d'en vendre pour 45 milliards de dollars à l'Europe en 13 ans, selon le Financial Times ; annonce officielle attendue.",
-        "GNL : l'interdiction des contrats à long terme s'applique le 1er janvier 2027 ; ces achats restent légaux d'ici là, rappelle la Commission (17/12).",
         "Importations : + 84 % de GNL russe dans l'UE en novembre sur un mois, selon le CREA.",
-        "Pétrole (16/12) : le commissaire Dan Jørgensen maintient l'objectif de sortie d'ici à la fin de 2027 ; la proposition législative n'a pas de date.",
-        "Hongrie (03/12) : elle vise novembre 2027 pour s'approvisionner en gaz sans la Russie, sans date pour le pétrole."
+        "Pétrole (16/12) : le commissaire Dan Jørgensen maintient l'objectif de sortie d'ici à la fin de 2027 ; la proposition législative n'a pas de date."
       ],
       "watch": [
         "1er janvier 2027 : interdiction du GNL russe sous contrat à long terme",
@@ -4744,6 +4946,26 @@ window.KRISEIS = {
         "Second rapport de l'ACER, attendu le 1er juillet 2027"
       ],
       "events": [
+        {
+          "date": "2026-12-30",
+          "text": "GNL russe : à deux jours de l'interdiction européenne, presque tous les 29 méthaniers qui desservent l'usine de Yamal sont vides ; seuls quatre transportaient du GNL le 29 décembre, selon l'ONG Urgewald, d'après des données de suivi de Kpler. Plusieurs navires sont regroupés au nord de la Norvège et en mer de Barents. L'exploitant, Novatek, affirme avoir d'autres clients.",
+          "text_en": "Russian LNG: two days before the EU ban, almost all of the 29 carriers serving the Yamal plant are empty; only four were carrying LNG on 29 December, according to the NGO Urgewald, based on Kpler tracking data. Several ships are clustered off northern Norway and in the Barents Sea. The operator, Novatek, says it has other customers.",
+          "src": "Kyiv Independent",
+          "rel": "press",
+          "url": "https://kyivindependent.com/russias-arctic-lng-fleet-is-empty-with-nowhere-to-go-days-before-eu-ban",
+          "srcs": [
+            {
+              "src": "Kyiv Independent",
+              "rel": "press",
+              "url": "https://kyivindependent.com/russias-arctic-lng-fleet-is-empty-with-nowhere-to-go-days-before-eu-ban"
+            },
+            {
+              "src": "EUobserver",
+              "rel": "press",
+              "url": "https://euobserver.com/262034/russian-lng-tankers-gather-off-norway-as-eu-sanctions-threaten-moscowa-arctic-gas-trade"
+            }
+          ]
+        },
         {
           "date": "2026-12-28",
           "text": "Le Premier ministre slovaque, Robert Fico, rencontre Vladimir Poutine à Moscou et critique les décisions de l'UE sur la fin des importations d'énergie russe, que la Slovaquie conteste en justice. Il reconnaît toutefois que son pays doit s'y conformer. L'opposition slovaque dénonce un déplacement sans mandat du gouvernement.",
@@ -4919,13 +5141,13 @@ window.KRISEIS = {
       ],
       "title_en": "Phasing out Russian energy",
       "change_en": [
+        "Yamal carriers (30/12): four of 29 ships were carrying LNG on 29 December, according to the NGO Urgewald; Novatek says it has other customers.",
+        "LNG: the EU ban on long-term contracts applies from 1 January 2027.",
         "Slovakia (28/12): received by Vladimir Putin in Moscow, Robert Fico criticises the EU's decision to end Russian energy imports, which his country is challenging in court.",
         "Russian LNG (28/12): Moscow says it will redirect it to other countries from 2027; Russia's share of Europe's gas imports would fall from 13% to about 6%, according to Reuters calculations.",
         "US LNG (24/12): Washington plans to sell $45 billion of it to Europe over 13 years, according to the Financial Times; official announcement pending.",
-        "LNG: the ban on long-term contracts applies from 1 January 2027; such purchases remain legal until then, the Commission recalls (17/12).",
         "Imports: Russian LNG into the EU up 84% month on month in November, according to CREA.",
-        "Oil (16/12): Commissioner Dan Jørgensen restates the goal of a phase-out by the end of 2027; the legislative proposal has no date.",
-        "Hungary (03/12): it aims to secure gas supplies without Russia by November 2027, with no date for oil."
+        "Oil (16/12): Commissioner Dan Jørgensen restates the goal of a phase-out by the end of 2027; the legislative proposal has no date."
       ],
       "watch_en": [
         "1 January 2027: ban on Russian LNG under long-term contracts",
@@ -5915,22 +6137,22 @@ window.KRISEIS = {
       "title_en": "Hybrid threats against Europe",
       "status": "actif",
       "since": "2026-12-11",
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "change": [
+        "Allemagne (30/12) : le parquet fédéral reprend l'enquête sur le projet d'incendie contre un fabricant de composants de drones ; il soupçonne une commande d'organes de l'État russe.",
+        "Moldavie (30/12) : un drone à réaction traverse l'espace aérien pendant une minute, dans le sud du pays ; origine non précisée.",
         "Missile en Finlande (29/12) : lors d'une rencontre à Nuijamaa, les gardes-frontières russes reconnaissent un franchissement illégal de la frontière et présentent des excuses ; nouvelle réunion dans la première quinzaine de janvier.",
-        "Finlande (29/12) : achat de radars antidrones pour 80 millions d'euros.",
         "Finlande (28/12) : Vladimir Poutine reconnaît que le missile Kh-101 abattu le 23 était russe et invoque une défaillance technique ; il admet aussi qu'un An-124 est entré « trois minutes » dans l'espace aérien finlandais. Helsinki décidera d'autres mesures avec ses alliés.",
         "Îles Féroé (28/12) : les deux pétroliers de la flotte fantôme russe repérés près du câble sous-marin Shefa-2 quittent la zone, selon le Shetland Times ; ils sont restés à au moins 20 milles nautiques (37 km) du câble, selon son exploitant ; aucun dégât signalé, intention non établie.",
-        "Moldavie (27/12) : un drone de type Geran, soupçonné d'être russe, s'écrase et explose dans un champ près de Mihăileni, à environ 250 mètres d'une habitation ; aucun blessé signalé. Quatre survols non autorisés recensés en 24 heures.",
         "Pologne (27/12) : le drone tombé la veille près de Hrubieszów portait une charge explosive, selon le parquet de Lublin ; il s'agit très probablement d'un Geran-5 russe. Vladimir Poutine nie toute entrée d'un drone russe en Pologne (28/12).",
         "Explosions de Barič, Serbie (22/12) : selon le New York Times, qui cite des responsables occidentaux, des drones armés les auraient provoquées sur ordre de Moscou, qui dément ; éléments préliminaires, non vérifiés. Bilan : 20 morts."
       ],
       "change_en": [
+        "Germany (30/12): the Federal Prosecutor takes over the investigation into the planned arson attack on a maker of drone components; it suspects the order came from Russian state bodies.",
+        "Moldova (30/12): a jet-powered drone crosses the airspace for one minute in the south of the country; origin not specified.",
         "Missile in Finland (29/12): at a meeting in Nuijamaa, Russian border guards acknowledge an unlawful border crossing and apologise; another meeting in the first half of January.",
-        "Finland (29/12): purchase of counter-drone radars for €80 million.",
         "Finland (28/12): Vladimir Putin acknowledges that the Kh-101 missile shot down on the 23rd was Russian and cites a technical malfunction; he also admits that an An-124 entered Finnish airspace for \"three minutes\". Helsinki will decide on further measures with its allies.",
         "Faroe Islands (28/12): the two Russian shadow-fleet tankers spotted near the Shefa-2 undersea cable leave the area, according to the Shetland Times; they stayed at least 20 nautical miles (37 km) from the cable, according to its operator; no damage reported, intent not established.",
-        "Moldova (27/12): a Geran-type drone, suspected to be Russian, crashes and explodes in a field near Mihăileni, about 250 metres from a home; no injuries reported. Four unauthorised overflights recorded in 24 hours.",
         "Poland (27/12): the drone that fell near Hrubieszów the previous day carried a warhead, according to Lublin prosecutors; it is most likely a Russian Geran-5. Vladimir Putin denies that any Russian drone entered Poland (28/12).",
         "Barič explosions, Serbia (22/12): according to the New York Times, citing Western officials, armed drones apparently caused them on the orders of Moscow, which denies it; preliminary, unverified evidence. Death toll: 20."
       ],
@@ -5938,7 +6160,7 @@ window.KRISEIS = {
         "Finlande : mesures annoncées avec l'UE et l'OTAN, nouvelle réunion des gardes-frontières finlandais et russes dans la première quinzaine de janvier, conclusions des enquêtes (missile, avion au large de Porvoo)",
         "Îles Féroé : position des pétroliers Listiga et Prisma et état du câble Shefa-2",
         "Pologne : confirmation du modèle et de l'explosif du drone tombé près de Hrubieszów le 26 décembre",
-        "Allemagne : commanditaires du projet d'incendie déjoué dans le sud du pays de Bade",
+        "Allemagne : suites de l'enquête du parquet fédéral sur le projet d'incendie dans le sud du pays de Bade, et réaction de Moscou",
         "Serbie : conclusions de l'enquête sur les explosions de Barič (12 décembre) et position officielle de Belgrade sur la piste du GRU",
         "Enquête polonaise sur la cyberattaque contre Orlen (17 décembre) : attribution officielle ou non",
         "Suites judiciaires de l'affaire danoise (deux personnes inculpées de tentative de meurtre et d'aide à un service de renseignement étranger)",
@@ -5949,7 +6171,7 @@ window.KRISEIS = {
         "Finland: measures announced with the EU and NATO, new meeting of Finnish and Russian border guards in the first half of January, findings of the investigations (missile, aircraft off Porvoo)",
         "Faroe Islands: position of the tankers Listiga and Prisma and condition of the Shefa-2 cable",
         "Poland: confirmation of the model and explosive of the drone that fell near Hrubieszów on 26 December",
-        "Germany: who ordered the foiled arson attack in southern Baden",
+        "Germany: follow-up to the Federal Prosecutor's investigation into the planned arson attack in southern Baden, and Moscow's reaction",
         "Serbia: findings of the investigation into the Barič explosions (12 December) and Belgrade's official position on the GRU lead",
         "Polish investigation into the cyberattack on Orlen (17 December): official attribution or not",
         "Judicial follow-up to the Danish case (two people charged with attempted murder and assisting a foreign intelligence service)",
@@ -6010,6 +6232,63 @@ window.KRISEIS = {
         ]
       },
       "events": [
+        {
+          "date": "2026-12-30",
+          "text": "Allemagne : le parquet fédéral annonce avoir repris, le 29 décembre, l'enquête sur le projet d'incendie contre une entreprise du sud du pays de Bade. Il soupçonne deux Lettons, arrêtés le 20 décembre, d'avoir été chargés de l'attaque par un intermédiaire, pour le compte d'organes de l'État russe. L'entreprise fabrique des composants de drones pour des systèmes utilisés par l'armée allemande, d'autres pays de l'OTAN et l'Ukraine. Les suspects sont présumés innocents.",
+          "text_en": "Germany: the Federal Prosecutor's Office announces that on 29 December it took over the investigation into the planned arson attack on a company in southern Baden. It suspects two Latvians, arrested on 20 December, of having been tasked with the attack by an intermediary on behalf of Russian state bodies. The company makes drone components for systems used by the German armed forces, other NATO countries and Ukraine. The suspects are presumed innocent.",
+          "src": "Parquet fédéral allemand (GBA, en allemand)",
+          "src_en": "German Federal Prosecutor (GBA, in German)",
+          "rel": "off",
+          "url": "https://www.presseportal.de/blaulicht/pm/14981/6418221",
+          "srcs": [
+            {
+              "src": "Parquet fédéral allemand (GBA, en allemand)",
+              "src_en": "German Federal Prosecutor (GBA, in German)",
+              "rel": "off",
+              "url": "https://www.presseportal.de/blaulicht/pm/14981/6418221"
+            },
+            {
+              "src": "Stuttgarter Nachrichten (dpa, en allemand)",
+              "src_en": "Stuttgarter Nachrichten (dpa, in German)",
+              "rel": "press",
+              "url": "https://www.stuttgarter-nachrichten.de/baden-wuerttemberg/kriminalitaet-anschlagsplan-in-suedbaden-bundesanwaltschaft-ermittelt-79906522.html"
+            }
+          ],
+          "ll": [
+            7.85,
+            47.99
+          ],
+          "lieu": "Breisgau-Hochschwarzwald (Allemagne)",
+          "lieu_en": "Breisgau-Hochschwarzwald (Germany)"
+        },
+        {
+          "date": "2026-12-30",
+          "text": "Moldavie : un drone à réaction traverse sans autorisation l'espace aérien pendant une minute, à 12 h 11 (heure locale), près d'Etulia, dans le sud du pays, puis repart vers l'Ukraine, annonce le ministère de la Défense. L'incident survient pendant une attaque russe massive contre l'Ukraine ; l'origine du drone n'est pas précisée.",
+          "text_en": "Moldova: a jet-powered drone crosses the airspace without authorisation for one minute, at 12:11 (local time), near Etulia in the south of the country, then leaves towards Ukraine, the Defence Ministry announces. The incident occurs during a massive Russian attack on Ukraine; the drone's origin is not specified.",
+          "src": "NewsMaker (en roumain)",
+          "src_en": "NewsMaker (in Romanian)",
+          "rel": "press",
+          "url": "https://newsmaker.md/ro/o-drona-cu-propulsie-reactiva-a-survolat-spatiul-aerian-al-r-moldova-timp-de-1-minut-pe-30-decembrie",
+          "srcs": [
+            {
+              "src": "NewsMaker (en roumain)",
+              "src_en": "NewsMaker (in Romanian)",
+              "rel": "press",
+              "url": "https://newsmaker.md/ro/o-drona-cu-propulsie-reactiva-a-survolat-spatiul-aerian-al-r-moldova-timp-de-1-minut-pe-30-decembrie"
+            },
+            {
+              "src": "Moldova Live",
+              "rel": "press",
+              "url": "https://moldovalive.md/jet-powered-drone-illegally-enters-moldovan-airspace/"
+            }
+          ],
+          "ll": [
+            28.45,
+            45.53
+          ],
+          "lieu": "Etulia (Moldavie)",
+          "lieu_en": "Etulia (Moldova)"
+        },
         {
           "date": "2026-12-29",
           "text": "Finlande : des représentants des gardes-frontières finlandais et russes se rencontrent à Nuijamaa. Ils conviennent que l'entrée du missile, le 23 décembre, constitue un franchissement illégal de la frontière. La partie russe reconnaît un Kh-101, présente ses excuses et invoque une défaillance technique ; elle affirme avoir tenté de le détruire avant la frontière et avoir prévenu les autorités finlandaises. Une nouvelle réunion est prévue dans la première quinzaine de janvier.",
