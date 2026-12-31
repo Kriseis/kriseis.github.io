@@ -97,14 +97,14 @@ window.KRISEIS = {
         "type": "dip",
         "d": "2026-12-30",
         "d2": "2026-12-31",
-        "t": "Prisonniers : la Russie et l'Ukraine échangent 350 militaires de chaque côté à la frontière bélarusse. Le second volet, de même ampleur, est engagé le 31 : deux avions de prisonniers ukrainiens se sont posés à Gomel.",
-        "t_en": "Prisoners: Russia and Ukraine exchange 350 servicemen from each side at the Belarusian border. The second part, of the same size, is under way on the 31st: two planes carrying Ukrainian prisoners have landed in Gomel.",
+        "t": "Prisonniers : la Russie et l'Ukraine échangent 350 militaires de chaque côté le 30 décembre, à la frontière bélarusse. Le 31, 350 autres militaires ukrainiens rentrent de captivité, annonce Volodymyr Zelensky.",
+        "t_en": "Prisoners: Russia and Ukraine exchange 350 servicemen from each side on 30 December, at the Belarusian border. On the 31st, another 350 Ukrainian servicemen return from captivity, Volodymyr Zelensky announces.",
         "srcs": [
           {
-            "src": "BelTA (en russe)",
-            "src_en": "BelTA (in Russian)",
+            "src": "LIGA.net (en ukrainien)",
+            "src_en": "LIGA.net (in Ukrainian)",
             "rel": "press",
-            "url": "https://belta.by/politics/view/ukrainskih-voennoplennyh-na-dvuh-il-76-dostavili-v-gomelskij-aeroport-dlja-dalnejshego-obmena-817924-2026/"
+            "url": "https://news.liga.net/ua/war/news/chetvertyi-etap-velykoho-obminu-z-polonu-povernulysia-shche-350-zakhysnykiv"
           },
           {
             "src": "Meduza",
@@ -1113,7 +1113,7 @@ window.KRISEIS = {
       "since": "2026-12-16",
       "updated": "2026-12-31",
       "change": [
-        "Prisonniers (31/12) : deux avions de prisonniers ukrainiens arrivés à Gomel pour le second volet, après 350 militaires échangés de chaque côté le 30 ; puis environ 500 de chaque côté autour du 7 janvier, selon Kyiv.",
+        "Prisonniers (31/12) : 350 militaires ukrainiens rentrés, selon Volodymyr Zelensky, après 350 échangés de chaque côté le 30 ; puis environ 500 de chaque côté autour du 7 janvier, selon Kyiv.",
         "Trêve du Nouvel An (30/12) : en vigueur depuis 22 h 01 (heure de Bruxelles), pour 48 heures ; l'Ukraine dit la respecter et prévient qu'elle répondra à toute violation.",
         "Pourparlers (30/12) : après un appel entre Vladimir Poutine et Donald Trump, le Kremlin évoque de nouvelles discussions à Abou Dhabi dès janvier ; aucune date fixée.",
         "Frappe massive sur l'énergie (30/12) : 55 missiles et 350 drones russes, selon l'armée de l'air ; coupures dans 12 régions et production nucléaire réduite. Situation en amélioration à Kyiv et à Kharkiv le 31.",
@@ -1122,7 +1122,7 @@ window.KRISEIS = {
         "Italie (29/12) : le gouvernement prolonge jusqu'au 31 décembre 2027 le cadre de l'aide militaire. Matteo Salvini affirme avoir obtenu qu'aucune nouvelle arme ne soit envoyée d'ici la fin de la législature ; aucune confirmation officielle trouvée."
       ],
       "change_en": [
-        "Prisoners (31/12): two planes of Ukrainian prisoners have arrived in Gomel for the second part, after 350 servicemen were exchanged from each side on the 30th; then around 500 from each side around 7 January, according to Kyiv.",
+        "Prisoners (31/12): 350 Ukrainian servicemen returned, according to Volodymyr Zelensky, after 350 were exchanged from each side on the 30th; then around 500 from each side around 7 January, according to Kyiv.",
         "New Year truce (30/12): in force since 22:01 (Brussels time), for 48 hours; Ukraine says it is observing it and warns it will respond to any violation.",
         "Talks (30/12): after a call between Vladimir Putin and Donald Trump, the Kremlin raises the prospect of new discussions in Abu Dhabi as early as January; no date set.",
         "Massive strike on energy (30/12): 55 Russian missiles and 350 drones, according to the Air Force; outages in 12 regions and reduced nuclear output. Situation improving in Kyiv and Kharkiv on the 31st.",
@@ -1134,7 +1134,7 @@ window.KRISEIS = {
         "Usine aéronautique de Smolensk : étendue des dégâts de la frappe confirmée par Kyiv (nuit du 27 au 28 décembre)",
         "Réseau électrique ukrainien : retour à la normale après la frappe du 30 décembre",
         "Kaliningrad : redéploiement effectif ou non de troupes russes (projet d'armée de plus de 40 000 hommes selon Kiev)",
-        "Échanges de prisonniers : second volet le 31 décembre (350 de chaque côté), puis environ 500 de chaque côté autour du 7 janvier",
+        "Échanges de prisonniers : nouvelle étape, environ 500 de chaque côté autour du 7 janvier",
         "Respect de la trêve en cours (jusqu'au 1er janvier, 22 h 01, heure de Bruxelles), puis de celle du 5 au 7 janvier, y compris en mer Noire",
         "Garanties de sécurité américaines : suites de la condition posée par Jared Kushner (cadre entre l'Europe et la Russie)",
         "Premier tir de l'intercepteur Freyja (fin 2026 ou début 2027, selon l'Élysée)",
@@ -1146,7 +1146,7 @@ window.KRISEIS = {
         "Smolensk aviation plant: extent of the damage from the strike confirmed by Kyiv (night of 27 to 28 December)",
         "Ukrainian power grid: return to normal after the strike of 30 December",
         "Kaliningrad: whether Russian troops are actually redeployed (planned army of over 40,000 according to Kyiv)",
-        "Prisoner exchanges: second part on 31 December (350 from each side), then around 500 from each side around 7 January",
+        "Prisoner exchanges: next stage, around 500 from each side around 7 January",
         "Compliance with the current truce (until 1 January, 22:01, Brussels time), then with that of 5 to 7 January, including in the Black Sea",
         "US security guarantees: follow-up to the condition set by Jared Kushner (framework between Europe and Russia)",
         "First firing of the Freyja interceptor (late 2026 or early 2027, according to the Élysée)",
@@ -1157,13 +1157,19 @@ window.KRISEIS = {
       "events": [
         {
           "date": "2026-12-31",
-          "text": "Échange de prisonniers, second jour : deux avions Il-76 transportant des militaires ukrainiens se posent au matin à Gomel, au Bélarus. Des bus doivent les conduire au poste frontière de Novaïa Gouta, où se fait la remise. 350 militaires de chaque côté sont prévus ; l'échange n'était pas encore confirmé à 7 h 20 (heure de Bruxelles).",
-          "text_en": "Prisoner exchange, second day: two Il-76 aircraft carrying Ukrainian servicemen land in the morning in Gomel, Belarus. Buses are to take them to the Novaya Guta border crossing, where the handover takes place. 350 servicemen from each side are due; the exchange had not yet been confirmed at 07:20 (Brussels time).",
-          "src": "BelTA (agence d'État bélarusse, en russe)",
-          "src_en": "BelTA (Belarusian state agency, in Russian)",
+          "text": "Échange de prisonniers, second jour : 350 militaires ukrainiens rentrent de captivité, annonce Volodymyr Zelensky. Deux avions les avaient conduits au matin à Gomel, au Bélarus. La formule prévue était de 350 de chaque côté ; le nombre de militaires remis à la Russie n'est pas donné par les sources consultées.",
+          "text_en": "Prisoner exchange, second day: 350 Ukrainian servicemen return from captivity, Volodymyr Zelensky announces. Two planes had taken them to Gomel, Belarus, in the morning. The planned formula was 350 from each side; the number of servicemen handed over to Russia is not given by the sources consulted.",
+          "src": "LIGA.net (en ukrainien)",
+          "src_en": "LIGA.net (in Ukrainian)",
           "rel": "press",
-          "url": "https://belta.by/politics/view/ukrainskih-voennoplennyh-na-dvuh-il-76-dostavili-v-gomelskij-aeroport-dlja-dalnejshego-obmena-817924-2026/",
+          "url": "https://news.liga.net/ua/war/news/chetvertyi-etap-velykoho-obminu-z-polonu-povernulysia-shche-350-zakhysnykiv",
           "srcs": [
+            {
+              "src": "LIGA.net (en ukrainien)",
+              "src_en": "LIGA.net (in Ukrainian)",
+              "rel": "press",
+              "url": "https://news.liga.net/ua/war/news/chetvertyi-etap-velykoho-obminu-z-polonu-povernulysia-shche-350-zakhysnykiv"
+            },
             {
               "src": "BelTA (agence d'État bélarusse, en russe)",
               "src_en": "BelTA (Belarusian state agency, in Russian)",
