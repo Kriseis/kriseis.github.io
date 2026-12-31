@@ -96,9 +96,16 @@ window.KRISEIS = {
       {
         "type": "dip",
         "d": "2026-12-30",
-        "t": "Prisonniers : la Russie et l'Ukraine échangent 350 militaires de chaque côté à la frontière bélarusse ; un second volet de même ampleur est prévu le 31 décembre.",
-        "t_en": "Prisoners: Russia and Ukraine exchange 350 servicemen from each side at the Belarusian border; a second part of the same size is due on 31 December.",
+        "d2": "2026-12-31",
+        "t": "Prisonniers : la Russie et l'Ukraine échangent 350 militaires de chaque côté à la frontière bélarusse. Le second volet, de même ampleur, est engagé le 31 : deux avions de prisonniers ukrainiens se sont posés à Gomel.",
+        "t_en": "Prisoners: Russia and Ukraine exchange 350 servicemen from each side at the Belarusian border. The second part, of the same size, is under way on the 31st: two planes carrying Ukrainian prisoners have landed in Gomel.",
         "srcs": [
+          {
+            "src": "BelTA (en russe)",
+            "src_en": "BelTA (in Russian)",
+            "rel": "press",
+            "url": "https://belta.by/politics/view/ukrainskih-voennoplennyh-na-dvuh-il-76-dostavili-v-gomelskij-aeroport-dlja-dalnejshego-obmena-817924-2026/"
+          },
           {
             "src": "Meduza",
             "rel": "press",
@@ -1106,18 +1113,18 @@ window.KRISEIS = {
       "since": "2026-12-16",
       "updated": "2026-12-31",
       "change": [
+        "Prisonniers (31/12) : deux avions de prisonniers ukrainiens arrivés à Gomel pour le second volet, après 350 militaires échangés de chaque côté le 30 ; puis environ 500 de chaque côté autour du 7 janvier, selon Kyiv.",
         "Trêve du Nouvel An (30/12) : en vigueur depuis 22 h 01 (heure de Bruxelles), pour 48 heures ; l'Ukraine dit la respecter et prévient qu'elle répondra à toute violation.",
         "Pourparlers (30/12) : après un appel entre Vladimir Poutine et Donald Trump, le Kremlin évoque de nouvelles discussions à Abou Dhabi dès janvier ; aucune date fixée.",
-        "Prisonniers (30/12) : 350 militaires échangés de chaque côté à la frontière bélarusse ; second volet prévu le 31, puis environ 500 de chaque côté autour du 7 janvier, selon Kyiv.",
         "Frappe massive sur l'énergie (30/12) : 55 missiles et 350 drones russes, selon l'armée de l'air ; coupures dans 12 régions et production nucléaire réduite. Situation en amélioration à Kyiv et à Kharkiv le 31.",
         "Lgov, région russe de Koursk (30/12) : 18 morts et 40 blessés dans une attaque attribuée à l'Ukraine, selon le gouverneur ; affirmation non vérifiée, sans commentaire de Kyiv le 30 au soir.",
         "Kyiv et sa région (30/12) : un mort à Boryspil et quatre blessés dans la capitale, selon les autorités locales ; bilan provisoire.",
         "Italie (29/12) : le gouvernement prolonge jusqu'au 31 décembre 2027 le cadre de l'aide militaire. Matteo Salvini affirme avoir obtenu qu'aucune nouvelle arme ne soit envoyée d'ici la fin de la législature ; aucune confirmation officielle trouvée."
       ],
       "change_en": [
+        "Prisoners (31/12): two planes of Ukrainian prisoners have arrived in Gomel for the second part, after 350 servicemen were exchanged from each side on the 30th; then around 500 from each side around 7 January, according to Kyiv.",
         "New Year truce (30/12): in force since 22:01 (Brussels time), for 48 hours; Ukraine says it is observing it and warns it will respond to any violation.",
         "Talks (30/12): after a call between Vladimir Putin and Donald Trump, the Kremlin raises the prospect of new discussions in Abu Dhabi as early as January; no date set.",
-        "Prisoners (30/12): 350 servicemen exchanged from each side at the Belarusian border; second part due on the 31st, then around 500 from each side around 7 January, according to Kyiv.",
         "Massive strike on energy (30/12): 55 Russian missiles and 350 drones, according to the Air Force; outages in 12 regions and reduced nuclear output. Situation improving in Kyiv and Kharkiv on the 31st.",
         "Lgov, Russia's Kursk region (30/12): 18 dead and 40 injured in an attack attributed to Ukraine, according to the governor; unverified claim, with no comment from Kyiv by the evening of the 30th.",
         "Kyiv and its region (30/12): one dead in Boryspil and four injured in the capital, according to local authorities; provisional toll.",
@@ -1148,6 +1155,81 @@ window.KRISEIS = {
         "Lgov (Kursk region): Kyiv's reaction and independent verification of the toll"
       ],
       "events": [
+        {
+          "date": "2026-12-31",
+          "text": "Échange de prisonniers, second jour : deux avions Il-76 transportant des militaires ukrainiens se posent au matin à Gomel, au Bélarus. Des bus doivent les conduire au poste frontière de Novaïa Gouta, où se fait la remise. 350 militaires de chaque côté sont prévus ; l'échange n'était pas encore confirmé à 7 h 20 (heure de Bruxelles).",
+          "text_en": "Prisoner exchange, second day: two Il-76 aircraft carrying Ukrainian servicemen land in the morning in Gomel, Belarus. Buses are to take them to the Novaya Guta border crossing, where the handover takes place. 350 servicemen from each side are due; the exchange had not yet been confirmed at 07:20 (Brussels time).",
+          "src": "BelTA (agence d'État bélarusse, en russe)",
+          "src_en": "BelTA (Belarusian state agency, in Russian)",
+          "rel": "press",
+          "url": "https://belta.by/politics/view/ukrainskih-voennoplennyh-na-dvuh-il-76-dostavili-v-gomelskij-aeroport-dlja-dalnejshego-obmena-817924-2026/",
+          "srcs": [
+            {
+              "src": "BelTA (agence d'État bélarusse, en russe)",
+              "src_en": "BelTA (Belarusian state agency, in Russian)",
+              "rel": "press",
+              "url": "https://belta.by/politics/view/ukrainskih-voennoplennyh-na-dvuh-il-76-dostavili-v-gomelskij-aeroport-dlja-dalnejshego-obmena-817924-2026/"
+            },
+            {
+              "src": "24 Kanal (en ukrainien)",
+              "src_en": "24 Kanal (in Ukrainian)",
+              "rel": "press",
+              "url": "https://24tv.ua/do-gomelya-pribuv-litak-dlya-drugogo-dnya-velikogo-obminu-polonenimi_n3236355"
+            }
+          ],
+          "ll": [
+            30.98,
+            52.43
+          ],
+          "lieu": "Gomel (Bélarus)",
+          "lieu_en": "Gomel (Belarus)"
+        },
+        {
+          "date": "2026-12-31",
+          "text": "Trêve du Nouvel An : l'émissaire américain Jared Kushner écrit sur X, vers 1 h 15 (heure de Bruxelles), que la trêve est en vigueur et que l'objectif est de rendre cette paix permanente.",
+          "text_en": "New Year truce: US envoy Jared Kushner writes on X, at around 01:15 (Brussels time), that the truce is in force and that the goal is to make this peace permanent.",
+          "src": "UNN (en anglais)",
+          "src_en": "UNN",
+          "rel": "press",
+          "url": "https://unn.ua/en/news/our-goal-is-to-make-this-peace-permanent-the-us-is-monitoring-the-new-years-ceasefire-between-ukraine-and-the-russian-federation",
+          "srcs": [
+            {
+              "src": "UNN (en anglais)",
+              "src_en": "UNN",
+              "rel": "press",
+              "url": "https://unn.ua/en/news/our-goal-is-to-make-this-peace-permanent-the-us-is-monitoring-the-new-years-ceasefire-between-ukraine-and-the-russian-federation"
+            },
+            {
+              "src": "Interfax (agence russe)",
+              "src_en": "Interfax (Russian agency)",
+              "rel": "press",
+              "url": "https://www.interfax.ru/world/1139905"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-31",
+          "text": "Allemagne : dans son allocution du Nouvel An, dont le texte est diffusé à l'avance, le chancelier Friedrich Merz réaffirme le soutien de son pays à l'Ukraine face à l'agression russe. Il estime que ce soutien sert aussi la sécurité de l'Allemagne et de l'Europe. L'allocution est diffusée le 31 décembre au soir.",
+          "text_en": "Germany: in his New Year address, whose text was released in advance, Chancellor Friedrich Merz reaffirms his country's support for Ukraine against Russian aggression. He says this support also serves the security of Germany and Europe. The address is broadcast on the evening of 31 December.",
+          "src": "ZDF (en allemand)",
+          "src_en": "ZDF (in German)",
+          "rel": "press",
+          "url": "https://zdfheute.de/politik/deutschland/friedrich-merz-bundeskanzler-neujahrsansprache-fuer-2027-100.html",
+          "srcs": [
+            {
+              "src": "ZDF (en allemand)",
+              "src_en": "ZDF (in German)",
+              "rel": "press",
+              "url": "https://zdfheute.de/politik/deutschland/friedrich-merz-bundeskanzler-neujahrsansprache-fuer-2027-100.html"
+            },
+            {
+              "src": "t-online (dpa, en allemand)",
+              "src_en": "t-online (dpa, in German)",
+              "rel": "press",
+              "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101598066/merz-in-neujahrsansprache-keine-spaltung-zulassen-.html"
+            }
+          ]
+        },
         {
           "date": "2026-12-31",
           "text": "Ukraine : l'alimentation électrique s'améliore après l'attaque de la veille. Les coupures d'urgence sont levées à Kyiv, à Kharkiv et dans leurs régions, où s'appliquent de nouveau des coupures programmées, selon les distributeurs DTEK et Kharkivoblenergo. À Dnipro, des coupures de stabilisation sont maintenues. Le réseau reste dans une situation difficile.",
