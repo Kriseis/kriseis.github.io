@@ -380,10 +380,11 @@
 <main class="wrap">
   <section id="v-dossiers">
     <aside class="voeux" id="voeux" aria-label="Vœux 2027">
-      <a href="voeux-2027/"><img src="visuels/voeux-2027.png" width="1600" height="900" alt="Bonne année 2027. Place aux faits. Pour s'entendre sur les sujets capitaux, partageons d'abord les faits. Mieux s'informer, c'est mieux comprendre."></a>
+      <a data-lang="fr" href="voeux-2027/"><img src="visuels/voeux-2027.png" width="1600" height="900" alt="Bonne année 2027. Place aux faits. Pour s'entendre sur les sujets capitaux, partageons d'abord les faits. Mieux s'informer, c'est mieux comprendre."></a>
+      <a data-lang="en" href="voeux-2027/en/"><img loading="lazy" src="visuels/voeux-2027-en.png" width="1600" height="900" alt="Happy New Year 2027. Make way for facts. To agree on what matters most, let's first share the facts. Better information, better understanding."></a>
       <div>
       <p data-lang="fr"><strong>Bonne année 2027</strong>En 2027, Kriseis continuera de recenser les faits, datés et sourcés, face aux fausses informations.</p>
-      <p data-lang="en"><strong>Happy New Year 2027</strong>Make way for facts. To find common ground on what matters most, let us first share the facts. In 2027, Kriseis will keep recording them, dated and sourced, in the face of false information.</p>
+      <p data-lang="en"><strong>Happy New Year 2027</strong>In 2027, Kriseis will keep recording the facts, dated and sourced, in the face of false information.</p>
       <div id="v-partage"></div>
       </div>
     </aside>
@@ -758,7 +759,7 @@ function renderTexts(){
   $("copie").textContent = t("copie").replace("{d}", fmt(DATA.updated)); $("copie").hidden = !window.KRISEIS_COPIE;
   renderDoctrine();
   renderRappels();
-  $("v-partage").innerHTML = boutonsPartage({url:"https://kriseis.eu/voeux-2027/", lang:LANG, texte:LANG==="fr" ? "Bonne année 2027. Place aux faits." : "Happy New Year 2027. Make way for facts."});
+  $("v-partage").innerHTML = boutonsPartage({url:"https://kriseis.eu/voeux-2027/" + (LANG==="fr" ? "" : "en/"), lang:LANG, texte:LANG==="fr" ? "Bonne année 2027. Place aux faits." : "Happy New Year 2027. Make way for facts."});
   $("voeux").hidden = new Date() >= new Date(2027,0,7); // vœux masqués à partir du 7 janvier 2027 (heure locale du visiteur)
   renderChiffres();
   renderEssentiel();
