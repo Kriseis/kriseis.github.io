@@ -318,12 +318,12 @@
   .ess .more{font-size:13px;color:var(--muted);margin:10px 0 0}
   @media (min-width:648px){.ess li{display:grid;grid-template-columns:240px 1fr;column-gap:16px;align-items:start}.ess .tete{margin:0}}
   @media (max-width:640px){.ess{padding:10px 12px 12px}.ess .fait{font-size:16px}}
-  /* ---- Vœux de fin d'année (demande de JP, 20/12/2026) : encart sobre, masqué automatiquement à partir du 7/01/2027 ---- */
+  /* ---- Vœux 2027 (visuel validé par JP le 31/12/2026) : encart sobre, masqué automatiquement à partir du 7/01/2027 ---- */
   .voeux{margin:14px 0 4px;padding:8px 14px;border-left:3px solid var(--ochre);background:rgba(255,182,39,.05);font-size:14px;line-height:1.5;color:var(--ink)}
   .voeux p{margin:0}
-  .voeux strong{font:600 13px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ochre);margin-right:8px}
-  .voeux .s{color:var(--muted)}
-  .voeux a{color:var(--cyan)}
+  .voeux img{display:block;width:100%;height:auto;margin:2px 0 8px}
+  @media (min-width:648px){.voeux{display:flex;align-items:center;gap:20px;font-size:16px}.voeux[hidden]{display:none}.voeux>a{flex:0 0 340px}.voeux img{margin:4px 0}}
+  .voeux strong{font:600 13px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ochre);display:block;margin-bottom:4px}
   /* ---- Rappel des faits (validé par JP le 26/12/2026) ---- */
   .constat{display:inline-block;border:1px solid;padding:0 9px;margin-right:8px;font-weight:700;white-space:nowrap}
   .c-faux{color:var(--red)}.c-trompeur{color:var(--ochre)}.c-nondemontre{color:#b9a7ff}.c-inverifiable{color:#a9bcc7}.c-exact{color:var(--green)}.c-non{color:var(--cyan)}
@@ -379,9 +379,10 @@
 
 <main class="wrap">
   <section id="v-dossiers">
-    <aside class="voeux" id="voeux" aria-label="Vœux">
-      <p data-lang="fr"><strong>Bonnes fêtes</strong>Kriseis vous souhaite de belles fêtes de fin d'année. <span class="s">Site jeune, encore en transformation, Kriseis a un objectif simple : informer et recenser, pour suivre l'actualité européenne, la comprendre et l'anticiper. Si ce travail vous est utile, faites-le connaître.</span></p>
-      <p data-lang="en"><strong>Season's greetings</strong>Kriseis wishes you a happy festive season. <span class="s">A young site, still taking shape, Kriseis has a simple aim: to inform and to record, so that European affairs can be followed, understood and anticipated. If you find it useful, please spread the word.</span></p>
+    <aside class="voeux" id="voeux" aria-label="Vœux 2027">
+      <a href="visuels/voeux-2027.png"><img src="visuels/voeux-2027.png" width="1600" height="900" alt="Bonne année 2027. Place aux faits. Pour s'entendre sur les sujets capitaux, partageons d'abord les faits. Mieux s'informer, c'est mieux comprendre."></a>
+      <p data-lang="fr"><strong>Bonne année 2027</strong>En 2027, Kriseis continuera de recenser les faits, datés et sourcés, face aux fausses informations.</p>
+      <p data-lang="en"><strong>Happy New Year 2027</strong>Make way for facts. To find common ground on what matters most, let us first share the facts. In 2027, Kriseis will keep recording them, dated and sourced, in the face of false information.</p>
     </aside>
     <div class="kpi" id="kpi" hidden></div>
     <div class="ess" id="ess" hidden></div>
