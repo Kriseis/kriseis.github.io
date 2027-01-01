@@ -74,15 +74,15 @@ window.KRISEIS = {
       },
       {
         "type": "mil",
-        "d": "2026-12-31",
-        "t": "Trêve du Nouvel An : Kyiv recense 3 940 violations russes, avec 3 civils tués et 11 blessés ; Moscou impute 420 violations à l'Ukraine. Décomptes non vérifiés. La trêve doit s'achever le 1er janvier à 22 h 01 (heure de Bruxelles).",
-        "t_en": "New Year truce: Kyiv counts 3,940 Russian violations, with 3 civilians killed and 11 injured; Moscow attributes 420 violations to Ukraine. Counts not verified. The truce is due to end at 22:01 on 1 January (Brussels time).",
+        "d": "2027-01-01",
+        "t": "Trêve du Nouvel An : Kyiv recense 5 726 violations russes depuis le 30 décembre au soir, avec 6 civils tués et 15 blessés. Moscou en imputait 420 à l'Ukraine le 31 décembre. Décomptes non vérifiés. La trêve doit s'achever ce 1er janvier à 22 h 01 (heure de Bruxelles).",
+        "t_en": "New Year truce: Kyiv counts 5,726 Russian violations since the evening of 30 December, with 6 civilians killed and 15 injured. Moscow attributed 420 to Ukraine on 31 December. Counts not verified. The truce is due to end at 22:01 on 1 January (Brussels time).",
         "srcs": [
           {
-            "src": "Ukrinform, d'après l'état-major (en ukrainien)",
-            "src_en": "Ukrinform, citing the General Staff (in Ukrainian)",
+            "src": "État-major, via Ukrpohliad",
+            "src_en": "General Staff, via Ukrpohliad",
             "rel": "press",
-            "url": "https://ukrinform.ua/rubric-ato/4200805-rosia-majze-cotiri-tisaci-raziv-porusila-novoricne-peremira-genstab.html"
+            "url": "https://ukrpohliad.org/news/operatyvna-informacziya-genshtabu-zsu-stanom-na-0800-01-01-2027-shhodo-vidbyttya-rosijskogo-vtorgnennya-i-porushennya-vorogom-rezhymu-prypynennya-vognyu.html"
           },
           {
             "src": "Rossiïskaïa Gazeta, d'après le ministère russe de la Défense (en russe)",
@@ -1130,7 +1130,7 @@ window.KRISEIS = {
       "updated": "2027-01-01",
       "change": [
         "Électricité (01/01) : coupures tournantes programmées dans une partie des régions ukrainiennes ; les réparations se poursuivent, selon Ukrenergo.",
-        "Trêve du Nouvel An (31/12) : Kyiv recense 3 940 violations russes, avec 3 civils tués ; Moscou en impute 420 à l'Ukraine ; décomptes non vérifiés. Aucune frappe à longue portée signalée, selon le commandement américain en Europe.",
+        "Trêve du Nouvel An (01/01) : Kyiv recense 5 726 violations russes depuis le 30/12 au soir, avec 6 civils tués et 15 blessés ; Moscou en imputait 420 à l'Ukraine le 31/12 ; décomptes non vérifiés. Aucune frappe à longue portée signalée au 31/12, selon le commandement américain en Europe.",
         "Kharkiv (31/12) : un enfant tué et deux blessés par un drone russe pendant la trêve, selon le maire.",
         "Lgov, région russe de Koursk (31/12) : le bilan de l'attaque du 30, attribuée à l'Ukraine, monte à 23 morts, selon le gouverneur ; non vérifié, sans commentaire de Kyiv.",
         "Vœux de Volodymyr Zelensky (31/12) : 1 200 km² repris en 2026, selon lui ; Gripen attendus en février.",
@@ -1139,7 +1139,7 @@ window.KRISEIS = {
       ],
       "change_en": [
         "Power (01/01): rolling cuts scheduled in some Ukrainian regions; repairs continue, according to Ukrenergo.",
-        "New Year truce (31/12): Kyiv counts 3,940 Russian violations, with 3 civilians killed; Moscow attributes 420 to Ukraine; counts not verified. No long-range strikes reported, according to US European Command.",
+        "New Year truce (01/01): Kyiv counts 5,726 Russian violations since the evening of 30/12, with 6 civilians killed and 15 injured; Moscow attributed 420 to Ukraine on 31/12; counts not verified. No long-range strikes reported as of 31/12, according to US European Command.",
         "Kharkiv (31/12): one child killed and two people injured by a Russian drone during the truce, according to the mayor.",
         "Lgov, Russia's Kursk region (31/12): the toll of the attack of the 30th, attributed to Ukraine, rises to 23 dead, according to the governor; not verified, with no comment from Kyiv.",
         "Volodymyr Zelensky's New Year address (31/12): 1,200 km² retaken in 2026, he says; Gripens expected in February.",
@@ -1173,6 +1173,29 @@ window.KRISEIS = {
         "Lgov (Kursk region): Kyiv's reaction and independent verification of the toll"
       ],
       "events": [
+        {
+          "date": "2027-01-01",
+          "text": "Trêve du Nouvel An : l'état-major ukrainien recense 5 726 violations russes entre le début de la trêve et le 1er janvier à 7 h (heure de Bruxelles), dont 4 681 frappes de drones, 990 bombardements et 55 assauts, avec 6 civils tués et 15 blessés. Ce décompte n'est pas vérifié de source indépendante.",
+          "text_en": "New Year truce: the Ukrainian General Staff counts 5,726 Russian violations between the start of the truce and 07:00 (Brussels time) on 1 January, including 4,681 drone strikes, 990 shellings and 55 assaults, with 6 civilians killed and 15 injured. This count is not independently verified.",
+          "src": "Ukrpohliad, communiqué de l'état-major (en ukrainien)",
+          "src_en": "Ukrpohliad, General Staff statement (in Ukrainian)",
+          "rel": "press",
+          "url": "https://ukrpohliad.org/news/operatyvna-informacziya-genshtabu-zsu-stanom-na-0800-01-01-2027-shhodo-vidbyttya-rosijskogo-vtorgnennya-i-porushennya-vorogom-rezhymu-prypynennya-vognyu.html",
+          "srcs": [
+            {
+              "src": "Ukrpohliad, communiqué de l'état-major (en ukrainien)",
+              "src_en": "Ukrpohliad, General Staff statement (in Ukrainian)",
+              "rel": "press",
+              "url": "https://ukrpohliad.org/news/operatyvna-informacziya-genshtabu-zsu-stanom-na-0800-01-01-2027-shhodo-vidbyttya-rosijskogo-vtorgnennya-i-porushennya-vorogom-rezhymu-prypynennya-vognyu.html"
+            },
+            {
+              "src": "Objectiv, d'après l'état-major (en ukrainien)",
+              "src_en": "Objectiv, citing the General Staff (in Ukrainian)",
+              "rel": "press",
+              "url": "https://www.objectiv.tv/uk/objectively/2027/01/01/u-novorichne-peremir-ya-rf-namagalasya-prorvatisya-na-harkivshhini-dvichi"
+            }
+          ]
+        },
         {
           "date": "2027-01-01",
           "text": "Ukraine : des coupures d'électricité tournantes sont programmées dans une partie des régions pour le premier jour de l'année, annonce le gestionnaire du réseau, Ukrenergo. Entre 1,5 et 4 groupes de consommateurs sont coupés en même temps, selon la région et l'heure. Les réparations se poursuivent pendant les fêtes et l'ampleur des coupures peut changer.",
