@@ -15,7 +15,7 @@
 // events[].cit (facultatif, demande de JP, 23/12/2026) : citation exacte affichée sous le fait. t = texte MOT POUR MOT dans la langue d'origine, sans guillemets ; lang = "fr", "en"… ; fr / en = traduction par Kriseis dans l'autre langue du site (signalée comme telle à l'écran ; inutile si t est déjà dans cette langue) ; who/who_en = auteur et fonction ; date = date des propos si elle diffère de celle du fait ; src/src_en + url = page où la citation se lit, si ce n'est pas la source du fait. Jamais de citation tirée d'un résumé ou retraduite : la lire dans le texte d'origine et la confirmer sur une seconde page ; au moindre doute, ne pas la mettre. Coupe signalée par […].
 // rappels : onglet « Rappel des faits » (validé par JP le 26/12/2026), affiché dans l'ordre du tableau. Une fiche = une affirmation déjà très diffusée, de n'importe quel camp. id = ancre du lien direct (#rappel-<id>) ; title = l'affirmation, sans guillemets ; verdict = "faux", "trompeur", "nondemontre" (pas prouvé à ce jour, enquête ou procès en cours), "inverifiable" ou "exact" ; question:true = question posée par Kriseis (titre sans guillemets, verdict "non", `cit` = une prise de position dans le débat) ; text = le constat en une ou deux phrases ; verif = date de vérification ; cit = citation exacte (mêmes règles que events[].cit) ; plus (facultatif) = précisions b (début en gras) + t ; facts = faits datés, du plus ancien au plus récent (date, h = titre, t) ; sections (facultatif) = compléments après les faits : h + items (date_txt = repère affiché, h, t, srcs) ; exact = ce qui est exact ; inconnu = ce qu'on ne sait pas. srcs = sources (src/src_en, url, rel).
 window.KRISEIS = {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "chiffres": {
     "note": "Tués identifiés : noms recensés un par un, donc des minimums. Estimations des renseignements occidentaux pour la Russie : plus de 600 000 tués (MI6, 05/12/2026), environ 700 000 (OTAN, 07/12/2026).",
     "note_en": "Identified dead: names counted one by one, hence minimums. Western intelligence estimates for Russia: over 600,000 killed (MI6, 05/12/2026), about 700,000 (NATO, 07/12/2026).",
@@ -29,8 +29,106 @@ window.KRISEIS = {
     ]
   },
   "essentiel": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "items": [
+      {
+        "type": "mil",
+        "d": "2027-01-02",
+        "t": "Soumy : une frappe russe touche un immeuble d'habitation quelques heures après la fin de la trêve. Bilan provisoire des secours ukrainiens : 11 blessés, dont deux enfants, et 54 personnes secourues.",
+        "t_en": "Sumy: a Russian strike hits an apartment building a few hours after the truce ends. Provisional toll from Ukrainian rescuers: 11 injured, including two children, and 54 people rescued.",
+        "srcs": [
+          {
+            "src": "UNN, d'après le service des situations d'urgence",
+            "src_en": "UNN, citing the State Emergency Service",
+            "rel": "press",
+            "url": "https://unn.ua/en/news/in-sumy-54-people-were-rescued-after-a-russian-strike-on-an-apartment-building-children-are-among-the-injured"
+          },
+          {
+            "src": "Ukrinform, d'après l'administration régionale",
+            "src_en": "Ukrinform, citing the regional administration",
+            "rel": "press",
+            "url": "https://www.ukrinform.net/rubric-ato/4201075-russian-attack-on-sumy-injures-three-people-including-teenager.html"
+          }
+        ],
+        "dossier": "guerre-ukraine"
+      },
+      {
+        "type": "mil",
+        "d": "2027-01-01",
+        "t": "Trêve du Nouvel An : elle a pris fin à 22 h 01 (heure de Bruxelles). Kyiv recense 9 775 violations russes en 48 heures, avec 16 civils tués et 44 blessés. Moscou en imputait 4 007 à l'Ukraine à la mi-journée. Décomptes non vérifiés.",
+        "t_en": "New Year truce: it ended at 22:01 (Brussels time). Kyiv counts 9,775 Russian violations in 48 hours, with 16 civilians killed and 44 injured. Moscow attributed 4,007 to Ukraine at midday. Counts not verified.",
+        "srcs": [
+          {
+            "src": "Kyiv Independent (Yahoo News), d'après l'état-major",
+            "src_en": "Kyiv Independent (Yahoo News), citing the General Staff",
+            "rel": "press",
+            "url": "https://www.yahoo.com/news/world/articles/passes-without-mass-russian-attack-050841772.html"
+          },
+          {
+            "src": "Kommersant, d'après le ministère russe de la Défense (en russe)",
+            "src_en": "Kommersant, citing the Russian Defence Ministry (in Russian)",
+            "rel": "claim",
+            "url": "https://www.kommersant.ru/doc/9227745"
+          }
+        ],
+        "dossier": "guerre-ukraine"
+      },
+      {
+        "type": "mil",
+        "d": "2027-01-01",
+        "t": "Finlande : le pays rejoint la surveillance aérienne intégrée de l'OTAN, neuf jours après avoir abattu un missile russe. Il partage désormais ses données avec ses alliés et décide toujours seul de l'emploi de la force.",
+        "t_en": "Finland: the country joins NATO's integrated air surveillance, nine days after shooting down a Russian missile. It now shares its data with its allies and still decides alone on the use of force.",
+        "srcs": [
+          {
+            "src": "Yle (en finnois)",
+            "src_en": "Yle (in Finnish)",
+            "rel": "press",
+            "url": "https://yle.fi/a/74-20264557"
+          },
+          {
+            "src": "UNN",
+            "rel": "press",
+            "url": "https://unn.ua/en/news/after-the-incident-involving-a-russian-missile-finland-joined-natos-integrated-air-and-missile-defense-system"
+          }
+        ],
+        "dossier": "hybride"
+      },
+      {
+        "type": "pol",
+        "d": "2027-01-01",
+        "t": "Danemark : dans ses vœux, la Première ministre, Mette Frederiksen, s'attend à ce que la Russie intensifie sa guerre hybride en Europe, par des cyberattaques et des sabotages.",
+        "t_en": "Denmark: in her New Year address, Prime Minister Mette Frederiksen expects Russia to intensify its hybrid war in Europe, with cyberattacks and sabotage.",
+        "srcs": [
+          {
+            "src": "Cabinet de la Première ministre danoise, texte du discours (en danois)",
+            "src_en": "Danish Prime Minister's Office, text of the speech (in Danish)",
+            "rel": "off",
+            "url": "https://stm.dk/statsministeren/nytaarstaler-siden-1940/statsminister-mette-frederiksens-nytaarstale-1-januar-2027/"
+          }
+        ],
+        "dossier": "hybride"
+      },
+      {
+        "type": "dip",
+        "d": "2027-01-01",
+        "t": "Sanctions : la Lituanie, qui préside le Conseil de l'UE depuis le 1er janvier, vise l'adoption d'un 23e paquet contre la Russie d'ici au 24 février, selon Deutsche Welle.",
+        "t_en": "Sanctions: Lithuania, which has held the presidency of the Council of the EU since 1 January, aims to have a 23rd package against Russia adopted by 24 February, according to Deutsche Welle.",
+        "srcs": [
+          {
+            "src": "Censor.net, d'après Deutsche Welle",
+            "src_en": "Censor.net, citing Deutsche Welle",
+            "rel": "press",
+            "url": "https://censor.net/en/news/4041678/lithuania-seeks-to-secure-new-sanctions-package-against-russia-by-february-24"
+          },
+          {
+            "src": "Présidence lituanienne du Conseil de l'UE",
+            "src_en": "Lithuanian Presidency of the Council of the EU",
+            "rel": "off",
+            "url": "https://lithuanian-presidency.consilium.europa.eu/en/"
+          }
+        ],
+        "dossier": "sanctions"
+      },
       {
         "type": "ene",
         "d": "2027-01-01",
@@ -51,150 +149,12 @@ window.KRISEIS = {
           }
         ],
         "dossier": "energie-russe"
-      },
-      {
-        "type": "pol",
-        "d": "2027-01-01",
-        "t": "Union européenne : la Lituanie prend la présidence du Conseil de l'UE jusqu'au 30 juin. L'élargissement, dont l'adhésion de l'Ukraine, figure parmi ses priorités.",
-        "t_en": "European Union: Lithuania takes over the presidency of the Council of the EU until 30 June. Enlargement, including Ukraine's accession, is among its priorities.",
-        "srcs": [
-          {
-            "src": "Présidence lituanienne du Conseil de l'UE",
-            "src_en": "Lithuanian Presidency of the Council of the EU",
-            "rel": "off",
-            "url": "https://lithuanian-presidency.consilium.europa.eu/en/"
-          },
-          {
-            "src": "LRT",
-            "rel": "press",
-            "url": "https://www.lrt.lt/en/news-in-english/19/3140295/eu-security-and-ukraine-s-accession-to-top-lithuania-s-2027-presidency-agenda"
-          }
-        ],
-        "dossier": "elargissement"
-      },
-      {
-        "type": "mil",
-        "d": "2027-01-01",
-        "t": "Trêve du Nouvel An : Kyiv recense 5 726 violations russes depuis le 30 décembre au soir, avec 6 civils tués et 15 blessés. Moscou en imputait 420 à l'Ukraine le 31 décembre. Décomptes non vérifiés. La trêve doit s'achever ce 1er janvier à 22 h 01 (heure de Bruxelles).",
-        "t_en": "New Year truce: Kyiv counts 5,726 Russian violations since the evening of 30 December, with 6 civilians killed and 15 injured. Moscow attributed 420 to Ukraine on 31 December. Counts not verified. The truce is due to end at 22:01 on 1 January (Brussels time).",
-        "srcs": [
-          {
-            "src": "État-major, via Ukrpohliad",
-            "src_en": "General Staff, via Ukrpohliad",
-            "rel": "press",
-            "url": "https://ukrpohliad.org/news/operatyvna-informacziya-genshtabu-zsu-stanom-na-0800-01-01-2027-shhodo-vidbyttya-rosijskogo-vtorgnennya-i-porushennya-vorogom-rezhymu-prypynennya-vognyu.html"
-          },
-          {
-            "src": "Rossiïskaïa Gazeta, d'après le ministère russe de la Défense (en russe)",
-            "src_en": "Rossiyskaya Gazeta, citing the Russian Defence Ministry (in Russian)",
-            "rel": "claim",
-            "url": "https://rg.ru/2026/12/31/minoborony-rossii-opublikovalo-zaiavlenie-o-nachale-peremiriia-v-zone-svo.html"
-          }
-        ],
-        "dossier": "guerre-ukraine"
-      },
-      {
-        "type": "mil",
-        "d": "2026-12-31",
-        "t": "Kharkiv : un drone russe frappe une voiture pendant la trêve. Un enfant est tué, son père et un autre enfant sont blessés, selon le maire.",
-        "t_en": "Kharkiv: a Russian drone hits a car during the truce. A child is killed, and the child's father and another child are injured, according to the mayor.",
-        "srcs": [
-          {
-            "src": "Kyiv Independent",
-            "rel": "press",
-            "url": "https://kyivindependent.com/child-killed-2-other-people-injured-in-kharkiv-as-russia-violates-new-years-ceasefire/"
-          },
-          {
-            "src": "Gwara Media",
-            "rel": "press",
-            "url": "https://gwaramedia.com/en/breaking-russia-violates-new-year-ceasefire-killing-child-in-kharkiv/"
-          }
-        ],
-        "dossier": "guerre-ukraine"
-      },
-      {
-        "type": "mil",
-        "d": "2026-12-30",
-        "t": "Russie : le bilan de l'attaque du 30 décembre à Lgov, attribuée à l'Ukraine, monte à 23 morts, selon le gouverneur de la région de Koursk. Bilan non vérifié de source indépendante ; Kyiv n'avait pas commenté le 31 décembre.",
-        "t_en": "Russia: the toll of the 30 December attack on Lgov, attributed to Ukraine, rises to 23 dead, according to the governor of the Kursk region. Toll not independently verified; Kyiv had not commented as of 31 December.",
-        "srcs": [
-          {
-            "src": "Interfax (agence russe)",
-            "src_en": "Interfax (Russian agency)",
-            "rel": "claim",
-            "url": "https://www.interfax.ru/russia/1139973"
-          },
-          {
-            "src": "Meduza",
-            "rel": "press",
-            "url": "https://meduza.io/en/feature/2026/12/31/moscow-and-kyiv-begin-new-year-s-truce-a-day-after-ukrainian-strike-kills-23-in-russian-city"
-          }
-        ],
-        "dossier": "guerre-ukraine"
-      },
-      {
-        "type": "dip",
-        "d": "2026-12-31",
-        "t": "Prisonniers : 350 militaires sont échangés de chaque côté, soit 700 en deux jours. Selon le médiateur ukrainien, 1 702 Ukrainiens sont rentrés depuis le 15 décembre ; un nouvel échange est prévu autour du 7 janvier.",
-        "t_en": "Prisoners: 350 servicemen are exchanged from each side, or 700 in two days. According to Ukraine's ombudsman, 1,702 Ukrainians have returned since 15 December; another exchange is planned around 7 January.",
-        "srcs": [
-          {
-            "src": "ABC News (Australie)",
-            "src_en": "ABC News (Australia)",
-            "rel": "press",
-            "url": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294"
-          },
-          {
-            "src": "Kyiv Independent",
-            "rel": "press",
-            "url": "https://kyivindependent.com/ukraine-brought-home-3-738-people-from-russian-captivity-in-2026-zelensky-says-in-new-years-address/"
-          }
-        ],
-        "dossier": "guerre-ukraine"
-      },
-      {
-        "type": "fin",
-        "d": "2026-12-31",
-        "t": "Ukraine : l'année s'achève sans accord européen sur le soutien de 45 milliards d'euros pour 2027. Les dirigeants en rediscutent à partir du 21 janvier.",
-        "t_en": "Ukraine: the year ends without a European agreement on the €45 billion support for 2027. Leaders resume talks from 21 January.",
-        "srcs": [
-          {
-            "src": "EU Insider",
-            "rel": "press",
-            "url": "https://www.euinsider.eu/news/lithuania-eu-council-presidency-inherits-stalled-files-2027"
-          }
-        ],
-        "dossier": "ukraine-financement"
-      },
-      {
-        "type": "dip",
-        "d": "2026-12-31",
-        "t": "Pologne : Varsovie remet à la Russie une note de protestation, avec photos, après la chute d'un drone le 26 décembre près de Hrubieszów. Vladimir Poutine nie qu'il soit russe.",
-        "t_en": "Poland: Warsaw delivers a protest note to Russia, with photos, after a drone fell near Hrubieszów on 26 December. Vladimir Putin denies that it is Russian.",
-        "srcs": [
-          {
-            "src": "TVN24 (en polonais)",
-            "src_en": "TVN24 (in Polish)",
-            "rel": "press",
-            "url": "https://tvn24.pl/polska/dron-pod-hrubieszowem-polski-rzad-wyslal-note-protestacyjna-do-rosji-ze-zdjeciami-szczatkow-maszyny-st9412758"
-          },
-          {
-            "src": "Do Rzeczy (en polonais)",
-            "src_en": "Do Rzeczy (in Polish)",
-            "rel": "press",
-            "url": "https://dorzeczy.pl/kraj/994518/ruch-msz-po-naruszeniu-polskiej-przestrzeni-powietrznej.html"
-          }
-        ],
-        "dossier": "hybride"
       }
     ]
   },
   "nouveaux": [
     "guerre-ukraine",
-    "energie-russe",
     "sanctions",
-    "elargissement",
-    "ukraine-financement",
     "hybride",
     "groenland"
   ],
@@ -1127,31 +1087,32 @@ window.KRISEIS = {
       "title_en": "War in Ukraine",
       "status": "actif",
       "since": "2026-12-16",
-      "updated": "2027-01-01",
+      "updated": "2027-01-02",
       "change": [
+        "Soumy (02/01) : une frappe russe touche un immeuble quelques heures après la fin de la trêve ; 11 blessés, dont deux enfants, selon un bilan provisoire des secours.",
+        "Trêve du Nouvel An (01/01) : terminée à 22 h 01 (heure de Bruxelles). Kyiv recense 9 775 violations russes, avec 16 civils tués et 44 blessés ; Moscou en imputait 4 007 à l'Ukraine le 1er janvier à la mi-journée ; décomptes non vérifiés.",
         "Électricité (01/01) : coupures tournantes programmées dans une partie des régions ukrainiennes ; les réparations se poursuivent, selon Ukrenergo.",
-        "Trêve du Nouvel An (01/01) : Kyiv recense 5 726 violations russes depuis le 30/12 au soir, avec 6 civils tués et 15 blessés ; Moscou en imputait 420 à l'Ukraine le 31/12 ; décomptes non vérifiés. Aucune frappe à longue portée signalée au 31/12, selon le commandement américain en Europe.",
-        "Kharkiv (31/12) : un enfant tué et deux blessés par un drone russe pendant la trêve, selon le maire.",
         "Lgov, région russe de Koursk (31/12) : le bilan de l'attaque du 30, attribuée à l'Ukraine, monte à 23 morts, selon le gouverneur ; non vérifié, sans commentaire de Kyiv.",
         "Vœux de Volodymyr Zelensky (31/12) : 1 200 km² repris en 2026, selon lui ; Gripen attendus en février.",
         "Prisonniers (31/12) : 350 militaires échangés de chaque côté, comme la veille, selon Kyiv et Moscou ; puis environ 500 de chaque côté autour du 7 janvier, selon Kyiv.",
         "Pourparlers (30/12) : après un appel entre Vladimir Poutine et Donald Trump, le Kremlin évoque de nouvelles discussions à Abou Dhabi dès janvier ; aucune date fixée."
       ],
       "change_en": [
+        "Sumy (02/01): a Russian strike hits an apartment building a few hours after the truce ends; 11 injured, including two children, according to a provisional toll from rescuers.",
+        "New Year truce (01/01): ended at 22:01 (Brussels time). Kyiv counts 9,775 Russian violations, with 16 civilians killed and 44 injured; Moscow attributed 4,007 to Ukraine at midday on 1 January; counts not verified.",
         "Power (01/01): rolling cuts scheduled in some Ukrainian regions; repairs continue, according to Ukrenergo.",
-        "New Year truce (01/01): Kyiv counts 5,726 Russian violations since the evening of 30/12, with 6 civilians killed and 15 injured; Moscow attributed 420 to Ukraine on 31/12; counts not verified. No long-range strikes reported as of 31/12, according to US European Command.",
-        "Kharkiv (31/12): one child killed and two people injured by a Russian drone during the truce, according to the mayor.",
         "Lgov, Russia's Kursk region (31/12): the toll of the attack of the 30th, attributed to Ukraine, rises to 23 dead, according to the governor; not verified, with no comment from Kyiv.",
         "Volodymyr Zelensky's New Year address (31/12): 1,200 km² retaken in 2026, he says; Gripens expected in February.",
         "Prisoners (31/12): 350 servicemen exchanged from each side, as on the previous day, according to Kyiv and Moscow; then around 500 from each side around 7 January, according to Kyiv.",
         "Talks (30/12): after a call between Vladimir Putin and Donald Trump, the Kremlin raises the prospect of new discussions in Abu Dhabi as early as January; no date set."
       ],
       "watch": [
+        "Reprise ou non des frappes russes de grande ampleur après la trêve ; bilan définitif de la frappe sur Soumy",
         "Usine aéronautique de Smolensk : étendue des dégâts de la frappe confirmée par Kyiv (nuit du 27 au 28 décembre)",
         "Réseau électrique ukrainien : retour à la normale après la frappe du 30 décembre",
         "Kaliningrad : redéploiement effectif ou non de troupes russes (projet d'armée de plus de 40 000 hommes selon Kiev)",
         "Échanges de prisonniers : nouvelle étape, environ 500 de chaque côté autour du 7 janvier",
-        "Respect de la trêve en cours (jusqu'au 1er janvier, 22 h 01, heure de Bruxelles), puis de celle du 5 au 7 janvier, y compris en mer Noire",
+        "Respect de la trêve du Noël orthodoxe, du 5 au 7 janvier (22 h 01, heure de Bruxelles), y compris en mer Noire",
         "Garanties de sécurité américaines : suites de la condition posée par Jared Kushner (cadre entre l'Europe et la Russie)",
         "Arrivée des avions Gripen, annoncée pour février par Volodymyr Zelensky",
         "Premier tir de l'intercepteur Freyja (fin 2026 ou début 2027, selon l'Élysée)",
@@ -1160,11 +1121,12 @@ window.KRISEIS = {
         "Lgov (région de Koursk) : réaction de Kyiv et vérification indépendante du bilan"
       ],
       "watch_en": [
+        "Whether large-scale Russian strikes resume after the truce; final toll of the strike on Sumy",
         "Smolensk aviation plant: extent of the damage from the strike confirmed by Kyiv (night of 27 to 28 December)",
         "Ukrainian power grid: return to normal after the strike of 30 December",
         "Kaliningrad: whether Russian troops are actually redeployed (planned army of over 40,000 according to Kyiv)",
         "Prisoner exchanges: next stage, around 500 from each side around 7 January",
-        "Compliance with the current truce (until 1 January, 22:01, Brussels time), then with that of 5 to 7 January, including in the Black Sea",
+        "Compliance with the Orthodox Christmas truce, from 5 to 7 January (22:01, Brussels time), including in the Black Sea",
         "US security guarantees: follow-up to the condition set by Jared Kushner (framework between Europe and Russia)",
         "Arrival of the Gripen aircraft, announced for February by Volodymyr Zelensky",
         "First firing of the Freyja interceptor (late 2026 or early 2027, according to the Élysée)",
@@ -1173,6 +1135,81 @@ window.KRISEIS = {
         "Lgov (Kursk region): Kyiv's reaction and independent verification of the toll"
       ],
       "events": [
+        {
+          "date": "2027-01-02",
+          "text": "Soumy : quelques heures après la fin de la trêve du Nouvel An, une frappe russe touche un immeuble de neuf étages dans la nuit. Bilan provisoire du service ukrainien des situations d'urgence : 11 blessés, dont deux enfants, et 54 personnes secourues. Au moins huit immeubles et 20 voitures sont endommagés, selon l'administration régionale, qui n'a pas encore précisé l'arme employée.",
+          "text_en": "Sumy: a few hours after the New Year truce ends, a Russian strike hits a nine-storey residential building overnight. Provisional toll from Ukraine's State Emergency Service: 11 injured, including two children, and 54 people rescued. At least eight apartment buildings and 20 cars are damaged, according to the regional administration, which has not yet specified the weapon used.",
+          "src": "UNN, d'après le service des situations d'urgence",
+          "src_en": "UNN, citing the State Emergency Service",
+          "rel": "press",
+          "url": "https://unn.ua/en/news/in-sumy-54-people-were-rescued-after-a-russian-strike-on-an-apartment-building-children-are-among-the-injured",
+          "srcs": [
+            {
+              "src": "UNN, d'après le service des situations d'urgence",
+              "src_en": "UNN, citing the State Emergency Service",
+              "rel": "press",
+              "url": "https://unn.ua/en/news/in-sumy-54-people-were-rescued-after-a-russian-strike-on-an-apartment-building-children-are-among-the-injured"
+            },
+            {
+              "src": "Ukrinform, d'après l'administration régionale",
+              "src_en": "Ukrinform, citing the regional administration",
+              "rel": "press",
+              "url": "https://www.ukrinform.net/rubric-ato/4201075-russian-attack-on-sumy-injures-three-people-including-teenager.html"
+            }
+          ],
+          "ll": [
+            34.8,
+            50.91
+          ],
+          "lieu": "Soumy",
+          "lieu_en": "Sumy"
+        },
+        {
+          "date": "2027-01-02",
+          "text": "Russie : le gouverneur de la région de Rostov, Iouri Sloussar, affirme que plusieurs drones ont été abattus dans la nuit dans les districts de Tchertkovo et de Kamensk. Aucune victime ni aucun dégât au sol n'est signalé à ce stade. Affirmation russe, non vérifiée.",
+          "text_en": "Russia: the governor of the Rostov region, Yuri Slyusar, says several drones were shot down overnight in the Chertkovo and Kamensk districts. No casualties or damage on the ground are reported at this stage. Russian claim, not verified.",
+          "src": "RIA Novosti, d'après le gouverneur (agence russe, en russe)",
+          "src_en": "RIA Novosti, citing the governor (Russian agency, in Russian)",
+          "rel": "claim",
+          "url": "https://ria.ru/20270102/ataka-2142900258.html",
+          "srcs": [
+            {
+              "src": "RIA Novosti, d'après le gouverneur (agence russe, en russe)",
+              "src_en": "RIA Novosti, citing the governor (Russian agency, in Russian)",
+              "rel": "claim",
+              "url": "https://ria.ru/20270102/ataka-2142900258.html"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-01",
+          "text": "La trêve du Nouvel An s'achève à 22 h 01 (heure de Bruxelles). L'état-major ukrainien recense 9 775 violations russes en 48 heures, avec 16 civils tués et 44 blessés, mais aucune frappe de missile ni bombe aérienne. Le ministère russe de la Défense imputait 4 007 violations à l'Ukraine dans son bilan du 1er janvier à la mi-journée. Décomptes non vérifiés de source indépendante.",
+          "text_en": "The New Year truce ends at 22:01 (Brussels time). The Ukrainian General Staff counts 9,775 Russian violations in 48 hours, with 16 civilians killed and 44 injured, but no missile strikes or aerial bombs. The Russian Defence Ministry attributed 4,007 violations to Ukraine in its midday tally on 1 January. Counts not independently verified.",
+          "src": "Kyiv Independent (Yahoo News), d'après l'état-major",
+          "src_en": "Kyiv Independent (Yahoo News), citing the General Staff",
+          "rel": "press",
+          "url": "https://www.yahoo.com/news/world/articles/passes-without-mass-russian-attack-050841772.html",
+          "srcs": [
+            {
+              "src": "Kyiv Independent (Yahoo News), d'après l'état-major",
+              "src_en": "Kyiv Independent (Yahoo News), citing the General Staff",
+              "rel": "press",
+              "url": "https://www.yahoo.com/news/world/articles/passes-without-mass-russian-attack-050841772.html"
+            },
+            {
+              "src": "Inshe TV, d'après l'état-major (en ukrainien)",
+              "src_en": "Inshe TV, citing the General Staff (in Ukrainian)",
+              "rel": "press",
+              "url": "https://inshe.tv/suspilstvo/2027-01-02/1036059/"
+            },
+            {
+              "src": "Kommersant, d'après le ministère russe de la Défense (en russe)",
+              "src_en": "Kommersant, citing the Russian Defence Ministry (in Russian)",
+              "rel": "claim",
+              "url": "https://www.kommersant.ru/doc/9227745"
+            }
+          ]
+        },
         {
           "date": "2027-01-01",
           "text": "Trêve du Nouvel An : l'état-major ukrainien recense 5 726 violations russes entre le début de la trêve et le 1er janvier à 7 h (heure de Bruxelles), dont 4 681 frappes de drones, 990 bombardements et 55 assauts, avec 6 civils tués et 15 blessés. Ce décompte n'est pas vérifié de source indépendante.",
@@ -1724,8 +1761,38 @@ window.KRISEIS = {
           "lieu": "Boryspil",
           "lieu_en": "Boryspil"
         },
-        {"date":"2026-12-30","text":"Région de Dnipropetrovsk : des drones russes, dont des drones FPV, attaquent cinq districts dans la nuit. Une station-service est endommagée à Pavlohrad, un bâtiment communal brûle dans le district de Samar et un centre de loisirs est touché dans celui de Kryvyï Rih, selon le chef de l'administration militaire régionale, Oleksandr Hanja. Aucune victime n'est signalée à ce stade.","text_en":"Dnipropetrovsk region: Russian drones, including FPV drones, attack five districts overnight. A petrol station is damaged in Pavlohrad, a municipal building burns in the Samar district and a leisure centre is hit in the Kryvyi Rih district, according to the head of the regional military administration, Oleksandr Hanzha. No casualties are reported at this stage.","src":"Dnipro Operatyvnyi (en ukrainien)","src_en":"Dnipro Operatyvnyi (in Ukrainian)","rel":"press","url":"https://dnepr.express/ua/post/droni-atakuvali-pyat-rajoniv-dnipropetrovshini-stalisya-pozhezhi-poshkodzheno-azs","srcs":[{"src":"Dnipro Operatyvnyi (en ukrainien)","src_en":"Dnipro Operatyvnyi (in Ukrainian)","rel":"press","url":"https://dnepr.express/ua/post/droni-atakuvali-pyat-rajoniv-dnipropetrovshini-stalisya-pozhezhi-poshkodzheno-azs"},{"src":"Pogliad (en ukrainien)","src_en":"Pogliad (in Ukrainian)","rel":"press","url":"https://www.poglyad.info/2026/12/30/vnochi-vorog-atakuvav-pyat-rajoniv-oblasti-v-kamyanskomu-mynulos-bez-vorozhyh-obstriliv/"}]},
-        {"date":"2026-12-30","text":"Russie : le ministère de la Défense dit avoir abattu 69 drones ukrainiens dans la nuit, au-dessus des régions de Belgorod, Briansk, Koursk, Rostov et Krasnodar, de la Crimée occupée et des mers Noire et d'Azov, contre 21 la nuit précédente ; chiffre non vérifié de source indépendante.","text_en":"Russia: the Defence Ministry says it shot down 69 Ukrainian drones overnight, over the Belgorod, Bryansk, Kursk, Rostov and Krasnodar regions, occupied Crimea and the Black and Azov Seas, against 21 the previous night; figure not independently verified.","src":"Kommersant (média russe)","src_en":"Kommersant (Russian media)","url":"https://www.kommersant.ru/doc/9226901","rel":"claim"},
+        {
+          "date": "2026-12-30",
+          "text": "Région de Dnipropetrovsk : des drones russes, dont des drones FPV, attaquent cinq districts dans la nuit. Une station-service est endommagée à Pavlohrad, un bâtiment communal brûle dans le district de Samar et un centre de loisirs est touché dans celui de Kryvyï Rih, selon le chef de l'administration militaire régionale, Oleksandr Hanja. Aucune victime n'est signalée à ce stade.",
+          "text_en": "Dnipropetrovsk region: Russian drones, including FPV drones, attack five districts overnight. A petrol station is damaged in Pavlohrad, a municipal building burns in the Samar district and a leisure centre is hit in the Kryvyi Rih district, according to the head of the regional military administration, Oleksandr Hanzha. No casualties are reported at this stage.",
+          "src": "Dnipro Operatyvnyi (en ukrainien)",
+          "src_en": "Dnipro Operatyvnyi (in Ukrainian)",
+          "rel": "press",
+          "url": "https://dnepr.express/ua/post/droni-atakuvali-pyat-rajoniv-dnipropetrovshini-stalisya-pozhezhi-poshkodzheno-azs",
+          "srcs": [
+            {
+              "src": "Dnipro Operatyvnyi (en ukrainien)",
+              "src_en": "Dnipro Operatyvnyi (in Ukrainian)",
+              "rel": "press",
+              "url": "https://dnepr.express/ua/post/droni-atakuvali-pyat-rajoniv-dnipropetrovshini-stalisya-pozhezhi-poshkodzheno-azs"
+            },
+            {
+              "src": "Pogliad (en ukrainien)",
+              "src_en": "Pogliad (in Ukrainian)",
+              "rel": "press",
+              "url": "https://www.poglyad.info/2026/12/30/vnochi-vorog-atakuvav-pyat-rajoniv-oblasti-v-kamyanskomu-mynulos-bez-vorozhyh-obstriliv/"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "text": "Russie : le ministère de la Défense dit avoir abattu 69 drones ukrainiens dans la nuit, au-dessus des régions de Belgorod, Briansk, Koursk, Rostov et Krasnodar, de la Crimée occupée et des mers Noire et d'Azov, contre 21 la nuit précédente ; chiffre non vérifié de source indépendante.",
+          "text_en": "Russia: the Defence Ministry says it shot down 69 Ukrainian drones overnight, over the Belgorod, Bryansk, Kursk, Rostov and Krasnodar regions, occupied Crimea and the Black and Azov Seas, against 21 the previous night; figure not independently verified.",
+          "src": "Kommersant (média russe)",
+          "src_en": "Kommersant (Russian media)",
+          "url": "https://www.kommersant.ru/doc/9226901",
+          "rel": "claim"
+        },
         {
           "date": "2026-12-29",
           "text": "Échange de prisonniers : Donald Trump annonce que 1 400 prisonniers, 700 de chaque côté, seront échangés en Bélarus les 30 et 31 décembre. Le négociateur russe, Vladimir Medinski, confirme 700 militaires russes. C'est la dernière étape de l'accord négocié à Abou Dhabi, qui porte sur plus de 3 400 prisonniers en décembre.",
@@ -4969,17 +5036,42 @@ window.KRISEIS = {
       "since": "2026-04-23",
       "updated": "2027-01-01",
       "change": [
+        "23e paquet (01/01) : la présidence lituanienne vise une adoption d'ici au 24 février, selon Deutsche Welle.",
         "Méthaniers (01/01) : l'interdiction de services s'étend à tous les navires opérant en Russie ou pour elle, quel que soit leur propriétaire (20e paquet).",
         "22e paquet (17/12) : 82 personnes et 81 entités inscrites, 64 institutions financières et 74 navires de la flotte fantôme de plus.",
         "Cryptoactifs : premier usage de l'outil anti-contournement contre des plateformes.",
         "Durée : sanctions économiques prolongées jusqu'au 19 décembre 2029, selon la décision publiée au Journal officiel."
       ],
       "watch": [
+        "Proposition du 23e paquet, que la présidence lituanienne veut voir adopté d'ici au 24 février",
         "Réexamen des sanctions économiques, désormais au moins tous les 12 mois (échéance : 19 décembre 2029)",
         "Restrictions de visa pour l'ensemble des touristes russes : retirées du paquet, à rediscuter plus tard",
         "Effets de l'interdiction de services aux méthaniers, étendue le 1er janvier 2027, sur la flotte de Yamal"
       ],
       "events": [
+        {
+          "date": "2027-01-01",
+          "text": "La Lituanie, qui préside le Conseil de l'UE depuis ce jour, vise l'adoption du 23e paquet de sanctions d'ici au 24 février, cinquième anniversaire de l'invasion à grande échelle, selon le service de presse de la présidence cité par Deutsche Welle. Elle souhaite aussi des règles de visa plus strictes pour les citoyens russes.",
+          "text_en": "Lithuania, which takes over the presidency of the Council of the EU on this day, aims to have the 23rd sanctions package adopted by 24 February, the fifth anniversary of the full-scale invasion, according to the presidency's press office quoted by Deutsche Welle. It also wants stricter visa rules for Russian citizens.",
+          "src": "Censor.net, d'après Deutsche Welle",
+          "src_en": "Censor.net, citing Deutsche Welle",
+          "rel": "press",
+          "url": "https://censor.net/en/news/4041678/lithuania-seeks-to-secure-new-sanctions-package-against-russia-by-february-24",
+          "srcs": [
+            {
+              "src": "Censor.net, d'après Deutsche Welle",
+              "src_en": "Censor.net, citing Deutsche Welle",
+              "rel": "press",
+              "url": "https://censor.net/en/news/4041678/lithuania-seeks-to-secure-new-sanctions-package-against-russia-by-february-24"
+            },
+            {
+              "src": "Shelter, d'après Deutsche Welle",
+              "src_en": "Shelter, citing Deutsche Welle",
+              "rel": "press",
+              "url": "https://shelter.in.ua/en/world/lithuania-as-the-presiding-country-of-the-eu-council-will-push-for-a-new-package-of-sanctions-against-russia-ahead-of-the-fifth-anniversary-of-the-full-scale-invasion"
+            }
+          ]
+        },
         {
           "date": "2027-01-01",
           "text": "L'interdiction européenne de fournir des services aux méthaniers s'étend à tous ceux qui opèrent en Russie ou pour elle, quel que soit leur propriétaire. Prévue par le 20e paquet, elle visait depuis avril 2026 les navires liés à la Russie. Les services de terminaux GNL à des entités russes sont aussi interdits à partir de cette date.",
@@ -5118,12 +5210,14 @@ window.KRISEIS = {
       ],
       "title_en": "EU sanctions against Russia",
       "change_en": [
+        "23rd package (01/01): the Lithuanian presidency aims for adoption by 24 February, according to Deutsche Welle.",
         "LNG carriers (01/01): the ban on services extends to all vessels operating in or for Russia, whoever owns them (20th package).",
         "22nd package (17/12): 82 individuals and 81 entities listed, 64 more financial institutions and 74 more shadow-fleet vessels.",
         "Crypto-assets: first use of the anti-circumvention tool against platforms.",
         "Duration: economic sanctions extended until 19 December 2029, according to the decision published in the Official Journal."
       ],
       "watch_en": [
+        "Proposal of the 23rd package, which the Lithuanian presidency wants adopted by 24 February",
         "Review of economic sanctions, now at least every 12 months (expiry: 19 December 2029)",
         "Visa restrictions on all Russian tourists: dropped from the package, to be discussed later",
         "Effects on the Yamal fleet of the ban on services to LNG carriers, extended on 1 January 2027"
@@ -5157,6 +5251,16 @@ window.KRISEIS = {
             "src": "Baird Maritime",
             "url": "https://www.bairdmaritime.com/security/incidents/piracy/factbox-the-eus-20th-package-of-russia-sanctions-in-detail",
             "rel": "press"
+          },
+          {
+            "d": "2027-02-24",
+            "k": "ann",
+            "t": "Objectif de la présidence lituanienne pour l'adoption du 23e paquet (cinquième anniversaire de l'invasion à grande échelle).",
+            "t_en": "The Lithuanian presidency's target for adopting the 23rd package (fifth anniversary of the full-scale invasion).",
+            "src": "Censor.net, d'après Deutsche Welle",
+            "src_en": "Censor.net, citing Deutsche Welle",
+            "rel": "press",
+            "url": "https://censor.net/en/news/4041678/lithuania-seeks-to-secure-new-sanctions-package-against-russia-by-february-24"
           }
         ],
         "scen": [
@@ -6388,9 +6492,10 @@ window.KRISEIS = {
       "title": "Groenland : accord de défense avec les États-Unis",
       "status": "actif",
       "since": "2026-09-22",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "change": [
         "Accord de défense : en phase de mise en œuvre.",
+        "Vœux de la Première ministre danoise (01/01) : Mette Frederiksen veut développer la coopération entre le Groenland, les îles Féroé et le Danemark.",
         "Vœux du roi du Danemark (31/12) : Frederik X estime que le royaume sort renforcé de l'accord conclu avec les États-Unis.",
         "Échanges avec Donald Trump (27/12) : le chef du gouvernement groenlandais dit avoir refusé quatre demandes d'entretien direct pendant la crise.",
         "Plan de crise (21/12) : le chef du gouvernement groenlandais révèle qu'un plan avait été préparé pour le cas où les États-Unis l'auraient capturé.",
@@ -6402,6 +6507,35 @@ window.KRISEIS = {
         "Suites des réunions trilatérales de mise en œuvre"
       ],
       "events": [
+        {
+          "date": "2027-01-01",
+          "text": "Dans son discours du Nouvel An, la Première ministre danoise, Mette Frederiksen, salue la fermeté et l'unité du royaume pendant la crise avec les États-Unis et rappelle que les Groenlandais décident seuls de leur avenir. Elle veut développer la coopération entre le Groenland, les îles Féroé et le Danemark.",
+          "text_en": "In her New Year address, Danish Prime Minister Mette Frederiksen praises the kingdom's firmness and unity during the crisis with the United States and recalls that Greenlanders alone decide their future. She wants to develop cooperation between Greenland, the Faroe Islands and Denmark.",
+          "src": "Cabinet de la Première ministre danoise, texte du discours (en danois)",
+          "src_en": "Danish Prime Minister's Office, text of the speech (in Danish)",
+          "rel": "off",
+          "url": "https://stm.dk/statsministeren/nytaarstaler-siden-1940/statsminister-mette-frederiksens-nytaarstale-1-januar-2027/",
+          "srcs": [
+            {
+              "src": "Cabinet de la Première ministre danoise, texte du discours (en danois)",
+              "src_en": "Danish Prime Minister's Office, text of the speech (in Danish)",
+              "rel": "off",
+              "url": "https://stm.dk/statsministeren/nytaarstaler-siden-1940/statsminister-mette-frederiksens-nytaarstale-1-januar-2027/"
+            },
+            {
+              "src": "KNR (en danois)",
+              "src_en": "KNR (in Danish)",
+              "rel": "press",
+              "url": "https://knr.gl/da/nyheder/vi-gaar-videre-med-udvikle-samarbejdet-med-groenland"
+            }
+          ],
+          "ll": [
+            12.57,
+            55.68
+          ],
+          "lieu": "Copenhague",
+          "lieu_en": "Copenhagen"
+        },
         {
           "date": "2026-12-31",
           "text": "Dans son discours du Nouvel An, le roi Frederik X estime que la diplomatie a tenu et que le royaume du Danemark sort renforcé de l'accord de défense signé le 22 septembre avec les États-Unis. Il rappelle que l'Europe a soutenu le Danemark et que de nombreux Groenlandais ont craint pour leur pays.",
@@ -6536,6 +6670,7 @@ window.KRISEIS = {
       "title_en": "Greenland: defence agreement with the United States",
       "change_en": [
         "Defence agreement: being implemented.",
+        "Danish Prime Minister's New Year address (01/01): Mette Frederiksen wants to develop cooperation between Greenland, the Faroe Islands and Denmark.",
         "Danish King's New Year address (31/12): Frederik X says the kingdom emerges stronger from the agreement with the United States.",
         "Contacts with Donald Trump (27/12): Greenland's head of government says he turned down four requests for direct talks during the crisis.",
         "Crisis plan (21/12): Greenland's head of government reveals that a plan had been prepared in case the United States captured him.",
@@ -6599,23 +6734,23 @@ window.KRISEIS = {
       "title_en": "Hybrid threats against Europe",
       "status": "actif",
       "since": "2026-12-11",
-      "updated": "2026-12-31",
+      "updated": "2027-01-01",
       "change": [
+        "Finlande (01/01) : le pays rejoint la surveillance aérienne intégrée de l'OTAN ; l'enquête sur le missile abattu le 23 décembre cherche à établir sa destination.",
+        "Danemark (01/01) : Mette Frederiksen s'attend à une intensification de la guerre hybride russe, par des cyberattaques et des sabotages.",
         "Pologne (31/12) : Varsovie remet à Moscou une note de protestation, avec photos, après la chute d'un drone armé près de Hrubieszów le 26 ; Vladimir Poutine nie qu'il soit russe.",
         "Allemagne (30/12) : le parquet fédéral reprend l'enquête sur le projet d'incendie contre un fabricant de composants de drones ; il soupçonne une commande d'organes de l'État russe.",
-        "Moldavie (30/12) : un drone à réaction traverse l'espace aérien pendant une minute, dans le sud du pays ; origine non précisée.",
         "Missile en Finlande (29/12) : lors d'une rencontre à Nuijamaa, les gardes-frontières russes reconnaissent un franchissement illégal de la frontière et présentent des excuses ; nouvelle réunion dans la première quinzaine de janvier.",
         "Finlande (28/12) : Vladimir Poutine reconnaît que le missile Kh-101 abattu le 23 était russe et invoque une défaillance technique ; il admet aussi qu'un An-124 est entré « trois minutes » dans l'espace aérien finlandais. Helsinki décidera d'autres mesures avec ses alliés.",
-        "Îles Féroé (28/12) : les deux pétroliers de la flotte fantôme russe repérés près du câble sous-marin Shefa-2 quittent la zone, selon le Shetland Times ; ils sont restés à au moins 20 milles nautiques (37 km) du câble, selon son exploitant ; aucun dégât signalé, intention non établie.",
         "Explosions de Barič, Serbie (22/12) : selon le New York Times, qui cite des responsables occidentaux, des drones armés les auraient provoquées sur ordre de Moscou, qui dément ; éléments préliminaires, non vérifiés. Bilan : 20 morts."
       ],
       "change_en": [
+        "Finland (01/01): the country joins NATO's integrated air surveillance; the investigation into the missile shot down on 23 December seeks to establish where it was heading.",
+        "Denmark (01/01): Mette Frederiksen expects Russia to intensify its hybrid war, with cyberattacks and sabotage.",
         "Poland (31/12): Warsaw hands Moscow a protest note, with photos, after an armed drone fell near Hrubieszów on the 26th; Vladimir Putin denies it was Russian.",
         "Germany (30/12): the Federal Prosecutor takes over the investigation into the planned arson attack on a maker of drone components; it suspects the order came from Russian state bodies.",
-        "Moldova (30/12): a jet-powered drone crosses the airspace for one minute in the south of the country; origin not specified.",
         "Missile in Finland (29/12): at a meeting in Nuijamaa, Russian border guards acknowledge an unlawful border crossing and apologise; another meeting in the first half of January.",
         "Finland (28/12): Vladimir Putin acknowledges that the Kh-101 missile shot down on the 23rd was Russian and cites a technical malfunction; he also admits that an An-124 entered Finnish airspace for \"three minutes\". Helsinki will decide on further measures with its allies.",
-        "Faroe Islands (28/12): the two Russian shadow-fleet tankers spotted near the Shefa-2 undersea cable leave the area, according to the Shetland Times; they stayed at least 20 nautical miles (37 km) from the cable, according to its operator; no damage reported, intent not established.",
         "Barič explosions, Serbia (22/12): according to the New York Times, citing Western officials, armed drones apparently caused them on the orders of Moscow, which denies it; preliminary, unverified evidence. Death toll: 20."
       ],
       "watch": [
@@ -6694,6 +6829,86 @@ window.KRISEIS = {
         ]
       },
       "events": [
+        {
+          "date": "2027-01-01",
+          "text": "La Finlande rejoint la surveillance aérienne intégrée de l'OTAN (défense aérienne et antimissile). Elle accède aux données des radars, capteurs et avions de surveillance alliés et partage les siennes, mais décide toujours seule de l'emploi de la force. Un avion AWACS de l'OTAN est attendu dans le pays en janvier.",
+          "text_en": "Finland joins NATO's integrated air surveillance (air and missile defence). It gains access to data from allied radars, sensors and surveillance aircraft and shares its own, but still decides alone on the use of force. A NATO AWACS aircraft is expected in the country in January.",
+          "src": "Yle (en finnois)",
+          "src_en": "Yle (in Finnish)",
+          "rel": "press",
+          "url": "https://yle.fi/a/74-20264557",
+          "srcs": [
+            {
+              "src": "Yle (en finnois)",
+              "src_en": "Yle (in Finnish)",
+              "rel": "press",
+              "url": "https://yle.fi/a/74-20264557"
+            },
+            {
+              "src": "UNN",
+              "rel": "press",
+              "url": "https://unn.ua/en/news/after-the-incident-involving-a-russian-missile-finland-joined-natos-integrated-air-and-missile-defense-system"
+            }
+          ],
+          "ll": [
+            24.94,
+            60.17
+          ],
+          "lieu": "Helsinki",
+          "lieu_en": "Helsinki"
+        },
+        {
+          "date": "2027-01-01",
+          "text": "Finlande : le ministre de la Défense, Antti Häkkänen, indique que l'enquête nationale cherche à établir où se dirigeait le missile russe abattu le 23 décembre, sans s'en tenir aux explications de Moscou. Il s'attend à une hausse des actions hybrides russes en 2027.",
+          "text_en": "Finland: Defence Minister Antti Häkkänen says the national investigation is seeking to establish where the Russian missile shot down on 23 December was heading, without relying on Moscow's explanations. He expects Russian hybrid activity to increase in 2027.",
+          "src": "Yle (en finnois)",
+          "src_en": "Yle (in Finnish)",
+          "rel": "press",
+          "url": "https://yle.fi/a/74-20264502",
+          "srcs": [
+            {
+              "src": "Yle (en finnois)",
+              "src_en": "Yle (in Finnish)",
+              "rel": "press",
+              "url": "https://yle.fi/a/74-20264502"
+            },
+            {
+              "src": "UNN, d'après Yle",
+              "src_en": "UNN, citing Yle",
+              "rel": "press",
+              "url": "https://unn.ua/en/news/finland-is-determining-the-true-target-of-the-russian-missile-and-is-not-relying-on-putins-explanations"
+            }
+          ],
+          "ll": [
+            24.94,
+            60.17
+          ],
+          "lieu": "Helsinki",
+          "lieu_en": "Helsinki"
+        },
+        {
+          "date": "2027-01-01",
+          "text": "Danemark : dans son discours du Nouvel An, la Première ministre, Mette Frederiksen, avertit que la Russie devrait encore s'en prendre à l'Europe et intensifier sa guerre hybride, par des cyberattaques et des sabotages.",
+          "text_en": "Denmark: in her New Year address, Prime Minister Mette Frederiksen warns that Russia should be expected to attack into Europe again and to intensify its hybrid war, with cyberattacks and sabotage.",
+          "src": "Cabinet de la Première ministre danoise, texte du discours (en danois)",
+          "src_en": "Danish Prime Minister's Office, text of the speech (in Danish)",
+          "rel": "off",
+          "url": "https://stm.dk/statsministeren/nytaarstaler-siden-1940/statsminister-mette-frederiksens-nytaarstale-1-januar-2027/",
+          "srcs": [
+            {
+              "src": "Cabinet de la Première ministre danoise, texte du discours (en danois)",
+              "src_en": "Danish Prime Minister's Office, text of the speech (in Danish)",
+              "rel": "off",
+              "url": "https://stm.dk/statsministeren/nytaarstaler-siden-1940/statsminister-mette-frederiksens-nytaarstale-1-januar-2027/"
+            }
+          ],
+          "ll": [
+            12.57,
+            55.68
+          ],
+          "lieu": "Copenhague",
+          "lieu_en": "Copenhagen"
+        },
         {
           "date": "2026-12-31",
           "text": "Pologne : Varsovie remet à la Russie une note de protestation, à Moscou et à Varsovie, avec des photos du drone tombé le 26 décembre près de Hrubieszów. Elle exige l'arrêt de ces actes et se réserve le droit de prendre toute mesure conforme au droit international. Vladimir Poutine nie que ce drone soit russe.",
