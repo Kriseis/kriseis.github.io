@@ -55,6 +55,28 @@ window.KRISEIS = {
       {
         "type": "mil",
         "d": "2027-01-01",
+        "d2": "2027-01-02",
+        "t": "Ukraine : l'armée de l'air recense 107 drones d'attaque russes et des missiles entre le 1er janvier à 17 h et le 2 à 7 h (heure de Bruxelles), période où la trêve a pris fin. 92 drones abattus ou neutralisés, neuf sites touchés. Bilan provisoire, non vérifié.",
+        "t_en": "Ukraine: the Air Force counts 107 Russian attack drones, plus missiles, between 17:00 on 1 January and 07:00 on 2 January (Brussels time), a period during which the truce ended. 92 drones shot down or neutralised, nine sites hit. Provisional tally, not verified.",
+        "srcs": [
+          {
+            "src": "LB.ua (en ukrainien)",
+            "src_en": "LB.ua (in Ukrainian)",
+            "rel": "press",
+            "url": "https://lb.ua/society/2027/01/02/792626_unochi_rf_atakuvala_ukrayinu_107.html"
+          },
+          {
+            "src": "Inshe TV (en ukrainien)",
+            "src_en": "Inshe TV (in Ukrainian)",
+            "rel": "press",
+            "url": "https://inshe.tv/suspilstvo/2027-01-02/1036075/"
+          }
+        ],
+        "dossier": "guerre-ukraine"
+      },
+      {
+        "type": "mil",
+        "d": "2027-01-01",
         "t": "Trêve du Nouvel An : elle a pris fin à 22 h 01 (heure de Bruxelles). Kyiv recense 9 775 violations russes en 48 heures, avec 16 civils tués et 44 blessés. Moscou en imputait 4 007 à l'Ukraine à la mi-journée. Décomptes non vérifiés.",
         "t_en": "New Year truce: it ended at 22:01 (Brussels time). Kyiv counts 9,775 Russian violations in 48 hours, with 16 civilians killed and 44 injured. Moscow attributed 4,007 to Ukraine at midday. Counts not verified.",
         "srcs": [
@@ -1089,25 +1111,25 @@ window.KRISEIS = {
       "since": "2026-12-16",
       "updated": "2027-01-02",
       "change": [
+        "Nuit après la trêve (02/01) : Kyiv recense 107 drones d'attaque et des missiles russes, 92 drones abattus ou neutralisés et neuf sites touchés (bilan provisoire à 7 h) ; Moscou affirme avoir abattu 91 drones ukrainiens ; décomptes non vérifiés.",
         "Soumy (02/01) : une frappe russe touche un immeuble quelques heures après la fin de la trêve ; 11 blessés, dont deux enfants, selon un bilan provisoire des secours.",
         "Trêve du Nouvel An (01/01) : terminée à 22 h 01 (heure de Bruxelles). Kyiv recense 9 775 violations russes, avec 16 civils tués et 44 blessés ; Moscou en imputait 4 007 à l'Ukraine le 1er janvier à la mi-journée ; décomptes non vérifiés.",
-        "Électricité (01/01) : coupures tournantes programmées dans une partie des régions ukrainiennes ; les réparations se poursuivent, selon Ukrenergo.",
         "Lgov, région russe de Koursk (31/12) : le bilan de l'attaque du 30, attribuée à l'Ukraine, monte à 23 morts, selon le gouverneur ; non vérifié, sans commentaire de Kyiv.",
         "Vœux de Volodymyr Zelensky (31/12) : 1 200 km² repris en 2026, selon lui ; Gripen attendus en février.",
         "Prisonniers (31/12) : 350 militaires échangés de chaque côté, comme la veille, selon Kyiv et Moscou ; puis environ 500 de chaque côté autour du 7 janvier, selon Kyiv.",
         "Pourparlers (30/12) : après un appel entre Vladimir Poutine et Donald Trump, le Kremlin évoque de nouvelles discussions à Abou Dhabi dès janvier ; aucune date fixée."
       ],
       "change_en": [
+        "Night after the truce (02/01): Kyiv counts 107 Russian attack drones plus missiles, with 92 drones shot down or neutralised and nine sites hit (provisional tally at 07:00); Moscow says it shot down 91 Ukrainian drones; counts not verified.",
         "Sumy (02/01): a Russian strike hits an apartment building a few hours after the truce ends; 11 injured, including two children, according to a provisional toll from rescuers.",
         "New Year truce (01/01): ended at 22:01 (Brussels time). Kyiv counts 9,775 Russian violations, with 16 civilians killed and 44 injured; Moscow attributed 4,007 to Ukraine at midday on 1 January; counts not verified.",
-        "Power (01/01): rolling cuts scheduled in some Ukrainian regions; repairs continue, according to Ukrenergo.",
         "Lgov, Russia's Kursk region (31/12): the toll of the attack of the 30th, attributed to Ukraine, rises to 23 dead, according to the governor; not verified, with no comment from Kyiv.",
         "Volodymyr Zelensky's New Year address (31/12): 1,200 km² retaken in 2026, he says; Gripens expected in February.",
         "Prisoners (31/12): 350 servicemen exchanged from each side, as on the previous day, according to Kyiv and Moscow; then around 500 from each side around 7 January, according to Kyiv.",
         "Talks (30/12): after a call between Vladimir Putin and Donald Trump, the Kremlin raises the prospect of new discussions in Abu Dhabi as early as January; no date set."
       ],
       "watch": [
-        "Reprise ou non des frappes russes de grande ampleur après la trêve ; bilan définitif de la frappe sur Soumy",
+        "Attaque russe de la nuit du 1er au 2 janvier : bilan définitif, sites touchés, dont Soumy",
         "Usine aéronautique de Smolensk : étendue des dégâts de la frappe confirmée par Kyiv (nuit du 27 au 28 décembre)",
         "Réseau électrique ukrainien : retour à la normale après la frappe du 30 décembre",
         "Kaliningrad : redéploiement effectif ou non de troupes russes (projet d'armée de plus de 40 000 hommes selon Kiev)",
@@ -1121,7 +1143,7 @@ window.KRISEIS = {
         "Lgov (région de Koursk) : réaction de Kyiv et vérification indépendante du bilan"
       ],
       "watch_en": [
-        "Whether large-scale Russian strikes resume after the truce; final toll of the strike on Sumy",
+        "Russian attack on the night of 1 to 2 January: final toll and sites hit, including Sumy",
         "Smolensk aviation plant: extent of the damage from the strike confirmed by Kyiv (night of 27 to 28 December)",
         "Ukrainian power grid: return to normal after the strike of 30 December",
         "Kaliningrad: whether Russian troops are actually redeployed (planned army of over 40,000 according to Kyiv)",
@@ -1135,6 +1157,52 @@ window.KRISEIS = {
         "Lgov (Kursk region): Kyiv's reaction and independent verification of the toll"
       ],
       "events": [
+        {
+          "date": "2027-01-02",
+          "text": "Ukraine : l'armée de l'air recense 107 drones d'attaque russes, dont 46 à réaction, et des missiles guidés Kh-59/69 (nombre non précisé), lancés depuis le 1er janvier à 17 h (heure de Bruxelles). Selon son bilan provisoire du 2 janvier à 7 h, 92 drones sont abattus ou neutralisés et neuf sites sont touchés ; l'attaque se poursuivait alors. Décompte ukrainien, non vérifié.",
+          "text_en": "Ukraine: the Air Force counts 107 Russian attack drones, 46 of them jet-powered, and Kh-59/69 guided missiles (number not specified), launched since 17:00 on 1 January (Brussels time). According to its provisional tally at 07:00 on 2 January, 92 drones were shot down or neutralised and nine sites were hit; the attack was still under way at that time. Ukrainian count, not verified.",
+          "src": "LB.ua, d'après l'armée de l'air (en ukrainien)",
+          "src_en": "LB.ua, citing the Air Force (in Ukrainian)",
+          "rel": "press",
+          "url": "https://lb.ua/society/2027/01/02/792626_unochi_rf_atakuvala_ukrayinu_107.html",
+          "srcs": [
+            {
+              "src": "LB.ua, d'après l'armée de l'air (en ukrainien)",
+              "src_en": "LB.ua, citing the Air Force (in Ukrainian)",
+              "rel": "press",
+              "url": "https://lb.ua/society/2027/01/02/792626_unochi_rf_atakuvala_ukrayinu_107.html"
+            },
+            {
+              "src": "Inshe TV, d'après l'armée de l'air (en ukrainien)",
+              "src_en": "Inshe TV, citing the Air Force (in Ukrainian)",
+              "rel": "press",
+              "url": "https://inshe.tv/suspilstvo/2027-01-02/1036075/"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-02",
+          "text": "Russie : le ministère de la Défense affirme avoir abattu 91 drones ukrainiens dans la nuit au-dessus de 11 régions, dont Krasnodar et la Crimée annexée, et de la mer Noire. Dans la région de Voronej, des débris ont endommagé une voiture ; aucune victime n'est signalée par les autorités régionales. Affirmation russe, non vérifiée.",
+          "text_en": "Russia: the Defence Ministry says it shot down 91 Ukrainian drones overnight over 11 regions, including Krasnodar and annexed Crimea, and over the Black Sea. In the Voronezh region, debris damaged a car; regional authorities report no casualties. Russian claim, not verified.",
+          "src": "Kommersant, d'après le ministère russe de la Défense (en russe)",
+          "src_en": "Kommersant, citing the Russian Defence Ministry (in Russian)",
+          "rel": "claim",
+          "url": "https://www.kommersant.ru/doc/9227882",
+          "srcs": [
+            {
+              "src": "Kommersant, d'après le ministère russe de la Défense (en russe)",
+              "src_en": "Kommersant, citing the Russian Defence Ministry (in Russian)",
+              "rel": "claim",
+              "url": "https://www.kommersant.ru/doc/9227882"
+            },
+            {
+              "src": "Ridus, d'après le ministère russe de la Défense (en russe)",
+              "src_en": "Ridus, citing the Russian Defence Ministry (in Russian)",
+              "rel": "claim",
+              "url": "https://www.ridus.ru/sily-pvo-za-noch-unichtozhili-91-bespilotnik-vsu-nad-regionami-rossii-1031694.html"
+            }
+          ]
+        },
         {
           "date": "2027-01-02",
           "text": "Soumy : quelques heures après la fin de la trêve du Nouvel An, une frappe russe touche un immeuble de neuf étages dans la nuit. Bilan provisoire du service ukrainien des situations d'urgence : 11 blessés, dont deux enfants, et 54 personnes secourues. Au moins huit immeubles et 20 voitures sont endommagés, selon l'administration régionale, qui n'a pas encore précisé l'arme employée.",
