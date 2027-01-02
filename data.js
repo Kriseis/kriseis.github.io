@@ -20,12 +20,71 @@ window.KRISEIS = {
     "note": "Tués identifiés : noms recensés un par un, donc des minimums. Estimations des renseignements occidentaux pour la Russie : plus de 600 000 tués (MI6, 05/12/2026), environ 700 000 (OTAN, 07/12/2026).",
     "note_en": "Identified dead: names counted one by one, hence minimums. Western intelligence estimates for Russia: over 600,000 killed (MI6, 05/12/2026), about 700,000 (NATO, 07/12/2026).",
     "items": [
-      { "calc": "jours", "t": "jours de guerre en Ukraine", "t_en": "days of war in Ukraine", "tip": "Depuis l'invasion russe à grande échelle du 24/02/2022 (jour 1)", "tip_en": "Since Russia's full-scale invasion of 24/02/2022 (day 1)" },
-      { "v": "454 Md€", "v_en": "€454bn", "t": "défense UE-27 en 2026 (prév.)", "t_en": "EU-27 defence, 2026 (proj.)", "tip": "Dépenses de défense des 27 prévues en 2026, 2,4 % du PIB", "tip_en": "EU-27 defence spending projected for 2026, 2.4% of GDP", "src": "AED", "src_en": "EDA", "date": "16/07/2026", "url": "https://eda.europa.eu/news-and-events/news/2026/07/16/eu-defence-spending---418-billion-in-2025--projected-to--454-billion-in-2026" },
-      { "v": "> 300 000", "v_en": "> 300,000", "t": "militaires russes tués identifiés", "t_en": "Russian soldiers killed (identified)", "src": "Mediazona/BBC", "date": "18/12/2026", "url": "https://en.zona.media/article/2026/12/18/casualties_eng-trl" },
-      { "v": "115 952", "v_en": "115,952", "t": "militaires ukrainiens tués identifiés", "t_en": "Ukrainian soldiers killed (identified)", "tip": "Plus 105 788 disparus ; données au 25/10/2026", "tip_en": "Plus 105,788 missing; data as of 25/10/2026", "src": "UALosses", "date": "au 25/10/2026", "date_en": "as of 25/10/2026", "url": "https://ualosses.org/en/" },
-      { "v": "18 342", "v_en": "18,342", "t": "civils tués", "t_en": "civilians killed", "tip": "Chiffre vérifié par la mission de l'ONU (HRMMU) depuis février 2022, donc un minimum ; plus 59 290 blessés", "tip_en": "Figure verified by the UN mission (HRMMU) since February 2022, hence a minimum; plus 59,290 injured", "src": "ONU", "src_en": "UN", "date": "au 30/11/2026", "date_en": "as of 30/11/2026", "url": "https://ukraine.ohchr.org/sites/default/files/2026-12/Ukraine_protection_of_civilians_in_armed_conflict_November_ENG.pdf" },
-      { "v": "4,38 M", "v_en": "4.38m", "t": "réfugiés protégés dans l'UE", "t_en": "refugees protected in the EU", "tip": "Personnes ayant fui l'Ukraine, sous protection temporaire au 31/10/2026", "tip_en": "People who fled Ukraine, under temporary protection as of 31/10/2026", "src": "Eurostat", "date": "au 31/10/2026", "date_en": "as of 31/10/2026", "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261222-3" }
+      {
+        "calc": "jours",
+        "t": "jours de guerre en Ukraine",
+        "t_en": "days of war in Ukraine",
+        "tip": "Depuis l'invasion russe à grande échelle du 24/02/2022 (jour 1)",
+        "tip_en": "Since Russia's full-scale invasion of 24/02/2022 (day 1)"
+      },
+      {
+        "v": "454 Md€",
+        "v_en": "€454bn",
+        "t": "défense UE-27 en 2026 (prév.)",
+        "t_en": "EU-27 defence, 2026 (proj.)",
+        "tip": "Dépenses de défense des 27 prévues en 2026, 2,4 % du PIB",
+        "tip_en": "EU-27 defence spending projected for 2026, 2.4% of GDP",
+        "src": "AED",
+        "src_en": "EDA",
+        "date": "16/07/2026",
+        "url": "https://eda.europa.eu/news-and-events/news/2026/07/16/eu-defence-spending---418-billion-in-2025--projected-to--454-billion-in-2026"
+      },
+      {
+        "v": "> 300 000",
+        "v_en": "> 300,000",
+        "t": "militaires russes tués identifiés",
+        "t_en": "Russian soldiers killed (identified)",
+        "src": "Mediazona/BBC",
+        "date": "18/12/2026",
+        "url": "https://en.zona.media/article/2026/12/18/casualties_eng-trl"
+      },
+      {
+        "v": "115 952",
+        "v_en": "115,952",
+        "t": "militaires ukrainiens tués identifiés",
+        "t_en": "Ukrainian soldiers killed (identified)",
+        "tip": "Plus 105 788 disparus ; données au 25/10/2026",
+        "tip_en": "Plus 105,788 missing; data as of 25/10/2026",
+        "src": "UALosses",
+        "date": "au 25/10/2026",
+        "date_en": "as of 25/10/2026",
+        "url": "https://ualosses.org/en/"
+      },
+      {
+        "v": "18 342",
+        "v_en": "18,342",
+        "t": "civils tués",
+        "t_en": "civilians killed",
+        "tip": "Chiffre vérifié par la mission de l'ONU (HRMMU) depuis février 2022, donc un minimum ; plus 59 290 blessés",
+        "tip_en": "Figure verified by the UN mission (HRMMU) since February 2022, hence a minimum; plus 59,290 injured",
+        "src": "ONU",
+        "src_en": "UN",
+        "date": "au 30/11/2026",
+        "date_en": "as of 30/11/2026",
+        "url": "https://ukraine.ohchr.org/sites/default/files/2026-12/Ukraine_protection_of_civilians_in_armed_conflict_November_ENG.pdf"
+      },
+      {
+        "v": "4,38 M",
+        "v_en": "4.38m",
+        "t": "réfugiés protégés dans l'UE",
+        "t_en": "refugees protected in the EU",
+        "tip": "Personnes ayant fui l'Ukraine, sous protection temporaire au 31/10/2026",
+        "tip_en": "People who fled Ukraine, under temporary protection as of 31/10/2026",
+        "src": "Eurostat",
+        "date": "au 31/10/2026",
+        "date_en": "as of 31/10/2026",
+        "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261222-3"
+      }
     ]
   },
   "essentiel": {
@@ -4161,16 +4220,20 @@ window.KRISEIS = {
         "Remaining €256m for 2026, tied to reforms Ukraine has yet to complete"
       ],
       "prospective": {
-        "q": "Les États membres s'accorderont-ils sur le soutien de 45 Md€ à l'Ukraine pour 2027 d'ici au 31 décembre 2026 ?",
-        "q_en": "Will member states agree on the €45bn support to Ukraine for 2027 by 31 December 2026?",
-        "deadline": "2026-12-31",
-        "result": {
-          "answer": "non",
-          "date": "2026-12-31",
-          "note": "Aucun accord au 31 décembre 2026 : la décision est renvoyée à la réunion des dirigeants du 21 janvier 2027 (EU Insider).",
-          "note_en": "No agreement by 31 December 2026: the decision is deferred to the leaders' meeting of 21 January 2027 (EU Insider)."
-        },
+        "q": "Les dirigeants de l'UE s'accorderont-ils sur le soutien de 45 Md€ à l'Ukraine pour 2027 d'ici au 31 janvier 2027 ?",
+        "q_en": "Will EU leaders agree on the €45bn support to Ukraine for 2027 by 31 January 2027?",
+        "deadline": "2027-01-31",
+        "result": null,
         "dates": [
+          {
+            "d": "2026-12-31",
+            "k": "off",
+            "t": "Question précédente tranchée : non. Aucun accord sur les 45 Md€ au 31 décembre 2026 ; la décision est renvoyée au sommet de janvier.",
+            "t_en": "Previous question settled: no. No agreement on the €45bn by 31 December 2026; the decision is deferred to the January summit.",
+            "src": "Eunews",
+            "url": "https://www.eunews.it/en/2026/12/17/unconditional-support-for-kyiv-including-eu-accession-eu-leaders-stand-by-ukraine-but-make-no-mention-of-funding/",
+            "rel": "press"
+          },
           {
             "d": "2027-01-21",
             "k": "ann",
@@ -4181,12 +4244,12 @@ window.KRISEIS = {
             "rel": "press"
           },
           {
-            "d": "2026-12-31",
-            "k": "ann",
-            "t": "Date limite pour conclure, selon une source européenne citée par la presse.",
-            "t_en": "Deadline to conclude, according to an EU source quoted in the press.",
-            "src": "Euromaidan Press",
-            "url": "https://euromaidanpress.com/2026/11/27/eu-leaders-push-ukraines-e45-billion-loan-to-december-as-three-of-27-states-hold-out-germanys-merz-ties-the-blocs-budget-to-it/",
+            "d": "2027-06-30",
+            "k": "ind",
+            "t": "Besoins budgétaires de l'Ukraine couverts jusqu'à la fin du premier semestre 2027 par le prêt existant, selon la Commission.",
+            "t_en": "Ukraine's budget needs covered until the end of the first half of 2027 by the existing loan, according to the Commission.",
+            "src": "Agence Europe",
+            "url": "https://agenceurope.eu/en/bulletin/article/14002/2/eu-currently-able-to-finance-ukraine-until-end-of-first-half-of-2027-says-valdis-dombrovskis",
             "rel": "press"
           },
           {
@@ -4198,16 +4261,16 @@ window.KRISEIS = {
         ],
         "scen": [
           {
-            "t": "Accord à 27 avant le 31 décembre, malgré le report du Conseil européen",
-            "t_en": "Agreement among all 27 before 31 December, despite the postponed European Council"
+            "t": "Accord à 27 au sommet du 21 janvier",
+            "t_en": "Agreement among all 27 at the 21 January summit"
           },
           {
             "t": "Accord sans la participation de certains États, comme pour le prêt de 2026",
             "t_en": "Agreement without some member states taking part, as for the 2026 loan"
           },
           {
-            "t": "Pas d'accord en 2026 : décision reportée",
-            "t_en": "No agreement in 2026: decision postponed"
+            "t": "Nouveau report au-delà du 31 janvier",
+            "t_en": "Postponed again beyond 31 January"
           }
         ]
       }
@@ -4856,34 +4919,37 @@ window.KRISEIS = {
         "End of disbursements scheduled for 31 December 2030"
       ],
       "prospective": {
-        "q": "La Commission annoncera-t-elle les allocations provisoires du second appel SAFE d'ici au 31 décembre 2026 ?",
-        "q_en": "Will the Commission announce the provisional allocations of the second SAFE call by 31 December 2026?",
-        "deadline": "2026-12-31",
-        "result": {
-          "answer": "oui",
-          "date": "2026-12-17",
-          "note": "La Commission a annoncé le 17 décembre l'allocation provisoire de 12,7 milliards d'euros à dix États membres.",
-          "note_en": "On 17 December, the Commission announced the tentative allocation of €12.7 billion to ten Member States."
-        },
+        "q": "Le Conseil approuvera-t-il au moins un plan national du second appel SAFE d'ici au 30 juin 2027 ?",
+        "q_en": "Will the Council approve at least one national plan under the second SAFE call by 30 June 2027?",
+        "deadline": "2027-06-30",
+        "result": null,
         "dates": [
           {
-            "d": "2026-12-16",
-            "approx": true,
-            "k": "ann",
-            "t": "Annonce des allocations provisoires, promise « dans les deux semaines » le 2 décembre.",
-            "t_en": "Announcement of provisional allocations, promised \"within two weeks\" on 2 December.",
+            "d": "2026-12-17",
+            "k": "off",
+            "t": "Question précédente tranchée : oui. La Commission a annoncé le 17 décembre l'allocation provisoire de 12,7 Md€ à dix États membres, un jour après le délai promis.",
+            "t_en": "Previous question settled: yes. On 17 December the Commission announced the tentative allocation of €12.7bn to ten member states, one day after the promised timeframe.",
             "src": "Commission européenne, DG DEFIS",
-            "url": "https://defence-industry-space.ec.europa.eu/commission-receives-expressions-interest-9-member-states-allocate-remaining-safe-loans-2026-12-02_en",
+            "url": "https://defence-industry-space.ec.europa.eu/commission-announces-tentative-allocation-remaining-eur127-billion-under-safe-2026-12-17_en",
+            "rel": "off"
+          },
+          {
+            "d": "2027-02-15",
+            "k": "off",
+            "t": "Date limite de dépôt des plans nationaux d'investissement des dix États.",
+            "t_en": "Deadline for the ten states to submit their national investment plans.",
+            "src": "Commission européenne, DG DEFIS",
+            "url": "https://defence-industry-space.ec.europa.eu/commission-announces-tentative-allocation-remaining-eur127-billion-under-safe-2026-12-17_en",
             "rel": "off"
           },
           {
             "d": null,
             "k": "tbd",
-            "t": "Plans d'investissement des dix États bénéficiaires, puis préfinancement de 15 %.",
-            "t_en": "Investment plans of the ten recipient states, then 15% pre-financing.",
-            "src": "EU Perspectives",
-            "url": "https://euperspectives.eu/2026/12/safe-defence-loans-nine-countries-e9bn-unclaimed-funds/",
-            "rel": "press"
+            "t": "Évaluation des plans par la Commission, puis propositions au Conseil.",
+            "t_en": "Commission assessment of the plans, then proposals to the Council.",
+            "src": "Commission européenne, DG DEFIS",
+            "url": "https://defence-industry-space.ec.europa.eu/commission-announces-tentative-allocation-remaining-eur127-billion-under-safe-2026-12-17_en",
+            "rel": "off"
           },
           {
             "d": "2030-12-31",
@@ -4897,16 +4963,16 @@ window.KRISEIS = {
         ],
         "scen": [
           {
-            "t": "Annonce dans le délai promis (vers le 16 décembre)",
-            "t_en": "Announcement within the promised timeframe (around 16 December)"
+            "t": "Au moins un plan approuvé par le Conseil d'ici au 30 juin 2027",
+            "t_en": "At least one plan approved by the Council by 30 June 2027"
           },
           {
-            "t": "Annonce plus tardive, avant le 31 décembre",
-            "t_en": "Later announcement, before 31 December"
+            "t": "Plans déposés et évalués, mais aucun approuvé au 30 juin 2027",
+            "t_en": "Plans submitted and assessed, but none approved by 30 June 2027"
           },
           {
-            "t": "Report en 2027",
-            "t_en": "Postponed to 2027"
+            "t": "Dépôt des plans retardé au-delà du 15 février",
+            "t_en": "Submission of plans delayed beyond 15 February"
           }
         ]
       }
